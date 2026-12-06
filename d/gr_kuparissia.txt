@@ -1,0 +1,24 @@
+@gr_kuparissia|37.1|21.5|gr|Κυπαρισσία
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ιονιον (ionion)|h|2|33|Κυπαρισσια|245 00|||||1
+Κυπαρισσια Μπητς (kyparissia Beach)|h|3|27|Λιμανι|245 00|||||1
+Απολλων Θερετρο Εικαστικο Ξενοδοχειο (apollo Resort Art Hotel)|h|4|24|Θεση Φαρμακα|245 00|||||1
+Κασιμης (kasimis)|h|2|19||24500|||||1
+Ελεγκαντ  Παραλιακο Ξενοδοχειο (elegant Beach Hotel)|h|3|14|Κυπαρισσια Μεσσηνιας|245 00|||||1
+Τριφυλια (trifylia)|h|1|9|25ης Μαρτιου 38|245 00|||||1
+Apollo Resort Art Hotel|h||||24500||18a|1cp|o
+Kanella|mh||||||2h4|1a3|o
+Messina Mare|h||||||1jl|1ii|o
+Natura Club Hotel adults only|h||||||1v5|1kn|o
+Oassis|h||||||1ka|1ih|o
+Triptychon|mh||||||1wh|1pt|o
+hotel Akrogiali|h||||||1jb|1ib|o
+studios Akrogiali|h||||||1jb|1ij|o
+villa caretta|h||||||1jf|1ic|o
+Ιλάκια|h||||||2nb|247|o
+Νιρηίδες|h||||||1je|1if|o
+Appartement touristique (nom non renseigné)|ap||||||1ge|1hg|mo
+Chalet (nom non renseigné)|ch||||||2oa|167|mo
+Elysian Village Holiday accomodation|ap||||27054||2en|1aw|mo
+de Wandelboom|ch||||||15t|1n8|mo
+Ασφένδαμος|ch||||||2o9|166|mo

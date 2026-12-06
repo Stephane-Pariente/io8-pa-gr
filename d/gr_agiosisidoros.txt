@@ -1,0 +1,8 @@
+@gr_agiosisidoros|0|0|gr|Άγιος Ισίδωρος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πεμπλ Μπιτς (pebble Beach)|h|2|59|Αγ.ισιδωρος Πλωμαριου Λεσβου|812 00|||||1
+Αμμωδης Κολπος (sandy Bay)|h|3|42||812 00|||||1
+Μυρσινη (myrsini)|h|2|27||812 00|||||1
+Βικυ Ι (vicky I)|h|2|20|Αγ.ισιδωρος Πλωμ.λεσβου|812 00|||||1
+Βικυ Ιιι (biky Iii)|h|3|18||812 00|||||1
+Βικυ Ιι (vicky Ii)|h|3|17|Αγιος Ισιδωρος Πλωμαριου Λεσβου|812 00|||||1

@@ -1,0 +1,3 @@
+@gr_tsopela|0|0|gr|Τσόπελα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αναβαση Μαουντεν Ριζορτ (anavasi Mountain Resort)|h|4|15|Βορεια Τζουμερκα|440 01|||||1

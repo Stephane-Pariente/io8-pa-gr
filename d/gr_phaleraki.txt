@@ -1,0 +1,185 @@
+@gr_phaleraki|36.2|28.0|gr|Φαληράκι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Εσπεριδες (esperides)|h|4|566|Φαληρακι Ροδου|851 05|||||1
+Γαλαζια Θαλασσα (blue Sea)|h|4|420|Φαληρακι Ροδου|851 05|||||1
+Ακτη Πηγασος (pegasos Beach)|h|5|398|Φαληρακι Ροδου|85100|||||1
+Εσπερος Παλλας (esperos Palace)|h|4|393|Φαληρακι Ροδου|851 05|||||1
+Συπροτελ Φαληρακι (cyprotel Faliraki)|h|4|356|Φαληρακι Ροδου|851 05|||||1
+Φαληρακι Μπητς (faliraki Beach)|h|5|348|Ταχ.θυριδα 613|851 05|||||1
+Καλυψω (calypso)|h|4|323|6 χιλ ροδου καλλιθεασ|851 05|||||1
+Ακτη Απολλων (apollo Beach)|h|4|310|Φαληρακι Ροδου|851 05|||||1
+Γκρεκοτελ Λουξ Μι Νταμα Νταμα (grecotel Lux Me Dama Dama)|h|4|307|Φαληρακι Ροδου|851 05|||||1
+Αλιλα Ρηζορτ (alila Resort)|h|5|305||85105|||||1
+Σαν Παλλας – Ηλιος Παλλας (sun Palace)|h|4|251|Φαληρακι Ροδου|851 05|||||1
+Εβιτα Ρεζορτ (evita Resort)|h|4|219||85105|||||1
+Χωριο Εσπερος (esperos Village)|h|5|209|Φαληρακι Ροδου|851 05|||||1
+Ολυμπος Μπητς (olympos Beach)|h|4|195|Φαληρακι Ροδου|851 05|||||1
+Λυμπερια (lymberia)|h|3|141||85105|||||1
+Αμμαδες Εψιλον (ammades Epsilon)|h|4|112|Φαληρακι Ροδου|851 05|||||1
+Λευκα Ονειρα Θερετρον (white Dreams Resort)|h|4|100||85105|||||1
+Εβιτα Μπεϊ (evita Bay)|h|4|94|Λεωφ. Καλλιθεας 68|85105|||||1
+Καμπου (cabu)|h|5|86|Λεωφ.ροδου-λινδου|851 05|||||1
+Ερατω (erato)|h|4|85|Φαληρακι Ροδου|851 05|||||1
+Γαλαζιο Αστερι (blue Star)|h|4|83|Φαληρακι Ροδου|851 05|||||1
+Κριαμος Μπλου (kriamos Blue)|h|4|82|Προφ.αμος-φαληρακι Ροδου|851 05|||||1
+Τσαμπικα (tsambika)|h|3|76|Φαληρακι Ροδου|851 05|||||1
+Οριον Ι (orion I)|h|3|75|Αθηναγορου|85100|||||1
+Σαντυ Μπιτς (sandy Beach)|h|2|60||851 05|||||1
+Γονδολα (gondola)|h|2|59||851 05|||||1
+Ζωη (zoe)|h|3|58|Σαουρακι-φαληρακι|851 05|||||1
+Κασα Καμπανα (casa Cabana)|h|4|56|Φαληρακι Ροδου|851 05|||||1
+Σωτηρακης (sotirakis)|h|2|55|12 Χλμ Ροδου-λινδου|851 05|||||1
+Γκρετσιαν Φαντασια Ρηζορτ (grecian Fantasia Resort)|h|2|53||851 00|||||1
+Αταλαντη (atalandi)|h|4|52|Φαληρακι Ροδου|851 05|||||1
+Μον Ρεπο (mon Repos)|h|2|52|14 Χλμ.ροδου-λινδου|851 00|||||1
+Τελχινις (telhinis)|h|2|51|Ταχ.θυριδα 189|851 05|||||1
+Τιβολι (tivoli)|h|3|51|12 Χλμ Εο Ροδου-λινδου|851 05|||||1
+Αγγελος Παραλια (angelos Beach)|h|3|49|Αφροδιτης 1|85100|||||1
+Αλοη (aloe)|h|4|49|Φαληρακι Ροδου|851 05|||||1
+Λιντο -σταρ (lido Star)|h|2|49|Φαληρακι-ροδος|851 05|||||1
+Δαναη (danae)|h|3|44|Φαληρακι Ροδου|851 05|||||1
+Ηρακλης (hercules)|h|2|43|Φαληρακι Ροδου|851 05|||||1
+Ανω Καμπος (ano Kampos)|h|2|42|Ανω Καμπος Λαδικο Ροδου|851 00|||||1
+Μουσες (muses)|h|3|41||851 05|||||1
+Μοσχα (moscha)|h|2|40|Τ.θ 305|851 05|||||1
+Ολυμπια Σαν (olympia Sun)|h|3|40|Τ.θ. 464|851 05|||||1
+Φαληρακι Ροδο (faliraki Rose)|h|1|38||851 05|||||1
+Ροδιτικο Ροδο (rhodian Rose)|h|3|36|Φαληρακι|851 05|||||1
+Δημητρα (dimitra)|h|2|34|Τ.θ 210 Φαληρακι|851 05|||||1
+Πλατων (platon)|h|1|34|Φαληρακι Ροδου|851 05|||||1
+Χεβεν Μπιτς (haven Beach)|h|5|31||85100|||||1
+Ακουαριους Μπητς (aquarius Beach)|h|2|30||85105|||||1
+Μαζορεν (mazoren)|h|3|30||851 05|||||1
+Σταμος (stamos)|h|2|30||851 05|||||1
+Σοφια (sophia)|h|2|28|Φαληρακι Ροδου|851 05|||||1
+Ηριννα (irinna)|h|3|27|Φαληρακι Ροδου|851 05|||||1
+Sophia|h|2|25|Ερμού|||12t|1ki|o
+Αντωνιος (antonios)|h|1|23|Φαληρακι Ροδου|851 05|||||1
+Λαμπρο Αστερι (bright Star)|h|2|23|Ταχ.θυριδα 178|851 05|||||1
+Νεφελη (nefeli)|h|1|22||851 05|||||1
+Φρες Φαληρακι (fresh Faliraki)|h|3|22|Φαληρακι Ροδου|851 05|||||1
+Καζα Αρτεμιδα (casa Artemida)|h|3|21||85100|||||1
+Φωλια (folia)|h|1|20||851 05|||||1
+Φαληρον (faliron)|h|1|17|Ερμου|851 05|||||1
+Δαφνη (dafni)|h|1|16|Φαληρακι Ροδου|851 05|||||1
+Εσπερος Γουοτερ Παρκ (esperos Water Park)|h|5|16||85100|||||1
+Ρεα (rhea)|h|1|16|Τθ 389 Ερμου 34|851 05|||||1
+Σαιντ Αμμων (saint Amon)|h|1|16|Φαληρακι Ροδου|851 05|||||1
+Καππα (kappa)|h|1|12|Φαληρακι Ροδου|851 05|||||1
+Στηβ (steve)|h|1|12|Φαληρακι Ροδου|851 05|||||1
+DeLight Luxury Rooms|h||8|Αγησάνδρου|85105||155|1jh|o
+"Planet View" apts|h||||85105||11s|1i3|o
+Achousa hotel|h|||Φαληράκι-Καλυθιές|85100||zt|1i5|o
+Alexander suites|h|||Απόλλωνος|||10n|1ls|o
+Aloe|h|2|||||11q|1hy|o
+Anelia Boutique|h||||||121|1km|o
+Antonios|h||||||12m|1j6|o
+Apollo Beach|h|4|||||13s|1k7|o
+Apollonio Studios|h|2|||||12a|1ke|o
+Aquarius Beach|h||||||128|1kv|o
+Argo|h||||||13o|1je|o
+Bakiris|h||||||14k|1ju|o
+Bay View Studios|h||||||11p|1l6|o
+Billy's Studios|h||||||15u|1k9|o
+Blue Waves|h||||||12z|1kg|o
+Bright Star|h||||||110|1jz|o
+Butterfly Studios|h||||||10q|1l1|o
+Castello di Cavalieri|h||||||12v|1i8|o
+Colonial Apartments|h||||||11y|1ig|o
+Cyprotel Luca Faliraki|h|4|||||106|1jd|o
+Dafne Apartments|h||||||12s|1jk|o
+Dias Studios|h||||||15x|1ii|o
+Dimitra|h|2|||||12s|1jo|o
+Dimitris Studios|h|||Eparchiaki Odos Kalithion-Falirakiou  420|||123|1hj|o
+Elafos Studios|h||||||152|1ji|o
+Elarin Studios|h||||||14x|1j9|o
+Elpida Beach House|h||||||10n|1m2|o
+Erik Studios|h||||||14v|1io|o
+Evi|h|3|||||118|1j4|o
+Evita Bay Hotel|h||||||14w|1kj|o
+Evita Beach|h||||||113|1l5|o
+Evita Mare|h||||||11l|1lb|o
+Evita Resort|h||||||ze|1lh|o
+Faliraki Dream Studios & Apartments|h||||||160|1k8|o
+Faliraki Star|h||||||116|1jn|o
+Faliro|h||||||130|1jg|o
+Family House Apartments|h|2|||||120|1io|o
+Flame Lily Apartments|h||||||12a|1gq|o
+Gorgona Studios|h||||||14n|1is|o
+Grecian Fantasia Resort|h|3|||||14k|1j0|o
+Haniotis Studios|h|2|||||12y|1jm|o
+Hercules|h||||||10c|1lb|o
+Hermes studios|h|||rhodes lindou ave 13 klm|||15a|1i1|o
+Iatridis Studios|h||||||133|1j5|o
+Ibiscus Studios|h||||||114|1jh|o
+John & Mary's Studios|h||||||14x|1j8|o
+Kathara Bay Apartments|h||||||117|1ld|o
+Kostas Studios|h||||||14q|1j6|o
+Kouros Exclusive Hotel|h||||||10i|1lm|o
+Koyros Home & Suites|h||||||10h|1ln|o
+Kriamos Blue|h||||||zv|1kv|o
+Lido Star|h|3|||||11s|1l7|o
+Limanaki Apartments|h||||||114|1lr|o
+Lisabeth Apartments|h||||||12x|1j5|o
+Lymberia|h||||||10f|1k0|o
+Lyristis Studios|h||||||14i|1j8|o
+Malibu Studios|h||||||12d|1kb|o
+Manos|h||||||124|1jk|o
+Mike's House Apartments|h||||||12n|1j2|o
+Millenium Studios|h||||||11x|1h6|o
+Mitsis Faliraki Beach|h|4|||||13i|1ka|o
+Miva Sea View|h|||Ασκληπίου|||za|1m4|o
+Mon Hotel a Rhodes|ap||||||v3|1ce|o
+Mon Repos|h||||||13n|1iy|o
+Moscha|h|||Απόλλωνος|||10m|1lw|o
+Muses|h|3|||||119|1kw|o
+Olympia Sun|h||||||166|1k7|o
+Omiros|h||||||131|1kf|o
+Orion|h|3|||||14p|1jm|o
+Panorama Studios|h||||||z9|1hl|o
+Platon|h|2|||||12p|1j7|o
+Reni Studios|h||||||132|1ke|o
+Roseberry Studios|h||||||12k|1jk|o
+Royal Rose|h||||||14p|1ja|o
+Sabrina Apartments|h|2|||||11e|1ko|o
+Sam's Studios|h||||||14j|1k5|o
+Sea View|h||||||12e|1jt|o
+Sentido Apollo Blue|h|5|||||144|1kh|o
+Smaragdi Studios|h||||||10y|1k6|o
+SofiasBlue|h||||||15j|1if|o
+Stamos|h||||||157|1j7|o
+Stavris Studios|h||||||15m|1ie|o
+Stella's Studios|h||||||123|1ie|o
+Sun & Sea Hotel|h|3|||||zu|1m5|o
+Sun Palace|h|4|||||158|1k0|o
+Sun Queen|h||||||14z|1jh|o
+SunnySun Studios|h||||||12i|1jd|o
+Telhinis|h||||||12n|1hz|o
+Thalassa Studios|h||||||130|1kg|o
+Tsampika|h||||||156|1iz|o
+Vera Studios|h||||||12o|1he|o
+Vergina Sun Apartments|h||||||10e|1kw|o
+Vicky's Studios|h||||||10t|1k4|o
+Victoria|h||||||10n|1m4|o
+Villa Angela Apartments|h||||||11q|1k2|o
+Villa George|h||||||14w|1jd|o
+White Dreams Resort|h||||||102|1ky|o
+White Palace Studios|h||||||14w|1jb|o
+Δανάη|h||||||10e|1lw|o
+Alana Suites|ap||||||uq|1cg|mo
+Aqua Villa Faliraki|ap||||||11y|1kf|mo
+Faliraki Vista|ap||||||15z|1k1|mo
+Hollywood Inn|ap||||||15j|1if|mo
+Hôtel (nom non renseigné)|h||||||153|1jz|mo
+Hôtel (nom non renseigné)|h||||||15c|1jl|mo
+Kelly's Luxury Apartment|ap||||||10z|1jj|mo
+La Casa Del Amor|ap||||||xr|1fz|mo
+Maria Christina Studios|ap||||||13l|1il|mo
+Nudeflower Seaside Studio|ap||||||101|1ll|mo
+Rodania Spring & Summer|ap|||Ασκληπίου|85100||zr|1l9|mo
+Sabrina Studios|ap||||85100||13t|1ja|mo
+Salt n Mellow|ap||||||155|1kt|mo
+Studio Maria|ap|||Ποσειδώνος|||11q|1l4|mo
+The Red Rock Villa|ap||||||uw|1bz|mo
+Villa Hera|ap||||||v5|1ca|mo
+Villa Panagos|ap||||||13m|1ij|mo

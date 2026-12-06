@@ -1,0 +1,3 @@
+@gr_ormosmarathokampou|0|0|gr|Όρμος Μαραθοκάμπου
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πανθεον (pantheon)|h|3|27|Ορμος Μαραθοκαμπου Σαμου|831 02|||||1

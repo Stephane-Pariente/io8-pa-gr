@@ -1,0 +1,23 @@
+@gr_pulos|36.8|21.5|gr|Πύλος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Νταμπλγιου Κοστα Ναβαρινο (w Costa Navarino)|h|5|355|Πυλος|24001|||||1
+Καραλης (karalis)|h|3|50|Καλαματας 26|240 01|||||1
+Γαλαξιας (galaxy)|h|2|34|Πυλος Μεσσηνιας|240 01|||||1
+Ζωη Παραθαλασσιο Θερετρο (zoe Seaside Resort)|h|4|24|Γιαλοβα|240 01|||||1
+Μιρα Μαρε (miramare)|h|3|24|Τσαμαδου 3|240 01|||||1
+Φιλιπ (philippe)|h|2|20|Πυλος Μεσσηνιας|240 01|||||1
+Ακτη Καραλης (karalis Beach)|h|3|14|Θεση Καστρο|240 01|||||1
+Τα Αδελφια (ta Adelfia)|h|2|13|Οδος Αναγνωσταρα|240 01|||||1
+Νηλευς (nilefs)|h|2|12|Πυλος Μεσσηνιας|240 01|||||1
+Ανεζινα (anezina)|h|2|8|Κολοκοτρωνη 7|240 01|||||1
+Το Καστρο (to Kastro)|h|2|8||240 01|||||1
+12 Gods Resort|h||||||wi|1jt|o
+Galaxy Hotel|h||||||vn|1if|o
+Hotel Miramare|h|||Τσαμαδού|24001||vo|1hz|o
+Hotel Nilefs|h|||Ρενό Πυώ|24001||vl|1i1|o
+Hotel Philip|h||||||x4|1ka|o
+Karalis Beach Hotel|h|||Τσαμαδού|24001||vm|1h0|o
+Nikos Bay|h|||Αναγνωσταρά|24001||vl|1hp|o
+Tina's House|mh||||||x2|1k8|o
+Τα Αδέλφια|h|||Αναγνωσταρά 4|24001||vk|1hs|o
+Το κάστρο|h|||Μεθώνης 1|24001||ve|1ht|o

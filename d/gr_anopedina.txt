@@ -1,0 +1,19 @@
+@gr_anopedina|39.7|20.5|gr|Άνω Πεδινά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αμελικο (ameliko)|h|3|15||440 07|||||1
+Γιωραλδη  Εικαστικο Ξενοδοχειο (gioraldi Art Hotel)|h|4|14||44007|||||1
+Μονοπατια (monopatia)|h|4|13|Ανω Πεδινα Κεντρικου Ζαγοριου|440 07|||||1
+Porfyron|h||8||||1ec|1l9|o
+Αμαρυλλις (amaryllis)|h|4|8|Ανω Πεδινα Ιωαννινων|440 07|||||1
+Πορφυρον (porfyron)|h|3|7|Ανω Πεδινα Ιωαννινων|440 07|||||1
+Πριμουλα (primoula)|h|4|7|Ανω Πεδινα Ζαγοριου Ιωαννινων|440 07|||||1
+Το Σπιτι Του Ορεστη (oresti's House)|h|4|7|Ανω Πεδινα Ιωαννινων|440 07|||||1
+Rokka|mh||5||||1jy|1gy|o
+Πυρρειον Βιλες (pirrion Villas)|h|3|5||44007|||||1
+Ameliko Zagori|h||||44007||1e6|1l7|o
+Anemi Hotel|h||||||1dp|1cj|o
+Apeiros Chora|h||||||1e0|1ck|o
+Pirrion|h||||44007||1e4|1ld|o
+Το σπίτι του Ορέστη|mh||||44007||1eg|1lm|o
+Maison d'hôtes (nom non renseigné)|mh||5||||1jm|1gh|mo
+Pirrion Villas|ap||||44007||1e2|1le|mo

@@ -1,0 +1,4 @@
+@gr_koukkouli|0|0|gr|Κουκκούλι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ο Ξενωνας Του Νικολα (o Xenonas Tou Nikola)|h|4|9|Κουκουλι Ζαγοριου Ιωαννινων|440 18|||||1
+Της Ουρανιας (tis Ouranias)|h|3|6||44010|||||1

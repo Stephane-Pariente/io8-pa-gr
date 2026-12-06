@@ -1,0 +1,63 @@
+@gr_thassos|40.5|24.4|gr|Thassos
+Studios Anny Elegant Studios|h||20||||1lt|11r|o
+Aegean Sun Hotel|h||||||25e|1lv|o
+Akti Belvedere|h||||||297|1ry|o
+Alea Hotel & Suites|h||||||1zu|1ft|o
+Armonia Villas|mh||||||294|1sr|o
+Gorgona|mh||||||25p|1n0|o
+Hara Beach|h||||||22k|1hg|o
+Hotel Corali|h||||||24r|1kx|o
+Hotel Filippos|h||||||241|1j5|o
+Hotel Iraklis|h||||||246|1jo|o
+Hotel Lito|h||||||1v5|1d1|o
+Hotel Mediterranean|h||||||25g|1mr|o
+Hotel Nefeli|h||||||24l|1kq|o
+Hotel Philoxenia|h|||Skala Prinou, Greece 64010|||1zi|1d7|o
+Hotel Prinos|h||||64010||1zr|1dl|o
+Hotel Rachoni Bay|h||||||25e|1mi|o
+Hotel Skorpios Beach|h||||||253|1kp|o
+Hotel Stella|h||||||24n|1j2|o
+Korina|h|3|||||1nf|2pm|o
+Lunar|mh||||||25p|1oc|o
+Maistrali Studios|h||||||25e|1ms|o
+Mani Villas|h|||Σκάλα Σωτήρος 0|64010||1s0|165|o
+Ntontas Rooms|mh||||||1zs|1dt|o
+Ocean Beach Hotel|h|||Skala Potamia|64004||1n7|2qb|o
+Olea Luxury Villa|mo||||||23y|1ju|o
+Olivera Apartments|h||||||24r|1m8|o
+Patroudis House|mh||||||248|1l7|o
+Pension Karandolas|mh||||||24n|1je|o
+Solar|mh||||||25q|1o8|o
+Studios Avra|h||||||25v|1nb|o
+Studios Chorozi|h||||||25j|1n5|o
+Studios Lazaridis|h||||||25e|1my|o
+Studios Perseus|h||||||24v|1lp|o
+Studios Sotiria Efthimiou|h||||||22k|1ho|o
+Studios Voulalas|h||||||22i|1hv|o
+Studios Xanthoula|h||||||23t|1ip|o
+Studios Zafira|h||||||258|1l0|o
+Summer Dream Beachside House|h|||Lagada real estate unit 7|64010||1d3|xo|o
+Thassos Imperial Resort|h||||||28e|1rb|o
+Thassos Treasure|mh||||||1zq|1dq|o
+Villa Anna|mh||||||25a|1li|o
+Villa Bella Vista|mh||||||1hz|173|o
+Villa George|h||||||26b|1ny|o
+Villa Rania Studios|h||||||25v|1ng|o
+Villa Thomi|mh||||||236|1ka|o
+Villa mary 1|h||||||1r5|15i|o
+Afroditi Villa|ap||||||262|1os|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1s3|161|mo
+Blue Breeze|ap||||||1zw|1ep|mo
+Elia Stone Villas|ap||||||20c|1gz|mo
+Fokas Villa|ap||||||1zn|1ec|mo
+Harmony Thassos Suites & Apartments|ap||||||251|1mz|mo
+Hôtel (nom non renseigné)|h||||||26z|1of|mo
+Hôtel (nom non renseigné)|h||||||24k|1kp|mo
+Kostantinas Oasis|ap||||||1zm|1e8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||28b|1sf|mo
+Peter's Beach House|ap||||||209|1fb|mo
+Socrates Plaza|ap||||||1zr|1e7|mo
+Sotiria's house|ap||||||1i5|172|mo
+Studio Stella|ch||||||1no|2qd|mo
+Summer Dreams|ch||||||1mz|2pr|mo
+Unique Thasos Beach Villa|ap||||||201|1ez|mo

@@ -1,0 +1,3 @@
+@gr_azolimnos|0|0|gr|Αζόλιμνος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χωριο Φαρος (faros Village)|h|4|68|Αζολιμνος Συρου|841 00|||||1

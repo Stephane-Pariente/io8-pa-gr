@@ -1,0 +1,6 @@
+@gr_adele|0|0|gr|Άδελε
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ριθυμνα Μπητς (grecotel Rithymna Beach)|h|5|562|Αδελε Ρεθυμνης|741 00|||||1
+Αδελε Μπητς (adele Beach)|h|4|88|Αδελε Ρεθυμνου|741 00|||||1
+Παλλαδιον (palladion)|h|3|80|Αδελε Ρεθυμνης|741 00|||||1
+Διας Μπαϊ Αζουλ (dias By Azul)|h|4|76|Αδελε Ρεθυμνης|741 00|||||1

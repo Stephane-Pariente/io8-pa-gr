@@ -1,0 +1,6 @@
+@gr_palaikastro|0|0|gr|Παλαίκαστρο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χιωνα Διακοπες (hiona Holiday)|h|3|33|Παλαικαστρο Λασιθιου|723 00|||||1
+Χωριο Μαρινα (marina Village)|h|2|31|Παλαικαστρο Σητειας|723 00|||||1
+Οστρια (ostria)|h|1|15|Παλαιοκαστρο Λασιθιου|723 00|||||1
+Θαλεια (thalia)|h|1|10|Παλαικαστρο Σητειας|723 00|||||1

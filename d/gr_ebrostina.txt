@@ -1,0 +1,3 @@
+@gr_ebrostina|0|0|gr|Εβροστίνα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αρχοντικο Καραβα “ταμπουζανη” (arhontiko Karava "tampouzani")|h|3|3|ΑΡΧΟΝΤΙΚΟ ΚΑΡΑΒΑ ΤΑΜΠΟΥΤΖΑΝΗ, Evrostina 200 09|200 02|||||1

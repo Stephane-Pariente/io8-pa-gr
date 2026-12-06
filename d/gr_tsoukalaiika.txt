@@ -1,0 +1,3 @@
+@gr_tsoukalaiika|0|0|gr|Τσουκαλαίικα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δημητρα (dimitra)|h|2|12|Τσουκαλεικα Δημου Βραχνεικων|250 02|||||1

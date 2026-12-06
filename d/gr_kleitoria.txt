@@ -1,0 +1,4 @@
+@gr_kleitoria|0|0|gr|Κλειτορία
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μοντ Χελμος (mont Chelmos)|h|3|31|Κλειτορια Αχαιας|250 07|||||1
+Αροανιος (aroanios)|h|2|11|Κλειτορια Αχαιας|250 07|||||1

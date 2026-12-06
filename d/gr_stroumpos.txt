@@ -1,0 +1,12 @@
+@gr_stroumpos|36.8|25.4|gr|Στρούμπος
+Christina's House|h||||||109|1j4|o
+Daskalio rooms|h||||||10d|1kx|o
+Geitonia tis Irinis|mo||||||10g|1l9|o
+Mihalis Houses|mh||||||10m|1l4|o
+Myrto Hotel|h|3|||||10n|1js|o
+Resort Hotel Paradise|h||||||10h|1lh|o
+Teal Blue Bed & View|h||||||10b|1l3|o
+Windmill Villa|mh||||||10e|1i6|o
+Το Κύμα rooms|mh||||||10i|1kl|o
+Το Πέτρινο|mh||||||10k|1kj|o
+Dimitris|ap||||||10d|1ku|mo

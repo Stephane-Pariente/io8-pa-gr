@@ -1,0 +1,5 @@
+@gr_lalas|37.6|21.6|gr|Λάλας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λαλας Βιλατζ (lalas Village)|h|3|8|Λαλα Ηλειας|270 66|||||1
+Καραμερος (karameros)|h|3|5||27066|||||1
+Lalas Village|h||||27066||sa|u9|o

@@ -1,0 +1,4 @@
+@gr_apollonas|0|0|gr|Απόλλωνας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κουρος (kouros)|h|1|26|Απολλωνας Ναξου|843 11|||||1
+Αδωνις (adonis)|h|2|23|Απολλωνας Ναξου|843 01|||||1

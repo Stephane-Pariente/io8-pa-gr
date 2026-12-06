@@ -1,0 +1,3 @@
+@gr_petrana|0|0|gr|Πετρανά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Τσελικας (tselicas)|h|3|48|Πετρανα Κοζανης|501 00|||||1

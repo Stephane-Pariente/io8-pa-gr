@@ -1,0 +1,41 @@
+@gr_roda|39.6|19.6|gr|Ρόδα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Ροδα (roda Beach Village)|h|5|402|Ροδα Κερκυρας|490 81|||||1
+Ροδα Γκαρντεν Βιλλατζ (roda Garden Village)|h|3|79|Ροδα Κερκυρας|490 81|||||1
+Ουντα (unda)|h|5|78||49081|||||1
+Αφροδιτη (aphroditi)|h|3|59|Ροδα Κερκυρας|490 81|||||1
+Σιλβερ Μπητς (silver Beach)|h|3|59|Ροδα Κερκυρας|490 81|||||1
+Κοραλ (coral)|h|4|46|Ροδα Σφακερων Κερκυρας|490 81|||||1
+Πηγασος (pegasus)|h|3|41|Ροδα Κερκυρας|490 81|||||1
+Ροδα Οασις (roda Oassis)|h|2|27|Ροδα Κερκυρας|490 81|||||1
+Μιλτον (milton)|h|2|25|Ροδα Κερκυρας|490 81|||||1
+Ουντα Μπιτς (unda Beach)|h|5|24||49100|||||1
+Πανδοχειο Χωριου Ροδα (village Roda Inn)|h|2|19|Ροδα Κερκυρας|490 81|||||1
+Νινο (nino)|h|1|14|Ροδα Κερκυρας|490 81|||||1
+Μακρης (makris)|h|1|12|Ροδα Σφακερων Κερκυρας|490 81|||||1
+Angela Beach|h||||||1ht|19l|o
+Aroggia Farm|h||||||19u|19t|o
+Building B - Rooms 301-315 401-419 501-519 601-614|h||||||1hw|19o|o
+Building C Rooms 701-721|h||||||1ht|19t|o
+Building D Rooms 722 - 742|h||||||1hp|19u|o
+Building E Rooms 743 - 763|h||||||1hq|19q|o
+Building F Rooms 764 - 784|h||||||1hm|19q|o
+Building G Rooms 801 - 832|h||||||1hq|19l|o
+Coral|h|3|||||1gq|1hr|o
+Elisabeth Appartements|h||||||1gd|1hw|o
+Ibiscus Corfu (former Mirabell)|h||||49081||1ik|1c8|o
+Maria's Paradise|h||||||1hp|17s|o
+Pegasus Hotel|h||||||1fs|1fy|o
+Robolla Beach|h||||49081||1i7|1ec|o
+Robolla Beach Aparthotel|ap||||||1i2|1e7|o
+Roda Beach Resort & Spa|h||||||1ih|1do|o
+Villa Eleni|h||||||1gx|1g1|o
+Angela Beach - Apartment|ap||||||1hi|19x|mo
+Angelika House Roda|ap|||Roda|49081||1f6|1fu|mo
+Appartement touristique (nom non renseigné)|ap||||||1gp|1hw|mo
+Aqua Luxury Suite|ap||||||1gw|1gs|mo
+Hôtel (nom non renseigné)|h||||||1h5|1fy|mo
+Hôtel (nom non renseigné)|h||||||1ht|19h|mo
+Irene Luxury Suites|ap||||||1gj|1g9|mo
+Paradise Village|ap|||Main Road|49081||1g2|1fk|mo
+Ακτη Ροδα (roda Beach)|cp|3||Ροδα Κερκυρας|490 81||||m|1

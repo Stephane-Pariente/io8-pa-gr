@@ -1,0 +1,170 @@
+@gr_kerkura|39.3|19.5|gr|Κέρκυρα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ikos Dassia|h|5|411||||2xc|2m8|o
+Μυθος Παλλας Ριζορτ (mythos Palace Resort)|h|5|276|Κουσπαδες|49080|||||1
+Κορφου Χολινταιυ Παλλας (corfu Holiday Palace)|h|5|267|Κανονι Κερκυρας|491 00|||||1
+Κορφου Διβανη Παλλας (divani Corfu Palace)|h|4|164|Ναυσικας 20|491 00|||||1
+Μεγα Αρητη (ariti Grand)|h|4|156|Ναυσικας 40|491 00|||||1
+Βασιλικον (royal)|h|3|125|Παλαιοπολις 110|491 00|||||1
+Μον Ρεπο Παλατι (mon Repos Palace)|h|4|110|Δημοκρατιας & Ιασωνος|491 00|||||1
+Κορφου Παλλας (corfu Palace)|h|5|107|Λεωφ.δημοκρατιας 2|491 00|||||1
+Αριων (arion)|h|3|105|Σχεριας 6|491 00|||||1
+Ελληνις (hellinis)|h|3|90|Κανονι|491 00|||||1
+Ατλαντις (atlantis)|h|2|61|Ξενοφωντος Στρατηγου 48|491 00|||||1
+Σιτυ Μαρινα (city Marina)|h|3|55|Δανζελοτ 15|491 00|||||1
+Κερκυραϊκη Θαλασσα (corfu Mare)|h|4|51|Νικολαου Ζερβου 5|491 00|||||1
+Ιπποτων (cavalieri)|h|4|48|Καποδιστριου 4|491 00|||||1
+Βρετανια (bretagne)|h|2|41|Εθν.σταδιου 27|491 00|||||1
+Ευρωπη (europa)|h|1|39|Γκιτσιαλη 10|491 00|||||1
+Αρκαδιον (arcadion)|h|3|35|Στυλ.βλασοπουλου 2|491 00|||||1
+Ερμης (hermes)|h|2|32|Γερασιμου Μαρκορα 14|491 00|||||1
+Κωνσταντινουπολις (konstantinoupolis)|h|2|31|Κ.ζαβιτσιανου 11|491 00|||||1
+Ξεν/χειο Αγγλιας & Ωραιας Βενετιας (bella Venezia)|h|4|31|Ν.ζαμπελη 4|491 00|||||1
+Hotel La Calma Dassia|h|2|27|Ρένας Βλαχοπούλου|49083||2xw|2kw|o
+Beach Star|h|2|25||||3rs|1nk|o
+Νταλια (dalia)|h|3|17|Εθνικου Σταδιου 7|491 00|||||1
+Αλμπεργκο Μποτη (albergo Botti)|h|3|15|Ειρηνης Δενδρινου 1|49100|||||1
+Katerina Studios & Apartments|h||10|Σιδάρι|49081||3s4|1lh|o
+Το Καλλιστον (the Calliston)|h|3|10|1η Παρ. Αρσενίου  1|49131|||||1
+Sausan Hotel|h|1|9||||3qz|1og|o
+Σιορρα Βιττορια (siorra Vittoria)|h|4|9|Ιστορικο Κεντρο Πολεως Κερκυρας|491 00|||||1
+Ακανθους Μπλου (acanthus Blue)|h|3|8|3rd parodos Mitropolitou Athanasiou 13|49100|||||1
+ALEXIS Pool Apartments|h||||||3sb|1lb|o
+Acharavi Beach Hotel|h||||49100||3u6|2fz|o
+Acharavi Garden|h|3|||||3ss|2dn|o
+Adonis Apartment|h||||||3qx|1ni|o
+Aegli|h||||||27d|372|o
+Aggelos Family Hotel|h||||||1eq|3bg|o
+Akti Aphrodite Hotel|h||||||3sj|1lv|o
+Almyros Village|h||||||3uz|2j4|o
+Amalia Corfu Hotel|h||||||2vy|2md|o
+Anemona Apartments Sidari|h||||||3ri|1md|o
+Angelo Studios|h||||||3q0|1ll|o
+Antigoni apartaments|mh||||||3td|2fh|o
+Antigoni's Appartments|mh||||||3te|2fe|o
+Ariti Grand Hotel|h||||||29g|387|o
+Arivallos Villa & Spa|h||||49081||3sa|2dc|o
+Aronda|h|||Ρένας Βλαχοπούλου|||2xg|2lk|o
+Babis Apartments & Studios "Iremia"|h||||||3td|2em|o
+Botzoris Apartments|h||||||3rq|1mg|o
+Bretagne|h|2||Γεωργάκη Κώστα 27|49100||2ep|37d|o
+Catamaran|h||||||3sr|2hc|o
+Century Resort|h||||||3sk|2gx|o
+Christinas Apartments|h||||||3pg|1lt|o
+Chrysanthy Apartments|h||||||3qn|1ml|o
+Contessina Apt.|h|||Napoleontos Zambeli 12|||2h4|372|o
+Contessina Apt.|h|||Ναπολέοντος Ζαμπέλη 12|||2hc|396|o
+Cooee Albatros|h||||||1eu|3b7|o
+Corfu Holiday Palace|h|5|||||296|38e|o
+Corfu Inn Apartments|h||||||3p8|1m3|o
+Corifo Village|h||||||3t6|2h2|o
+Dassia Beach Hotel|h||||||2y6|2mq|o
+Delfinia|h||||||1fs|3as|o
+Dimitri's Studios|h||||||3tr|2fi|o
+Divani Hotel|h|||Ναυσικάς 20|49100||2ax|39c|o
+Domenico Hotel|h||||||3pt|1lv|o
+Ektor Apartments|h||||||3pr|1lh|o
+Elea Beach Hotel|h|4|||||2yq|2mu|o
+Elena Apartment|h||||||3s8|2cz|o
+Eleni Apartments|h||||||3pm|1ma|o
+Erifili Apartments|h||||||3p6|1le|o
+Eriva Hotel|h|3|||||3su|2e7|o
+Esperides Studios|h||||||3oz|1kx|o
+Europa|h||||||2i5|35l|o
+Filorian|h||||||3u8|2g2|o
+Gelina Village Hotel & Resort|h|5|||||3ub|2hg|o
+Goudelis Apartments|h||||49081||3nv|1nc|o
+Hellinis|h||||||29n|37u|o
+Hermes Xenon|h||||||2hn|38e|o
+Hotel Kantarellis|h||||||3pn|1lt|o
+Hotel Konstantinoupolis|h||||||2ik|38o|o
+House Stefanos|ah||||||3t7|1up|o
+Ippocrates Apartments|h||||||3th|2ec|o
+Jasmine Apartments|h||||||3rf|1ng|o
+La Palma Studios & Apartments|h||||||3rp|1mu|o
+Leftis Romantica|h||||||1fk|3ag|o
+Lena Mare|h||||||3t0|2h1|o
+Livadi Nafsika|h||||||2wy|2lk|o
+Loula Apartments|h||||||3os|1m7|o
+Louvros Apartments|h||||||3pt|1m2|o
+Margarita|h||||||1f0|3b8|o
+Marialice|mh||||||2w1|2l8|o
+Marie|h||||||3rq|1nq|o
+Marina studio|h||||||3qz|1ka|o
+Matoula Apartments|h||||||3t3|2ed|o
+Megali Beach Nikos|h||||||3rw|1mc|o
+Megali Luxuries|h||||||3rf|1no|o
+Messonghi Beach|h|3|||||1e4|3bo|o
+Monika Hotel|h||||||3rj|1nr|o
+Nasos & Daisy|h||||||1ej|3b1|o
+Nikos Apartments|h||||||3rj|1nf|o
+Nireas Apartments|h||||||3sz|2ef|o
+Nobilis Hotel|h|4|||||3tk|2fv|o
+Olive grove Hotel|h||||49081||3se|1l7|o
+Orestis Apartments|h||||||3ro|1na|o
+Oscar|h||||||2x8|2m0|o
+Palm Grove Corfu|h||||||3oq|1mm|o
+Palma Boutique Hotel|h||||||2xs|2lu|o
+Panorama Hideaway Reception|h||||||2y8|2kw|o
+Patriki Apartments Sidari Corfu|h||||||3rp|1n4|o
+Penelope Appartments|h||||||2vr|2lg|o
+Perros apartments|h||||||3rq|1nf|o
+Prassino Nissi|h||||||1ey|3b0|o
+Primavera|h||||||2vl|2mg|o
+Rose Garden Rooms|mh||||||1f3|3aw|o
+Royal boutique|h||||||298|37z|o
+Sea Bird|h||||||1eq|3b1|o
+Sidari Beach Hotel|h|||Agios Ioannis, Karousades 490 81, Grèce|||3s0|1ox|o
+Sidari Inn Aparthotel|h||||||3pm|1lx|o
+Sidari Waterpark Hotel|h||||||3qw|1mc|o
+Sidari studios|h||||49081||3r0|1n9|o
+Siorra Vittoria Boutique Hotel|h||||||2hm|392|o
+Spiros Apartments|h||||||3or|1kx|o
+Stemma hotel|h||||||3r6|1ne|o
+Sunflower Apartments|h||||||3ph|1m5|o
+Tassos Apartments|h||||||3ta|2ep|o
+Telemachos Hotel|h||||||2vh|2lh|o
+Theocharis Apartments|h||||||3te|2eu|o
+Three Brothers Hotel|h||||||3sm|1ls|o
+Three Stars Village|h||||||1en|3bm|o
+V - Hotels Group Sidari Panorama|h||||||3ru|1l4|o
+Victoria Hotel|h||||||2yy|2lf|o
+Villa Agiolina|h||||||3rq|1mq|o
+Villa Corfiota|mh||||||1f2|3as|o
+Villa Del Sol Corfu|h||||||3r4|1np|o
+Villa Tasos|h||||||3tv|2gk|o
+Villa Vlachos|mh||||||3tp|2er|o
+Yiannis Apartments|h||||||3qx|1nm|o
+Yiannis Village|h||||||3oo|1l9|o
+Αρκάδιον|h||||||2hv|39k|o
+Ξενοδοχείο Θίναλος|h|3|||||3tl|2ff|o
+Villa Paronea|ap||7|Κέρκυρα - Λευκίμμη|49084||1eu|3az|mo
+Apartment Annunziata|ap||3|Ευγενίου Βουλγάρεως 71|49100||2hx|38z|mo
+Sea & Sun Beach Apartments|ap||3|6|||3th|2e9|mo
+Despina's Home|ap||2|Μαγουλάδες - Αφιώνας|49081||3ig|1c3|mo
+Liakada|ap||2||||3ry|1u1|mo
+Meli Studio|ap||1|4η Πάροδος Σολωμού|||2i9|38h|mo
+Anna Gardens|ap||||||3so|1kh|mo
+Appartement touristique (nom non renseigné)|ap||||||2im|39l|mo
+Appartement touristique (nom non renseigné)|ap||||||3uc|2gg|mo
+Appartement touristique (nom non renseigné)|ap||||||3er|1bd|mo
+Appartement touristique (nom non renseigné)|ap||||||3fl|1ac|mo
+Beachside bungalows|ap||||||3uc|2g9|mo
+Dora's Aparments Studio 1&2|ap||||||2hv|394|mo
+Emily|ap||||||2xs|2kh|mo
+Hillside House|ap|||Μαγουλάδες - Αφιώνας|49081||3ih|1c3|mo
+Hôtel (nom non renseigné)|h||||||29l|37v|mo
+Hôtel (nom non renseigné)|h||||||3sk|1l7|mo
+Hôtel (nom non renseigné)|h||||||3so|1kq|mo
+Hôtel (nom non renseigné)|h||||||3so|1lx|mo
+Hôtel (nom non renseigné)|h||||||3sa|1k9|mo
+Hôtel (nom non renseigné)|h||||||3ru|1lz|mo
+Hôtel (nom non renseigné)|h||||||3qs|1lq|mo
+Hôtel (nom non renseigné)|h||||||3qk|1l5|mo
+Joseph Apartment|ap|||Σπύρου Βουτσινά 23|49100||2gb|33j|mo
+Little Corfu|ap||||||2xu|2kr|mo
+Mega Lithari Villas|ap||||||3eq|1b9|mo
+Priest's Traditional Mansion|ap||||||3op|2ij|mo
+Tortuga home and garden|ap||||||2f0|32b|mo
+Villa Monaxia|ap||||||3fl|1ab|mo
+Μαριος Στουντιος|ap||||||3qx|1m4|mo

@@ -1,0 +1,11 @@
+@gr_sianna|35.9|27.5|gr|Σιάννα
+Amalia Hotel|h||||||1af|281|o
+Aretanassa Hotel|h||||||2gt|w6|o
+Christos Corner|h||||||1se|1v1|o
+Thomas|h||||||1rv|1ud|o
+Appartement touristique (nom non renseigné)|ap||||||1dq|213|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||21k|2ox|mo
+Chalet (nom non renseigné)|ch||||||1ds|20w|mo
+Star Sianna Village|ap||||||1yb|259|mo
+Tsampikas House|ap||||||1yh|24i|mo
+Villa Leleka|ap||||||2i1|vz|mo

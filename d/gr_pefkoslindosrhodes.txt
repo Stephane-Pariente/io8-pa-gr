@@ -1,0 +1,33 @@
+@gr_pefkoslindosrhodes|35.9|27.9|gr|Pefkos Lindos Rhodes
+Matina Pefkos Aparthotel|h|3|146||85107||1bp|16i|o
+Pefkos Lemon Tree Apartments|h|2|10||85107||1by|16b|o
+Amphitriti|h||||||1cb|164|o
+Apostolis Studios|h||||||1bb|181|o
+Chrysanthi|h||||||1cp|165|o
+Coliseum Apartments|h|3|||||1cv|15y|o
+Coloma Studios|h||||||1c8|17t|o
+Finas Apartmets|h||||||1bl|184|o
+George Studios|h||||||1cg|16f|o
+Island Blue|h||||||1bp|171|o
+Karpathios Studios|h|2|||||1d8|16j|o
+Lia Matina Studios|h||||||1c7|177|o
+Lindia Thalassa|h||||||1b7|16y|o
+Maria Apartments|h|||Main Beach Road|85107||1cc|16s|o
+Marianthi Apartments|h||||||1d5|164|o
+Pefki Islands|h||||||1bi|177|o
+Pefkos Beach|h|3|||||1co|17i|o
+Pefkos Blue|h||||||1cj|188|o
+Pefkos View Studios & Apartments|h||||||1d8|178|o
+Rock Garden Apartments|h||||||1c3|17b|o
+Stella|h|3|||||1cw|16u|o
+Stella View Studios|h||||||1d7|172|o
+Summer Memories|h||||||1cq|16d|o
+Thalia|h|2|||||1bz|17a|o
+Villa Irini|h||||||1ci|163|o
+White Olive Premium|h|3|||||1bd|17s|o
+Ziakis|h||||||1bh|18g|o
+BiancoVillas boutique residence|ap|||Πεύκοι κεντρική οδός|85107||1c5|166|mo
+Blue Dream Villas|ch||||||1cu|162|mo
+Melfe Villas|ch||||||1cm|163|mo
+Pefkos Hillside Villas|ch||||||1d0|18l|mo
+Villa Soula|ch||||||1c9|16q|mo

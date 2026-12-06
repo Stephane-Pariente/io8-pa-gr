@@ -1,0 +1,16 @@
+@gr_akroteri|0|0|gr|Ακρωτήρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μεγας Πρεσβευτης Σαντορινης Των Ξενοδοχειων Τρεντ (grand Ambassador Santorinh By Trend Hotels)|h|5|71||84700|||||1
+Ζακυνθος (zakynthos)|h|3|70||291 00|||||1
+Ζαντε Παλλας (zante Palace)|h|3|58|Μποχαλη 312|291 00|||||1
+Παραδεισος Ρηζορτ (paradise Resort)|h|3|35|Ακρωτηρι Θηρας|847 00|||||1
+Χωριο Μαθιος (mathios Village)|h|3|32||847 00|||||1
+Ακροτερα Ροζα (acroterra Rosa)|h|5|28|Ακρωτηρι Θηρας|847 00|||||1
+Γουλιελμος (goulielmos)|h|4|27|Ακρωτηρι Θηρας|847 00|||||1
+Θεα Σαντορινης (santorini View)|h|3|26||847 00|||||1
+Απανεμο (apanemo)|h|2|25||847 00|||||1
+Αδαμαστος (adamastos)|h|3|22|Ακρωτηρι Θηρας|847 00|||||1
+Καλημερα (kalimera)|h|2|22||847 00|||||1
+Ακρωτηρι (akrotiri)|h|2|17|Ακρωτηρι Θηρας|847 00|||||1
+Ακρωτηρι (akrotiri)|h|2|17|Ακρωτηρι Ζακυνθου|291 00|||||1
+Ασταρτε Σουιτς (astarte Suites)|h|5|13|Akrotiri, Santorini|84703|||||1

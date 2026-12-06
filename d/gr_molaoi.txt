@@ -1,0 +1,3 @@
+@gr_molaoi|0|0|gr|Μολάοι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γκρεγκορυ (gregory)|h|1|10|Μολαοι Λακωνιας|230 52|||||1

@@ -1,0 +1,6 @@
+@gr_petriti|39.3|19.8|gr|Petriti
+Egrypos Pension|h||||49080||16f|1jp|o
+Hotel Regina|h||||||15k|1fp|o
+Pension Elena|h||||49080||14v|1ki|o
+Villa Spiro|h|||Неохораки|||13f|1dp|o
+Playia Villas|ap||||||17c|1iv|mo

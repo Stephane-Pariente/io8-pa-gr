@@ -1,0 +1,23 @@
+@gr_ksanthe|40.9|24.6|gr|Ξάνθη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Z Palace & Congress Center|h|5|97|Γεωργίου Κονδύλη 0|67100||1qz|292|o
+Ζητα Παλλας (zita Palace)|h|4|97|Τερμα Γ.κονδυλη|671 00|||||1
+Νεστος (nestos)|h|3|74|Τερμα 28ης Οκτωβριου|671 00|||||1
+Νατασσα (motel Natassa)|h|3|72|1 Χλμ Ε.ο Ξανθης-καβαλας|671 00|||||1
+Ελενα (helena)|h|3|54|Λ.στρατου 2|671 00|||||1
+Ξανθιππειον (xanthippion)|h|3|53|28ης Οκτωβριου 212|671 00|||||1
+Ορφεας (orfeas)|h|3|43|Μ.καραολη 40|671 00|||||1
+Ξανθη (xanthi)|h|2|34|Λευκιπου 14|671 00|||||1
+Ξενια (xenia)|h|4|24|Βας. Σοφιας 9|671 00|||||1
+Παρις (paris)|h|1|16|Δημοκριτου 12|671 00|||||1
+1905|h||||||1vb|27r|o
+Agriani Hotel|h||||||239|247|o
+Hotel 1000 Colors|h||||||1uq|228|o
+Hotel Natassa|h||||||1pz|25z|o
+Hotel Porto Lagos|h|2|||||tm|3z9|o
+Nestos Hotel|h|3||28ης Οκτωβρίου|67100||1qv|271|o
+Κοκκύμελον|mh|||Kein Name|671 50||1fj|1hm|o
+Ξενοδοχείο "Le Chalet"|h||||||1qa|2pq|o
+Ξενοδοχείο Elena|h||||||1ux|2a9|o
+Ξενοδοχείο Paris|h||||||1sr|29j|o
+Ξενοδοχείο Xanthi|h||||||1sm|29n|o

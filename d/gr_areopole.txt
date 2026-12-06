@@ -1,0 +1,36 @@
+@gr_areopole|36.5|22.2|gr|Αρεόπολη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μανη (mani)|h|2|38|Αρεοπολη Λακωνιας|230 62|||||1
+Ξενοδοχείο Μάνη|h||38||||1aj|1ea|o
+Καστρο Μαϊνη (kastro Maini)|h|3|35|Αρεοπολη Λακωνιας|230 62|||||1
+Αρεως Πολις (areos Polis)|h|3|22|Πλατεια Αθανατων|230 62|||||1
+Μπασσα Μαϊνα Βιλες & Σουιτες (bassa Maina Villas & Suites)|h|4|19||23062|||||1
+Hotel Limeni Village|h|3|16||23062||1dy|1bt|o
+Κασης (kaseas)|h|4|15||23071|||||1
+Πύργος Μαυρομιχάλη|h|4|14||||1dw|1d7|o
+Τραπελα (trapela)|h|3|14||230 62|||||1
+Βασιλειος (vasilios)|h|3|13|Λιμενι Οιτυλου|230 62|||||1
+Αρμαντανης Δυο (armantanis Two)|h|3|12||23062|||||1
+Σαλβια Πολυτελεις Σουιτες (salvia Luxury Suites)|h|3|12||23062|||||1
+Vasilios Apartments Hotel|ap|3|11||||1dq|1d2|o
+Κουρης (kouris)|h|2|11|Αρεοπολη Λακωνιας|230 62|||||1
+Κουκουρι Σουιτες (koukouri Suites)|h|3|10||23062|||||1
+Μαργαζι (margazi)|h|3|9||23062|||||1
+Αλωνι (aloni)|h|3|8||23062|||||1
+Πετρουνης (petrounis)|h|3|7|Αρεοπολη Λακωνιας|230 62|||||1
+Πετρούνης|h||7||||1a3|1dn|o
+Limeni Inn - Boutique Hotel|h||5||||1e4|1dl|o
+Λιμενι Ινν (limeni Inn)|h|3|5||23062|||||1
+Achelatis Guest House|mh|4|||||1au|1dm|o
+Ariá Estate Suites & Spa|h|4|||||1ad|1a1|o
+Ktima Karageorgou|h|4|||||1b2|1fo|o
+Playaki Guest House|mh||||||1g7|1g5|o
+Κάστρο Μαΐνη|h||||23062||1b3|1ee|o
+Μαυρομιχάλαι Ιστορικό Ξενοδοχείο|h|4|||||1e3|1dh|o
+Armantanis Luxury Suites|ap||||23062||197|1hw|mo
+Fivos Limeni|ap||||||1eb|1dk|mo
+Hôtel (nom non renseigné)|h||||||1ah|1e8|mo
+Hôtel (nom non renseigné)|h||||||1a2|1en|mo
+Hôtel (nom non renseigné)|h||||||1ad|1a1|mo
+Terra Di Pietra|ap||||23062||1bn|1ea|mo
+Yerma Suites|ap||||23062||1fc|1dw|mo

@@ -1,0 +1,4 @@
+@gr_maroneia|0|0|gr|Μαρώνεια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ισμαρος (ismaros)|h|4|55|Μαρωνεια Κομοτηνης|694 00|||||1
+Ρωξανη (roxani)|h|3|26|Μαρωνεια Ροδοπης|694 00|||||1

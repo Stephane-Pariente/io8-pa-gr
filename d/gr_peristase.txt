@@ -1,0 +1,6 @@
+@gr_peristase|0|0|gr|Περίσταση
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μεσογειος Πριγκιπισσα (mediterranean Princess)|h|4|75||601 00|||||1
+Γιαννουλης (giannoulis)|h|3|64|Περισταση Ν. Πιεριας|601 00|||||1
+Απεριο (aperio)|h|3|13||601 00|||||1
+Εκαλη (ekali)|h|2|12||601 00|||||1

@@ -1,0 +1,13 @@
+@gr_gastouri|39.4|19.7|gr|Γαστούρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλεξανδρος (alexandros)|h|4|95|Περαμα|490 84|||||1
+Μπινζαν Ινν (binzan Inn)|h|3|84|Γαστουρι Κερκυρας|490 84|||||1
+Μπενιτσες Μπεϊ Βιου (benitses Bay View)|h|3|71|Γαστουρι Κερκυρας|490 84|||||1
+Ελ Γκρεκο (el Greco)|h|2|39|Γαστουρι Κερκυρας|490 84|||||1
+Φρυνη (fryni)|h|4|22|Περαμα|490 84|||||1
+Φαληρακι (faliraki)|h|1|13|Περαμα|490 84|||||1
+Benistes Bay View|h|3||Αχιλλείου|49084||18l|1l1|o
+Calondri Apartments|h||||||19v|1ii|o
+Conti Mansion|h||||||18u|1j3|o
+El Greco|h||||||184|1mm|o
+Вилла Саши|ap||||||18l|1f6|mo

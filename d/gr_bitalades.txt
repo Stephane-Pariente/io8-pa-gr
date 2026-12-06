@@ -1,0 +1,3 @@
+@gr_bitalades|0|0|gr|Βιταλάδες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γαρδενος Χοτελ (gardenos Hotel)|h|2|21|Βιταλαδες Κερκυρας|490 80|||||1

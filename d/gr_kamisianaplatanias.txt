@@ -1,0 +1,36 @@
+@gr_kamisianaplatanias|35.3|23.6|gr|Kamisiana, Platanias
+Avra Imperial Hotel|h|5|328||||1uv|1et|o
+Cavo Spada|h|5|150||||1tc|1ki|o
+Chryssana Beach Hotel|h||45||||1ua|1gz|o
+Aphea Village|h|3|30||||1uv|1ds|o
+Hotel Arion Kolimbari|h||20||||1ud|1he|o
+Iliaktida-Apartments|h||9||||1si|1kg|o
+Kronos Villas|h||9|Kamisiana - Kolimvari|73006||1sj|1m2|o
+Adelais|h||||||1s6|1nw|o
+Avra Imperial Hotel|h||||||1uv|1e3|o
+Chrispy World Hotel|h||||||1t3|1jm|o
+Community hosting house for elderly people|mh||||||1vd|1dw|o
+Elia Hotel|h||||||1gt|1gm|o
+Euphoria Resort|h|5|||||1tr|1ia|o
+Haridimos Apartments|h||||||1t6|1qf|o
+Hotel Antilia Apartments|h|||Δεμπλα|730 06||1qh|1oa|o
+Irinoula Dreams|h|||Kamisiana - Kolimvari|73006||1sa|1m4|o
+Kastalia Village|h||||||1s4|1mg|o
+Louladakis Αpartments|h||||||1s3|1lv|o
+Lycasti Maisonettes|h||||||1rw|1p8|o
+Palazzo Loupassi Boutique Hotel|h||||||1ge|15a|o
+Selini Suites|h||||||1sx|1j9|o
+Solimar White Pearl|h|||Kolimbari|||1u8|1hk|o
+Spilia Village|h||||||1na|1dq|o
+Villa Dina Kalidonia|mh|||Kalidonai 730 06|||1qt|15q|o
+Vrachos sto kyma|h||||||1tb|yq|o
+Ξενοδοχείο Κατσικουλακης|h|||Kamisiana - Kolimvari|73006||1t3|1mb|o
+Ξενοδοχείο Λιβάδια|h|||Kamisiana - Kolimvari|73006||1sz|1mg|o
+Corali Villas|ap||9||73100||1so|1lm|mo
+Christine Countryside House|ap||3||||20z|177|mo
+Sofia's House|ap||2|PEO Kissamou Chanion 27|73006||1s9|1lz|mo
+Appartement touristique (nom non renseigné)|ap||||||1sy|1ma|mo
+Appartement touristique (nom non renseigné)|ap||||||1sj|1m1|mo
+Avra|ap||||||1w4|1ds|mo
+Chalet (nom non renseigné)|ch||||||1kh|1j5|mo
+Hôtel (nom non renseigné)|h||||||1t0|1mg|mo

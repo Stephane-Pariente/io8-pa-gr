@@ -1,0 +1,7 @@
+@gr_pramanta|0|0|gr|Πράμαντα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Τζουμερκα (tzoumerka)|h|3|20|Πραμαντα Ιωαννινων|440 01|||||1
+Οριζοντες Τζουμερκων (orizontes Tzoumerkon)|h|5|12|Πραμαντα|440 01|||||1
+Ορεινο Θερετρο Φιλοξενειον (philoxenion Resort Di Montagna)|h|3|10|Τσοπελα|440 01|||||1
+Το Παλαιο Σχολειο (the Old School)|h|4|10|Συρρακο|440 01|||||1
+Αρχοντικο Βουρλοκα (archontiko Vourloka)|h|3|5||44001|||||1

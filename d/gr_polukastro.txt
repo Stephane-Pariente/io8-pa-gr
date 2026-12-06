@@ -1,0 +1,4 @@
+@gr_polukastro|0|0|gr|Πολύκαστρο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αστρο (astro)|h|1|24|Ολυμ.διος 1|612 00|||||1
+Παρκ (park)|h|2|14||612 00|||||1

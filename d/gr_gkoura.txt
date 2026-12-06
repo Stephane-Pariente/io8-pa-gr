@@ -1,0 +1,8 @@
+@gr_gkoura|0|0|gr|Γκούρα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ολβιος (olvios)|h|4|16|Γκουρα Κορινθιας|200 14|||||1
+Ακροθεα (akrothea)|h|3|10|Γκουρα Κορινθιας|200 14|||||1
+Ακρωρεια (akroreia)|h|3|10|Γκουρα Κορινθιας|200 14|||||1
+Σεμελη (semeli)|h|1|10||200 14|||||1
+Αρχοντικο Πρεδαρη (archontiko Predari)|h|3|8|Γκουρα Κορινθιας|200 14|||||1
+Καλλιστω (kallisto)|h|2|3|Γκουρα Κορινθιας|200 14|||||1

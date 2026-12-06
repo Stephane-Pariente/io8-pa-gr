@@ -1,0 +1,15 @@
+@gr_khalkedona|35.4|23.9|gr|Χαλκηδώνα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Kriti Hotel|h|3|98||||w2|yp|o
+Φιλιππος (philippos)|h|3|76|34 Χλμ Εθν.οδου Βεροιας|570 07|||||1
+Το Σπιτι (la Maison)|h|3|43||570 07||wg|xp||1
+Παραδεισος (paradise)|h|3|36|Χαλκηδονα Θες/νικης|570 07|||||1
+Argo Beach|mh|||Ακτή Μιαούλη 1|73100||wj|yo|o
+Casa Kasteli|mh||||||wm|xg|o
+Nobili|h||||||w3|xz|o
+Odos Oneiron|h||||||w5|xt|o
+Ontas|h||||||wt|ya|o
+Porto Veneziano Hotel|h||||||x1|y5|o
+Riviera Suites|h||||||wy|y2|o
+Splanzia|h||||||w6|xt|o
+Madonna del Mare|ap||||||wq|xd|mo

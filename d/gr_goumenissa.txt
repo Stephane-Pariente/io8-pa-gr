@@ -1,0 +1,4 @@
+@gr_goumenissa|0|0|gr|Γουμένισσα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δημοσθενης (dimosthenis)|h|3|14|Κουντουριωτη 17|613 00|||||1
+Παρυφες (paryfes)|h|3|11||613 00|||||1

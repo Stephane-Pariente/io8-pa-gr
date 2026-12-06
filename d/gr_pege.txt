@@ -1,0 +1,5 @@
+@gr_pege|0|0|gr|Πηγή
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λευκο Παλατι (white Palace)|h|5|267|Πηγη Ρεθυμνης Κρητης|741 00|||||1
+Αλκυων Παρκ (alkyon Park)|h|2|48||741 00|||||1
+Νεμε Σλοου Λιβινγκ (neme Slow Living)|h|5|47||74100|||||1

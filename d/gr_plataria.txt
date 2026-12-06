@@ -1,0 +1,6 @@
+@gr_plataria|0|0|gr|Πλαταριά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πλαταρια Ριζορτ (plataria Resort)|h|4|36|Πλαταρια Ηγουμενιτσας|461 00|||||1
+Ακτη Καλαμι (kalami Beach)|cp|2||Τ.θ.8|461 00||||m|1
+Ελενα (helena)|cp|2||Πλαταρια Θεσπρωτιας|461 00||||m|1
+Ναυτιλος (naftilos)|cp|2||Τ.θ. 83|461 00||||m|1

@@ -1,0 +1,4 @@
+@gr_puli|0|0|gr|Πυλί
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κολπος Αιγαιου (aegean Bay)|h|4|229||85300|||||1
+Παλλαδιον Μπανγκαλοους (palladion Bungalows)|h|4|169|Πυλι Κω|853 00|||||1

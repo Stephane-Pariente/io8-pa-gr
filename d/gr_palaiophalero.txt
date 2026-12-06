@@ -1,0 +1,15 @@
+@gr_palaiophalero|37.8|23.5|gr|Παλαιό Φάληρο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αθενς Μαριοτ (athens Marriott)|h|5|366|Λ.συγγρου 385|175 64|||||1
+Ποσειδων Αθηνων (poseidon Athens)|h|3|90|Λεωφ.ποσειδωνος 72|175 62|||||1
+Κοραλι (coral)|h|4|88|Ποσειδωνος 35|175 61|||||1
+Φαληρεων (falireon)|h|2|39|Νηρεως 3|175 61|||||1
+Γκναμμα (gnamma)|h|3|29|Πεντελης 8|175 64|||||1
+Athens Marriott Hotel|h|||Ανδρέα Συγγρού 385|17564||133|1ir|o
+Coral Hotel Athens|h||||||yp|1hc|o
+Nestorion|h|||Πεντέλης 8|17564||12m|1ih|o
+Poseidon Hotel|h|||Ποσειδώνος 72|17562||x0|1jv|o
+Arma|ap||||||10k|1hr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||zg|1k0|mo
+V2|ap|||Αιόλου 54|||10b|1hx|mo
+Κοραή 46|ap|||Κοραή 46|||12m|1ma|mo

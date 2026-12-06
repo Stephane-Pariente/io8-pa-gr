@@ -1,0 +1,14 @@
+@gr_kastrakikalampaka|39.6|21.5|gr|Καστράκι, Καλαμπάκα
+Kastraki|h|3|27|Πατριάρχου Δημητρίου|42200||x9|ws|o
+Akratos House|h||||||wi|x8|o
+Archontiko Mesohori Suites and Apartments|h||||42200||w3|yg|o
+Bloutsos rooms|mh||||||w9|x2|o
+Doupiani House|h||||||xe|wi|o
+Fani's|mh||||||w2|xk|o
+Guesthouse & Restaurant Plakias|mh||||||wf|xa|o
+Guesthouse Batalogianni|mh||||||wa|xb|o
+Guesthouse Vavitsas|h||||42200||xa|x3|o
+Hotel Adrachti|h|3|||||wb|yd|o
+Kastelia|mh||||42200||w4|xt|o
+Petrino guesthouse|h||||42200||w4|yd|o
+Panos hause|ap||||||vw|xv|mo

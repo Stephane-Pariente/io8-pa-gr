@@ -1,0 +1,4 @@
+@gr_parikiaparos|36.9|25.0|gr|Parikia, Paros
+Helliniko|h|2|15|Τελεσικλή 17|84400||1gg|17w|o
+Eri Hotel|h||||||1g1|19b|o
+Hotel Cyclades|h||||||1gg|17r|o

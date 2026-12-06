@@ -1,0 +1,31 @@
+@gr_melissourgoi|39.1|20.9|gr|Μελισσουργοί
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ξενώνας Γεφύρι Πλάκας|h||25||||2q0|10e|o
+Κοφεριτα (koferita)|h|3|12||471 31|||||1
+Guesthouse Aloni|mh||||||2lr|2d8|o
+Guesthouse Oneiro|mh||||||23f|271|o
+Hotel Elatofilito|h||||||244|2fs|o
+Hotel Koferita|h||||||36g|1uz|o
+Hotel Panthoron|h||||||20p|28g|o
+Hotel Teloneio Plaka|h||||||2q6|10l|o
+Kedros Mountain resort|h||||||2lj|1im|o
+Rouista Tzoumerka Resort|h||||||22p|27s|o
+ΑΘΑΜΑΣ Hotel|h||||||241|2fm|o
+Αγκάθι|ah||||||359|1w1|o
+Ανάβαση|h||||||390|1oy|o
+Αρχοντικό Τζουμέρκων|h||||||2vu|1ef|o
+Καταρράκτης|mh||||||2or|1jv|o
+Καταφύγι|mh||||||2p1|1l4|o
+Καταφύγιο|h||||||2l4|2c9|o
+Ξενείον|h||||||39a|1qa|o
+Ξενοδοχείο Αιθέρες Τζουμέρκων|h||||||2p0|1kb|o
+Ξενοδοχείο Καταρράκτης|h||||||2oq|1jx|o
+Ξενώνες Αραχθέα|mh||||||1r9|ud|o
+Ορίζοντες|h||||||37v|1pd|o
+Τελωνείο|h||||||2q6|10m|o
+Τζουμέρκα|h||||||38a|1qb|o
+Hôtel (nom non renseigné)|h||||||358|1w2|mo
+Hôtel (nom non renseigné)|h||||||36g|1uz|mo
+Hôtel (nom non renseigné)|h||||||1by|2zv|mo
+Maison d'hôtes (nom non renseigné)|mh||||||234|26i|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1rc|ud|mo

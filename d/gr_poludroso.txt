@@ -1,0 +1,4 @@
+@gr_poludroso|0|0|gr|Πολύδροσο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πρυτανειο (pritanio)|h|3|11||231 00|||||1
+Τσιντζινα (tsintzina)|h|1|11||231 00|||||1

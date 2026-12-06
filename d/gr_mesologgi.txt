@@ -1,0 +1,18 @@
+@gr_mesologgi|38.2|21.2|gr|Μεσολόγγι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ελευθερια – Λιμπερτυ (liberty)|h|3|128|Ηρωων Πολυτεχνειου 41|302 00|||||1
+Θεοξενεια (theoxenia)|h|3|107|Τουρλιδος 2|302 00|||||1
+Mourkos|h||20||||14m|319|o
+Μετζο Λαγκο (mezzo Lago)|h|3|15|Χαραριλαου Τρικουπη 1|302 00|||||1
+Avra|h||||||1av|1rv|o
+Eirini's Apartment|mh|||Ναυπάκτου 159|3020||1dv|1yn|o
+Glyka Apartments|h||||||14j|316|o
+Hotel Liberty|h|||Ηρώων Πολυτεχνείου 41|30200||1by|1s6|o
+Philoxenia|h||||||14g|31o|o
+Socrates organic village|h||||||14k|2z7|o
+Theoxenia|h||||30200||18a|1qu|o
+Verde Apartments|h||||||14g|31l|o
+Κτημα|mh||||||1xh|z5|o
+Amelie's Apartment|ap|||Spirou Milou 28|||1b0|1sv|mo
+Lithos|ch||||||1e3|1q8|mo
+Sealake View Apartments|ap||||||1ai|1t0|mo

@@ -1,0 +1,3 @@
+@gr_parnetha|0|0|gr|Πάρνηθα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κυκλαμινα (cyclamina)|h|2|14|Αγια Τριαδα-παρνηθα|136 74|||||1

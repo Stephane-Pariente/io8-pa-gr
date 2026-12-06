@@ -1,0 +1,6 @@
+@gr_politika|0|0|gr|Πολιτικά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ευβοικη Ακτη (evoiki Akti)|h|3|48|Πολιτικα Ευβοιας|344 00|||||1
+Ξενιος Ζευς (xenios Zeus)|h|3|20|Πολιτικα Ευβοιας|344 00|||||1
+Καμπινγκ Πλουταρχος (camping Ploutarhos)|cp|2|||344 00||||m|1
+Νταντη Καμπινγκ (dadi Camping)|cp|2|||34400||||m|1

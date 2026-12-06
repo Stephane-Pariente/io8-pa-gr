@@ -1,0 +1,6 @@
+@gr_southrhodes|35.9|27.8|gr|South Rhodes
+Princess Sun|h|4|214|Kiotari|85109||17r|1bg|o
+Mitsis Rodos Village Beach Hotel & Spa|h||||||17e|1ca|o
+Princess Andriana Resort & Spa|h|5|||||17w|1cu|o
+Rodos Village|h|5|||||17d|1c4|o
+Ciel Blue Villas Rhodes|ap||||||17f|1ao|mo

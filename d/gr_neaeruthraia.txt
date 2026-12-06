@@ -1,0 +1,4 @@
+@gr_neaeruthraia|0|0|gr|Νέα Ερυθραία
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ντομοτελ Καστρι (domotel Kastri)|h|4|86|Ελ.βενιζελου 154|146 71|||||1
+Ααχεν (aachen)|h|2|42|19 Χλμ Αθηνων-λαμιας|145 78|||||1

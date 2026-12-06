@@ -1,0 +1,13 @@
+@gr_zaros|35.0|24.7|gr|Ζαρός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ιδη (idi)|h|2|59|Ζαρου Καινουργιου|700 02|||||1
+Ελαιωνας (eleonas)|h|3|23|Στερνα Ζαρου Ηρακλ.κρητης|700 02|||||1
+Κεραμος (keramos)|h|2|4|Ζαρος Ηρακλειου|700 02|||||1
+Κεραμος Ιι (keramos Ii)|h|2|4||700 02|||||1
+Eleonas Traditional Cottages|h||||70002||137|1ks|o
+Harikleia Rent Rooms|mh||||||z5|1lh|o
+Idi|h||||||11g|1md|o
+Κέραμος|h||||70400||109|1kp|o
+ΝΑΝΆ Διαμερίσματα|h||||||106|1le|o
+Ξενωνας Ιωαννης Παπαμαστορακης|mh||||||1mu|1ix|o
+Hôtel (nom non renseigné)|h||||||v4|1gi|mo

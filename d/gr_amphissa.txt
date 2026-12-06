@@ -1,0 +1,3 @@
+@gr_amphissa|0|0|gr|Άμφισσα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αμφισσεουμ (amfissaeum)|h|2|41|Γιδογιαννου 18|331 00|||||1

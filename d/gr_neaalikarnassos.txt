@@ -1,0 +1,3 @@
+@gr_neaalikarnassos|0|0|gr|Νέα Αλικαρνασσός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ανεση Σιτυ (anesea City)|h|4|19|Αγ.φανουριου 148|716 01|||||1

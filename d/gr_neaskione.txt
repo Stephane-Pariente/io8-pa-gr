@@ -1,0 +1,21 @@
+@gr_neaskione|39.8|23.4|gr|Νέα Σκιώνη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Θερετρον Αναστασιας (anastasia Resort)|h|5|115|Ν.σκιωνη Χαλκιδικης|630 77|||||1
+Ιχνηλατες (ihnilates)|h|2|66||630 77|||||1
+Σκιων Παλας (skion Palace)|h|4|56||63085|||||1
+Θεα Στο Γαλαζιο (thea Sto Galazio)|h|3|40||630 77|||||1
+Μακεδων (makedon)|h|3|21||630 77|||||1
+Γκρικ Πραϊντ Κρονγουελ Ραχωνι Χοτελ (greek Pride Cronwell Rahoni Hotel)|h|5|20|Ν.σκιωνη Χαλκιδικης|630 85|||||1
+Υδνα (ydna)|h|1|15||630 77|||||1
+Καβος (cavos)|h|1|12|Ν.σκιωνη Χαλκιδικης|630 77|||||1
+Peristerianos Apartments|h||10|Περιμετρική Οδός Κασσάνδρας|63085||14s|101|o
+Bellos Apartments|h||||||15f|yo|o
+Galini Apartments|h||||||15k|yz|o
+Halkia Eleftheria Studios|h||||||14d|10r|o
+Ianos|h||||||14f|11g|o
+Nefeli Luxury Villas|h||||||121|16y|o
+Pansion Alexandros|h||||||156|z4|o
+Paradisos Apartments|h||||||16z|v7|o
+Rahoni Cronwell Park Hotel ****|h||||||15o|ze|o
+Triton Apartments|h||||||156|10z|o
+Vila Katerina|ap||||||15b|zj|mo

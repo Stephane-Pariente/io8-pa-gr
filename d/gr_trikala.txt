@@ -1,0 +1,16 @@
+@gr_trikala|39.4|21.6|gr|Τρίκαλα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Παντελιδακη (padelidaki)|h|3|63|Διονυσιου 13|421 00|||||1
+Ληθαιον (lithaeon)|h|3|57|Οθωνος 16|42131|||||1
+Ντινα (dina)|h|3|57|Ασκληπιου & Καρανασιου 1|421 00|||||1
+Αχιλλειον (achillion)|h|3|56|Ασκληπιου 2|421 00|||||1
+Αετων Μελαθρον (aeton Melathron)|h|4|46|Νεαρχου Καικλειδωνοπουλου|421 00|||||1
+Πανελληνιον (panhellinion)|h|3|18|Βασ.ολγας 2|421 00|||||1
+Aeton Melathron|h||||||1av|178|o
+Gallery Art Hotel|h||||42100||122|1he|o
+Nomade rooms|h|||Tiouson 51 & Papagou Street|||18d|1ak|o
+Vintage Suites Trikala|h||||||1g3|11q|o
+Αναντι|h||||||1da|1bq|o
+Αχίλλειον|h||||||172|1ae|o
+Λιθαίον|h|||Όθωνος 16|42100||16r|1aw|o
+Πανελλήνιον|h||||||16z|1an|o

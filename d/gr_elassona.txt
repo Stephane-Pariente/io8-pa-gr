@@ -1,0 +1,4 @@
+@gr_elassona|0|0|gr|Ελασσόνα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ολυμπιον (olympion)|h|1|20|Ισαυρων 2|402 00|||||1
+Μελαστρον (melastron)|h|3|10|Ελασσονα|402 00|||||1

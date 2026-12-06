@@ -1,0 +1,5 @@
+@gr_pythagoreio|37.5|26.8|gr|Pythagóreio
+Pythaïs Hotel|h|2|7|L. Logotheti 126|83103||1h2|11q|o
+Doryssa Seaside Resort|h||||||1gr|zu|o
+Fito Bay|h||||||1gn|z6|o
+Kourous Bay|h||||||1gm|zf|o

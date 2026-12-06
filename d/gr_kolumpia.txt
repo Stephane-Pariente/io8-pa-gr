@@ -1,0 +1,115 @@
+@gr_kolumpia|36.1|28.0|gr|Κολύμπια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ατλαντικα Αιγαιον Μπλε (atlantica Aegean Blue)|h|5|428|Ταχ.θυρ. 4101|851 03|||||1
+Ατλαντικα Αυτοκρατορικο (atlantica Imperial)|h|5|348|Κολυμπια Ροδου|851 03|||||1
+Ατλαντικα Τουριστικο Χωριο Ροδου (atlantica Holiday Village Rhodes)|h|5|314|Κολυμπια Αφαντου Ροδου|851 03|||||1
+Μικρη Πολη (mikri Poli)|h|4|275|Κολυμπια Ροδου|851 03|||||1
+Ακτη Μυρινα (myrina Beach)|h|4|274|Κολυμπια Ροδου|851 03|||||1
+Αστερι Των Κολυμπιων (kolimbia Star)|h|5|271|Κολυμπια Αφαντου Ροδου|851 03|||||1
+Ειρηνη Παλλας (irene Palace)|h|4|247|Κολυμπια Ροδου|851 03|||||1
+Χρυση Οδυσσεια (golden Odyssey)|h|4|233|Κολυμπια Ροδου|851 03|||||1
+Λυδια Μαρις (lydia Maris)|h|5|205|Κολυμπια Ροδου|851 03|||||1
+Πορτ Ρουαγιαλ (port Royal)|h|5|202|Κολυμπια Αφαντου|851 03|||||1
+Ακτη Κολυμπιων (kolymbia Beach)|h|4|194|Κολυμπια Ροδου|851 03|||||1
+Ακτη Αλφα (akti Alfa)|h|4|177|Κολυμπια Αφαντου Ροδου|851 03|||||1
+Ροδος Λαϊφσταϊλ (rodos Lifestyle)|h|4|165|Κολυμπια Ροδου|851 03|||||1
+Δελφινια Ρεσορτ (delfinia Resort)|h|4|162||851 03|||||1
+Ατλαντικα Παρκο Αιγαιου (atlantica Aegean Park)|h|5|151|Κολυμπια Ροδου|851 03|||||1
+Ακτη Νηρηιδες (niriides Beach)|h|4|150|Κολυμπια Ροδου|851 03|||||1
+Λεοναρντο Κολυμπια Ριζορτ (leonardo Kolymbia Resort)|h|5|144|Αθηνων 2|851 03|||||1
+Μαραθων (marathon)|h|4|140|Κολυμπια Ροδου|851 03|||||1
+Μαριαννα Παλλας (mary-anna Palace)|h|4|140|Κολυμπια Αφαντου Ροδου|851 03|||||1
+Λουτανης (loutanis)|h|4|125|Κολυμπια Ροδου|851 03|||||1
+Μεμφις Μπητς Οτελ (memfis Beach Hotel)|h|3|116|Βιεννης|851 03|||||1
+Ουρανος Κολυμπιων (kolimbia Sky)|h|4|116|Κολυμπια Ροδου|851 03|||||1
+Ρηλαξ (relax)|h|3|97|Αφαντου-αρχαγγελος|851 03|||||1
+Ηλιος Κολυμπιων (kolimbia Sun)|h|3|69|Οδος Αθηνων|851 03|||||1
+Ροδοκυπρια (rodocypria)|h|3|68|Κολυμπια Ροδου|851 03|||||1
+Αλφα (alfa)|h|3|61|Κολυμπια Ροδου|851 03|||||1
+Ατλαντικα Ιμπεριαλ Ρεζιντενσις (atlantica Imperial Residences)|h|5|58||85103|||||1
+Φαντασια (fantassia)|h|2|57|Κολυμπια Ροδου|851 03|||||1
+Γουαϊτ Περλ (white Pearl)|h|5|56||85102|||||1
+Αναβαντια (anavadia)|h|4|52|Κολυμπια Ροδου|851 03|||||1
+Κολπος Κολυμπιων Τεχνης Ξενοδοχειο (kolymbia Bay Art Hotel)|h|4|49|Κολυμπια Ροδου|851 03|||||1
+Φαντασια Ιι (fantasy Ii)|h|2|47||851 03|||||1
+Τραπεζια Λουξουρι Λιβινγκ (trapezia Luxury Living)|h|4|46||85103|||||1
+Τροπικαλ (tropical)|h|4|35||851 03|||||1
+Αλλεγκρο (allegro)|h|3|32|Κολυμπια Ροδου|851 03|||||1
+Τινα Φλωρα (tina-flora)|h|3|30|Κολυμπια Ροδου|851 03|||||1
+Οροσημο (landmark)|h|5|28||85103|||||1
+12 Islands|h||||||17n|18c|o
+Anavadia|h||||||156|175|o
+Atlantica Aegea Park|h||||||13m|18a|o
+Atlantica Aegean Blue|h||||||142|18a|o
+Atlantica Club Aegean Blue|h|5|||||13z|18h|o
+Atlantica Holiday Village Activity|h||||||14j|18d|o
+Atlantica Holiday Village Relax|h||||||14w|18k|o
+Atlantica Imperial Resort|h||||||15g|19w|o
+Atlantica Residence|h||||||15i|19l|o
+Atlantica Tropical Suites|h|||Λουξεμβούργου|85102||14z|182|o
+Belvita Home Villas|h||||||17l|180|o
+Blue Sea Island|h|||Βερολίνου|85103||14y|194|o
+Cooks Club Kolymbia|h||||||13h|17m|o
+Delfinia Resort|h||||||157|18h|o
+Golden Odyssey|h||||||16e|16g|o
+Hotel Cooks / Casa Club|h||||||13k|16z|o
+Hotel Fantasy|h|3||Κολύμπια 851|||17v|16i|o
+Hotel Kolymbia Sky|h||||||14f|18k|o
+Hotel Relax|h||||||167|1an|o
+Kolymbia Bay Arr|h||||||14j|18r|o
+Kolymbia Bay Boutique Hotel|h||||||14j|18r|o
+Kolymbia Beach Hotel|h||||||14j|193|o
+Kolymbia Sun|h||||||16a|1a3|o
+Leonardo Kolymbia Resort|h|||Αθηνών 2|85103||166|1ac|o
+Loutanis Hotel|h||||||17t|17v|o
+Marianna Palace Hotel|h|4||Όσλου|85102||14q|17l|o
+Maxion Hotel|h||||||19g|19e|o
+Mikri Poli Hotel|h|4|||||18h|19a|o
+Niriides Beach|h||||||16c|193|o
+Paralos Rodos Lifestyle|h||||||150|19l|o
+SENTIDO Port Royal|h|5|||||16m|1ad|o
+Seven Springs Villa|h||||||17s|ya|o
+Aesthisis Sensational Accommodation - Kolympia Garden|ap||||||17f|16e|mo
+Afrodite Clasico Villa|ap||||||18u|14r|mo
+Anton Apartments|ap||||||1b2|169|mo
+Appartement touristique (nom non renseigné)|ap||||||1bg|17o|mo
+Charisma Beach House|ap||||||18s|19z|mo
+Costa Costa Villa|ap||||||14l|16e|mo
+Heather Villa|ap||||||19c|17k|mo
+Hill&Sea View Villas|ap||||||19l|18i|mo
+Hôtel (nom non renseigné)|h|||Βερολίνου|85102||14k|18r|mo
+Hôtel (nom non renseigné)|h||||||150|182|mo
+Hôtel (nom non renseigné)|h||||||15g|19v|mo
+Kimia Luxury Rooms|ap||||||17a|168|mo
+Kolymbia Dreams Luxury Dreams|ap||||||1a0|146|mo
+Kolymbia Village|ap||||||1a2|146|mo
+Kolympia Villas|ap|||Παρισίων|||14f|17i|mo
+Ktima Ellopia|ap||||||18y|19d|mo
+La Casa Di Lusso|ap|||Ενωμένης Ευρώπης|||14j|177|mo
+Maria Beachfront Villa|ap||||||18n|1a1|mo
+Modern Luxury Villa Paramithia|ap||||||1aa|12h|mo
+Nada Beachfront Villa|ap||||||18q|1a0|mo
+Olive Villa Kolymbia|ap||||||19t|15w|mo
+Pension Zoi|ap||||||166|19a|mo
+Royal Classico Villa|ap||||||18v|14x|mo
+Serenity Villas|ap||||||180|17a|mo
+Sperveri Enalio Villas|ap||||||1bj|17h|mo
+Stavros Apartment|ap|||Σόφιας|||17g|14v|mo
+Stay on Rhodes|ap||||||14k|17g|mo
+Stella's Country Home|ap||||||19j|16n|mo
+Studio Christa|ap|||Ενωμένης Ευρώπης|||145|173|mo
+The Blue House Villa|ap||||||14j|17k|mo
+Vacances Rhodes|ap||||||15l|14f|mo
+Villa Anna Maria|ap||||||19a|18p|mo
+Villa Blue & White|ap||||||14g|17o|mo
+Villa Elia|ap||||||19r|17t|mo
+Villa Estia|ap||||||1a7|181|mo
+Villa Linda Tsampika|ap||||||1df|15n|mo
+Villa Olivia|ap||||||18l|10x|mo
+Villa Petalutha|ap||||||1a6|17x|mo
+Villa Rizia|ap|||Ενωμένης Ευρώπης|||156|17h|mo
+Villa Rose|ap||||||1a0|17x|mo
+Villa Snta Maria|ap||||||18y|18g|mo
+Villa Stergios|ap||||||14d|175|mo
+Villa Trapezia|ap||||||1bb|17n|mo
+Zias Studios|ap|||Παρισίων|85102||14f|17r|mo

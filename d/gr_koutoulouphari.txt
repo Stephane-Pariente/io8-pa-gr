@@ -1,0 +1,10 @@
+@gr_koutoulouphari|0|0|gr|Κουτουλουφάρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Συλβια (silvia)|h|3|72||700 14|||||1
+Σανντανς Διαμερισματα Και  Σουιτες (sundance Apartments & Suites)|h|3|67|Κουτουλουφαρι|700 14|||||1
+Γκαλαξι Σουιτς Ρεζορτ (galaxy Suites Resort)|h|5|57|Κουτουλουφαρι Ηρακλειου|700 14|||||1
+Πυργια (pyrgia)|h|4|57|Κουτουλουφαρι- Πισκοπιανο Ηρακλειου|700 14|||||1
+Χωριο Αστρα (astra Village)|h|3|56|Κουτουλουφαρι Ηρακλ.κρητης|700 14|||||1
+Κουτουλουφαρι (koutouloufari Apartments)|h|3|55|Αλεξη Μινωτη 4|700 14|||||1
+Σερελια Βιλατζ (serelia Village)|h|4|44|Σεφερη 8|70014|||||1
+Κριστι (cristi)|h|4|29|Τ.θ.53|700 14|||||1

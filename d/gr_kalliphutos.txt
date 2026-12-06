@@ -1,0 +1,3 @@
+@gr_kalliphutos|0|0|gr|Καλλίφυτος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σιζεν Γουελνες Χοτελ (shizen Wellness Hotel)|h|4|10||66100|||||1

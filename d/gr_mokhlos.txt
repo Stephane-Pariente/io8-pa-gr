@@ -1,0 +1,4 @@
+@gr_mokhlos|0|0|gr|Μόχλος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ελλα Ροκριτα 2 Λαϊφσταϊλ Μπιτς Ριζορτ (ella Rocrita Ii Lifestyle Beach Resort)|h|5|224||72057|||||1
+Ελλα Ροκριτα Λαϊφσταϊλ Μπιτς Ριζορτ (ella Rocrita Lifestyle Beach Resort)|h|5|160|Μοχλος Λασηθιου|720 57|||||1

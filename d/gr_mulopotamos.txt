@@ -1,0 +1,6 @@
+@gr_mulopotamos|0|0|gr|Μυλοπόταμος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Φαρος (faros)|h|2|12|Μυλοποταμος Τσαγκαραδας|370 12|||||1
+Αθηνα (athena)|h|3|10|Μυλοποταμος Κυθηρων|801 00|||||1
+Τσαγκαραδα (tsagarada)|h|2|10|Μυλοποταμος Τσαγκαραδας|370 12|||||1
+Πορφυρουσα (porfyroussa)|h|3|2|Μυλοποταμος Κυθηρων|801 00|||||1

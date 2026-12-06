@@ -1,0 +1,3 @@
+@gr_oxua|0|0|gr|Οξυά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κουτσικουρη (koutsikouri)|h|2|10||430 60|||||1

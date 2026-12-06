@@ -1,0 +1,10 @@
+@gr_vonitsa|38.7|20.6|gr|Vonitsa
+5alonia|mh|||Αμφιλοχία - Βόνιτσα|||1ol|2td|o
+Hotel Vonitsa|h||||30002||1pb|297|o
+Pegasus|h||||||1p7|288|o
+Sozos Inn|h|||Βόνιτσα - Λευκάδα|30002||1lg|26w|o
+Villa Pefkakia|mh|||Villa Pefkakia Road|||1d4|1i7|o
+Μάννα Γαία|h||||||1se|2nl|o
+Το Πέτρινο|mh||||30002||1pb|27x|o
+Vonitsa Luxury Apartments|ap|||George Tsogka 15|30002||1nh|27i|mo
+Κατοικίες Βόνιτσα|ap||||||1nm|28t|mo

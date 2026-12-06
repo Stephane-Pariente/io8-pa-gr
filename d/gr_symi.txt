@@ -1,0 +1,22 @@
+@gr_symi|36.5|27.7|gr|Symi
+Albatros|h||||||w1|11p|o
+Aliki|h||||||x0|12a|o
+Castello Venetsiana|h||||||vt|11p|o
+Grandma's House|mh||||||vn|116|o
+Hotel Anastasia|h||||||ws|12g|o
+Hotel Fiona|h||||||vk|12w|o
+Hotel Heleni|h||||||wq|12h|o
+Limani Life|mh||||||wq|12g|o
+Nikos and Eva Studios|mh|||Ano Symi|||vl|116|o
+Nireus|h||||||wv|12g|o
+Niriides|h||||||xo|xd|o
+Odyssia Apartments|mh||||||xi|12h|o
+Opera House Hotel|h||||||vo|11d|o
+Pedi Beach Hotel|h||||||vi|178|o
+Symi Garden Studios|mh||||||vt|11c|o
+Taxiarchis|mh||||||v6|13b|o
+The Village Hotel|h||||||vj|133|o
+Κουλουντρη|mh||||||vo|117|o
+Appartement touristique (nom non renseigné)|ap||||||vz|10w|mo
+Casa Rinio|ap||||||vr|119|mo
+Symi Traditional Appartment|ap||||||vf|11h|mo

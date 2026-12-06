@@ -1,0 +1,8 @@
+@gr_aianteio|37.8|23.3|gr|Αιάντειο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αιαντειον Μπεϊ (aianteion Bay)|h|3|20|Αγγ.σικελιανου 8|189 00|||||1
+Aianteion Bay|h|||Αγγ. Σικελιανού 8|18900||yc|1am|o
+Villa Prosili|h||||||t6|1af|o
+Ακτή|h||||||1qt|1bh|o
+Βοτσλακια|h||||||113|1ti|o
+Το Αkrogali|h||||||zt|1ul|o

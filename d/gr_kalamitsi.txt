@@ -1,0 +1,12 @@
+@gr_kalamitsi|0|0|gr|Καλαμίτσι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ερμιονη (ermioni)|h|3|27||630 72|||||1
+Ηλιοβασιλεμα (sunset)|h|2|27|Καθισμα|310 80|||||1
+Παλαντιουμ Σιθωνια (palladium Sithonia)|h|4|24|Επαρχιακήοδός Νικήτης - Σάρτης|63072|||||1
+Σειριος (sirios)|h|2|24|Καθισμα|310 80|||||1
+Κοσταλια (kostalia)|h|2|16||630 72|||||1
+Λενια (lenia)|h|2|7||310 80|||||1
+Θαλαττα Καλαμιτσι Βιλλατζ Καμπ (thalatta Kalamitsi Village Camp)|cp|4||Καλαμιτσι Συκεας Χαλκιδικης|630 72||||m|1
+Παραδεισος (paradissos)|cp|2||Κριαριτσι|630 72||||m|1
+Πορτο (porto)|cp|2|||630 72||||m|1
+Τσιτρελη (tsitreli)|cp|2||Καλαμιτσι Συκιας|630 72||||m|1

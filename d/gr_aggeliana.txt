@@ -1,0 +1,3 @@
+@gr_aggeliana|0|0|gr|Αγγελιανά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κτημα Δαλαμπελος (dalabelos Estate)|h|3|14|Αγγελιανα Ρεθυμνου|740 52|||||1

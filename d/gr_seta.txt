@@ -1,0 +1,3 @@
+@gr_seta|0|0|gr|Σέτα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σετα Αλωνια (seta Alonia)|h|4|10|Σετα Αμαρυνθου|340 06|||||1

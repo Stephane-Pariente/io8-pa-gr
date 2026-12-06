@@ -1,0 +1,6 @@
+@gr_epanome|40.2|22.8|gr|Επανομή
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ρετζικα (retzika)|h|1|18|Ποταμος Επανομης Θες/νικης|575 00|||||1
+Ακτή Ρετζίκα|h|||Ποταμός|57500||1es|z8|o
+Ακτη Ρετζικα Καμπινγκ (akti Retzika Camping)|cp|2||Ποταμος Επανωμης Θες/νικης|575 00||||m|1
+Επανωμης Καμπινγκ (epanomis)|cp|4||Επανωμη Θες/νικης|575 00||||m|1

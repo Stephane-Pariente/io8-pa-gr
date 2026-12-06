@@ -1,0 +1,13 @@
+@gr_lentas|34.8|24.8|gr|Λέντας
+Anatoli Appartments and Tavern|h||||||10y|12c|o
+Dytikos Studios|mh||||||104|vh|o
+Great Eastern Studios|mh||||||104|vj|o
+Levinthos|h||||||10e|100|o
+Sifis|mh||||||109|va|o
+Thalori Retreat|h|||Kapetaniana, Kofinas|70016||18v|1vd|o
+Villa Tsapakis|h||||||105|vv|o
+Voula|mh||||||zz|vw|o
+Casa Doria Appartments|ap||||||11g|15h|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1l7|2qs|mo
+Maison d'hôtes (nom non renseigné)|mh||||||104|vl|mo
+Oasis Apartments|ap||||70400||10f|yn|mo

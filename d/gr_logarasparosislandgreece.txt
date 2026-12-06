@@ -1,0 +1,20 @@
+@gr_logarasparosislandgreece|36.9|25.1|gr|Logaras - Paros Island - GREECE
+Aktaion Hotel|h||||||10s|16q|o
+Amaryllis Beach Hotel|h||||||ud|11j|o
+Anezina Village|h|3|||||sr|y1|o
+Arkas Inn|h||||||11c|17l|o
+Avra|mo||||||sh|zc|o
+Deep Blue Studios|mh||||||116|16v|o
+Drios Luxury Studios|h||||||su|y1|o
+Dryos|h||||||sh|za|o
+Golden Beach Hotel|h||||||uc|11h|o
+Ivi Hotel|h||||||sz|y9|o
+Julia|h||||||sh|z7|o
+Poseidon Hotel|h||||||ue|148|o
+Saint George|h||||||vu|157|o
+Summer Senses Luxury Resort|h||||||zz|15n|o
+Πάρος Φιλοξενία|h|||Nea Chryssi Akti|84400||w0|158|o
+Golden Sea Villas|ap||||||wj|15l|mo
+Hôtel (nom non renseigné)|h||||||vx|14x|mo
+Hôtel (nom non renseigné)|h||||||uv|13y|mo
+Tonia Apartments|ap||||84400||u1|10w|mo

@@ -1,0 +1,4 @@
+@gr_gerakari|0|0|gr|Γερακάρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλεξαντερ Χοτελ Γερακαρι (alexander Hotel Gerakari)|h|3|33|Γερακαρι Ρεθυμνου|740 61|||||1
+Αλεξαντερ Αμεα (alexander Amea)|h|2|23||74061|||||1

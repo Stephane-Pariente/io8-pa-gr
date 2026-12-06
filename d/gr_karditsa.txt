@@ -1,0 +1,11 @@
+@gr_karditsa|39.0|21.7|gr|Καρδίτσα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κιεριον (kierion)|h|3|76|Μπλατσουκα & Τζελλα|431 00|||||1
+Αστρον (astron)|h|2|44|Ιεζεκιηλ 47|431 00|||||1
+Άρνη|h|4|31|Καραϊσκάκη 4|43100||2tf|1pk|o
+Αρνη (arni)|h|4|31|Καραισκακη 4|431 00|||||1
+Αυρα (avra)|h|2|27|Καραισκακη 42|431 00|||||1
+Hotel Avra|h||||||2st|1p5|o
+Thessalikon Grand|h|5|||||2mo|1dj|o
+Άστρον|h|||Ιεζεκιήλ 47|43100||2tm|1pp|o
+Hôtel (nom non renseigné)|h||||||1c0|2d8|mo

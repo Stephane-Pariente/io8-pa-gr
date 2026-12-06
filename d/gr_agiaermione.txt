@@ -1,0 +1,4 @@
+@gr_agiaermione|0|0|gr|Αγία Ερμιόνη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ανατολη-σαν Ραιζ (sunrise)|h|3|26|Αγ.ερμιονη Θυμ.χιου|821 00|||||1
+Μαρια (maria)|h|1|11||821 00|||||1

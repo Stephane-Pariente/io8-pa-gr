@@ -1,0 +1,3 @@
+@gr_anopole|0|0|gr|Ανώπολη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ξενωνας Ανωπολη (xenonas Anopoli)|h|2|6||73011|||||1

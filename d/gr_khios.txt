@@ -1,0 +1,39 @@
+@gr_khios|38.1|25.8|gr|Χίος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χιος Χανδρης (chios Chandris)|h|4|148|Ευγενιας Χανδρη 2 Προκυμα|821 00|||||1
+Χρυση Οδυσσεια (golden Odyssey)|h|3|72|Ταχ.θυριδα 205|821 00|||||1
+Κυμα (kyma)|h|2|59|Ν.προκυμαια|821 00|||||1
+Ελληνικο Καστρο (greek Castle)|h|4|58|Λεωφ.ενωσεως|821 00|||||1
+Διανα (diana)|h|2|51|Ελευθεριου Βενιζελου 92|821 00|||||1
+Ρογιαλ Περλ Αϊλαντ Χιος (royal Pearl Island Chios)|h|5|48|Λεωφορος Ενωσεως 8-14|82100|||||1
+Πρωινο Αστερι (morning Star)|h|3|24|Κονταρι Χιου|821 00|||||1
+Αργεντικο (argentikon)|h|4|20|Αργεντη Γκιαζου|821 00|||||1
+Φιλοξενεια (filoxenia)|h|1|19|Βουπαλου 8|821 00|||||1
+Βιλα Ροζα (villa Rossa)|h|3|15|Καμπος Χιου|821 00|||||1
+Αρχοντικο Ριζικο (archontiko Riziko)|h|4|13|Παναγια Συριωτισσα Καμπος Χιου|821 00|||||1
+Κτημα Καλαρωνη (ktima Kalaroni)|h|4|12|Καμπος Χιου|821 00|||||1
+Αυγερινος (avgerinos)|h|3|9|Αγιου Μηνα 17|821 00|||||1
+Γιασεμι (yasemi)|h|3|9|Χριστος Βολισσου|821 09|||||1
+Περλεας (perleas)|h|4|8|Καμπος Χιου|821 00|||||1
+Φαιδρα (fedra)|h|3|7|Λιβανου 25|821 00|||||1
+Μουζαλικο (mouzaliko)|h|3|5|Καμπος Χιου|821 00|||||1
+Αστρακια (astrakia)|h|4|4|Ειρηνης Παϊδουση|821 00|||||1
+Aegean Sea|h||||||23u|2m5|o
+Agora Residence|h||||||22o|2l4|o
+Almiriki Hotel|h||||82102||1us|1hf|o
+Avgonima All Seasons|h||||||24z|1pl|o
+Castle|mh|||Μπεν Ζαχάριου 24|||240|2lq|o
+Ionia Rooms|mh||||||229|2m2|o
+Lida Mary|h||||||18m|xy|o
+Schinos Apartments|h||||||18n|xw|o
+The Garden of Chios|h||||||238|2km|o
+Voltes 15/16|h||||||18m|xx|o
+Voltes Lobby|h||||||18p|y6|o
+Αγία Μακέλλα|h|||Γεωργαντή|||2dx|2ks|o
+Ενοικιαζόμενα δωμάτια - Δήμητρα Φασόλα|h||||||3r3|11s|o
+Ενοικιαζόμενα δωμάτια κυρ Γιάννη|h||||||3qx|11w|o
+Chalet (nom non renseigné)|ch||||||2lq|19k|mo
+Frourio Apartments|ap||||||242|2lo|mo
+Maison d'hôtes (nom non renseigné)|mh||||||24z|1p4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||23r|2le|mo
+Ιλκα Ζατσε|ap|||Ρηγίνου 6|82100||22x|2kq|mo

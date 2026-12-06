@@ -1,0 +1,4 @@
+@gr_kakobatos|0|0|gr|Κακόβατος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Οστρια Κακοβατος (ostria Kakovatos)|h|3|24|Κακοβατος Ηλειας|270 54|||||1
+Παραλιακο (paraliako)|h|1|17||270 54|||||1

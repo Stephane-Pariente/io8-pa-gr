@@ -1,0 +1,5 @@
+@gr_kokkinospurgos|0|0|gr|Κόκκινος Πύργος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μαρι-ελεν (mary-elen)|h|2|58|Κοκκινος Πυργος Ηρακλειου|702 00|||||1
+Λιτλ Ιν (little Inn)|h|2|45|Κοκκινος Πυργος Ηρακλειου|702 00|||||1
+Αστρινος (astrinos)|h|2|15|Κοκκινος Πυργος Τυμπ.ηρακλειου|702 00|||||1

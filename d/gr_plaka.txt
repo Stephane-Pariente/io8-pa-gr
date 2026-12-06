@@ -1,0 +1,33 @@
+@gr_plaka|36.6|24.3|gr|Πλάκα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μπλε Παλατι (blue Palace)|h|5|254|Πλακα Λασιθιου Κρητης|720 53|||||1
+Ολυμπιος Ζευς (olympios Zeus)|h|3|100|Πλακα Λιτοχωρου Πιεριας|600 63|||||1
+Λητω (leto)|h|2|93|Εθν.οδ.λαρισης-κατερινης|602 00|||||1
+Πλαζα Μπητς Ηοτελ (plaza Beach Hotel)|h|3|82|Πλακα Ναξου|843 00|||||1
+Σαν Εντ Σι Πλας Ριζορτ (sun And Sea Plus Resort)|h|4|60||73008|||||1
+Λιτοχωρο Ρεσορτ (litohoro Resort)|h|4|50|Πλακα Λιτοχωριου Ν. Πιεριας|600 63|||||1
+Καβο Ολυμπο (cavo Olympo)|h|5|49|Πλακα Λιτοχωρου Πιεριας|602 00|||||1
+Πλακα (plaka)|h|4|41|Πλακα Ναξου|843 00|||||1
+Πλακα Ιι (plaka Ii)|h|2|28|Πλακα Ναξου|843 00|||||1
+Αμμοθινεσ|h||15||||3gp|8a5|o
+Εμεραλντ (emerald)|h|2|11|Πλακα Αποκορωνου Χανιων|730 08|||||1
+Θαλασσα Και Ελιες (sea And Olives)|h|3|9||84300|||||1
+Φατα Μοργκανα (fata Morgana)|h|2|6|Πλακα Ναξου|843 00|||||1
+Οροσημα (milestones)|h|3|5||84300|||||1
+Βιλλα Ραφαηλ (villa Rafail)|h|3|4||730 08|||||1
+Aegean Land|h||||||3j2|872|o
+Blue Harmony Apartments|h||||||3h9|8a1|o
+Flora Rooms|mh||||||14h|ym|o
+Glaronissi Studios|mh||||||3j2|86q|o
+Medusa Resort|h||||||3eu|8be|o
+Milestones|h||||||3jq|88l|o
+Milos|h||||||3jv|8jp|o
+Onym Villas|h||||||3hy|88n|o
+Plaza Beach|h||||||3h6|89s|o
+Sunset Mansion|mh||||||147|xr|o
+Valena Mare|mh||||||3fd|8bz|o
+Hôtel (nom non renseigné)|h||||||13y|y1|mo
+Studios Betty|ap||||848 00||13l|xv|mo
+Villa Themis|ch||||||3g7|8tv|mo
+Ακτη Ολυμπου (olympos Beach)|cp|1|||600 63||||m|1
+Συλβια (sylvia)|cp|2|||600 63||||m|1

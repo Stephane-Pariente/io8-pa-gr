@@ -1,0 +1,30 @@
+@gr_portokheli|37.2|23.0|gr|Πόρτο Χέλι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κολπος Χηνιτσα (aks Hinitsa Bay)|h|4|230|Πορτο Χελι|210 61|||||1
+Ακς Πορτο Χελι (aks Porto Heli)|h|4|218|Πορτο Χελι Ερμιονιδας|210 61|||||1
+Γαλαξιας (galaxy)|h|3|171|Πορτο Χελι|213 00|||||1
+Ναυτικος Κολπος (nautica Bay)|h|3|164|Πορτο Χελι|213 00|||||1
+Κοσμος (cosmos)|h|4|150|Πορτο Χελι Αργολιδος|213 00|||||1
+Τουριστικο Χωριο Αγιου Αιμιλιανου (touristiko Horio Agiou Emilianou)|h|4|105|Αγιος Αιμιλιανος|210 61|||||1
+Νικκι Μπιτς Θερετρο, Πορτο Χελι, Ελλαδα (nikki Beach Resort, Porto Heli, Greece)|h|5|66||210 61|||||1
+Ροζος (rozos)|h|2|24|Ντρασιζα-πορτο Χελι|213 00|||||1
+AKS Hinitsa Bay|h|4|||||ti|149|o
+AKS Porto Heli|h||||21300||zd|165|o
+Blue beach|h||||||12m|z5|o
+Ktima Alieis|mh||||||we|17m|o
+Long View Resort|mh||||||xv|199|o
+Malindi rooms|h||||||125|z4|o
+Nautica Bay|h||||||ye|17d|o
+Nikki Beach|h||||||wt|17s|o
+Porto Panorama|h||||||13t|11y|o
+Rozos|h||||21300||zg|15q|o
+Γαλαξίας|h||||||xv|1dh|o
+Ερμιονίδα|h||||||1cu|18m|o
+Appartement touristique (nom non renseigné)|ap|||Κρανίδι - Πόρτο Χέλι 2|21300||17p|1fe|mo
+Appartement touristique (nom non renseigné)|ap||||||1mp|vq|mo
+Hôtel (nom non renseigné)|h||||||xw|1dg|mo
+Hôtel (nom non renseigné)|h||||||ws|17s|mo
+NK Rooms & Suites|ap||||||zu|157|mo
+Villa Olea|ap||||||1ho|t7|mo
+chrysanthemum|ap||||||168|t1|mo
+costantine|ap||||||16j|s8|mo

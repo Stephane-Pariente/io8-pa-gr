@@ -1,0 +1,3 @@
+@gr_probatonas|0|0|gr|Προβατώνας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λα Στραντα (la Strada)|h|2|8||680 03|||||1

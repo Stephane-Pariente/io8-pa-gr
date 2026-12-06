@@ -1,0 +1,34 @@
+@gr_elaphonesos|36.3|22.8|gr|Ελαφόνησος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καλημερα Ινν (kalimera Inn)|h|3|43||23053|||||1
+Ελεμεντ (element)|h|3|23||23053|||||1
+Νταμπλ Μπεϊ (double Bay)|h|4|23||23053|||||1
+Ελαφονησος Μιρακλ Ρηζορτ (elafonisos Miracle Resort)|h|3|18||230 53|||||1
+Μπερδουσης (berdoussis)|h|2|16|Θεση Ποταμια|230 53|||||1
+Διαμαντι Της Ελαφονησου (elafonisos Diamond)|h|3|14|Καμπος Δουμανι|230 53|||||1
+Ελαφονησος (elafonissos)|h|2|11||230 53|||||1
+Αστερι Ελαφονησου (asteri Tis Elafonissou)|h|2|10|Ελαφονησος Λακωνιας|230 53|||||1
+The Captain|h||9||||1k5|1dn|o
+Εννεα Μουσες (ennea Mousses)|h|2|9|Ελαφονησος Λακωνιας|230 53|||||1
+Anett Studios|h||||23053||1lp|1da|o
+Aquamarine Hotel|h||||||1ry|1o1|o
+Despina|h||||||1l4|1bg|o
+Elafonisos Diamont resort|h||||||1hb|15k|o
+Elafonisos Resort|h||||23053||1l8|1d3|o
+Element Hotel Elafonisos|h||||||1j7|16i|o
+Estella|h||||||1ln|1dw|o
+Kalimera In|h||||||1hj|14s|o
+Katonisiotises|h||||||1gy|14u|o
+Lisas|h||||||1kl|1cv|o
+Mulberry House|h||||||1lf|1d8|o
+Residence Azzurro|mh||||||1lt|1d6|o
+Simos Mare Resort|h||||23053||1de|1dg|o
+Sunset|h||||||1kq|1a7|o
+Voula Resort|h||||||1kk|1e7|o
+Νηριήδες|h||||||1kp|1a2|o
+Παπούλιας|h||||||1lf|1dr|o
+Ψαροματης|h||||||1lb|1bs|o
+Hôtel (nom non renseigné)|h||||||1lf|1d8|mo
+Hôtel (nom non renseigné)|h||||||1ko|1a9|mo
+Hôtel (nom non renseigné)|h||||||1d1|1d1|mo
+Σιμος Ελαφονησος (simos Elafonissos)|cp|3||Παραλια Σιμος|230 53||||m|1

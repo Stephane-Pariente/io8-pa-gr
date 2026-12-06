@@ -1,0 +1,4 @@
+@gr_anoporoia|0|0|gr|Άνω Πορόια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βιγλατορας (viglatoras)|h|2|10||620 55|||||1
+Ναστου (nastou)|h|3|10|Ανω Ποροια Σερρων|620 55|||||1

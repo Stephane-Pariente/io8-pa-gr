@@ -1,0 +1,8 @@
+@gr_ermones|39.5|19.6|gr|Έρμονες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γκραντ Μεντιτερρανεο Ριζορτ (grand Mediterraneo Resort)|h|5|270|Ερμονες Κερκυρα|491 00|||||1
+Φιλοξενια (filoxenia)|h|3|49|Ερμονες Βατου Κερκυρας|491 00|||||1
+Ελενα Ερμονες (elena-ermones)|h|3|30|Ερμονες Βατου Κερκυρας|491 00|||||1
+Grand Mediterraneo|h|5|||||vd|1dn|o
+Hotel Elena|h|3|||||uk|1dy|o
+Philoxenia|h|3|||49100||ug|1e4|o

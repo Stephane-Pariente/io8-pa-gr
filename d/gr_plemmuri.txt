@@ -1,0 +1,3 @@
+@gr_plemmuri|0|0|gr|Πλημμύρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Νοτους 1 (notus Beach 1)|h|5|283||85109|||||1

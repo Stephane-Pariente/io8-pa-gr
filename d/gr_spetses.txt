@@ -1,0 +1,36 @@
+@gr_spetses|37.1|23.0|gr|Σπέτσες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σπετσαι (spetses)|h|4|77|Σπετσες|180 50|||||1
+Poseidonion Grand Hotel|h||55||||1at|171|o
+Ποσειδωνιον (possidonion)|h|5|52|Σπετσες|180 50|||||1
+Φαρος (faros)|h|1|36|Σπετσες|180 50|||||1
+Ρουμανη (roumanis)|h|3|34|Σπετσες|180 50|||||1
+Ηλιος (ilios)|h|2|26||180 50|||||1
+Αρματα Μπουτικ (armata Boutique)|h|3|20|Σπετσες (αγιος Αντωνιος)|180 50|||||1
+Βιλλα Μαρθα (villa Martha)|h|2|20|Αγια Μαρινα Σπετσων|180 50|||||1
+Κλημης (klimis)|h|1|19|Σπετσες|18050|||||1
+Καστρο (kastro)|h|2|18||180 50|||||1
+Λιανος (lianos)|h|2|18|Σοφο Σπετσων|180 50|||||1
+Το Ακρογιαλι (akroyali)|h|3|17|Αγ.αναργυροι|180 50|||||1
+Μαργαριτα (margarita)|h|1|16|Σπετσες|180 50|||||1
+Καμελια (kamelia)|h|1|13|Σπετσες|180 50|||||1
+Βιλλα Χριστινα (villa Christina)|h|2|12|Σπετσες|180 50|||||1
+Αλεξανδρης (alexandris)|h|1|11|Σπετσες|180 50|||||1
+Στελιος (stelios)|h|1|11|Σπετσες|180 50|||||1
+Βιλλα Ανεσις (villa Anessis)|h|2|8|Σπετσες|180 50|||||1
+Θαλασσα Βουνο (mare Mont)|h|3|6||18050|||||1
+Anargyreios and Kirgialeneios School of Spetses (A.K.S.S.) Foundation|mh||||||1cd|13u|o
+Argonaftis|h|||agios Mamas|||19k|18c|o
+HAPIMAG Porto Heli|h|||Αγίου Αιμιλιανού|||1hk|1iz|o
+Poseidonio Grand Hotel Spetses|h||||||1at|171|o
+Soleil|h||||||1ab|17j|o
+Star Spetses|h||||||1am|173|o
+Villa Giannanti|h||||||1j9|1hh|o
+Zoe's Club|h||||||1a1|17i|o
+spetza house|mh||||18050||17o|19l|o
+villa metaxa|h||||||17v|196|o
+Κόχειλα Ματούλα|h||||||1a2|17d|o
+Νησιά|h||||||1b0|16e|o
+Φάρος|h||||||1ab|17c|o
+Hôtel (nom non renseigné)|h||||||1ie|19j|mo
+Mimoza|ap||||||180|18z|mo

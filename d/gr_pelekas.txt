@@ -1,0 +1,5 @@
+@gr_pelekas|0|0|gr|Πέλεκας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λεβαντ (levant)|h|3|24|Πελεκας Κερκυρας|491 00|||||1
+Τζοβανα (tzovana)|h|2|23|Κοκκινι Πελεκα Κερκυρας|491 00|||||1
+Καντρυ Κλαμπ (country Club)|h|4|16|Πελεκας Κερκυρας|491 00|||||1

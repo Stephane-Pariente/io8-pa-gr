@@ -1,0 +1,6 @@
+@gr_paralioastros|0|0|gr|Παράλιο Άστρος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κρυσταλ (crystal)|h|2|34|Παραλ.αστρους Κυνουριας|220 19|||||1
+Αλεξανδρος (alexandros)|h|2|26|Παραλιο Αστρος Κυνουριας|220 19|||||1
+Εναλιον Παραλιακο (enalion Beach)|h|3|20|Παρ.αστρος Κυνουριας|220 19|||||1
+Αφροδιτη (afroditi)|h|2|7|Παραλ.αστρος Κυνουριας|220 19|||||1

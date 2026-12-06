@@ -1,0 +1,8 @@
+@gr_katouna|38.6|20.5|gr|Katouna
+Collection Villas|h||||||1fp|1n2|o
+Porto Ligia|h||||||1fb|1pr|o
+Chalet (nom non renseigné)|ch||||||1ez|1d2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1eb|1nq|mo
+Villa Aloni|ch||||||1f4|1l8|mo
+Villa Foteini|ch||||||1f4|1le|mo
+Villa Nostalgia|ch|||Pliarchi Georgiou Gourzi 145|31100||1eg|1l5|mo

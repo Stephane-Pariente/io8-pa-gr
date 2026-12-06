@@ -1,0 +1,5 @@
+@gr_anostauros|0|0|gr|Άνω Σταυρός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ηλεκτρα (electra)|h|4|43||570 14|||||1
+Αρχοντικο (archontiko)|h|4|26|Ανω Σταυρος Θεσσαλονικης|570 14|||||1
+Αθωνικον (athonikon)|h|3|21||570 14|||||1

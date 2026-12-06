@@ -1,0 +1,8 @@
+@gr_kharia|0|0|gr|Χαριά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αραπακη Ιστορικος Πυργος (arapakis Historic Castle)|h|4|14|Χαρια Πυργου Διρου|230 63|||||1
+Πανδωρα 2 (pandora 2)|h|3|13||230 62|||||1
+Πανδωρα (pandora)|h|4|11|Χαρια Πυργου Διρου|230 63|||||1
+Καστελλο Χαριας (castello Harias)|h|4|7||230 62|||||1
+Καταφυγι (katafygi)|h|3|7||230 62|||||1
+Καστελλο Χαριας Ιι (castello Di Haria Ii)|h|4|6|Χαρια Πυργος Διρου|230 62|||||1

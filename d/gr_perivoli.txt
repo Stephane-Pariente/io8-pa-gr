@@ -1,0 +1,16 @@
+@gr_perivoli|39.3|19.8|gr|Perivoli
+Adriana Studios|mh||||||102|1no|o
+Corfu Aquamarine|h||||||13z|1lb|o
+Pension Nychterida|mh||||||x8|1g5|o
+Angelica|ap||||490 80||11u|1mi|mo
+Apartment Alexis Armeno|ap||||||vo|1fn|mo
+Appartement touristique (nom non renseigné)|ap||||||vr|1g8|mo
+Costas Studios|ap||||||vd|1gq|mo
+Kostas|ch||||||vx|1fm|mo
+Maltas Studios|ap||||||vq|1he|mo
+Marias Coffee Bar|ap||||||ve|1ft|mo
+Santa Barbara Apartments|ap||||||vf|1fw|mo
+Spyros|ch||||||w8|1ft|mo
+Thalassa|ap||||||vv|1g6|mo
+Vasilis Studios|ap||||||vj|1gp|mo
+Villa KaliMeera|ap||||||w4|1g5|mo

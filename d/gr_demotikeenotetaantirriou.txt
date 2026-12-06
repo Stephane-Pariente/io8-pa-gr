@@ -1,0 +1,6 @@
+@gr_demotikeenotetaantirriou|38.2|21.6|gr|Δημοτική Ενότητα Αντιρρίου
+Hotel Antirrio|h||15|Δυτικη Προβλητα 0|30020||zt|19i|o
+Star|h||||||193|1dl|o
+Epipleon Luxury Suites|ap||||||17l|1cs|mo
+Epipleon Serenity Villas|ap||||||154|v2|mo
+Hôtel (nom non renseigné)|h||||||zt|19j|mo

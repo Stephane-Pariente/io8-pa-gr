@@ -1,0 +1,3 @@
+@gr_argosorestiko|0|0|gr|Άργος Ορεστικό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μπατσελας (batselas)|h|3|24|Μ.αλεξανδρου 79|522 00|||||1

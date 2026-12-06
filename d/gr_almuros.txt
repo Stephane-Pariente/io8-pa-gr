@@ -1,0 +1,3 @@
+@gr_almuros|0|0|gr|Αλμυρός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλος (alos)|h|2|13|Β.παυλου 44|371 00|||||1

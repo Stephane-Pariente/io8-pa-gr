@@ -1,0 +1,3 @@
+@gr_augonuma|0|0|gr|Αυγώνυμα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αυγωνυμα Ολες Τις Εποχες (avgonima All Seasons)|h|2|9|Αυγωνυμα Χιου|822 00|||||1

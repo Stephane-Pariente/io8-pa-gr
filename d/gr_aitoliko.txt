@@ -1,0 +1,3 @@
+@gr_aitoliko|0|0|gr|Αιτωλικό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλεξανδρα (alexandra)|h|1|11|Αστιγγος  12|304 00|||||1

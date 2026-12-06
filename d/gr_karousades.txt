@@ -1,0 +1,5 @@
+@gr_karousades|0|0|gr|Καρουσάδες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ιβισκος Κερκυρας (ibiscus Corfu)|h|5|131|Καρουσαδες Κερκυρας|490 81|||||1
+Ρεβεκκα Βιλατζ (revekka Village)|h|4|53|Καρουσαδες Κερκυρας|490 81|||||1
+Ροβολα (rovola)|h|3|43||490 81|||||1

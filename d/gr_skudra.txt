@@ -1,0 +1,4 @@
+@gr_skudra|0|0|gr|Σκύδρα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αδωνις (adonis)|h|2|30|Αργυρουπολεως 1|585 00|||||1
+Ηρω (iro)|h|2|20|Σκυδρα Πελλας|585 00|||||1

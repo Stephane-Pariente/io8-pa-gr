@@ -1,0 +1,6 @@
+@gr_demotikeenotetazagoras|39.3|23.0|gr|Δημοτική Ενότητα Ζαγοράς
+Βότσαλα|h|2|22|Παραλιακη Οδος Χορευτου 0|37001||15n|zc|o
+Marabou|h||||||15b|zg|o
+Sunrise sea villa|h||||||15k|zn|o
+Ερατώ|h||||||15j|z9|o
+Το Χαγιάτι|h||||||15t|ys|o

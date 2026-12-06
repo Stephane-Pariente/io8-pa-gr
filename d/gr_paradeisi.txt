@@ -1,0 +1,17 @@
+@gr_paradeisi|36.2|27.9|gr|Παραδείσι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Παραλια Αλεξ (alex Beach)|h|4|188|Θεολογος Ροδου|851 06|||||1
+Χωριο Βαλλιαν (vallian Village)|h|3|68|Παραδεισι Ροδου|851 06|||||1
+Ροδιακος Ηλιος (rhodian Sun)|h|2|65|17χλμ Ροδου-καμειρου|851 06|||||1
+Λιβινγκ Χιστορι Φιλοξενια Θεολογος (living History Filoxenia Theologos)|h|3|49|19 Χλμ Ροδου Καμειρου|85106|||||1
+Γεωργια (georgia)|h|2|35|Παραδεισι Ροδου|851 06|||||1
+Αυιτ Ροδος (ayit Rhodes)|h|3|32|Καμειρου 20|851 06|||||1
+Old House|h|||Ελευθερίας 4|85106||1jl|1eu|o
+Rhodian Sun Hotel|h||||||1gp|17m|o
+Alicia's Traditional Home|ap||||||1jh|1fd|mo
+Casa Terrazzo|ap||||||1js|1fz|mo
+Helena Apartments|ap|||Αεροδρόμιο - Καλαβάρδα|||1jf|1dg|mo
+Maravelias Apartments|ap|||Φιλελλήνων|||1j4|1dm|mo
+Mary's Apartment|ap|||Ανθούλας Ζερβού|||1j8|1e8|mo
+Rivers Apartments|ap|||Αεροδρόμιο - Καλαβάρδα|||1he|184|mo
+Villager's Art Apartment|ap|||Βορείου Ηπείρου|||1j9|1f6|mo

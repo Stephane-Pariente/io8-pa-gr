@@ -1,0 +1,17 @@
+@gr_drama|40.8|23.8|gr|Δράμα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Υδραμα Γκραντ (hydrama Grand)|h|5|73|Αγιας Βαρβαρας 11|66131|||||1
+Μαριαννα (marianna)|h|3|49|Γ.βοραζανη 1|661 00|||||1
+Εσπερια (esperia)|h|1|28|Βιτσι 10|661 00|||||1
+Τασκο (tasko)|h|2|26|Τερμα 1ης Ιουλιου|661 00|||||1
+Αγια (aya)|h|3|12|Αγιας Βαρβαρας 10  - 12|66131|||||1
+Esperia|h|||Βίτσι 10|66100||2ou|2nw|o
+Faraggi Hotel|h||||||1ro|1sw|o
+Hotel Boziki|h||||||212|186|o
+House in the Village|mh|||Φωτολίβος Δράμας|66034||207|1wm|o
+Hydrama Grand Hotel|h||||||2pe|2n0|o
+Kouros|h||||||2ls|2zl|o
+Marianna|h||||||2oq|2or|o
+Orfeas|h||||||1gx|24o|o
+Ξενοδοχείο ΤΑΣΚΟ|h||||||2mq|2wb|o
+Maison d'hôtes (nom non renseigné)|mh||||||333|1o3|mo

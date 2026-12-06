@@ -1,0 +1,7 @@
+@gr_phoinikas|0|0|gr|Φοίνικας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ολυμπια (olympia)|h|2|52|Φοινικας Συρου|841 00|||||1
+Κυκλαδες (cyclades)|h|2|32|Φοινικας Συρου|841 00|||||1
+Ακτη Κοκκινα (kokkina Beach)|h|3|18||841 00|||||1
+Μπρατσερα (brazzera)|h|3|14||841 00|||||1
+Σμαραγδι (smaragdi)|h|2|13|Φοινικας Συρου|841 00|||||1

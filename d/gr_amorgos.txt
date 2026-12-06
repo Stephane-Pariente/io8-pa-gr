@@ -1,0 +1,14 @@
+@gr_amorgos|36.7|25.7|gr|Αμοργός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καρκησια (karkisia)|h|2|20|Ορμος|840 08|||||1
+Καστελλανο (castellano)|h|1|10||84008|||||1
+Μικε (mike)|h|2|10|Αιγιαλη|840 08|||||1
+Πανοραμα (panorama)|h|2|8|Χωρα|840 08|||||1
+Eleni|h||||||zc|18m|o
+Landeris|h||||||z7|198|o
+Pension Galini|mh||||||yu|1a1|o
+Pension Sofia|mh||||||yv|1a3|o
+Voula Beach|mh||||||z4|197|o
+Villa Le Grand Bleu|ap||8|Κατάπολα|84008||106|1aq|mo
+Pension Illias|ap||||||10j|1iq|mo
+Καμπινγκ Καστανης (camping Kastanis)|cp|3||Σκεπαρνιες Αμοργου|840 08||||m|1

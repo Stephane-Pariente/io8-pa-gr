@@ -1,0 +1,3 @@
+@gr_peli|0|0|gr|Πήλι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πηλι Μπητς (pili Beach)|h|2|22|Πηλι Ευβοιας-μαντουδι|340 04|||||1

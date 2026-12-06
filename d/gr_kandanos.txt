@@ -1,0 +1,5 @@
+@gr_kandanos|0|0|gr|Κάνδανος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ελαφονησι Ριζορτ (elafonisi Resort)|h|3|29||73012|||||1
+Αποπηγαδι (apopigadi)|h|2|23|Κανδανος Χανιων|730 04|||||1
+Κτημα Μοναστηρι Ριτριτ (monastery Estate Retreat)|h|3|12||73009|||||1

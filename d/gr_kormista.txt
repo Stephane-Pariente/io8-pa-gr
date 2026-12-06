@@ -1,0 +1,3 @@
+@gr_kormista|0|0|gr|Κορμίστα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γη Του Ορφεα (orpheus Land)|h|3|10|Κορμιστα Σερρων|62047|||||1

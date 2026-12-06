@@ -1,0 +1,27 @@
+@gr_polukastano|39.9|20.7|gr|Πολυκάστανο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λε Μαρον (le Marron)|h|4|11||50002|||||1
+Ξενώνας Σλήμνιτσας|mh||3||||4bf|1cc|o
+Grammohome|mh||||||3sx|11m|o
+Grammos Lodge|mh||||||3t1|11s|o
+Guesthouse Ahillion|mh||||||3yc|2si|o
+La Noi|h||||||1k6|2hx|o
+Le Marron|h||||50002||31h|3ed|o
+Samarina Resort|h|4|||||1lk|2gr|o
+Vasilitsa Rooms|mh||||||18y|39j|o
+Αλέξανδρος|mh||||||3wq|2tf|o
+Καταφύγιο Αετομιλίτσας|ah||||||35n|16w|o
+Ξενωνας Αναστασια|mh||||||3yi|2sl|o
+Ξενώνας 1450|mh||||||3ew|2jm|o
+Ξενώνας Αετομιλίτσας|mh||||||35p|16o|o
+Ο Γέρο Σμόλικας|mh||||||1kq|2gs|o
+Παραδοσιακός ξενώνας Τζαβέλλα|h||||||2bw|3r8|o
+Παρισσάς|h||||||2sx|4tk|o
+Σουρλας|mh||||||3sg|11k|o
+Φασουλης Δημ.|mh||||||2m2|1fg|o
+A' Σαλέ Βασιλίτσας|ch||||||16f|32v|mo
+Hôtel (nom non renseigné)|h||||||3xd|2t5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1kt|2gq|mo
+Maison d'hôtes (nom non renseigné)|mh||||||4bd|1cm|mo
+Β' Σαλέ Βασιλίτσας|ch||||||18a|2yk|mo
+Πέτρινο γεφύρι|ch||||||1qa|3c4|mo

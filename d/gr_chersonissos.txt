@@ -1,0 +1,25 @@
+@gr_chersonissos|35.2|25.2|gr|Chersonissos
+Adamakis|h||||||vp|1hk|o
+Agrabella|h||||||wa|1gq|o
+Arlen Beach Hotel|h||||||vn|1it|o
+Athina Inn|h|||Theotokopoulou 8|70014||vp|1ii|o
+Central Hotel Hersonissos|h||||||vr|1hk|o
+City Green Hotel|h||||||vx|1hi|o
+Cook's Club Hersonisos|h||||||vr|1hz|o
+Dimitrion|h||||||w4|1ho|o
+Floral|h||||||vc|1ih|o
+Glaros Beach Hotel|h|||Μπουμπουλίνας 5|70014||ve|1iz|o
+Harma Boutique Hotel|h|||Navarinou 10|70014||vi|1is|o
+Indigo Inn Casa Hotel|h|||Eleftheriou Venizelou 1|70014||ve|1ig|o
+Indigo Suites Collection Adults Only|h|4|||||vb|1ij|o
+Kahlua Boutique Hotel|h||||||wb|1hu|o
+Maragakis Hotel|h||||||wq|1hb|o
+Michalis Apts|h||||||vn|1i5|o
+Petra Beach Hotel|h||||70014||vx|1ih|o
+San Antonio Boutique Hotel & Spa|h|||Eleftheriou Venizelou 137|||vs|1id|o
+Serenity Blue Hotel|h|||Machis Kritis street 60|70014||vy|1il|o
+Serenity Spritz|h||||||w0|1im|o
+Simple Hersonissos Blue|h||||||vx|1i8|o
+Voula|h||||||vx|1ho|o
+memory boutique|h||||||w8|1hn|o
+aquarius apts|ap||||||vj|1ik|mo

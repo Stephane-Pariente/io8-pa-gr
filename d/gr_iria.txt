@@ -1,0 +1,8 @@
+@gr_iria|0|0|gr|Ίρια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σιφως Λουξουρι Ριζορτ Ναυπλιο (seafos Luxury Resort Nafplio)|h|5|116|Χαντακια Ιριων Ασινης|210 60|||||1
+Θαλασσα Ιριων Τζουνιορ (iria Mare Junior)|h|4|30||210 60|||||1
+Το Σπιτι Της Καντια (candia House)|h|3|25||210 60|||||1
+Ιρια Μπητς (iria Beach)|h|3|24|Παραλια Ιριων|211 00|||||1
+Ιρια Μπητς Καμπινγκ (iria Beach)|cp|2||Ιρια Παραλια-αργολιδος|211 00||||m|1
+Ποσειδων (poseidon)|cp|2||Γ.μηναιου 3|211 00||||m|1

@@ -1,0 +1,10 @@
+@gr_boukari|39.3|19.8|gr|Boukari
+Mythos Palace Rizos Resorts|h|5|275|Ξενοδοχείον Μύθος|49080||18n|1a8|o
+Akrogiali Rooms|h|||Main street Kouspades|||18b|1bu|o
+Anna apartments|h||||||18b|1bx|o
+Casa del Mar|h||||||188|1ci|o
+Golden Sunset|h||||||18b|1du|o
+Penelope Hotel|h||||||187|1e3|o
+Valtes|mh||||||18a|1c0|o
+Viktor’s house by the sea|mh||||||188|1co|o
+Villa Alexandra|mh||||||18a|1c2|o

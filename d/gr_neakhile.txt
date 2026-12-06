@@ -1,0 +1,14 @@
+@gr_neakhile|40.7|25.5|gr|Νέα Χιλή
+Alexander Beach Hotel & Spa|h|5|||||158|2lj|o
+Hili Hotel|h|2||Αλεξανδρούπολης - Κομοτηνής|68100||166|2i5|o
+Nefeli|h||||||16z|2d6|o
+Plaza|h||||||15d|2n3|o
+Ramada Plaza Thraki|h|3|||||16b|2ez|o
+Thrassa|h||||||15d|2ms|o
+Δημοτικό Ξενοδοχείο Σαπών "Δενδράκι"|h||||||2gt|1i9|o
+4 Seasons Luxury Apartments|ap|||1|||169|2jl|mo
+Amaryllis|ap||||||15u|2kj|mo
+Hôtel (nom non renseigné)|h||||||174|2ly|mo
+Hôtel (nom non renseigné)|h||||||150|1rn|mo
+Meliti|ap||||||160|2kb|mo
+ZEN-Apartment|ap|||Τραπεζούντος 4|68100||169|2jo|mo

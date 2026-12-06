@@ -1,0 +1,5 @@
+@gr_paraliaophruniou|0|0|gr|Παραλία Οφρυνίου
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Συρτακι (syrtaki)|h|3|18|Παραλ.οφρυνιου Καβαλας|640 08|||||1
+Καστα Παραλια (kasta Beach)|h|3|10||64008|||||1
+Μαρε Λεον (mare Leon)|cp|4||Παραλια Οφρυνιου|640 08||||m|1

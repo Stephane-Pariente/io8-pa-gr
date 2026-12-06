@@ -1,0 +1,5 @@
+@gr_panteleemonas|0|0|gr|Παντελεήμονας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αθλητικο Χωριο (sport Village)|h|2|24||611 00|||||1
+Πλειαδες (pliades)|h|3|18||600 65|||||1
+Ουνεντο Ολ Σιζονς (unedo All Seasons)|h|4|14||60065|||||1

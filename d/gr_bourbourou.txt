@@ -1,0 +1,90 @@
+@gr_bourbourou|40.0|23.6|gr|Βουρβουρού
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Οικιες (ekies)|h|4|75|Βουρβουρου Αγ.νικολαου Χαλκιδικης|630 78|||||1
+Ρεμα (rema)|h|3|42|Βουρβουρου Χαλκιδικης|630 78|||||1
+Βουρβουρου (vourvourou)|h|2|38|Βουρβουρου Χαλκιδικης|630 78|||||1
+Βεργος (vergos)|h|2|33|Βουρβουρου Χαλκιδικης|630 78|||||1
+Διαπορος (diaporos)|h|3|25|Βουρβουρου Χαλκιδικης|630 78|||||1
+Anna Studios - Building B|h||16||63078||1h3|1c0|o
+Θαλασσοκηπος (thalassokipos)|h|1|16||630 78|||||1
+Σπίτι Χριστίνας|h||6||63078||1ho|19x|o
+Gorgona Villas|mh||5||63078||1gl|1cu|o
+Aggelina Studios|h||||63078||1gr|1c8|o
+Akti House Psarogiannis Apartments & Studios|h||||63078||1g7|1ix|o
+Alexandros Hotel Apartments|h||||63078||1g9|1lo|o
+Apartments Blue Sky|mh||||63078||1gg|1de|o
+Aroma Studios and Apartments|h||||63078||1f7|1hb|o
+Dafni Apartments|mh||||63078||1gn|1d8|o
+Diaporos|h||||63078||1g7|1id|o
+Dimitra's house|h||||63078||1gs|1bz|o
+Dionysos Market|mh||||63078||1g6|1kc|o
+Ekies All Senses Resort|h||||63078||1h1|1l2|o
+Excellent Villa|mh||||63078||1gb|1dl|o
+Giannelis House|mh||||63078||1go|1d4|o
+Hotel Rema|h||||63078||1ft|1h7|o
+House Anna Houhlia|mh||||63078||1g6|1f2|o
+House Platanos|mh||||63078||1gz|1ct|o
+House Roula|mh||||63078||1i3|1b0|o
+Ioanna Studios & Apartments|mo||||63078||1gt|1dd|o
+Ioannis Appartamenti|mh||||63078||1gl|1d1|o
+Itamos rooms|mh||||63078||1g2|1jm|o
+Kamares House Apartments & Studios|h||||63078||1g9|1iv|o
+Katrina s house|mh|||Περιμετρική Οδός Σιθωνίας|||1fv|1jx|o
+Kokkinos Apartments|mh||||63078||1gg|1dr|o
+Litsa Panagis Studios|mh||||63078||1gg|1d9|o
+Livari Studios|h|||Περιμετρική Οδός Σιθωνίας|63078||1k0|19j|o
+Maria Village|mh|||Περιμετρική Οδός Σιθωνίας|||1gc|1kc|o
+Marianthi Studios 2|mh||||63078||1gt|1di|o
+Panorama Studios|h|||Περιμετρική Οδός Σιθωνίας|63078||1gg|1be|o
+Servetas Apartments|mh||||63078||1gk|1d3|o
+Studios Haido|h||||63078||1fx|1gd|o
+Studios Marianthi|mh||||63078||1gl|1cx|o
+Ta Petrina Ferienwohnungen/Appartments|h||||63078||1fw|1dj|o
+Villa Dimitrios|mh||||63078||1gs|1cr|o
+Villa Samaya|mh||||63078||1g9|1jk|o
+Vour 52|mh||||63078||1ek|1j4|o
+Vourvourou|h||||63078||1g1|1hi|o
+Zinozis Beach Apartments|mo||||63078||1ge|1e1|o
+Hôtel (nom non renseigné)|h||8||63078||1gx|1c3|mo
+Forty Roses Luxury Apartments|ap||||63078||1i7|1ah|mo
+Grivas house|ap||||63078||1i9|1ab|mo
+Hôtel (nom non renseigné)|h||||63078||1gb|1ju|mo
+Hôtel (nom non renseigné)|h||||63078||1gb|1j3|mo
+Hôtel (nom non renseigné)|h||||63078||1fv|1jx|mo
+Hôtel (nom non renseigné)|h||||63078||1gb|1hx|mo
+Hôtel (nom non renseigné)|h||||63078||1fs|1fi|mo
+Hôtel (nom non renseigné)|h||||63078||1g8|1m0|mo
+Hôtel (nom non renseigné)|h|||Περιμετρική Οδός Σιθωνίας|63078||1ft|1cs|mo
+Hôtel (nom non renseigné)|h|||Περιμετρική Οδός Σιθωνίας|63078||1k8|19d|mo
+Hôtel (nom non renseigné)|h||||63078||1ft|1it|mo
+Hôtel (nom non renseigné)|h||||63078||1hs|1ak|mo
+Hôtel (nom non renseigné)|h||||63078||1gg|1bl|mo
+Hôtel (nom non renseigné)|h||||63078||1gf|1eo|mo
+Hôtel (nom non renseigné)|h||||63078||1e6|1ks|mo
+Hôtel (nom non renseigné)|h||||63078||1h8|1ce|mo
+Hôtel (nom non renseigné)|h||||63078||1h1|1bm|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||1g3|1g8|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||1g2|1ec|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||1gi|1d5|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||1gl|1dp|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||1gf|1ej|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||1gx|1d6|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||1gb|1fb|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||1fv|1gp|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||1gh|1lq|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||1g4|1l5|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||1g3|1im|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||1h5|1kt|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||1gc|1kc|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||1fr|1fy|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||1ez|1g4|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||1em|1ir|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||1ep|1hs|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||1f3|1em|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||1i8|1ay|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||1io|1b8|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||1fu|1di|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||1fm|1e4|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||1eh|1jv|mo
+Motel (nom non renseigné)|mo||||63078||1gp|1ls|mo
+Vrahos House Apartment|ap||||63078||1ki|198|mo

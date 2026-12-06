@@ -1,0 +1,6 @@
+@gr_monolithos|0|0|gr|Μονόλιθος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αναμαρ Σαντορινη (anamar Santorini)|h|4|35||84700|||||1
+Αναμνησεις Σαντορινης (santorini's Memories)|h|2|26||847 00|||||1
+Σκορπιος (scorpios)|h|4|26|Μονολιθος Θηρας|847 00|||||1
+Μουνλαϊτ (moonlight)|h|3|12||84600|||||1

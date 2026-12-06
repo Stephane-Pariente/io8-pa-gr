@@ -1,0 +1,6 @@
+@gr_episkopos|0|0|gr|Επίσκοπος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δουκατο (doukato)|h|2|31||311 00|||||1
+Ιονιος Φιλoξενια (ionian Hospitality)|h|3|20|8ο ΧΛΜ ΛΕΥΚΑΔΟΣ ΝΥΔΡΙΟΥ, ΕΠΙΣΚΟΠΟΣ ΛΕΥΚΑΔΑΣ|311 00|||||1
+Φιλιππος (filippos)|h|2|16||311 00|||||1
+Επισκοπος Μπητς (episkopos Beach)|cp|2|||311 00||||m|1

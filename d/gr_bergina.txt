@@ -1,0 +1,4 @@
+@gr_bergina|0|0|gr|Βεργίνα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ξενοδοχειο Αιγων (aegae City Hotel)|h|3|10|Βεργινα Ημαθιας|590 31|||||1
+Δημητρα (dimitra)|h|3|8|Βεργινα Ημαθιας|590 31|||||1

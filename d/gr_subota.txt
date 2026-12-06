@@ -1,0 +1,62 @@
+@gr_subota|39.2|20.1|gr|Σύβοτα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καταφυγιο (the Retreat)|h|5|157|Συβωτα Θεσπρωτιας|461 00|||||1
+Αγιος Νικολαος (aghios Nikolaos)|h|5|105|Συβοτα Θεσπρωτιας|461 00|||||1
+Τουριστικο Θερετρο Το Διαμαντι Των Συβοτων (sivota Diamond Resort)|h|5|82|Συβοτα|461 00|||||1
+Ορνελλα (ornella)|h|4|55|Συβοτα Θεσπρωτιας|461 00|||||1
+Μεγα Αμμος (mega Ammos)|h|3|43|Συβοτα Θεσπρωτιας|461 00|||||1
+Σιζαρς (caesars)|h|5|42||46100|||||1
+Ιζολα Βερντε (isola Verde)|h|4|40||46100|||||1
+Αλμπατρος (albatros)|h|3|35|Συβοτα Θεσπρωτιας|461 00|||||1
+Ελλας (hellas)|h|3|34|Συβοτα Θεσπρωτιας|461 00|||||1
+Φυλακας (fylakas)|h|3|34|Συβωτα Θεσπρωτιας|461 00|||||1
+Μουρτεμενο (mourtemeno)|h|4|32|Συβοτα Θεσπρωτιας|461 00|||||1
+Συβωτα (sivota)|h|4|31|Συβωτα Θεσπρωτιας|461 00|||||1
+Πανοραμα (panorama)|h|3|28|Συβοτα Θεσπρωτιας|461 00|||||1
+Ελενα (helena)|h|2|27|Συβοτα Θεσπρωτια|461 00|||||1
+Μικρος Παραδεισος (mikros Paradissos)|h|1|26||461 00|||||1
+Κοστα Σμεραλδα (costa Smeralda)|h|4|24||46100|||||1
+Μουρτος (mourtos)|h|4|24|Συβοτα|461 00|||||1
+Ζεφη (zefi)|h|3|23|Συβοτα Θεσπρωτιας|461 00|||||1
+Βιλατζιο Σιουτης (villaggio Sioutis)|h|3|22||46100|||||1
+Εφυρα Συβοτα (ephyra Sivota)|h|3|22||46100|||||1
+Και Συβοτα (khai Syvota)|h|3|22||46100|||||1
+Ακροπολις (acropolis)|h|1|21|Συβωτα Θεσπρωτιας|461 00|||||1
+Ραπτης (raptis)|h|2|17|Συβοτα Θεσπρωτια|461 00|||||1
+Συβοτα Γκολντ (sivota Gold)|h|4|17||461 00|||||1
+Βιλλα Μαρια (villa Marie)|h|2|15|Συβοτα Θεσπρωτιας|461 00|||||1
+Χρυσοβαλαντου (chryssovalantou)|h|3|15|Συβοτα Θεσπρωτιας|461 00|||||1
+Λονγκ Σαμμερ (long Summer)|h|3|14|Συβωτα Θεσπρωτιας|461 00|||||1
+Ευη (evi)|h|1|12|Συβοτα Θεσπρωτιας|461 00|||||1
+Sivota Gold Hotel|h||10||||1ne|11f|o
+Ιονιον (ionion)|h|2|10|Συβοτα|461 00|||||1
+Ωριανα (oriana)|h|2|9|Συβοτα Θεσπρωτιας|461 00|||||1
+Σιβελια Νεϊτσουρ Λιβινγκ (sivelia Nature Living)|h|4|4||46100|||||1
+Delphin Rooms Sivota|h||||46100||1l8|156|o
+Ephyra Hotel|h||||||1jq|16m|o
+Gabanna Beach Villas|h|||Zavia Beach|||1js|15j|o
+Hotel Akropolis|h||||||1ko|15m|o
+Hotel Hellas|h||||||1lg|151|o
+Hotel Sivota|h|||Θουκυδίδου|46100||1ln|14n|o
+Karvouno Villas|h|5|||||1kp|11j|o
+Mikros Paradisos|h||||||1j8|170|o
+Revis Station|mo||||||201|19s|o
+The Retreat|h||||||1jx|11c|o
+Villa Fotini|mh||||||1lu|130|o
+Villa Rosanna|mh||||||1yo|1ci|o
+edem studios|h||||||1kk|11o|o
+Barbara Apartments|ap||6||||1mj|12w|mo
+Alkyon Villas|ap||||||1n9|12t|mo
+Apartment Alexandros|ap||||||1zf|1c2|mo
+Eleonas Apartments|ap||||||1js|170|mo
+Hôtel (nom non renseigné)|h||||||1kw|15t|mo
+Hôtel (nom non renseigné)|h||||||1lf|151|mo
+Hôtel (nom non renseigné)|h||||||1ls|14e|mo
+Irida Resort|ap||||||1m0|130|mo
+Kimon Resort|ap||||||1mj|12t|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1l4|15e|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1kt|166|mo
+Olimbia Rooms|ap||||||1mk|155|mo
+The Dandy Horizon|ap||||||1k8|12d|mo
+Villa Margarita|ap||||||1mn|12s|mo
+Villa Partheniou & Garden|ap||||46100||1lv|131|mo

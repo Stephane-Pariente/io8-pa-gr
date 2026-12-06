@@ -1,0 +1,61 @@
+@gr_naupaktos|38.2|21.6|gr|Ναύπακτος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη (akti)|h|3|50|Ναυπακτος (γριμποβο)|303 00|||||1
+Ακτη Λεπαντο (lepanto Beach)|h|3|48|Γριμποβο|303 00|||||1
+Ναυπακτος (nafpaktos)|h|3|48|Κορυδαλεως 4|303 00|||||1
+Ξενια (xenia)|h|3|48|Ναυπακτος|303 00|||||1
+Αφροδιτη (afroditi)|h|2|44|Φιλικης Εταιριας 1|303 00|||||1
+Ναυς (nafs)|h|3|42|Αθ.νοβα 33|303 00|||||1
+Πλαζα (plaza)|h|3|34|Ναυμαχιας 37|303 00|||||1
+Φλοισβος (flisvos)|h|3|27|Εθν.αντιστασεως - Ψανη|303 00|||||1
+Νικη (niki)|h|1|18|Τζαβελα 67|303 00|||||1
+Αγνη (agni)|h|2|14|Δημοκρατιας 13|303 00|||||1
+Μπαταλια Αλ Μαρε (battaglia Al Mare)|h|4|13|Ναυμαχιας & Ανωνυμου  7|30300|||||1
+Αμαρυλλις (amaryllis)|h|3|12|Πλ.λιμενος 3|303 00|||||1
+Ηλιον (ilion)|h|2|10|Νταλιανη 7|303 00|||||1
+Ναυμαχια Της Ναυπακτου (battaglia Di Lepanto)|h|3|8|Ιλαρχου Τζαβελα 37|30300|||||1
+Αρχοντικο Της Πεπως (archontiko Tis Pepos)|h|4|6|Τζαβελλα 11|303 00|||||1
+Ενετικο Λιμανι (porto Enetiko)|h|2|5|Καναβου 2|30300|||||1
+Ι. Σπον (j. Spon)|h|3|3|Νοτη Μποτσαρη|303 00|||||1
+Amaryllis|h|||Πλατεία Λιμένος 3|||1hk|1rb|o
+Avra Hotel|h||||||1lj|2ny|o
+Battaglia di Lepanto|h|||Ίλαρχου Τζαβέλλα 37|30300||1hw|1s5|o
+Crystal Mountain Hotel|h||||||2zy|2jd|o
+Dasos Hotel|h||||||243|39z|o
+Flisvos Hotel|h||||||1gc|1pi|o
+Hotel Akti|h||||||1hl|1tm|o
+Hotel Cavos|h||||||1jq|2i7|o
+Hotel Nafpaktos|h||||||1hl|1tp|o
+Hotel ΔΙΕΘΝΕΣ|h||||||1hg|1r8|o
+Hotel Νίκη|h||||||1i2|1sj|o
+Kristallia Rooms|mh||||||1lj|2nd|o
+Lepanto Beach|h||||||1h7|1u6|o
+Lepanto Hotel|h||||||1h7|1u6|o
+Lepanto Luxury Apartments|mh||||||1hs|1sy|o
+Lepanto Xenia Apartments|mh||||||1hr|1t9|o
+Nafs Hotel|h||||||1h7|1qm|o
+Plaza Hotel|h||||||1h4|1qf|o
+Porto Veneziano|h||||||1hk|1rl|o
+Regina hotel|h||||||1hc|1r0|o
+Spa Villas Nafpaktos|mh||||||1dt|1m2|o
+THEA Monastiraki|mh||||||1ll|2lm|o
+Ήλιον|h||||||1ht|1qx|o
+Αγνή|h||||||1gl|1pn|o
+Αρχοντικό της Πέπως|h||||||1hr|1rn|o
+Αφροδίτη|h||||||1hf|1u8|o
+Δρυάδες|mh||||||37s|27c|o
+Η Ελατού|h||||||2xj|2wu|o
+Καταφύγιο Κροκυλίου|mh||||||2qa|3hg|o
+Ξένιος|h||||||322|2lj|o
+Ο Παράδεισος|mh||||||2p1|3is|o
+Παλιό Σχολείο|mh||||||2uv|3a3|o
+Πανσιόν Αφροδίτη|ah||||||1hl|1t6|o
+Πανσιόν Γρηγορόπουλος|h||||||32p|1ha|o
+Τα σπιτάκια της Ιφιγένειας|h||||||326|1h5|o
+Φλοίσβος|h||||||1gc|1pg|o
+Φρόσω|mh||||||2ph|3ka|o
+Χρυσή Ακτή|h||||||1h8|1qn|o
+Hôtel (nom non renseigné)|h|||Δημοκρατίας 9|||1gl|1pn|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1hs|1t8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2p5|3k5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1du|1m2|mo

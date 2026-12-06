@@ -1,0 +1,9 @@
+@gr_kalamakibeach|37.6|20.8|gr|Kalamaki beach
+Cavo di suites|h||||||130|tp|o
+Crystal Beach Hotel|h||||||129|tm|o
+Klelia|h||||||12l|tq|o
+Meandros hotel|h|||kalamaki|||13c|tk|o
+Nadia studios & apartment|h||||||12v|tm|o
+TUI SUNEO Cavo Doro Hotel|h||||||12v|tq|o
+Garden of Eden|ap|||Αγιου Γερασιμου|||14a|to|mo
+Kaliva Residence|ap||||||12h|td|mo

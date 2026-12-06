@@ -1,0 +1,3 @@
+@gr_toxotes|0|0|gr|Τοξότες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Φιλοξενια (filoxenia)|h|3|29|Τοξοτες Ξανθης|671 00|||||1

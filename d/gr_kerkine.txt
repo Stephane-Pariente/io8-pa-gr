@@ -1,0 +1,4 @@
+@gr_kerkine|0|0|gr|Κερκίνη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μορφη (morfi)|h|3|12|Ν|620 55|||||1
+Οικοπεριηγητης (oikoperiigitis)|h|3|11|Κερκινη Σερρων|620 55|||||1

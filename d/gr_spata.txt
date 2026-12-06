@@ -1,0 +1,6 @@
+@gr_spata|37.8|23.8|gr|Σπάτα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σοφιτελ Αεροδρομιου Αθηνων (sofitel Athens Airport)|h|5|345|Δ.α.αθηνων- Ελ.βενιζελος-|190 04|||||1
+Airport Suites Michelle|h||9|Δημάρχου Χρήστου Μπέκα 32|19004||1an|v9|o
+Sofitel Athens Airport|h|5|||19019||121|14h|o
+Appartement touristique (nom non renseigné)|ap||||||19c|wo|mo

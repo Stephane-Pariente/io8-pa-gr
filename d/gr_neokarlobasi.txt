@@ -1,0 +1,29 @@
+@gr_neokarlobasi|37.6|26.5|gr|Νέο Καρλόβασι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σαμαινα Ινν (samena Inn)|h|4|127|Καρλοβασι Σαμου|832 00|||||1
+Μεροπη (merope)|h|3|80|Δημαρχου Κυριακου|832 00|||||1
+Ξενοδοχείο Μερόπη|h|3|80||83200||1ii|1ls|o
+Σαμιαν Μαρε Ξενοδοχειο & Σουιτες (samian Mare Hotel & Suites)|h|4|75|Καρλοβασι Σαμου|832 00|||||1
+Ανεμα (anema)|h|2|71|Καρλοβασι Σαμου|832 00|||||1
+Αιγαιον (aegeon)|h|3|57|Πανεπηστημιου Αιγαιου|832 00|||||1
+Ερατω (erato)|h|4|33|Καρλοβασι Σαμου|832 00|||||1
+Εσπερια (esperia)|h|2|32|Καρλοβασι Σαμου|832 00|||||1
+Αστηρ (astir)|h|1|25|Καρλοβασι Σαμου|832 00|||||1
+Αμαντα (amanda)|h|2|24|Ορμος Καρλοβασιου Σαμου|832 00|||||1
+Νεφελη (nefeli)|h|2|21|Καρλοβασι Σαμου|832 00|||||1
+Σαμαινα Πορτ (samena Port)|h|3|20|Καρλοβασι Σαμου|832 00|||||1
+Anema by the Sea|h||||||1hv|1gq|o
+Aspasia|h||||||1ii|1hi|o
+Astir Hotel|h||||||1id|1iq|o
+Athenas Rooms|mh||||||1ml|1w5|o
+Erato Hotel|h||||||1i1|1fo|o
+Samaina Bay|h||||||1i2|1fw|o
+Samian Mare|h||||||1i0|1fh|o
+Samina Inn|h|4|||||1i7|1gi|o
+Villa Violetta|h||||||1mq|1w3|o
+Κτιριο Ατζεμιαν Β.-σαραντου Μ.|mh|||Αισωπου 11|83200||1if|1ka|o
+Ξενοδοχείο Αιγαίον|h|||Αγίου Νικολάου|83200||1ii|1lk|o
+Hôtel (nom non renseigné)|h||||||1ik|1ka|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1mu|1u2|mo
+Οικία Ζ. Παπαγεωργίου|ap|||Lykourgou Logotheti 1|83200||1hh|1jv|mo
+Οικία Παπαγεωργίου|ap|||Λυκούργου Λογοθέτη 1|83200||1hh|1jw|mo

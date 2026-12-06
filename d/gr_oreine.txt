@@ -1,0 +1,4 @@
+@gr_oreine|0|0|gr|Ορεινή
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αετοπετρα (aetopetra)|h|3|27|Ορεινη Σερρων|621 00|||||1
+Κανελα (kanela)|h|3|15|Ανω Ορεινη|621 00|||||1

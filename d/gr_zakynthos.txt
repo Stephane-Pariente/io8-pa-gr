@@ -1,0 +1,41 @@
+@gr_zakynthos|37.6|20.7|gr|Zakynthos
+"Villa Belvedere"|h||2|Ζάκυνθος - Βασιλικός|29100||zp|225|o
+Anna villa|h||||||106|23a|o
+Arion Resort Vassilikos|h||||||10h|241|o
+Athina studios|h||||||19r|1ot|o
+Avalon Palace Hotel|h||||||1ia|1i8|o
+Avalon hotel|h||||||1im|1hm|o
+Beach Bungalows|mh||||||1tp|z3|o
+Belussi beach hotel|h||||||1tm|yi|o
+Belussi suites|h||||||1tb|yr|o
+Boletsos|h||||||1a4|1p5|o
+Diana Hotel|h|||Aghiou Markou Square|291 00||1gf|1ja|o
+Diana palace|h||||||19b|1q3|o
+George & Sofia Studios|h||||||ur|166|o
+Gloria Maris|h||||||tl|16p|o
+Holiday House Zakynthos|mh|||Lithakia|29092||ve|142|o
+Kalimera Koukla|h||||||u3|174|o
+Lofos strani hotel|h||||||1io|1ho|o
+Nadia's|h||||||1a6|1pb|o
+Palati Caeli Villas|h|5|||||1t6|101|o
+Palatino|h||||||1h0|1j8|o
+Palmyra|h||||||19i|1pv|o
+Phoenix Hotel|h|||Dionysios Solomos Square 2|29100||1fy|1jb|o
+Porto Iliessa|h|3|||||19s|1qa|o
+Porto Koukla Beach Hotel|h||||||tq|16r|o
+Pyrgos mavrabelo|h||||||zs|22y|o
+Timotheos Studios|h||||||19w|1p7|o
+Tsamis Zante|h|4|||||1sx|109|o
+Valentinos Apartments|h||||||10m|22c|o
+Varres|h||||||1hp|1ft|o
+Villa Jardin de Ville|mo||||||vl|147|o
+Villa georgia|h||||||190|1ph|o
+Wczasy 2019r|h||||||1tm|z6|o
+Xenos Kamara beach|h||||||1a6|1pg|o
+Zakantha Beach|h||||29100||1a8|1p2|o
+Ακουάριους|h||||||10l|243|o
+Αρίων|h||||||111|247|o
+Κούκλα Μάρε|h||||||tk|16d|o
+Hôtel (nom non renseigné)|h||||||1hn|1fu|mo
+Marietta Studios Drosia|ap|||Drosia|29100||1t3|zp|mo
+Orea Superior Rooms|ap||||||1rf|zt|mo

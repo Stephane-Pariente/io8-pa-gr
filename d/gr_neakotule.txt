@@ -1,0 +1,3 @@
+@gr_neakotule|0|0|gr|Νέα Κοτύλη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Παρκο Εθνικης Συμφιλιωσης (π.ε.ς.) (parko Ethnikis Simfiliosis)|h|3|12|Λιβαδια|520 51|||||1

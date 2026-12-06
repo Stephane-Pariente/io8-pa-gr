@@ -1,0 +1,11 @@
+@gr_purgoskallistes|36.2|25.3|gr|Πύργος Καλλίστης
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Οριζοντες (orizontes)|h|4|48|Πυργος Θηρας|847 00|||||1
+Ζαννος Μελαθρον (zannos Melathron)|h|5|20|Πυργος Καλλιστης Θηρας|847 00|||||1
+Ελεσσα (elessa)|h|5|18|Κυσσιρια|84600|||||1
+Αλεϊς (alleys)|h|4|14|Πυργος Καλλιστης Θηρας|84700|||||1
+Αρκ (ark)|h|4|10||84700|||||1
+Demeter Cave House|h|5|1||84700||1ev|15r|o
+Aegean Blue Luxury Suites|h|||Πύργος σαντορινη|84700||1e5|15j|o
+Donna's House|mh||||||1ew|15b|o
+Mayia Cave House and Pool|h||||||1ev|15s|o

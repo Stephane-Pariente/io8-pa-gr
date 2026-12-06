@@ -1,0 +1,13 @@
+@gr_romanos|36.8|21.5|gr|Romanos
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Anna|h||||||1gd|17y|o
+The Romanos, a Luxury Collection Resort, Costa Navarino|h||||||1it|15l|o
+The Westin Resort, Costa Navarino|h||||||1ih|15x|o
+Δε Γουεστιν Ρηζορτ, Κοστα Ναβαρινο (the Westin Resort, Costa Navarino)|x|5|445|Ρωμανος Μεσσηνιας|240 01||||m|1
+Δε Ρωμανος, Ε Λαξουρι Κολλεκτιον Ρηζορτ, Κοστα Ναβαρινο (the Romanos, A Luxury Collection Resort, Costa Navarino)|x|5|324|Ρωμανος Μεσσηνιας|240 01||||m|1
+Artemis Suites|ap||||||1fs|16o|mo
+Helen‘s Cottage|ch||||||1e5|19m|mo
+Marko‘ Cottage|ch||||||1cr|18k|mo
+Romanos Beach Villas|ch||||||1fw|16f|mo
+Sophia Kefala|ch||||24001||1fl|17w|mo
+Stamma Farm|ch||||||1go|19x|mo

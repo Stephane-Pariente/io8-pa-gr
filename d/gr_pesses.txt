@@ -1,0 +1,3 @@
+@gr_pesses|0|0|gr|Πήσσες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καμπινγκ Κεα (camping Kea)|cp|3||Πησσες Κεας|840 02||||m|1

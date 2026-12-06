@@ -1,0 +1,3 @@
+@gr_ampelakia|0|0|gr|Αμπελάκια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κουρια (kouria)|h|3|14||400 04|||||1

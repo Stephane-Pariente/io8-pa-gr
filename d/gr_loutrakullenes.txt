@@ -1,0 +1,4 @@
+@gr_loutrakullenes|0|0|gr|Λουτρά Κυλλήνης
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ολυμπια Ριβιερα Θερετρο (olympia Riviera Resort)|h|5|655|Λουτρα Κυλληνης|270 50|||||1
+Εοτ Καμπινγκ Κυλληνης (eot Killinis)|cp|4||Λουτρα Κυλληνης|270 68||||m|1

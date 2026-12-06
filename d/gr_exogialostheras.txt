@@ -1,0 +1,3 @@
+@gr_exogialostheras|0|0|gr|Έξω Γιαλός Θήρας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ντεσιτερα Ριζορτ Λουξουρι Σουιτες Και Βιλλες (desiterra Resort Luxury Suites And Villas)|h|5|41||84700|||||1

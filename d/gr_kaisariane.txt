@@ -1,0 +1,6 @@
+@gr_kaisariane|37.8|23.6|gr|Καισαριανή
+Divani Caravel|h|5||Βασιλέως Αλεξάνδρου 2|16121||1c2|162|o
+Fits Living|h||||||1bl|17f|o
+Jimmy's Home|mh|||Φορμίωνος 33|||1b7|16a|o
+Maison d'hôtes (nom non renseigné)|mh|||Πρεμετής 13|||1cc|16t|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1bo|14p|mo

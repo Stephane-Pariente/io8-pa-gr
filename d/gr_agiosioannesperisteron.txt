@@ -1,0 +1,6 @@
+@gr_agiosioannesperisteron|0|0|gr|Άγιος Ιωάννης Περιστερών
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Μαρμπελλα (marbella Beach)|h|5|361|Αγ.ιωαννης Περιστερων Κερκυρας|490 84|||||1
+Αβαλι (avali)|h|5|76|Αγ.ιωαννης Περιστερων Κερκυρας|490 84|||||1
+Μαρμπελα Νιντο (marbella Nido)|h|5|70|Αγ.ιωαννης Περιστερ.κερκ.|490 84|||||1
+Αυγη (aurora)|h|2|18|Αγ.ιωαννης Περιστερων|490 84|||||1

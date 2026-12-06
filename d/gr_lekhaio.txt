@@ -1,0 +1,3 @@
+@gr_lekhaio|0|0|gr|Λέχαιο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μπλου Ντολφιν Καμπινγκ (blue Dolfin)|cp|2||Λεχαιο Κορινθιας|200 06||||m|1

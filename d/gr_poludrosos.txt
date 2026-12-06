@@ -1,0 +1,4 @@
+@gr_poludrosos|0|0|gr|Πολύδροσος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πολυδροσο (polydrosson)|h|2|17|Πολυδροσο Παρνασιδος|330 51|||||1
+Ερωχος (erohos)|h|2|12||330 51|||||1

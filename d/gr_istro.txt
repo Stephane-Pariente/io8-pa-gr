@@ -1,0 +1,4 @@
+@gr_istro|0|0|gr|Ίστρο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κολπος Ιστρον (istron Bay)|h|5|117|Καλο Χωριο|721 00|||||1
+Θαλασσα Μιστραλ (mistral Mare)|h|4|95|Ιστρο Καλ.χωριου Λασηθιου|721 00|||||1

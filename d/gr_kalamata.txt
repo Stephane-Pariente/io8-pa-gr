@@ -1,0 +1,61 @@
+@gr_kalamata|36.8|21.9|gr|Καλαμάτα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Φιλοξενια (filoxenia)|h|5|162|Τερμα Ναυαρινου|241 00|||||1
+Haikos|h||112|Navarinou|24100||1qh|1pt|o
+Φαραι Παλλας (pharae Palace)|h|4|75|Λ.ναυαρινου  &  Ρ.φεραιου|241 00|||||1
+Οστρια (ostria)|h|3|67|Ναυαρινου 113|241 00|||||1
+Χαικος (haicos)|h|2|60|Ναυαρινου 115|241 00|||||1
+Σιτι Σεντερ (city Center)|h|2|45|Σιδηροδρομικου Σταθμου 7|241 00|||||1
+Ελυζιαν (elysian)|h|5|44|Συνοικια Κορδια|24100|||||1
+Ρεξ (rex)|h|4|44|Αριστομενους 26|241 00|||||1
+Hotel Flisvos|h||41|Navarinou 135|24100||1qg|1qd|o
+Φλοισβος (flisvos)|h|2|41|Ναυαρινου 135|241 00|||||1
+Οριζον Μπλου (horizon Blu)|h|5|38|Ναυαρινου 217|241 00|||||1
+Γαλαξιας (galaxias)|h|2|35|Κολοκοτρωνη 16|241 00|||||1
+ΓΚΡΑΝΤ ΧΟΤΕΛ ΚΑΛΑΜΑΤΑ ΛΑΞΟΥΡΙ ΛΙΒΙΝΓΚ (GRAND HOTEL KALAMATA Luxury Living)|h|5|26|Ναυαρινου 37|24100|||||1
+Γκαρντεν Σιτυ Ρεσορτ (garden City Resort)|h|5|25|Κρητης 52|24100|||||1
+Ηρα Ξενοδοχειο Πολεως (hera City Hotel)|h|4|20|Πολυχαρους  3|24100|||||1
+Πλαζα (plaza)|h|1|20|Ναυαρινου 117|241 00|||||1
+Ανετον Μπουτικ (comfy Boutique)|h|3|17|Κρητης & Βυρωνος|241 00|||||1
+Ασο (aso)|h|4|17|Θερμοπυλών  και Ψαρών 1|24100|||||1
+Αλεξανδρειον (alexandrion)|h|1|16|Ναυαρινου 203|241 00|||||1
+Νεβαδα (nevada)|h|2|12|Σανταροζα 9 (παραλια)|241 00|||||1
+Νεδων (nedon)|h|2|12|Ναυαρινου 153|241 00|||||1
+Βασιλικον (vasilikon)|h|5|9|Πολυβιου 6|24100|||||1
+Πατιστα (patista)|h|1|8|Ανατολικη Παραλια|241 00|||||1
+Γεωργιος (george)|h|1|7|Φραντζη  &  Δαγρε 5|241 00|||||1
+Ντουανα (duana)|h|4|7|Φαρων 196-198|241 00|||||1
+Ταϋς (tays)|h|3|6|Ναυαρινου 133|24100|||||1
+Avra|h||||24100||1qj|1n6|o
+Byzantium|h||||24100||1u6|1md|o
+Central Rooms|h||||||1tx|1mh|o
+Elite City Resort|h|||Ναυαρίνου 2|24100||1po|1vb|o
+Filoxenia|h|||Ναυαρίνου|24100||1ox|1wv|o
+George|h||||24100||1u0|1mc|o
+HPA City Hotel|h||||||1ua|1mu|o
+Hibiscus|h||||24100||1qv|1n7|o
+Horizon Blu|h|5||Navarinou 217|24100||1q0|1t9|o
+Hotel Alexandrion|h|||Navarinou 203|24100||1q2|1sb|o
+Hotel Fotini|h||||||1pc|1xb|o
+Hotel Ostria|h||||||1qh|1p8|o
+Kalamata Wings Inn|ah||||||1s6|1ed|o
+Messinian Bay Hotel|h||||24100||1hz|1yr|o
+Messinian Icon Hotel|h||||24100||1k6|20w|o
+Nevada|h||||24100||1ql|1n4|o
+Pharae Palace Hotel|h|4||Ρήγα Φεραίου 170|24100||1qi|1ob|o
+Private Ferienwohmung|h||||||1wt|1mz|o
+The Residences|h|||Κιλκίς & Κουμουνδούρου|24100||1v1|1mb|o
+Ασο|h|||Ψαρών 148|24100||1r1|1m4|o
+Νέδων|h|||Navarinou 153|24100||1qc|1qz|o
+Ξενώνας Δυρραχίου|mh||||||2zy|2ca|o
+Astir Apartments Kalamata|ap|||Τριών Ναυάρχων 1|24100||1rm|1m3|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1uu|1ms|mo
+Ferienwohnung Blue Yard Apartments|ap|||Ευαγγελιστρίας, Βέργα|24100||1kc|20i|mo
+Hôtel (nom non renseigné)|h||||||1qa|1ta|mo
+Maison d'hôtes (nom non renseigné)|mh||||||22q|197|mo
+Nix Nax|ap|||Πανταζόπουλου 5|24100||1uh|1n2|mo
+Simple Calm & Luxurius|ap|||Λεΐκων|||1zb|1io|mo
+Thalassa Almyros Apartments|ap||||||1i3|1z4|mo
+Ξύλινα Σπιτάκια Αλαγονίας|ap||||24150||2d4|2nk|mo
+Πατιστα (patista)|cp|2||Ανατολικη Παραλια|241 00||||m|1
+Φαραι (farae)|cp|2||Φαραι Καλαματας|241 00||||m|1

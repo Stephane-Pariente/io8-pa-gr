@@ -1,0 +1,12 @@
+@gr_oraiokastro|40.6|22.8|gr|Ωραιόκαστρο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πρεστιζ (prestige)|h|2|40||570 13|||||1
+Γαλαξιας (galaxias)|h|3|31|Γαβρα 2|570 13|||||1
+Σαρισσα (sarissa)|h|2|18|Ζαππα  &  Σοφιας 1|570 13|||||1
+Νεα (nouvelle)|h|2|11|7χλμ.θες.-ωραιοκ.(πολυχ.νουβελ)|570 13|||||1
+Hotel Haris|h|||Κοραή 7|||10p|yc|o
+Hotel Prestige|h|||Προφητη Ραφαηα|||wt|so|o
+Sarisa Hotel|h|||Ζάππα|570 13||uk|u3|o
+Γαλαξίας|h|3|||||109|xj|o
+Hôtel (nom non renseigné)|h||||||17y|se|mo
+Κτήριο|ap|||Κέρκυρας 3|57913||vm|y8|mo

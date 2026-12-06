@@ -1,0 +1,13 @@
+@gr_zagora|39.3|23.0|gr|Ζαγορά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ευρυδικη (eurydice)|h|3|17||37001|||||1
+Ζαγορα (zagora)|h|3|13|Ζαγορα Μαγνησιας|370 01|||||1
+Αρχοντικο Γκαγιαννη (archontiko Gaghianni)|h|4|9|Ζαγορα Μαγνησιας|370 01|||||1
+Αρχοντικο Σταμου (archontiko Stamou)|h|4|9|Ζαγορα Μαγνησιας|370 01|||||1
+Αρχοντικο Δρακοπουλου (archontiko Drakopoulou)|h|5|5|Ζαγορα Πηλιου|370 01|||||1
+Haravgi|h||||||12f|sa|o
+Hotel Orchonko Stamou|h||||||13n|sn|o
+Kookooli|h||||||15d|s8|o
+Victoria Country Rooms|mh||||||137|sz|o
+Hôtel (nom non renseigné)|h||||||13p|t2|mo
+Xrysanthi's dream house|ap||||||15h|sr|mo

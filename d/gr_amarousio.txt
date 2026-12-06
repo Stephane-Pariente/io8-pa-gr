@@ -1,0 +1,5 @@
+@gr_amarousio|0|0|gr|Αμαρούσιο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δε Φικσιον Αθηνα (the Fiction Athens)|h|5|39|Κηφισιας2 &  Παντανασσης|151 25|||||1
+Γουελνεστ Χοτελ (wellnest Hotel)|h|3|22|Φλεμινγκ 12|15123|||||1
+Μαρουσι (maroussi)|h|2|20|Ολυμπιας 10|151 24|||||1

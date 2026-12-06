@@ -1,0 +1,32 @@
+@gr_sougia|35.1|23.6|gr|Σούγια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Νέος Ομαλός|h||26||||1vv|2co|o
+Εξάρι|h||24||||1vp|2cp|o
+Συια (syia)|h|3|20|Σουγια Χανιων|730 09|||||1
+Αγια Ειρηνη (santa Irene)|h|2|16|Σουγια Σελινου Χανιων|730 09|||||1
+Porofarago|h||3|Agia Irini Gorge|||1rz|1tt|o
+Aretousa|mh||||||15w|1mh|o
+Captain George|mh||||||15l|1mc|o
+Gigilos Omalos|h||||||1vo|2cl|o
+LOTOS Seaside Hotel|mh||||||159|1mj|o
+Lissos|mh||||||15i|1mq|o
+Mike Omalos Houses|mh||||37005||1t4|273|o
+Pension Irene|mh||||||15c|1mj|o
+Santa Irene|h||||||159|1mg|o
+Syia|h||||||15s|1mm|o
+Zorbas|mh||||||158|1m8|o
+traditional Stone House|mh||||||1he|12h|o
+Το Ελληνικό|mh||||||1v6|2c2|o
+Ωκεανισ|h||||||15a|1mo|o
+Appartement touristique (nom non renseigné)|ap||||||15j|1ml|mo
+El Greco|ap||||||15s|1me|mo
+Elias apartments|ap||||||15s|1ma|mo
+Eolos|ap||||||158|1ma|mo
+Galini Studios & Aparments|ap|||730|73009||15y|1mi|mo
+Galis|ap||||||158|1ma|mo
+Hôtel (nom non renseigné)|h||||||1vv|2cn|mo
+Idomeneas Apartment|ap||||||15w|1ml|mo
+Irtakina|ap||||||15s|1mc|mo
+Omalos village|ch||||||1v8|2bn|mo
+Ιακοβος|ap||||||15p|1mh|mo
+Καπταν Γιωργος|ap||||||15l|1mc|mo

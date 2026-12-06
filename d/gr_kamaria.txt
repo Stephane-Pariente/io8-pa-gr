@@ -1,0 +1,4 @@
+@gr_kamaria|36.7|21.6|gr|Καμάρια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Εμπαντι Ιν (ebadi Inn)|h|2|11|Καμαρια Φοινικουντας Μεσς|240 06|||||1
+Villa van Staden|ch||||24006||ry|1bs|mo

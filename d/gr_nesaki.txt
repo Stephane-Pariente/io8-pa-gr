@@ -1,0 +1,7 @@
+@gr_nesaki|0|0|gr|Νησάκι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ηλιολουστη Κερκυρα (sunshine Corfu)|h|4|323|Νησακι Κερκυρας|491 00|||||1
+Νησακι Μπητς (nissaki Beach)|h|4|252|Νησακι Κερκυρας|491 00|||||1
+Κορφου Ακουα Νησακι Χοτελ (corfu Aqua Nisaki Xotel)|h|4|124|Νησακι Κασσωπαιων Κερκυρας|491 00|||||1
+Νησακι Θαλασσινη Θεα (nissaki Sea View)|h|2|29|Νησακι Γιμαριου Κερκυρας|491 00|||||1
+Μπαρμπατι Κρισταλ Μπλου (barbati Crystal Blue)|h|2|21||49083|||||1

@@ -1,0 +1,3 @@
+@gr_bergiana|0|0|gr|Βεργιανά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βιλα Βεργιανα-κωστης (villa Vergiana-kostis)|h|3|7||74052|||||1

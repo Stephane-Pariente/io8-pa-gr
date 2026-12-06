@@ -1,0 +1,17 @@
+@gr_kammenabourla|38.6|22.5|gr|Καμμένα Βούρλα
+Alma|h||||||1e4|21v|o
+Galini Wellness Spa & Resort|h||||||1d4|26l|o
+Gonatas Beach|h||||||2hm|2pc|o
+Lihas Studios|h||||||1tw|30x|o
+Mitsis galini|ah||||||1d4|26l|o
+Sissy|h||||35008||1es|2aj|o
+Αλέξανδρος|h||||||1uf|2yu|o
+Αστέρια|h||||||1d2|24p|o
+Αύρα|h||||||1tc|2we|o
+Βιολέττα|h||||||1d4|248|o
+Γαλήνη|h||||||1d6|26i|o
+Κασαρας|mh||||||267|24t|o
+Μπεσσας Ευαγγελος|mh||||||26c|24l|o
+Ξενοδοχειο Τσαμαντάνης|h||||||26g|1f4|o
+Πανόραμα|h||||||1t8|2w0|o
+Ωκεανίς|h||||||1d5|244|o

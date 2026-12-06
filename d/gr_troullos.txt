@@ -1,0 +1,4 @@
+@gr_troullos|0|0|gr|Τρούλλος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κοραλλι (korali)|h|2|57||370 02|||||1
+Σπιτι Μπουντουργιαννη (boudourgianni's House)|h|3|24|Τρουλος Σκιαθου|370 02|||||1

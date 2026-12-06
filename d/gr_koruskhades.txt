@@ -1,0 +1,6 @@
+@gr_koruskhades|0|0|gr|Κορυσχάδες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ορειαδες (oriades)|h|3|15||361 00|||||1
+Ανατολη (sun Rise)|h|5|13|Κορυσχαδες Ευρυτανιας|361 00|||||1
+Κυκλαμινο (kyklamino)|h|3|12|Κορυσχαδες Καρπενησιου|361 00|||||1
+Παλαιο Πανδοχειο (old Inn)|h|4|7|Κορυσχαδες Καρπενησιου|361 00|||||1

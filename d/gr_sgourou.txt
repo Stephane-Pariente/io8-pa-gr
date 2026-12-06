@@ -1,0 +1,5 @@
+@gr_sgourou|36.2|28.1|gr|Σγουρού
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ελενα Χριστινα (elena-christina)|h|2|36|Παρ.νικηφ.βρεττακου Ασγουρου Ροδος|851 00|||||1
+Grande Dame Villa of Rhodes|h||||||1jp|ur|o
+Serene Eco Retreat|ap||||||1iz|u3|mo

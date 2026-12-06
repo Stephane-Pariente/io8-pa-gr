@@ -1,0 +1,35 @@
+@gr_nikiana|38.6|20.6|gr|Nikiana
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πορτο Γαληνη (porto Galini)|h|5|145|Θεση Μαγγανα|311 00|||||1
+Porto Galini|h|4|138||||11w|107|o
+Ιονιαν Μπλου (ionian Blue)|h|5|102|Νικιανα Λευκαδας|311 00|||||1
+Κοκκινος Πυργος (red Tower)|h|4|64||311 00|||||1
+Αλεξανδρος Σι Σαϊντ (alexandros Sea Side)|h|3|50|Νικιανα Λευκαδας|311 00|||||1
+Tesoro Hotel|h||35||||14p|yo|o
+Θησαυρος (tesoro)|h|3|34||311 00|||||1
+Σαν Ραιζ (sun Rise)|h|2|30|Νικιανα Λευκαδας|311 00|||||1
+Ελεανα (eleana)|h|3|28||311 00|||||1
+Πηγασος (peagasos)|h|3|28||311 00|||||1
+Βεργινα Σταρ (vergina Star)|h|3|25|Νικιανα Λευκαδος|311 00|||||1
+Vergina Star|h||24||||142|zf|o
+Sofia Hotel|h|2|23||||14s|yl|o
+Σοφια (sofia)|h|2|23||311 00|||||1
+Αλεξανδρος Β’ (alexandros B')|h|2|22||311 00|||||1
+Αλικη (aliki)|h|2|22|Νικιανα Λευκαδας|311 00|||||1
+Ιονιον (ionion)|h|2|20|Νικιανα Λευκαδας|311 00|||||1
+Pansion Porto Fino|mo||12||||17c|x5|o
+Μπουτικ Ξενοδοχειο Θωμαϊς (thomais Boutique Hotel)|h|4|12||31100|||||1
+Aristea Apartements|h||10||||15h|yb|o
+Αδριατικα (adriatica)|h|2|8||311 00|||||1
+Villa Tempestini|h||6|Βίγλα|31100||135|z5|o
+Adriatica Hotel|h||||||145|zg|o
+Alexandros|h||||||165|xn|o
+Aliki Hotel|h||||||13n|100|o
+Crystal Waters Lefkada|h|||Provincial Road of Lefkada-Nydri|311 00||16q|wx|o
+Ionian Blue|h||||||12x|10d|o
+Matina Studios|h||||||15k|y7|o
+One Vision|h||||||157|yw|o
+Red Tower|h||||||10y|10k|o
+Sunrise|h||||||13t|zp|o
+Villa Magemenou|h||||||13j|102|o
+Ionian Hospitality Resort|ap||||||12m|102|mo

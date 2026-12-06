@@ -1,0 +1,4 @@
+@gr_neaphokaia|0|0|gr|Νέα Φώκαια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτινιδιο (kiwi)|h|1|32|Ν.φωκαια Χαλκιδικης|630 77|||||1
+Αλεξανδρος (alexandros)|h|2|27|Νεα Φωκαια Χαλκιδικης|630 77|||||1

@@ -1,0 +1,35 @@
+@gr_komotene|40.7|25.0|gr|Κομοτηνή
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αρχοντικο Χρηστου-ευης (archontiko Christou-evis)|h|3|81|3 Χλμ Κομοτινης Αλ/πολης|691 00|||||1
+Ορφευς (orpheus)|h|3|79|Παρασιου 1|691 00|||||1
+Ανατολια (anatolia)|h|3|53|Αγχιαλου 53|691 33|||||1
+Δημοκριτος (democritus)|h|2|52|Πλατ.βυζηινου 8|691 00|||||1
+Αχιλλειον (achillion)|h|3|50|4 Χλμ.ε.ο.κομοτ.-ξανθης|691 00|||||1
+Φιλια (filia)|h|4|50|Αμπελοκηποι Κομοτηνης|691 00|||||1
+Κυριδης Ιι (kyridis Ii)|h|3|46|Λ.σοφου  &  Ρ.κεβορκιαν|691 00|||||1
+Ολυμπος (olympos)|h|3|28|Ορφεως 37|691 00|||||1
+Ξενια (xenia)|h|3|26|Σισμανογλου 43|691 00|||||1
+Κυριδης (kyridis)|h|3|21|Λ.σοφου 6|691 00|||||1
+Ροδοπη (rodopi)|h|3|18|Εθν.μακαριου Ε.3|691 00|||||1
+Σαιντ Τζορτζ (st. George)|h|3|17|Αμπελων 24|69100|||||1
+The Orbital|h||16||||208|11d|o
+Αστορια (astoria)|h|4|14|Πλατ.ειρηνης 28|691 00|||||1
+Angels Home|h|3|7||||1fs|3rt|o
+Achillio Hotel|h||||||35r|2q2|o
+Casa Tsouka|h||||||1zm|128|o
+Chris & Eve Mansion|h|||Κομοτηνής - Αλεξανδρούπολης|69100||32e|3fd|o
+Fanari|h|3|||||208|11l|o
+Hotel Dimokritos|h||||||37p|34u|o
+Hotel Dioni|h||||||1iq|3js|o
+Hotel Hellas|h||||||381|32k|o
+Hotel Roxani|h||||||1mo|3zx|o
+Ismaros Hotel|h|4|||||1ge|3qh|o
+King Maron|h|4|||||1fs|3s5|o
+Olympos|h||||||386|33o|o
+Ξενοδοχείο Olympos|h||||||385|33p|o
+Ξενοδοχείο Ανατόλια|h||||||38y|36a|o
+Ξενοδοχείο Αρκάδια|h||||||3f7|2qy|o
+Ξενοδοχείο Ορφέας|h||||||37y|348|o
+Ξενοδοχείο Φιλία|h||||||33l|39d|o
+Charisma Resort|ap||||69400||1n5|2xc|mo
+Hôtel (nom non renseigné)|h||||||382|342|mo

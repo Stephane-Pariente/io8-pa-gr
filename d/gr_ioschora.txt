@@ -1,0 +1,39 @@
+@gr_ioschora|36.5|25.1|gr|Ios Chora
+George and Irene|h|2|23||||1pb|1ep|o
+Aegeon|h||||||1nr|1i4|o
+Armadoros Hotel|h||||||1q0|1d0|o
+Avanti|h||||||1p9|1eg|o
+Avra Pension|ah||||||1pr|1cp|o
+Blue Horizon Ios|h||||||1ok|1f1|o
+Calilo|h|||Papas Canon Trail|84001||1f7|25n|o
+Deep Blue|mh||||||1nr|1i7|o
+Dimitris Apartments|h||||||18w|23b|o
+Far Out|h||||||1oh|1hg|o
+Floivos Hotel|h||||||1pu|1cg|o
+Galaxy Hotel|h||||||1o4|1hl|o
+Gianemma|h||||||1og|1h8|o
+Hermes Hotel|h||||||1o8|1ft|o
+Holidays Ιn|h||||||1oa|1hn|o
+Hotel Acteon|h||||||1q0|1c7|o
+Hotel Katerina|h||||||1od|1g9|o
+Hotel Mediterraneo|h||||||1pm|1e4|o
+Hotel Petradi|h||||||1o5|1g1|o
+Hotel Poseidon|h||||||1pj|1cf|o
+Ios Palace|h||||||1nx|1h8|o
+Ios Plage|h||||||1m5|1ib|o
+Island House Hotel|h||||||1nk|1ja|o
+Kritikakis Village|h||||||1qd|1cv|o
+Levantes Ios Boutique Hotel|h||||||1oa|1gw|o
+Lofos village|h||||||1p8|1ej|o
+Manthos Place|h||||||1od|1hx|o
+Pension Irene|h||||||1pu|1cu|o
+Princess Sissy|h||||||1qd|1d3|o
+Relux Ios|h||||||1pm|1cq|o
+Skala Hotel|h||||||1q8|1g3|o
+Venus hotel|h||||||18l|240|o
+Venus rooms|h||||||184|23r|o
+Villa Gorgona|mh||||||1m7|1i3|o
+Ψιλή Άμμος|h||||||1mb|1hz|o
+Appartement touristique (nom non renseigné)|ap||||||1oe|1et|mo
+Chalet (nom non renseigné)|ch||||||1pw|1ct|mo
+Il centro|ap||||||1pd|1fc|mo

@@ -1,0 +1,3 @@
+@gr_nestorio|0|0|gr|Νεστόριο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αφκος Γραμμος (afkos Grammos)|h|4|46|Αγ.μηνας|520 51|||||1

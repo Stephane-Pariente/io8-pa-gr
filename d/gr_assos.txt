@@ -1,0 +1,3 @@
+@gr_assos|0|0|gr|Άσσος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βιλλα Κωνσταντζια (villa Kostantzia)|h|2|16|Σμυρνης & Νοταρα Κατω Ασσος|200 06|||||1

@@ -1,0 +1,9 @@
+@gr_amphithea|39.5|20.7|gr|Αμφιθέα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ανεμολια Ρηζορτ (anemolia Resort)|h|4|21||455 00|||||1
+Λα Σουιτ (la Suite)|h|4|20|6ο ΧΛΜ ΙΩΑΝΝΙΝΩΝ-ΤΡΙΚΑΛΩΝ|45500|||||1
+Αμφιθεα (amfithea)|h|3|17||455 00|||||1
+La Suite|h||15||||1gw|1a3|o
+Anemolia Resort & Spa|h||||||1gr|19j|o
+Hotel Amfithea|h||||||1gy|1b6|o
+The View Hotel|h|||Διακλάδωση Λιγκιάδων|45500||1h4|1fw|o

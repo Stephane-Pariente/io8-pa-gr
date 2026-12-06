@@ -1,0 +1,5 @@
+@gr_libadeia|0|0|gr|Λιβαδειά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λεβαδεια (levadia)|h|4|54|Πλ.λαμπρου Κατσωνη 4|321 00|||||1
+Φιλιππος (philippos)|h|3|50|Λειβαδια Βοιωτιας|321 00|||||1
+Τροφωνιος (trofonios)|h|3|21||32131|||||1

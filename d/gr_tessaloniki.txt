@@ -1,0 +1,5 @@
+@gr_tessaloniki|40.5|22.8|gr|Tessaloniki
+Andromeda|h||||||110|12p|o
+Luxembourg|h|||Κομνηνών 6|54624||111|12u|o
+Olympos Naoussa|h|||Νίκης 5|||10z|12k|o
+Square Elegant Suite|ah|||Πλατεία Αριστοτέλους 3|||10u|12z|o

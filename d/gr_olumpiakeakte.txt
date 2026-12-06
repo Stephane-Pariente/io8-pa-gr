@@ -1,0 +1,87 @@
+@gr_olumpiakeakte|40.1|22.4|gr|Ολυμπιακή Ακτή
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γκραντ Πλατων (grand Platon)|h|4|90|Ολυμπιακη Ακτη Κατερινης|601 00|||||1
+Ζωη Γκιρνη (zoi Girni)|h|4|59|Ολυμπιακη Ακτη Κατερινης|601 00|||||1
+Δαναη (danae)|h|4|47|Θαλειας  &  Εστιας|601 00|||||1
+Αμμος (ammos)|h|4|41|Ποσειδωνος 21|601 00|||||1
+Διας (dias)|h|3|36|Καλλιοπης 5|601 00|||||1
+Μπανμπους (banbus)|h|2|31||60100|||||1
+Πανοραμα (panorama)|h|1|31|Αθηνας 15|60100|||||1
+Κωστας (kostas)|h|1|30|Αρεως 12|601 00|||||1
+Μαργαριτα (margarita)|h|1|30|Αθηνας 6|601 00|||||1
+Ναρκισσος (narkissos)|h|1|30|Αρεως 15|601 00|||||1
+Παρθενων (parthenon)|h|3|26|Κλειους  &  Ποσειδωνος|601 00|||||1
+Σωκρατης (socrates)|h|1|26|Κλειους 6|601 00|||||1
+Ελ Γκρεκο (el Greco)|h|2|25|Αφροδιτης 11|601 00|||||1
+Ουζας (ouzas)|h|3|25|Αρεως 14|601 00|||||1
+Στελλα (stella)|h|1|25|Αρεως 13|601 00|||||1
+Ακτη Πανθεον (pantheon Beach)|h|2|24|Αφροδιτης 8|601 00|||||1
+Ιρις Μπαϊ Διας (iris By Dias)|h|1|22|Ουρανιας 12|601 00|||||1
+Ιωαννα (ioanna)|h|2|22|Ποσειδωνος 20|601 00|||||1
+Καλλιστω (kallisto)|h|2|22|Ερμου  &  Ουρανιας Γωνια|601 00|||||1
+Ακουα Μπιτσφροντ Ελεγκαντ Χοτελ (aqua Beachfront Elegant Hotel)|h|3|21|Ερατους & Ποσειδωνος|601 00|||||1
+Ευδοκια (evdokia)|h|2|21|Αρεως 6|601 00|||||1
+Ευρωπη (europa)|h|3|21|Απολλωνος 4|601 00|||||1
+Μιχαλης (michalis)|h|2|21|Αρεως  & Ευτερπης|601 00|||||1
+Πετριδης (petrides)|h|1|21|Ερμου 13|601 00|||||1
+Αμφιων (amfion)|h|1|19|Αρεως 71|601 00|||||1
+Αμμος Βιλλα (ammos Villa)|h|1|18||601 00|||||1
+Χριστινα (christina)|h|1|17|Αθηνων 43|601 00|||||1
+Γαλαζιο Ονειρο (blue Dream)|h|1|15|Αθηνας 9|601 00|||||1
+Αποστολης (apostolis)|h|1|14|Τερμα Ποσειδωνος|601 00|||||1
+Ασπρο Τριανταφυλλο (white Rose)|h|1|14|Ποσειδωνος 29|601 00|||||1
+Σταρ (star)|h|1|14|Αθηνας 58|601 00|||||1
+Αμμος Κοραλι (ammos Korali)|h|1|13|Ποσειδώνος 24|60100|||||1
+Ευξεινος (efxinos)|h|1|12|Ουρανιας  &  Δημητρας|601 00|||||1
+Τεχνη Του Παρθενωνα (parthenonart)|h|1|12|Ποσειδωνος 17|60100|||||1
+Αλεκα (aleka)|h|1|8|Αφροδιτης 26|601 00|||||1
+Ammos Beach Southside|h||||||12i|1g1|o
+Apart Hotel Grand|h|||Ερμού|601 50||127|1f5|o
+Aqua Beachfront Elegant Hotel|h||||||12l|1g3|o
+Casa di More|h||||601 50||12x|1ej|o
+Danai Hotel & Spa|h|||Θάλειας|601 50||130|1ed|o
+Dionysos Rooms|h||||||12x|1fy|o
+Erato Olympic Beach|h|||Δήμητρας 18|601 50||12o|1er|o
+Hotel Amfion|h||||601 50||124|1fi|o
+Hotel Apostolis|ap||||601 50||123|1fq|o
+Hotel Diaz|h||||601 50||12l|1e2|o
+Hotel Hermes|h||||||12y|1fv|o
+Hotel Ioanna|h|||Ποσειδώνος 20|||12w|1g1|o
+Hotel Katerina|h|||Άρεως 45|601 50||12i|1fn|o
+Hotel Platon Palace Beach|h||||||138|1g6|o
+Hotel Sokratis|ap|||Κλειούς 6|601 50||12f|1ff|o
+Hotel Victoria|h||||601 50||12u|1f0|o
+Kalisto|h||||||12h|1f3|o
+Mediterranean Princess|h||||||16e|1gs|o
+Ouzas luxury Hotel Ξενοδοχείο|h|||Άρεως 14|||134|1fp|o
+Petridis Hotel|h|||Ερμού 13|601 50||135|1ff|o
+Poseidon|h||||||12e|1fz|o
+Rooms Iliostalakti|h||||||12q|1fb|o
+Studio Cosmos|h||||||123|1fu|o
+Studios R&M|h||||||12g|1g0|o
+Vangelis House|h|||Ερμού 1|60100||13c|1fh|o
+Villa Cosmos Inn|h||||||12t|1fu|o
+Villa Elena|h|||Άρεως 70|601 50||128|1fg|o
+Villa Ilias|h||||||125|1fu|o
+Villa Meri|h||||||128|1fz|o
+Villa Yannis|h||||||122|1ft|o
+White Rose|h|||Ποσειδώνος 29|601 50||12b|1g0|o
+Chrisa's House|ap|||Ερμού 5|601 50||139|1fg|mo
+Dimis Studios|ap|||Ερμού 43|601 50||12n|1fa|mo
+Filia Apartments|ap|||Αθηνάς 44|||12j|1fc|mo
+Fotini's Beach|ap|||Ερατούς 5|601 50||12r|1fi|mo
+Hôtel (nom non renseigné)|h||||||15f|1fl|mo
+Hôtel (nom non renseigné)|h||||||153|1gp|mo
+Merzin|ap|||Αθηνάς 57|601 50||12a|1fd|mo
+Penthesylia Rooms|ap|||Ερμού 45|601 50||12m|1fa|mo
+Pieria|ap|||Άρεως 76|601 50||125|1ff|mo
+Rooms Lazos|ap|||Ερμού 11|601 50||136|1ff|mo
+Stephanos Studios|ap|||Ερμού 3|601 50||13a|1fg|mo
+Studio Varonos|ap|||Ερμού 33|601 50||12t|1fb|mo
+Villa Christina|ap|||Ερμού 47|601 50||12l|1f9|mo
+Villa Elli|ap|||Κλειούς 1|601 50||12i|1f9|mo
+Villa Froso|ap|||Ερμού 39-41|601 50||12o|1fa|mo
+Villa Irida|ap|||Ερμού 63|601 50||12c|1f7|mo
+Villa Niki|ap|||Ποσειδώνος|601 50||124|1fx|mo
+Violetta|ap|||Ήρας 55|601 50||12b|1fs|mo
+Εδεμ (edem)|cp|3||Ολυμπιακη Ακτη Κατερινης|601 00||||m|1

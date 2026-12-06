@@ -1,0 +1,28 @@
+@gr_seteia|35.1|26.0|gr|Σητεία
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Sitia Beach|h||164|Κωνσταντίνου Καραμανλή|723 00||sq|un|o
+Σητεια Μπητς (sitia Beach)|h|5|162|Λ.καραμανλη|723 00|||||1
+Ιτανος (itanos)|h|3|72|Σητεια Κρητης|723 00|||||1
+Κρυσταλ (crystal)|h|2|41|Καπεταν Σηφη 17|723 00|||||1
+Απολλων (apollon)|h|2|37|Καπεταν Σηφη 28|723 00|||||1
+Λασσιον Κολντεν Μπει (lassion Golden Bay)|h|3|27|Αγια Φωτια|723 00|||||1
+Ελυζε (elysee)|h|2|26|Σητεια Λασηθιου Κρητης|723 00|||||1
+Φλοισβος (flisvos)|h|3|21|Κων.καραμανλη 4|723 00|||||1
+Sitia Bay|h||19||||t2|ue|o
+Ελ Γκρεκο (el Greco)|h|2|15|Γραβριηλ Αρκαδιου 13|723 00|||||1
+Ντενις (denis)|h|2|13|Ελ.βενιζελου 60|723 00|||||1
+Πετρας Μπητς (petras Beach)|h|1|9|Σητεια Λασηθ.κρητης|723 00|||||1
+Νορα (nora)|h|1|8|Ρουσελακη 31|723 00|||||1
+El Greco|h|||13|||ub|ta|o
+Elysee|h|||Οδός Κωνσταντίνου Καραμανλή 14|723 00||ti|tx|o
+Flisvos|h|||Κωνσταντίνου Καραμανλή 4|723 00||tm|tt|o
+Itanos Hotel|h||||||tt|tm|o
+Krystal|h|2||Καπετάν Σήφη 17|723 00||u0|ta|o
+Nora|h|1|||||v9|uo|o
+Porto Kaza|h|2|||||vb|ug|o
+Venus|mh||||||u4|t8|o
+Appartement touristique (nom non renseigné)|ap||||||tr|sk|mo
+Big Blue Studio|ap||||||u8|t1|mo
+Emmanouela|ap||||||t1|u2|mo
+Old Port Studio|ap||||||u4|tm|mo
+Sitia Holidays 1 & 2|ap||||||v3|t2|mo

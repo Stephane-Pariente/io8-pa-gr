@@ -1,0 +1,11 @@
+@gr_drosia|38.0|23.7|gr|Δροσιά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μπραουν Μπιτς Χαλκιδα (brown Beach Chalkida)|h|4|119|Αγιος Μηνας Χαλκιδος|341 00|||||1
+Μιραζ Χαλκιδα Θερετρο Πολεως (mirage Chalkida City Resort)|h|5|103|Αγ.μηνας Χαλκιδας|341 00|||||1
+Αλμιρα Μαρε (almira Mare)|h|4|36|Αγ.μηνας Δροσιας Ευβοιας|341 00|||||1
+Ανασταζια (anastasia)|h|2|36|Αργοναυτών Κομνηνών 12|145 72|||||1
+Στεφανια Απαρτμεντς (stefania Apartments)|h|3|5|Δροσια Ζακυνθου|29100|||||1
+Anastazia|h|||Αργοναυτών Κομνηνών 12|||wa|19d|o
+Hôtel (nom non renseigné)|h||||||xk|17v|mo
+Αλυκες (alykes)|cp|2||Δροσια Χαλκιδας|341 00||||m|1
+Πραϊα Νταλουζ (praia Daluz)|cp|2|||341 00||||m|1

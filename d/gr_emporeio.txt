@@ -1,0 +1,8 @@
+@gr_emporeio|0|0|gr|Εμπορειό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σαντο Μιραμαρε Ρεζορτ (santo Miramare Resort)|h|4|120|Περιβολος Εμπορειου Θηρας|847 00|||||1
+Εννεα Μουσες (ennea Mousses)|h|5|90|Περιβολος Εμπορειου Θηρας|847 00|||||1
+Μαριαννα (marianna)|h|3|36|Περισσα|847 00|||||1
+Πανθεον (pantheon)|h|4|35||84703|||||1
+Σι Βιου Μπευ Χοτελ Σαντορινη (sea View Bay Hotel Santorini)|h|3|23|Περιβολος Εμπορειου Θηρας|847 00|||||1
+Νοτος Διακοπες (notos Vacations)|h|1|14|Βλυχαδα Εμπορειου Θηρας|847 00|||||1

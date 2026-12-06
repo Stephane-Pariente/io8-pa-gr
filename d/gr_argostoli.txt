@@ -1,0 +1,70 @@
+@gr_argostoli|38.0|20.3|gr|Αργοστόλι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+ΜΕΝΤΙΤΕΡΑΝΕ (MEDITERRANEE (Messoghios)|h|4|227|Λασση Κεφαλληννιας|281 00|||||1
+White Rocks Hotel|h|5|162||||164|1fh|o
+Ασπροι Βραχοι (white Rocks)|h|4|161|Πλατυς Γυαλος Κεφαλληνιας|281 00|||||1
+Λασση (lassi)|h|3|96||281 00|||||1
+Λορεντζο (lorenzo)|h|2|72|Λασση Κεφαλλονιας|281 00|||||1
+Σιλο Απαρτμεντς – Θαλασσα (silo Apartments - Thalassa)|h|4|70|Λασση Αργοστολιου Κεφαλλ.|281 00|||||1
+Ιονιαν Πλαζα -πλατεια Ιονιου (ionian Plaza)|h|4|66|Αργοστολι Κεφαλληνιας|281 00|||||1
+Εναλιον Σουιτες (enalion Suites)|h|3|58|Παλιοσταφιδα Λασσης Κεφαλληνιας|281 00|||||1
+Τετρα Ριτριτ (tetra Retreat)|h|4|44||28100|||||1
+Σελεστιαλ Σουιτς Κεφαλονια (celestial Suites Kefalonia)|h|4|43|Trapezaki Beach|28100|||||1
+Κεφαλλονια Γκραντ Ολγα (kefalonia Grand Olga)|h|4|42|Παραλια Μεταξα 82|281 00|||||1
+Λιμανακι (limanaki)|h|3|42|Αγ.θεοδωροι Λασσης Κεφ/νιας|281 00|||||1
+Μουικης (mouikis)|h|3|38|Αργοστολι Κεφαλληνιας|281 00|||||1
+Πριγκηπισσα (princess)|h|3|38|Λασση Κεφαλληνιας|281 00|||||1
+Σελεμπριτι (celebrity)|h|2|38|Ι.μεταξα 2  &  Ισραηλ|281 00|||||1
+Λειβαθω Μπεϋ (leivatho Bay)|h|4|37||28083|||||1
+Γαλαξιας (galaxias)|h|2|33|Φαναρι Αργοστολιου Κεφαλ.|281 00|||||1
+Μιραμπελ (mirabel)|h|2|33|Αργοστολι Κεφαλληνιας|281 00|||||1
+Αινος (aenos)|h|4|31|Αργοστολι Κεφαλλονιας|281 00|||||1
+The Alley Hotel|h||29|Lavragka 3|28100||1do|1gi|o
+Λουκας (loukas)|h|2|29|Λασσης 56|281 00|||||1
+Ιριλενα (irilena)|h|2|25|Λασση Κεφαλληνιας|28100|||||1
+Κασαλυ (casaly)|h|5|22|Ιωαννου Μεταξα 22|28100|||||1
+Μπαυρον (byron)|h|2|22|Αργοστολι|281 00|||||1
+Τουριστ (tourist)|h|3|22|Αντωνη Τριτση 109|281 00|||||1
+Αγγελος (agelos)|h|2|21|Ι.μεταξα 11|281 00|||||1
+Αργοστολι (argostoli)|h|2|21|Βυρωνος 21|281 00|||||1
+Τραμοντο Σουιτες (tramonto Suites)|h|3|20||28200|||||1
+Κωστα Ροσσα (kosta Rossa)|h|4|18||28200|||||1
+Ευρωπη (europe)|h|2|17|Αργοστολι Κεφαλληνιας|281 00|||||1
+Αλεγκρο (alegro)|h|1|16|Α.χοιδα 2|281 00|||||1
+Καστελλο (castello)|h|2|15|Κεντρικη Πλατεια|281 00|||||1
+Τζι Χοτελ Κεφαλονια (g Hotel Kefalonia)|h|3|10|Γερασιμου Φωκα 5|28100|||||1
+Καναλε Ξενοδοχειο Και Σουιτες (canale Hotel & Suites)|h|4|9||28100|||||1
+Acqui Villa|h||||||1dz|1k3|o
+Ainos Hotel|h||||||1dv|1ga|o
+Anthemis Living|h|||Πυλαρινού 10|28100||1bo|1fy|o
+Armorel Platinum Villa|mh||||||10t|1iw|o
+Aspasia|h||||||1di|1fe|o
+Dionysos hotel|h||||||16z|1gt|o
+Harmony Suits|h|||Αργοστόλι - Μεταξάτα|28100||162|1iy|o
+Hotel Europe|h|||Καββαδία 28100|||1dd|1f4|o
+Hotel Lassi|h|3|||||1as|1ec|o
+Hotel Mirabel|h||||||1do|1ga|o
+Ionian Plaza|h|||Πλατεία Βαλλιάνου|28100||1dv|1g0|o
+Kefalonia Grand|h||||||1di|1gl|o
+Liberatos Village|mo||||||181|1g2|o
+Limanaki Hotel|h||||||1fi|1ci|o
+Marinos Apartments|h||||||178|1ew|o
+Mouikis Hotel|h||||||1cx|1go|o
+Oskars Studios|mo||||||1cv|1e4|o
+Poseidon studios|h||||||1ac|1ec|o
+Princess Hotel|h||||||174|1ev|o
+Royal Apartments|h||||||19m|1f9|o
+Royal Appartments|h||||||19n|1fb|o
+Stefanos Studios|h||||||18u|1f2|o
+Sunset Beach app.|mh||||||109|1ia|o
+Villa Adelinas' Apartments|mh||||||12u|1l9|o
+Vivian Villas|h||||||1ef|1fb|o
+Apaggio di Argostoli|ap|||Σπηλαίου Αγίου Γερασίμου|28100||19z|1gf|mo
+Appartement touristique (nom non renseigné)|ap||||||1ae|1f6|mo
+Irilena|ap||||||1ae|1fa|mo
+Kefalonia's Dream|ap||||||1fe|1ez|mo
+Kekkatos|ap||||||17c|1fa|mo
+Lighthouse Villas|ap||||||1h5|1bb|mo
+Spa|ap||||||104|1i9|mo
+Tzivras Studios|ap||||||197|1el|mo
+Αργοστολι Καμπινγκ (argostoli)|cp|2||Φαναρι Αργοστολιου|281 00||||m|1

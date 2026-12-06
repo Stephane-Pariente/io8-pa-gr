@@ -1,0 +1,8 @@
+@gr_kontogialos|39.4|19.7|gr|Kontogialos
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πελεκας Μοναστερυ (pelekas Monastery)|h|5|181|Κοντογυαλος Σιναρ.κερκυρας|490 84|||||1
+Akis Apartments|mh||||||1fk|xo|o
+Rolling Stone|mh||||||1ft|x7|o
+Sunrock|ah|||Sunrock Vrachos Pelekas Beach|490 84||1ek|xw|o
+Yaliskari Hotel Closed|h||||||1d3|za|o
+Appartement touristique (nom non renseigné)|ap||||||1gh|yc|mo

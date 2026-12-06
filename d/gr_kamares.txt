@@ -1,0 +1,42 @@
+@gr_kamares|36.8|24.5|gr|Kamáres
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μπουλης (boulis)|h|2|38|Τ.θ.726|840 03|||||1
+Αφροδιτη (afroditi)|h|2|19|Ταχ.θυριδα: 741|840 03|||||1
+Καμαρι (kamari)|h|3|18|Καμαρες Σιφνου|840 03|||||1
+Αλκ (alk)|h|2|17|Τ.θ 703|840 03|||||1
+Κικη (kiki)|h|2|15|Καμαρες Σιφνου|840 03|||||1
+Μυρτω (myrto)|h|2|15|Καμαρες Σιφνου|840 03|||||1
+Σταυρος (stavros)|h|2|14|Καμαρες Σιφνου|840 03|||||1
+Σιγμα Κατοικιες Μπουτικ Χοτελ (sigma Residences Boutique Hotel)|h|3|12|Κορακιες, Εξαμπελα|84003|||||1
+Νυμφες (nymfes)|h|3|11|Καμαρες Σιφνου|840 03|||||1
+Αιολος (aeolos)|h|2|10|Καμαρες Σιφνου|840 03|||||1
+Astrofegia Apartments|h||||||1g8|1d5|o
+Boufounis Studios Hotel|h|2|||||1gc|1e5|o
+Captains' Home|h||||||1gd|1di|o
+Chez Sifnos|h||||||1g4|1ch|o
+Foskolos Studios and Apartments|h||||||1g8|1co|o
+Foskolou Flora|h||||||1g8|1cr|o
+Hotel Boulis|h|2|||||1gr|1du|o
+Hotel Kamari|h|2|||||1gb|1dz|o
+Maistrali|h|2|||||1gb|1eb|o
+Margado|h|3|||||1g2|1ca|o
+Meropi Room|h||||||1g9|1cz|o
+Meropi Rooms & Apartments|h||||||1g8|1d9|o
+Myrto Hotel|h|2|||||1gc|1dp|o
+Oniropagida|h||||||1gh|1cm|o
+Sifnos House|h||||||1gc|1co|o
+Simeon Rooms & Apartments|h||||||1ga|1d7|o
+Thea Rooms|h||||||1g5|1cy|o
+To Steno|h||||||1ge|1cu|o
+Xerplithia|h||||||1gd|1ei|o
+Μορφέας|mh|2|||||1gr|1dy|o
+Aeolos Apartments|ap|2|||||1gi|1dv|mo
+Eugenia's Apartments|ap|2|||||1g4|1dx|mo
+Foudi|ap||||||1g6|1e9|mo
+Kamarado Studios|ap||||||1g9|1e6|mo
+Meltemi|ap||||||1g7|1e1|mo
+Studios Katerina|ap||||||1g9|1dx|mo
+Studios Mirta|ap||||||1g3|1e0|mo
+Theodora Rooms|ap||||||1g8|1e3|mo
+Zorbas Studios|ap||||||1gc|1dx|mo
+Μακης (makis)|cp|2||Καμαρες Απολλωνιας Σιφνου|840 03||||m|1

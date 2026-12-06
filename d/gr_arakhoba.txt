@@ -1,0 +1,35 @@
+@gr_arakhoba|38.3|22.4|gr|Αράχoβα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ανεμολια (anemolia)|h|4|101|Αραχωβα Βοιωτιας|320 04|||||1
+Ρογιαλ Μαρμιν Αραχωβα Δελφοι Εξπιριενς (royal Marmin Arachova Delphi Experience)|h|5|45|Αραχωβα|320 04|||||1
+Αραχωβα Ινν (arahova Inn)|h|3|42|Αραχωβα Βοιωτιας|320 04|||||1
+Αιγλη (aegli)|h|4|36|Αραχωβα Βοιωτιας|320 04|||||1
+Σαντα Μαρινα Αραχωβα Ρηζορτ (santa Marina Arachova Resort)|h|5|28|Αραχοβα Βοιωτιας|320 04|||||1
+Αλπικο Σπιτι (alpen House)|h|4|25|Αραχωβα Βοιωτιας|320 04|||||1
+Λυκωρεια (lykoria)|h|4|25|Αραχωβα Βοιωτιας|320 04|||||1
+Ρηγας Χοτελ Αραχοβα (rigas Hotel Arachova)|h|2|25|Γεωργιου Κρεμου 156|320 04|||||1
+Πορτο Αριμαρ (porto Arimar)|h|2|23|Αντικυρα Βοιωτιας|320 12|||||1
+Σκαμνος (skamnos)|h|4|21|Σκαμνος Αραχωβας|320 04|||||1
+Ελληνων Θεα (ellinon Thea)|h|4|18|Arachova|320 04|||||1
+Παρνασσια (parnassia)|h|4|18||320 04|||||1
+Χιονοδοξα (snowglory)|h|3|14|Αραχωβα Βοιωτιας|320 04|||||1
+Μαρια (maria)|h|3|6|Αραχωβα Βοιωτιας|320 04|||||1
+Παρνασσος (parnassos)|h|2|6|Δελφων 18|320 04|||||1
+5 Raches Resort|h||||||1fe|1hv|o
+Agiannorema|h||||||1q0|15f|o
+Alpen House|h||||||1ff|1d2|o
+Anemolia Mountain Resort|h|||1st km Arachova Delphi Road|32004||1f6|1by|o
+Apmonia|mh||||||1ep|1g0|o
+Evita BelleVue|ah||||||1f8|1dm|o
+Frygias|h||||||1kt|167|o
+Likoria|h||||||1e5|1dk|o
+Livadi Suites|h||||||1q3|15i|o
+Santa Marina|h|3|||||1dl|1ea|o
+Snowglory|h||||||1f7|1cy|o
+Tagli Resort & Spa|h||||||1kx|16f|o
+Αίγλη|h||||||1f5|1cr|o
+Ειρεσιώνη|mh||||||1ep|1gs|o
+Ceci Luxurius Suites|ap||||32004||1e5|1e7|mo
+Parnassos Chalets|ch||||||1ux|10h|mo
+feggaropetra|ap||||||1qc|14w|mo
+Εύ Ζήν|ap||||||1dx|1ea|mo

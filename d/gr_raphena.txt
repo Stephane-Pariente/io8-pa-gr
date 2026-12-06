@@ -1,0 +1,6 @@
+@gr_raphena|37.9|23.9|gr|Ραφήνα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αυρα (avra)|h|4|96|Ραφηνα Αττικης|190 09|||||1
+Κοραλι (corali)|h|1|16|Πλ.ν.πλαστηρα 11|190 09|||||1
+Ακτη (akti)|h|3|12|Βιθηνιας 14|190 09|||||1
+Avra|h|||Αραφηνιδών Αλών 3|19009||xg|ue|o

@@ -1,0 +1,7 @@
+@gr_kapesobo|0|0|gr|Καπέσοβο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δουκατο (doukato)|h|4|9||44010|||||1
+Μουσαφιρ-οντας (moussafir-ontas)|h|3|7||440 10|||||1
+Αρχοντικο Τζουφη (archontiko Tzoufi)|h|3|5|Καπεσοβο Ιωαννινων|440 07|||||1
+Θουκυδιδης (thoukididis)|h|4|5|Καπεσοβο Ζαγοριου|440 18|||||1
+Τερψιχορη (terpsichori)|h|3|4|Καπεσοβο Ζαγοριου Ιωαννινων|440 10|||||1

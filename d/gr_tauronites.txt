@@ -1,0 +1,4 @@
+@gr_tauronites|0|0|gr|Ταυρωνίτης
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λυκαστη (lykasti)|h|2|36|Ταυρωνιτης Χανιων|730 06|||||1
+Θερος (theros)|h|2|16|Ταυρωνιτης Χανιων|730 06|||||1

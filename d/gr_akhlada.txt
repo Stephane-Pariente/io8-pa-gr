@@ -1,0 +1,3 @@
+@gr_akhlada|0|0|gr|Αχλάδα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σπυρος – Σουλα (spiros - Soula)|h|3|32|Λυγαρια|715 00|||||1

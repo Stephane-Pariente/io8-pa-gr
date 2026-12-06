@@ -1,0 +1,9 @@
+@gr_mouresi|0|0|gr|Μουρέσι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Εννεα Λιονταρια (lions Nine)|h|3|17|Μουρεσι Μαγνησιας|370 12|||||1
+Καλντεριμι Παραδοσιακος Ξενωνας (kalderimi Country House)|h|4|8||37012|||||1
+Αρχοντικο Παπουτση (archontiko Papoutsi)|h|4|7|Μουρεσι Μαγνησιας|370 12|||||1
+Ολγα (olga)|h|3|6|Μουρεσι Πηλιου|370 12|||||1
+Μυστικο Του Βουνου (mountain's Secret)|h|4|5|Μουρεσι Ν.μαγνησιας|370 12|||||1
+Ορειαδες (oriades)|h|4|5|Μουρεσι Μαγνησιας|370 12|||||1
+Αντις Ονειρου (antis Oneirou)|h|3|4|Μουρεσι Ν. Μαγνησιας|370 12|||||1

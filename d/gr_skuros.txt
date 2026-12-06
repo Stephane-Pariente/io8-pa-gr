@@ -1,0 +1,28 @@
+@gr_skuros|38.7|24.3|gr|Σκύρος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σκυρος Παλλας (skiros Palace)|h|4|83|Σκυρος (περα Καμπος)|340 07|||||1
+Νεφελη (nefeli)|h|4|32|Σκυρος|340 07|||||1
+Αντιγονη (antigoni)|h|3|30|Πετρουλα Σκυρου|340 07|||||1
+Μελικαρι (melikari)|h|3|23|Στενος Καμπος Σκυρου|340 07|||||1
+Υδρουσα (hydroussa)|h|3|22|Σκυρος|340 07|||||1
+Αμμος (ammos)|h|4|21||340 07|||||1
+Αχιλλειον (achillion)|h|3|20|Ασπους Σκυρου|340 07|||||1
+Βινα (vina)|h|4|20|Πουρια Σκυρος|340 07|||||1
+Ατσιτσα (atsitsa)|h|2|18||340 07|||||1
+Τζανης Σκυρος Ρισορτ (tzanis Skyros Resort)|h|4|18|Μωλος Σκυρου|340 07|||||1
+Διωνη (dioni)|h|3|17|Ασπους Σκυρου|340 07|||||1
+Περιγιαλι (perighiali)|h|3|16|Μαγαζια Σκυρος|340 07|||||1
+Αντζελα (angela)|h|2|14|Σκυρος|340 07|||||1
+Δηιδαμεια (diidamia)|h|2|13||340 07|||||1
+Αριαδνη (ariadne)|h|3|11|Μαγαζια Σκυρου|340 07|||||1
+Ελενα (helena)|h|1|10|Γκαβυλια|340 07|||||1
+Αλεμαρ Κατοικιες (alemar Katikies)|h|2|5||340 07|||||1
+Σκυρον (skyron)|h|3|5||34007|||||1
+Ammos Hotel|h||||||1m4|22w|o
+Hotel Atsitsa|h||||||1nw|1as|o
+Perigiali|h||||||1m7|22y|o
+Skyros Junior Studios|mh||||||1ov|24q|o
+Υδρουσα Σκυρος|h|||Μαγαζιά|340 07||1ml|238|o
+Almyra Guest Houses|ap||||34007||1s5|22f|mo
+Hôtel (nom non renseigné)|h||||||1mj|236|mo
+Morfeas apartments Skyros|ap||||34007||18y|23i|mo

@@ -1,0 +1,22 @@
+@gr_asprobalta|40.6|23.6|gr|Ασπροβάλτα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αγιος Γεωργιος Ασπροβαλτας (st.george Asprovalta)|h|4|35|Δαβακη 12|570 21|||||1
+Αθηνα (athina)|h|2|20|81 Χλμ Εο Θες/νικης-καβαλ|570 21|||||1
+Στρυμωνικον (strymonikon)|h|1|17|Ασπροβαλτα Θεσσαλονικης|570 21|||||1
+Λαγαρια Χοτελ & Απαρτμεντς (lagaria Hotel  & Apartments)|h|3|13||57021|||||1
+Αργιλος (argilos)|h|1|11|Ασπροβαλτα Θες/νικης|570 21|||||1
+Anna|mh||||||wr|sy|o
+Assamaris|mh||||||y7|uc|o
+Axilleion|mh||||||xt|ty|o
+Boskos apartments|h|||Αριστοτέλους 8|||wj|tl|o
+Katarina|mh||||||y5|ub|o
+Panorama|mh||||||y0|ty|o
+Stella|mh||||||y7|u3|o
+Villa Sunny Day|mh||||||y3|s1|o
+Στρυμονικό|h||||||xi|tl|o
+Anastasia Boutique Suites|ap|||Ομήρου 2|57021||y9|ul|mo
+Andrea|ap||||||xj|u6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||yg|sr|mo
+Panagiotis|ap||||||xs|u8|mo
+Sweet home|ap|||Παπανικολάου Ε. 25|||xm|te|mo
+Ασπροβαλτας Ακτη Καμπινγκ (asprovalta's Camping Beach)|cp|2||Ασπροβαλτα Θεσσαλονικης|570 21||||m|1

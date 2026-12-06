@@ -1,0 +1,4 @@
+@gr_gialtra|0|0|gr|Γιάλτρα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δεσποινα (despina)|h|1|12|Γιαλτρα Αιδηψου|343 00|||||1
+Ευρωπη (evropi)|h|2|9||343 00|||||1

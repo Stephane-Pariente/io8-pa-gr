@@ -1,0 +1,5 @@
+@gr_agiospetros|0|0|gr|Άγιος Πέτρος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Παρνων (parnon)|h|1|26||220 09|||||1
+Ιωνια Στουντιος (ionia Studios)|h|2|15|Αγ.πετρος Ανδρου|845 01|||||1
+Ερμης (hermes)|h|2|14|Αγιος Πετρος Γαυριου Ανδρου|845 01|||||1

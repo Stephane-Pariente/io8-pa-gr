@@ -1,0 +1,22 @@
+@gr_aluke|40.2|22.5|gr|Αλυκή
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ναρζης (narges)|h|4|78|Αλυκη Παρου|844 00|||||1
+Γαλατης (galatis)|h|3|33|Αλυκη Παρου|844 00|||||1
+Γη Της Παρου (paros Land)|h|4|26|Αλυκη Παρου|844 00|||||1
+Γαλατης Ιι (galatis Ii)|h|3|25||844 00|||||1
+Αφροδιτη (afroditi)|h|3|21|Αλυκες Παρου|844 00|||||1
+Ακταιον (aktaeon)|h|1|16|Αλυκες Κιτρους Πιεριας|600 64|||||1
+Αγγελικη (angeliki)|h|2|13|Αλυκη Παρου|844 00|||||1
+Μεδουσα (medoussa)|h|1|12|Αλυκες Κιτρους Πιεριας|600 64|||||1
+Ολυμπια (olympia)|h|1|11|Αλυκες Κιτρους Πιεριας|600 64|||||1
+Αλυκη (alyki)|h|3|4||60066|||||1
+Achillion Hotel|h||||||1m5|up|o
+Aktaion|h||||||1e6|yj|o
+Hotel Medousa|h||||60064||1dx|yo|o
+Olympia|h||||||1ec|yd|o
+Seafront Apartments Eleni|h||||||1mt|ul|o
+Seaside Stay Rooms Makrygialos|h||||||1mv|um|o
+hotel Dias Apartment|h|3|||||1n7|u5|o
+Hôtel (nom non renseigné)|h||||||1r7|t6|mo
+Hôtel (nom non renseigné)|h||||||1m5|up|mo
+Hôtel (nom non renseigné)|h||||||1mp|ui|mo

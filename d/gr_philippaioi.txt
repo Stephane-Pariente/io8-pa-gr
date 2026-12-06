@@ -1,0 +1,4 @@
+@gr_philippaioi|0|0|gr|Φιλιππαίοι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λεωνιδας (leonidas)|h|3|35|Φιλιππαιοι Γρεβενων|510 32|||||1
+Το Αγναντι Του Μπεγκα (to Agnanti Tou Bega)|h|3|20||510 32|||||1

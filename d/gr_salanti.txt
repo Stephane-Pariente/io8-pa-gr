@@ -1,0 +1,3 @@
+@gr_salanti|0|0|gr|Σαλάντι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Τερεν Ριζορτ (terrain Resort)|h|1|2|Διδυμων-ναυπλιο|21300|||||1

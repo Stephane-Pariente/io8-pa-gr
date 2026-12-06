@@ -1,0 +1,58 @@
+@gr_palaiokhora|35.1|23.4|gr|Παλαιοχώρα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Παλ (pal Beach)|h|2|60|Παλαιοχωρα Χανιων|730 01|||||1
+Ριλαξ (relax)|h|3|43||73001|||||1
+Ορεια (oreia)|h|3|35||730 01|||||1
+Πριγκιπισσα Του Λιβυκου (libyan Princess)|h|4|35|Παλαιοχωρα Χανιων|730 01|||||1
+Αρης (aris)|h|4|25|Παλαιοχωρα Χανιων|730 01|||||1
+Ελμαν (elman)|h|3|23|Παχεια Αμμος|730 01|||||1
+Μεγκιμ (megim)|h|2|23|Παλαιοχωρα Χανιων|730 01|||||1
+Ον Δε Ροκς – Πανω Στα Βραχια (on The Rocks)|h|2|18|Παλαιοχωρα Χανιων|730 01|||||1
+Πολυδωρος (polydoros)|h|2|18|Παλαιοχωρα Χανιων|730 01|||||1
+Αμμος (ammos)|h|3|16||73001|||||1
+Γλαρος (glaros)|h|2|16|Δασκαλογιαννη 1|730 01|||||1
+Μεντιτερανιαν Ντρημ (mediterranean Dream)|h|4|14||73001|||||1
+Ρεα (rea)|h|2|14|Παλαιοχωρα Χανιων|730 01|||||1
+Αγας (aghas)|h|2|13|Παλαιοχωρα Χανιων|730 01|||||1
+Νικολας (nikolas)|h|2|12|Παλαιοχωρα Χανιων|730 01|||||1
+Ακτη Σαντυ (sandy Beach)|h|2|10||730 01|||||1
+Spitia Katoi|mh||1||||16y|21k|o
+Aghas|h||||||10z|261|o
+Caravella Luxury Apartments|h|||Caravella Luxury Apartments|||11m|25d|o
+Elman|h||||||112|25c|o
+Endless Blue Paleochora|h||||||11k|255|o
+Europa|h||||||118|254|o
+Glykeria|h||||||1n7|13e|o
+Mediterannian Sea|h||||||10p|25y|o
+Mediterranean Dream|h||||||10o|25w|o
+Neapolis Apartments|mh||||||10v|25n|o
+Nicolas Beach|h||||||10q|264|o
+Nireides Apartments|h||||||1mp|12d|o
+Poseidon|h||||||10x|25l|o
+Protopapas|mh||||||119|25f|o
+Relax Apartments|h||||||111|25k|o
+Rooms Kochilas|mh||||||1mc|127|o
+Stelios Rooms|mh||||||10r|268|o
+Studio Maya|h||||||10l|263|o
+Villa Marise|mh||||||10z|25f|o
+Villa Mimagia|h||||||10k|26g|o
+Zygos|mh||||||10y|25k|o
+apARTment|h||||||10o|265|o
+villa -palaiochora|mh||||||11t|23v|o
+Anonymos homestay|ap||7||||10l|26a|mo
+Anthea|ap||||||10u|266|mo
+Appartement touristique (nom non renseigné)|ap||||||119|25f|mo
+Evriali|ap||||||111|267|mo
+Filoxenia|ap||||||10w|25q|mo
+Hôtel (nom non renseigné)|h||||||1mn|12b|mo
+Lissos|ap||||||10x|264|mo
+Lissos 2|ap||||||10w|265|mo
+Lito Apartments|ap||||||10m|26c|mo
+Manos|ap||||||10z|25p|mo
+Mare Nostrum|ap||||||11m|24s|mo
+Poseidon|ap||||||10t|268|mo
+Villa Anna|ap||||||10s|260|mo
+Villa Candia|ap||||||115|259|mo
+Virginia|ap||||||10s|262|mo
+Καμπινγκ Γραμμενο (camping Grammeno)|cp|2||Κουντουρας|730 01||||m|1
+Παλαιοχωρα (paleohora)|cp|2||Παλαιοχωρα Χανιων|730 01||||m|1

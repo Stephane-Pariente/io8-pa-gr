@@ -1,0 +1,4 @@
+@gr_braurona|0|0|gr|Βραυρώνα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ντολτσε Ατικα Ριβιερα (dolce Attica Riviera)|h|5|352|Βραυρωνα Αττικης|190 03|||||1
+Κυανη Ακτη (kyani Akti)|h|2|25|Λεωφ.αγ. Μαρινας 40|190 03|||||1

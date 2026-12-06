@@ -1,0 +1,12 @@
+@gr_steliata|38.2|20.4|gr|Steliata
+Dafnooudi Apartments Hotel|ap||||||20c|166|o
+Dafnoudi Hotel Apartments|h||||||20a|167|o
+Pension Gerania|mh||||||1d6|138|o
+Roi Boutique Suites|mh||||||1cy|139|o
+Romanza Studios|mh||||||1dp|12v|o
+Eνοικιαζόμενα Νηρηίδες|ap||||||1dn|13h|mo
+Fiscardo Stone Villas Gaia & Nemus|ch||||||1xm|15s|mo
+Gary|ap||||||1d6|12r|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1dj|138|mo
+Sea Path Apartments|ap||||||1d6|12g|mo
+Vassilis Retreat|ap||||||1d7|12u|mo

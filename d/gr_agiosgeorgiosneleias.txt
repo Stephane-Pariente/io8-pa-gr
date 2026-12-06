@@ -1,0 +1,6 @@
+@gr_agiosgeorgiosneleias|0|0|gr|Άγιος Γεώργιος Νηλείας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αρχοντικο Κ. Σταθοπουλου (archontiko K. Stathopoulou)|h|4|10|Αγιος Γεωργιος Πηλιου|373 00|||||1
+Χρυση Νεφελη (chryssi Nefeli)|h|3|8|Μαγνησιας|370 10|||||1
+Ζαρκαδα (zarkada)|h|3|6||370 10|||||1
+Αρχοντικο Βογιατζοπουλου (archontiko Voyatzopoulou)|h|4|5|Αγ.γεωργιος Νηλειας Μαγνησιας|37300|||||1

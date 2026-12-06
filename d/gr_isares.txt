@@ -1,0 +1,4 @@
+@gr_isares|0|0|gr|Ίσαρης
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ισαρεικο Σπιτι (issareiko Spiti)|h|2|11|Ισαρι Αρκαδιας|220 25|||||1
+Αρχοντικο Ισαρι (archontiko Isari)|h|4|7|Ισαρι Μεγαλοπολη Αρκαδιας|222 00|||||1

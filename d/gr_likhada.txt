@@ -1,0 +1,3 @@
+@gr_likhada|0|0|gr|Λιχάδα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γρεγολιμανο (gregolimano)|h|4|537|Λιχαδα Ευβοιας|343 00|||||1

@@ -1,0 +1,18 @@
+@gr_aktielias|40.0|23.6|gr|Akti Elias
+Lagomandra Beach Hotel|h|4|501||||120|14x|o
+Acrotel Elea Village|h|3|||||15i|10q|o
+Anthemus Sea|h|5|||||14c|11l|o
+Athena Pallas Village|h||||63088||194|zc|o
+Casa Bloo 360|h||||||145|12x|o
+Hotel Kangaroo|h||||||12r|13l|o
+Hotel Makednos|h||||||1eq|v0|o
+Hotel Virginia|h||||||17x|zn|o
+Koviou Holiday Village|h||||||1f0|vk|o
+Lagomandra Hotel & Spa|h|4|||||121|15b|o
+Lily Ann Boutique Hotel|h||||||19y|yz|o
+Mango|h||||||1ce|wn|o
+Moriel Seaside Homes Suites|mh||||||157|10u|o
+Villa Diana|mh||||||1bo|xr|o
+athena hotel|h||||||191|zb|o
+Magda House|ap||||||11m|15c|mo
+Olive Grove Suites|ch||||||134|14h|mo

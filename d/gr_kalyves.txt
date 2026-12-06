@@ -1,0 +1,16 @@
+@gr_kalyves|35.3|24.0|gr|Kalyves
+Blue Sea|mh||6||||162|1dk|o
+Asterina Kalyves|mh||||||17w|19z|o
+Emelia|mh||||||15s|1dg|o
+Fisvos|mh||||||17i|1as|o
+Garifalo|mh||||||167|1cn|o
+Kalyves Beach|h||||||169|1cc|o
+Karoline|mh||||||15t|1dk|o
+Lion Suites|h||||||15t|1cy|o
+Nostros|mh||||||17t|1ae|o
+Sunrise Suites|h||||||15f|1d5|o
+Παραλία Καλύβες 2|h||||||168|1cf|o
+Πόρτο Καλύβες|mh||||||17v|1a2|o
+Avra Apartments|ap||4||73003||17b|1ao|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16e|1bg|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17t|1a7|mo

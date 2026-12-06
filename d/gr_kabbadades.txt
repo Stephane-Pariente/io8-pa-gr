@@ -1,0 +1,4 @@
+@gr_kabbadades|0|0|gr|Καββαδάδες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μεγα Λιθαρι Βιλες Και Σουιτες Κερκυρας (megalithari Villas & Suites Corfu)|h|4|41|Μεγα Λιθαρι|49081|||||1
+Αγιος Γεωργιος (aghios Georgios)|cp|2|||490 81||||m|1

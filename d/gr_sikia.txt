@@ -1,0 +1,9 @@
+@gr_sikia|39.9|23.8|gr|Sikia
+House Vigla|h||7||||13g|1d1|o
+Studios Nina|mh||||||13f|1ey|o
+Vasiliki Appartments|h||||||10y|1mb|o
+Villa Irina|mh||||||136|1f0|o
+Δωμάτια Γεωργία|h||||||11c|1im|o
+Χρύσα|h||||||145|1ez|o
+Papahristos Rooms|ap||8|Epar.Od. Nikitis-Sartis|630 72||11g|1ep|mo
+Appartement touristique (nom non renseigné)|ap||||||11i|1ek|mo

@@ -1,0 +1,11 @@
+@gr_theba|38.2|23.2|gr|Θήβα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μελετιου (meletiou)|h|2|39|Επαμεινωνδου 58|322 00|||||1
+Διονυσιον Μελαθρον (dionyssion Melathron)|h|2|26|Δημοκριτου 5-7|322 00|||||1
+Νιοβη (niovi)|h|2|24|Επαμεινωνδα 61|322 00|||||1
+Φιλοξενια (philoxenia)|h|3|16|0,5 Θηβων - Αμπελοχωριου|322 00|||||1
+Hotel Meletiou|h||||||x1|wk|o
+Hotel Niovi|h||||||x1|wi|o
+Philoxenia|h||||32200||un|ug|o
+Διονύσιον|h|||Δημόκριτου 5|||x9|wc|o
+Ακτη (akti)|cp|1|||32010||||m|1

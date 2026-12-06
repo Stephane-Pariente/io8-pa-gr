@@ -1,0 +1,3 @@
+@gr_domnista|0|0|gr|Δομνίστα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Φαντινο (fantino)|h|2|10|Δομνιστα Ευρυτανιας|360 76|||||1

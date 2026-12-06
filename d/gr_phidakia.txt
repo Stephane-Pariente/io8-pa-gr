@@ -1,0 +1,3 @@
+@gr_phidakia|0|0|gr|Φιδάκια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Οιχαλια (oihalia)|h|3|9||361 00|||||1

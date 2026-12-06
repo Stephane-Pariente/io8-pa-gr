@@ -1,0 +1,15 @@
+@gr_loutsa|37.8|23.8|gr|Λούτσα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ρουστο (rousto)|h|2|20||480 62|||||1
+Αχιλλεας (achilleas)|h|2|18|Λουτσα Πρεβεζας|480 60|||||1
+Ανεμελια (anemelia)|h|3|15|Λουτσα Πρεβεζης|480 62|||||1
+Σεληνη (selini)|h|2|15|Λουτσα Πρεβεζας|480 62|||||1
+Ελυσιουμ Σισαϊντ (elysium Seaside)|h|3|10|Παραλία Λούτσας Πρέβεζας|48062|||||1
+AIR-IN Rooms with magnificent views|mh||||19016||18k|1dy|o
+Apartments Efi|h|||Υπαπαντής & Ανθέων|||1bz|1kz|o
+Peri's Hotel|h||||||19x|1hd|o
+Tina's Apartments|h|||Χίου 7|190 04||19y|1d3|o
+Villa Artemida|mh||||||1gq|1nf|o
+Appartement touristique (nom non renseigné)|ap||||||1d4|1lx|mo
+Λουτσα (loutsa)|cp|2||Λουτσα Μεσσηνιας|240 06||||m|1
+θέρος & Τρύγος|ap||||||1au|1ki|mo

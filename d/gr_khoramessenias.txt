@@ -1,0 +1,4 @@
+@gr_khoramessenias|36.9|21.6|gr|Χωρα Μεσσηνιας
+Ξενοδοχείο Μελίβοια|h|3|15|Χωρα Μεσσηνιας 0|24600||18j|105|o
+Tzinas House Chora?????|ap||||||168|wh|mo
+Tzinas house Chora Messina|ap||||||16j|v3|mo

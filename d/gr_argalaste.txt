@@ -1,0 +1,6 @@
+@gr_argalaste|0|0|gr|Αργαλαστή
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σπαλαυθρα (spalathra)|h|1|21||370 06|||||1
+Αρχοντικο Μουντζουριδη (archontiko Mountzouridi)|h|4|13|Κυπρου|370 06|||||1
+Αγαμεμνων (agamemnon)|h|4|11|Αργαλαστη Μαγνησιας|370 06|||||1
+Ακταιον (aktaeon)|h|3|10|Αργαλαστη Μαγνησιας|370 06|||||1

@@ -1,0 +1,28 @@
+@gr_arkoudi|37.7|21.0|gr|Αρκούδι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αρκουδι (arcoudi)|h|2|47|Αρκουδι Λυγιας Ηλειας|270 50|||||1
+Μπρατης (bratis)|h|2|47|Αρκουδι Βαρθολομιου Ηλεια|270 50|||||1
+Λιντζι (lintzi)|h|2|43|Αρκουδι Λυγιας Ηλιας|270 50|||||1
+Lintzi|h|2|40||||162|vi|o
+Αλμυρα (almira)|h|3|27||270 50|||||1
+Μπρατης Ιι (bratis Ii)|h|2|22|Αρκουδι Λυγιας Ηλειας|270 50|||||1
+Σουλης (soulis)|h|2|21|Αρκουδι Λυγιας Ηλειας|270 50|||||1
+Ντουγκας (dougas)|h|2|20|Αρκουδι Ηλειας|270 50|||||1
+Almira Hotel|h||||57019||14z|u7|o
+Apartments Helodonia|h||||||17v|10c|o
+Brati II Beach Hotel|h||||||14r|uh|o
+Grecotel Mandola Rosa Suites & Villas|h||||||17h|uh|o
+Grecotel Olympia Oasis|h|4|||||172|uq|o
+Grecotel Olympia Riviera Resort|h||||||17b|ur|o
+Grecotel Olympia Riviera Thalasso|h||||||181|uj|o
+Hotel Brati Arcoudi|h||||||159|vr|o
+Hotel Dougas|h||||||15v|vs|o
+Kipriotis|h||||||138|y2|o
+La casa azul|mh||||||14r|ua|o
+Pension akti|mh||||||14v|ue|o
+Ενοικιαζομενα Δωματια Ν.Νικολαου|mh||||||14x|um|o
+Ξενοδοχείο Σούλης|h||||||14p|uh|o
+Aggelos apartments|ap||||||14x|uo|mo
+Elia apartments Arkoudi Kyllini|ap||||||14n|uu|mo
+Hôtel (nom non renseigné)|h||||||17q|vj|mo
+Hôtel (nom non renseigné)|h||||||160|vk|mo

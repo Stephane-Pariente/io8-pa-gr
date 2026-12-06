@@ -1,0 +1,4 @@
+@gr_artemisia|36.9|22.1|gr|Αρτεμισία
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δενθις (denthis)|h|3|9||24150|||||1
+Denthis Hotel|h||||24100||1jj|zx|o

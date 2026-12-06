@@ -1,0 +1,58 @@
+@gr_fira|36.3|25.3|gr|Fira
+Magma Resort Santorini|h|5|59|Οίας - Αεροδρομίου|847 00||11i|12u|o
+Athina Luxury Suites|h|5|19|Agiou Mina|84700||we|10c|o
+Cosmopolitan Suites - Small Luxury Hotels of the World|h||10|Υπαπαντής|||xc|10d|o
+Aroma Suites|h||7|Agiou Mina|847 00||w5|10h|o
+Adamis Majesty Suites|h||||||wq|10k|o
+Anessis Apartments|h||||||w8|11y|o
+Anteliz Suites|h||||||xu|zp|o
+Archontiko|h|||Agiou Mina|84700||wb|10b|o
+Aressana Spa Hotel and Suites|h|4|||||w9|10o|o
+Astir Thira Hotel|h|3|||||vb|119|o
+Caldera Cliff Illusion|h|||Αγίου Ιωάννη|84700||xk|106|o
+Casasunsha|mh||||||ww|10f|o
+Cori Rigas Suites|h||||||wd|10d|o
+Daydream Luxury Suites|h||||||x4|10c|o
+Delion View Hotel|h||||||wf|10g|o
+Desiterra|h||||||10s|16e|o
+El Greco Resort|h||||||ut|11i|o
+Enigma Traditional Apartments|mh||||||wl|10i|o
+Fira Backpackers Place|ah||||||wm|11h|o
+Hotel Asimina|h||||||xg|10f|o
+Hotel Keti|h||||||wa|109|o
+Hotel Nemesis|h||||||vl|117|o
+Hotel Santorini|h||||||wk|116|o
+Hotel Sunrise|h||||||w2|118|o
+Hotel Thireas|h||||||wd|10f|o
+Ifestos Villa|h|||Fira Thira|||v1|11o|o
+Kalavari|h|||Michail Danezi|||wm|10j|o
+Kalisti Hotel & Suites|h||||84700||vx|113|o
+Kratiras View Luxury Suites|h||||||x6|10a|o
+Lava Suites & Lounge|h||||||xn|100|o
+Marquise Suites|h||||||wz|10x|o
+Melina hotel|h||||||w2|11u|o
+Menias Cave House|h||||||wr|10d|o
+Mythical Blue Luxury Suites|h||||||xs|zs|o
+Nefeles Luxury Suites|h||||||x5|10c|o
+Opera Mansion Santorini|h||||||xl|102|o
+Panorama Boutique Hotel|h||||||wp|10k|o
+Pelican Hotel|h||||||ww|10y|o
+Petini's Place|mh||||||ws|10m|o
+Philippion Boutique Hotel|h|||Firá|84700||uz|11g|o
+Porto Carra Hotel|h||||||x3|10b|o
+Porto Fira Suites|h||||||wg|10e|o
+Serenity Suites & Villa|h||||||xm|101|o
+Tataki|h||||||wu|10m|o
+Theoxenia Hotel|h||||||wt|10k|o
+Villa Bordeaux|h||||||wy|10a|o
+Villa Romantic|h||||84700||yi|129|o
+Villa Rose|h||||84700||vd|11u|o
+Villa Roussa|mh|2|||||wi|111|o
+le petit Greek bed & breakfast|mh||||||xp|102|o
+Ατλαντίς|h||||||wc|10k|o
+City center suites|ap||||||w1|110|mo
+Fanari Vista Suites|ap||||84700||x3|10b|mo
+Melas 1-5|ap||||||x4|10v|mo
+Olive Tree Suites|ap|||Αγίου Αθανασίου|84700||ws|11e|mo
+Platia Fira Luxury Rooms|ap||||||wr|10v|mo
+Sea Dream Luxury Home|ap|||25ης Μαρτίου|84700||xd|10p|mo

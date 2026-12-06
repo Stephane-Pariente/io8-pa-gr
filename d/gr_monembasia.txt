@@ -1,0 +1,48 @@
+@gr_monembasia|36.5|22.7|gr|Μονεμβασιά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γαια Ελαια (gea Elea)|h|4|28||23053|||||1
+Κινστερνα (kinsterna)|h|5|27|Αγ.στεφανος Μονεμβασιας|230 70|||||1
+Μπαστιονε Μαλβαζια (bastione Malvasia)|h|3|27||230 70|||||1
+Σεμπρε Βιβα Σουιτες (sempre Viva Suites)|h|4|27||23070|||||1
+Αννεμα (annema)|h|3|22|Θεση Καστρακι|230 70|||||1
+Λουλουδι Της Μονεμβασιας (louloudi Tis Monemvassias)|h|3|20|Μονεμβασια Λακωνιας|230 70|||||1
+Φιλοξενια (filoxenia)|h|2|19|Μονεμβασια|230 70|||||1
+Filoxenia|h||18||||1fz|2lz|o
+Ακταιον (aktaeon)|h|1|18|Μονεμβασια Λακωνιας|230 70|||||1
+Αλκινοη (alkinoi)|h|4|18|Agia Kiriaki|230 70|||||1
+Λικινια (likinia)|h|4|16|Καστρο Μονεμβασιας|230 70|||||1
+Λαζαρεττο (lazareto)|h|4|15|Καστρο Μονεμβασιας|230 70|||||1
+Μαλβαζια (malvazia)|h|4|15|Καστρο Μονεμβασιας|230 70|||||1
+Κλειλια (klelia)|h|2|14|Μονεμβασια|230 70|||||1
+Μαλβαζια-αρχοντικο Στελλακη (malvasia-stellaki Mansion)|h|3|12|Καστρο|230 70|||||1
+Σπιτι Στο Καστρο (spiti Sto Kastro)|h|4|11||230 70|||||1
+Κελλια (kellia)|h|3|10|Καστρο Μονεμβασιας|230 70|||||1
+Βυζαντινο (vyzantino)|h|3|9|Καστρο Μονεμβασιας|230 70|||||1
+Ξενωνας Ριτσου (ritsos Guesthouse)|h|3|8|Μονεμβασια Λακωνιας|230 70|||||1
+Θεοφανω  Ι (theofano I)|h|3|7||230 70|||||1
+Θεοφανω Ιι (theofano Ii)|h|3|6|Καστρο|230 70|||||1
+Μονη Εμβασις (moni Emvasis)|h|4|6|Καστρο Μονεμβασιας Κατω Πολη|230 70|||||1
+Πανος (panos)|h|3|6||230 70|||||1
+Ιζαμπω (izambo)|h|3|3|Καστρο Μονεμβασιας|230 70|||||1
+Aktaion|h||||23070||1fu|2m6|o
+Alkinoi Resort & Spa|h|||Monemvasia|230 70||1jx|2kk|o
+Astrolithos|h||||||174|2hc|o
+Elea Mare|h||||||1wi|se|o
+Finisia House|mh||||||1vl|t3|o
+Kinsterna Hotel|h|5|||||13w|2fw|o
+Klelia Hotel|h|||Ελευθερίου Καλογερά 3|23070||1gj|2k3|o
+Kyniska Hotel Monemvasia|h||||23052||1gx|11m|o
+Lazareto Hotel|h||||||1g3|2nn|o
+Liotrivi|h||||||1mo|1wd|o
+Panorama|h||||23070||1fw|2kf|o
+Pasithea Suites|h||||23070||1ak|2j1|o
+Petrino GH|mh||||||1f4|2lo|o
+Sempre Viva Suites|h|4|||||18h|2hx|o
+Venti|h||||||17u|2ie|o
+Villa Cazala|h|||36|||1fn|2k2|o
+Zachos Rooms|ah||||||131|2jd|o
+Ξενοδοχείο Κάστρο|h||||||1h4|2jx|o
+Lithochtisto|ap|||Pori Monemvasias|23070||1ma|2i3|mo
+Malvasia Corner Studios|ap||||||1fq|2kq|mo
+Quattro Suites|ap||||||12r|2i0|mo
+Villa Trougakos|ap|||247|||1g2|2ks|mo

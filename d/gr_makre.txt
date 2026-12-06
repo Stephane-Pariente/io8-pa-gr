@@ -1,0 +1,4 @@
+@gr_makre|0|0|gr|Μάκρη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κλειω (cleo)|h|2|47|Αγια Παρασκευη|681 00|||||1
+Μακρη Ελιτ (makri Elit)|h|2|25||68150|||||1

@@ -1,0 +1,3 @@
+@gr_paliobarka|0|0|gr|Παλιόβαρκα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλυζια (alyzia)|cp|3|||300 19||||m|1

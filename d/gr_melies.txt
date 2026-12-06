@@ -1,0 +1,7 @@
+@gr_melies|0|0|gr|Μηλιές
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ανεμοεσσα (anemoessa)|h|3|14|Μηλιες Μαγνησιας|370 10|||||1
+Δρυαλος (dryalos)|h|3|10|Μηλιες Μαγνησιας|370 10|||||1
+Μυροβολι (myrovoli)|h|2|10|Μηλιες Μαγνησιας|370 10|||||1
+Αρχοντικο Φιλιππιδη (archontiko Filippidi)|h|3|8|Μηλιες Πηλιου|370 10|||||1
+Παλιος Σταθμος (palios Stathmos)|h|4|5|Μηλιες Πηλιου Μαγνησιας|370 10|||||1

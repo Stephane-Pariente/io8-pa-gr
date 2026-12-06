@@ -1,0 +1,5 @@
+@gr_kourna|0|0|gr|Κουρνά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κρεταν Μπιτς Ριζορτ (cretan Beach Resort)|h|4|70|Καβος Κουρνα|730 07|||||1
+Ασημενια Αμμουδια (silver Beach)|h|3|32|Κουρνα Αποκορωνου Χανιων|730 07|||||1
+Απολλο (apollo)|h|4|24|Κουρνας - Χανια|730 07|||||1

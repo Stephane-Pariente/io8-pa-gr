@@ -1,0 +1,3 @@
+@gr_katalagari|0|0|gr|Καταλαγάρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καταλαγαρι Εξοχικα Διαμερισματα (katalagari Country Suites)|h|3|21|Καταλαγαρι Ηρακλειου|701 00|||||1

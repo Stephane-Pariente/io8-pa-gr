@@ -1,0 +1,26 @@
+@gr_agiagalini|34.9|24.4|gr|Agia Galini
+Agios Pavlos Hotel|h||||||1kc|19z|o
+Alexander|h||||||1qi|181|o
+Girogiali Rooms|mh||||||1os|152|o
+Hotel Hill of Calm|h||||||1n8|17e|o
+Panakron|h|||Αγίας Φωτεινής - Ζαρού|||2nm|20h|o
+Windy place|mh||||||2er|2ey|o
+Yakinthos|h||||||1p2|151|o
+Amari Villas|ch||||||2iq|1xi|mo
+Apartments Alexena|ap||||||1m1|23d|mo
+Apostolis|ap||||||1t8|19r|mo
+Harakas Apartments|ap||||||1lq|25g|mo
+Hôtel (nom non renseigné)|h||||||1nd|16z|mo
+Hôtel (nom non renseigné)|h||||||1kf|19r|mo
+Hôtel (nom non renseigné)|h||||||1l4|197|mo
+Hôtel (nom non renseigné)|h||||||1l7|19u|mo
+Lenikos Resort|ap||||74056||1l9|249|mo
+Niko|ap||||||1iw|1yu|mo
+Petres Luxury Villas|ch||||74053||1ju|1zq|mo
+Triopetra View Holiday Homes|ap||||||1nc|17p|mo
+Triopetra View Villas Crete|ap||||||1rp|12w|mo
+Villa Argyro|ch||||||1sr|1ah|mo
+Villa Thalassa|ap||||||1nw|17l|mo
+Villa Theano|ch||||||1nx|17l|mo
+Villa Xylia|ap||||||1k9|1zb|mo
+Vroules Stone house|ch||||||1t7|19e|mo

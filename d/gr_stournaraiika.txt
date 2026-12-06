@@ -1,0 +1,3 @@
+@gr_stournaraiika|0|0|gr|Στουρναραίικα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πανοραμα (panorama)|h|3|20|Στουρναραικα Τρικαλων|420 32|||||1

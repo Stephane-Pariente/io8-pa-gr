@@ -1,0 +1,7 @@
+@gr_karabomulos|0|0|gr|Καραβόμυλος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σμαραγδι Του Ιονιου Θερετρο (ionian Emerald Resort)|h|5|46|Καραβομυλος Σαμης|280 80|||||1
+Τσαμαντανης (tsamantanis)|h|2|33|233 Αθηνων - Θεσσαλονικης|353 00|||||1
+Πρασινος Κολπος (green Bay)|h|3|32||280 80|||||1
+Ορμος Διακοπων (bay Holiday)|h|3|13|Καραβομυλος Στυλιδας Φθιωτιδας|353 00|||||1
+Ελεαννα (eleanna)|h|2|6||280 80|||||1

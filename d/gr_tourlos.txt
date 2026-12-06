@@ -1,0 +1,7 @@
+@gr_tourlos|0|0|gr|Τούρλος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μυκονος Ριβιερα (mykonos Riviera)|h|5|57||84600|||||1
+Ρηνεια (rhenia)|h|4|35||846 00|||||1
+Ολια (olia)|h|3|27|Τουρλος Μυκονου|846 00|||||1
+Ηλιοβασιλεμα (iliovassilema)|h|1|17|Τουρλος Μυκονου|846 00|||||1
+Παραδεισιον (paradision)|h|4|16||84600|||||1

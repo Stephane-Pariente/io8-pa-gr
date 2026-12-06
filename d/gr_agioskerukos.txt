@@ -1,0 +1,7 @@
+@gr_agioskerukos|0|0|gr|Άγιος Κήρυκος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ζεφυρος (zephyros)|h|3|71||291 00|||||1
+Καστρο (kastro)|h|2|22||833 00|||||1
+Μαρια-ελενα (maria-elena)|h|1|22|Αγιος Κηρυκος Ικαριας|833 00|||||1
+Φιλιοππη (filiopi)|h|3|16||833 00|||||1
+Αννα (anna)|h|1|7|Διονυσου 35|833 00|||||1

@@ -1,0 +1,5 @@
+@gr_armenistes|0|0|gr|Αρμενιστής
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καβος Μπαιη (cavos Bay)|h|3|64|Αρμενιστη Ικαριας|833 01|||||1
+Ερωφιλη Μπητς (erofili Beach)|h|3|32|Αρμενιστη Ικαριας|833 01|||||1
+Δαιδαλος (daidalos)|h|2|26|Αρμενιστη Ικαριας|833 01|||||1

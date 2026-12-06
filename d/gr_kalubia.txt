@@ -1,0 +1,8 @@
+@gr_kalubia|0|0|gr|Καλύβια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καζαρμα Ξενοδοχειο Και Συνεδριακο Κεντρο (kazarma Hotel And Conference Center)|h|4|50|Καλυβια Φυλαχτης|430 67|||||1
+Εκατο Ριζες (100 Rizes)|h|4|32||23200|||||1
+Αιολιδες (aiolides)|h|4|20||43150|||||1
+Οδυσσεας (odysseas)|h|2|18||430 67|||||1
+Οπουντια (opuntia)|h|3|12||23200|||||1
+Μεγδοβας (megdovas)|h|2|11|Καλυβια Πεζουλας Καρδιτσα|430 67|||||1

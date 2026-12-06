@@ -1,0 +1,22 @@
+@gr_agrinio|38.4|21.2|gr|Αγρίνιο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αγρινιο Ιμπεριαλ Χοτελ (agrinio Imperial Hotel)|h|2|59|Εθν.οδ.αγρινιου -αμφιλοχ.|301 00|||||1
+Τουριστ (tourist)|h|2|44|Παπαστρατου 51|301 00|||||1
+Αγρινιο Πρεμιε Χερτ Χοτελ (agrinio Premier Heart Hotel)|h|2|39|Καλλεργη & Γλυνου 10|301 00|||||1
+Γαλαξιας (galaxy)|h|2|34|Γ.καζαντζη 17|301 00|||||1
+Λητω (leto)|h|3|33|Πλατεια Δημοκρατιας 7|301 00|||||1
+Εσπερια Μπουτικ Χοτελ (esperia Boutique Hotel)|h|3|26|Χαρ.τρικουπη 31|301 00|||||1
+Μαρπησσα (marpessa)|h|5|17|Παπαστρατου 76|30100|||||1
+Η Σεληνη (i Selini)|h|1|15|Σπυρου Τσικνια 4|301 31|||||1
+Agrinio ART Suites|h||||||1ow|1ml|o
+Agrinio Imperial|h||||||1qe|1j9|o
+Esperia|h||||||1pr|1mc|o
+Esperia Boutique Hotel|h|||Χαριλάου Τρικούπη 31|||1ps|1mc|o
+Galaxias|h||||||1qd|1lq|o
+Hotel Selini|h|||Σπύρου Τσικνιά 4|301 31||1qq|1m1|o
+Leto|h||||||1qk|1m9|o
+Marpessa|h||||||1s0|1m3|o
+Premier Agrinio Heart|h|||Γληνού & Καλλέργη|30131||1oe|1ls|o
+Αλθαία|h||||||141|3gb|o
+Θέρμιος Απόλλων|h||||||1dm|3k9|o
+Kleopatra Suites|ap||||||1f8|3g4|mo

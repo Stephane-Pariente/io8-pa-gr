@@ -1,0 +1,12 @@
+@gr_murinalemnos|39.7|24.9|gr|Μύρινα, Λήμνος
+Aesthesis Arxontiko Luxury Rooms|h||||||1de|195|o
+Albatros|ah||||||1bz|190|o
+Apollo Pavillion|h||||||1cv|18v|o
+Hotel Sevdali|h||||||1d8|18m|o
+Lemnos Hotel|h||||||1cl|181|o
+Sofia Katsarakis|h||||||1de|18x|o
+Άστρον City Hotel|h||||||1da|18o|o
+Αρχοντικό|h||||||1dg|18n|o
+Λημνία Γη|h||||||1db|18m|o
+Νεφέλη|h|||Νεφέλη 24|81400||1d6|181|o
+Kostas Studios apartments|ap||||||1br|19c|mo

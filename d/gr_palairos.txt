@@ -1,0 +1,30 @@
+@gr_palairos|38.6|20.7|gr|Πάλαιρος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Παλαιρος Μπητς (paleros Beach)|h|4|152||300 12|||||1
+Βουνακη Ακτη & Μαρινα (vounaki Beach & Marina)|h|4|108|Παλαιρος Αιτωλ/νιας|300 12|||||1
+Ηλιος (helios)|h|4|32|Παλαιρος Αιτ/νιας|300 12|||||1
+Στο Χειλος Του Κολπου (cliff Bay)|h|3|29|Παλαιρος Αιτ/νιας|300 12|||||1
+Θαλασσα (thalassa)|h|4|24|Παλαιρος Αιτ/νιας|300 12|||||1
+Φιλοξενια (filoxenia)|h|4|22|Παλαιρος|300 12|||||1
+Παλαιρος (paleros)|h|3|20||300 12|||||1
+Ηλεκτρα (elektra)|h|3|19|Παλαιρος Αιτ/νιας|300 12|||||1
+Cliff Bay|h||||||1gh|1dd|o
+Electra Hotel|h||||||1eo|1e9|o
+Elektra|h|3|||||1a3|1eg|o
+Filoxenia|h||||||1fh|1ds|o
+Hotel Tantaros|h|||Δημοκρατίας|30012||1eh|1e2|o
+Ionian Palace|h||||||1a3|1e2|o
+Kosta-Maria|h||||||18l|1eq|o
+Thalassa Hotel|h||||||1as|1eh|o
+Vounaki|h||||||1bi|1e7|o
+Azzurro Holiday Appartment Rental|ap||||||1ee|1eb|mo
+Chalet (nom non renseigné)|ch||||||1en|1fc|mo
+Chalet (nom non renseigné)|ch||||||1fh|1dy|mo
+Chalet (nom non renseigné)|ch||||||18o|1ei|mo
+Chalet (nom non renseigné)|ch||||||1ci|1ed|mo
+Chalet (nom non renseigné)|ch||||||1eg|1ft|mo
+Emilios Villas|ap||||||1au|1ea|mo
+Ionian Sunshine Villas|ch||||||1eg|1fs|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1eq|1ed|mo
+Paleros Stone|ch||||||1e5|1dw|mo
+Κεκροπια (kekropia)|cp|3||Κεκροπία, 30012 Πάλαιρος Αιτωλοακαρνανίας|300 12||||m|1

@@ -1,0 +1,6 @@
+@gr_gerolimenas|0|0|gr|Γερολιμένας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κυριμαι (kyrimai)|h|4|24|Γερολιμενας Λακωνιας|230 71|||||1
+Πυργοι Θεοδωρακακη Ο Γερολιμενας (pyrgi Theodorakaki-o Gerolimenas)|h|4|20|Γερολιμενας Λακωνιας|230 71|||||1
+Αρχοντικο (archontiko)|h|3|9|Γερολιμενας Λακωνιας|230 71|||||1
+Ακροταιναριτης (akrotaenaritis)|h|1|4|Γερολιμενας Λακωνιας|230 71|||||1

@@ -1,0 +1,3 @@
+@gr_skalasukamineas|0|0|gr|Σκάλα Συκαμινέας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γοργονα (gorgona)|h|1|13|Σκαλα Συκαμινεας Λεσβου|811 04|||||1

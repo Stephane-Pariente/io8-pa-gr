@@ -1,0 +1,91 @@
+@gr_zakunthos|37.5|20.7|gr|Ζάκυνθος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Στραντα Μαρινα (strada Marina)|h|4|112|Κ.λομβαρδου 14|291 00|||||1
+Σελυρια Ριζορτ (selyria Resort)|h|5|93||29100|||||1
+Βασιλευς Ιασων Ζακυνθος (the King Jason Zante)|h|5|87||29100|||||1
+Καβο Βεζαλ (cavo Vezal)|h|4|86||29092|||||1
+Αβαλον (avalon)|h|4|76|Μποχαλη|291 00|||||1
+Ακουα Μπεϋ Σουιτς Χοτελ (aqua Bay Suites Hotel)|h|5|75||29100|||||1
+Καρεττα Παρανταϊς (caretta Paradise)|h|4|74||29100|||||1
+Παλατινο (palatino)|h|4|68|Κολυβα & Κολοκοτρωνη 1ο|291 00|||||1
+Καρεττα Αϊλαντ (caretta Island)|h|3|67||29100|||||1
+Βαρρες (varres)|h|3|63|Βαρρες|291 00|||||1
+Τσαμης Ζαντε Σουιτες (tsamis Zante Suites)|h|5|60||29100|||||1
+Διανα (diana)|h|4|41|Καποδιστριου 11  &  Μητροπ.|291 00|||||1
+Καρεττα Παρανταϊς 4 (caretta Paradise 4)|h|3|40||29100|||||1
+Φοινιξ (phoenix)|h|3|40|Πλ.σολωμου 2|291 00|||||1
+Καβο Οριεντ 3 Μπιτς (cavo Orient 3 Beach)|h|2|35||29100|||||1
+Καβο Βεζαλ Ντελουξ (cavo Vezal Deluxe)|h|5|33||29092|||||1
+Υρια (yria)|h|2|32|Καποδιστριου 4|291 00|||||1
+Βιτζαρο – Κομψο (bitzaro)|h|4|28|Διον.ρωμα 46|291 00|||||1
+Zante Calinica Hotel & Suites|h|3|26||||2gh|18h|o
+Ελεγαντς Λουξουρη Εξεκουτιβ Σουιτες (elegance Luxury Executive Suites)|h|5|24||29100|||||1
+Καβο Οριεντ 2 Μπιτς (cavo Orient 2 Beach)|h|2|22||29100|||||1
+Ανδρομεδα (andromeda)|h|3|21||29100|||||1
+Καβο Οριεντ 4 Μπιτς (cavo Orient 4 Beach)|h|2|20||29100|||||1
+Πλαζα (plaza)|h|2|17|Κολοκοτρωνη 2|291 00|||||1
+Νταιζη (dessy)|h|1|15|Ν.κολυβα 73|291 00|||||1
+Σολε Μαρε Ζαντε (sole Mare Zante)|h|2|9|Λομβαρδου 12|291 00|||||1
+Admiral Tsilivi Hotel|h||||||2gu|19a|o
+Al Mare|h||||||2gf|1ah|o
+Alexandra Beach Hotel|h||||||2h4|19u|o
+Anetis|h||||||2fs|1bs|o
+Apelati|mh||||||1cp|v6|o
+Apolis|h||||||2fr|1az|o
+Apollon Zante Hotel|h||||||2fs|1au|o
+Aqua Bay Hotel|h||||||2h0|17v|o
+Aqua Bay Suites|h||||||2gv|18o|o
+Ariadne|h||||||2f4|187|o
+Aspasia studio|h||||||2g4|1aq|o
+Athena studios|h||||||2g4|19x|o
+Atlantica Eleon Grand Resort & Spa|h|||Katragaki|29100||2jd|12u|o
+Callinica Hotel|ah||||||2gn|18i|o
+Contessina|h||||||2fx|19x|o
+Di palai|h||||||2fr|19p|o
+Dora's house|h||||||2gc|1ai|o
+Elegance hotel|h||||||2hv|15x|o
+Eleon hotel|h||||||2jb|13d|o
+Filoxenia Beach|h||||||2h9|19l|o
+Hotel Azure Resort & Spa|h||||||2fv|19h|o
+Hotel Pali|h||||||2h3|15p|o
+Iakinthos Resort|h||||29100||2ft|1bv|o
+Karras Grande Resort|h||||||2g3|19b|o
+Keri Village & Spa by Zante Plaza (Adults Only)|h|4|||||1dq|u1|o
+King Jason Zante|h||||29100||2f1|196|o
+Lazaros|h||||||2fb|1a7|o
+Lesante Cape|h|5|||29100||2eg|1g6|o
+Maistrali Hotel & Apartments Zakynthos|h|||Ζάκυνθος|29100||2ix|13e|o
+Olive grove|h||||||2ex|1as|o
+Panagiotis 1&2|h||||||2fa|1af|o
+Paradise|h||||||2gd|1ak|o
+Phoenix Beach Hotel|h||||||2fv|1bo|o
+Planet|h||||||2ez|1be|o
+Planos Apart Hotel|h||||||2gp|19e|o
+Planos Bay Hotel|h||||||2gq|18z|o
+Planos Beach|h||||||2g7|1a3|o
+Porto Planos Beach|h||||||2gd|1a7|o
+TUI Blue Caravel|h|4|||||2h9|194|o
+Tsilivi Hotel|h||||||2g3|1aw|o
+Vendesi villa|h||||||1g5|yq|o
+Villa arokaria|h||||||2ci|188|o
+Zakynthos Hotel|h||||||2dy|1gj|o
+Zante Calinica Hotel|h||||||2gg|18h|o
+Zante Maris Hotel|h||||||2ft|1bh|o
+Zante View Studios and Villas|h||||||2el|17w|o
+Κανδηδας|h||||||2ge|19a|o
+Nikos Studios Apts & Suites|ap||5|Ζακύνθου - Κεριού 484|29092||1fa|z9|mo
+Alamis Apts|ch||||||2g4|19y|mo
+Andreolas Luxury Suites|ch||||||2g0|1ao|mo
+Azure Memories|ch||||||2gf|18u|mo
+Bellisimo Studios|ch||||||2fw|1am|mo
+Dannas Studios|ch||||||2gz|194|mo
+Dionysia|ch||||||2fg|1ap|mo
+Hôtel (nom non renseigné)|h||||||2fx|1bg|mo
+Magique Bleu Suits|ap||||29100||2i9|154|mo
+Mamfredas Resort|ch||||||2fo|1ap|mo
+Neraida Studios|ch||||||2fw|1aj|mo
+Rania Studios|ch||||||2fh|1bh|mo
+Seaside Studios|ch||||||2fr|1bb|mo
+Studios Adamantia|ch||||||2gw|192|mo
+Studios Markella|ch||||||1fb|zl|mo
+Zarkadis Beach Apartments|ch||||||2g3|1ao|mo

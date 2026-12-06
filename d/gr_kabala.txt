@@ -1,0 +1,35 @@
+@gr_kabala|40.8|24.1|gr|Καβάλα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ωκεανις (oceanis)|h|4|168|Λεωφ. Ερυθρου Σταυρου 32|654 03|||||1
+Γαλαξιας (galaxy)|h|4|149|Βενιζελου 27|653 02|||||1
+Λουσυ (lucy)|h|5|149|Υακινθου 2|654 04|||||1
+Εσπερια (esperia)|h|3|100|Ερυθρου Σταυρου 44|654 03|||||1
+Ακτη Τοσκα (tosca Beach)|h|4|99|Λεωφ.παλιου 1|654 03|||||1
+Νεφελη (nefeli)|h|3|89|Ερυθρου Σταυρου 50|654 03|||||1
+Εγνατια (egnatia)|h|4|45|7ης Μεραρχιας 139|654 03|||||1
+Ιμαρετ (imaret)|h|5|30|Θεοδ.πουλιδου 30-32|651 10|||||1
+Ακροπολις (acropolis)|h|2|14|Ελ. Βενιζελου 29|654 03|||||1
+Ευρωπη (europa)|h|2|12|Ειρ.αθηναιας 20|654 04|||||1
+Island view|mh||1||||113|289|o
+Hotel Egnatia|h|4||Εβδόμης Μεραρχίας 139|65403||13c|289|o
+Hotel Esperia|h|||Ερυθρού Σταυρού 44|65403||11x|2ci|o
+Hotel Europa|h|||Ειρήνης Αθηναίας 20|65404||126|29k|o
+Hotel Galaxy|h|4||Ελευθερίου Βενιζέλου 27|65403||11z|2e9|o
+Hotel Lucy|h|||Υακίνθου|65404||xw|28j|o
+Hotel Nefeli|h|||Ερυθρού Σταυρού 50|65403||11v|2cd|o
+Imaret|h|5||Πουλίδου 32|65201||110|2f6|o
+Ioanis Deluxe House|mh||||||11a|2g2|o
+Oceanis Hotel|h|||Ερυθρού Σταυρού 32|65403||11y|2cy|o
+Philoxenia|h|3|||||122|243|o
+Thea Apartment|mh||||||12z|2bf|o
+Tosca Beach Bungalows Hotel|h|||Καβάλας - Νέας Περάμου|65404||ty|220|o
+Tosca Beach Hotel (restaurant)|h||||||u6|225|o
+Tzatziki Studios|mh|||Σαππαίων 51|65201||13i|2h6|o
+UrbanBay|h|||Τήνου 1|65201||139|2hm|o
+Yannis|h||||||1mh|179|o
+Κτήμα Παπαδόπουλου|mh||||||1q5|21l|o
+Φιλίππειο|h|||Αιόλου 1|64003||1pe|1i6|o
+Grellia|ap||2|Γρηγορίου Ξενόπουλου 1|65404||yu|28a|mo
+Maison d'hôtes (nom non renseigné)|mh||||||137|2cu|mo
+Motel (nom non renseigné)|mo||||||1p9|1yg|mo
+Studios Kostas & Despina|ap|||Λυδία|64003||1qs|1ee|mo

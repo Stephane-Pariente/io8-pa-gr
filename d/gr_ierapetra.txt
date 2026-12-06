@@ -1,0 +1,47 @@
+@gr_ierapetra|34.9|25.6|gr|Ierapetra
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Οστρια (ostria Beach)|h|5|351|Ιεραπετρα Λασηθιου|722 00|||||1
+Πετρα Μαρε (petra Mare)|h|4|227|Ιεραπετρα Κρητης|722 00|||||1
+Numo Ierapetra Beach Resort Crete, Curio Collection by Hilton|h|5|132|Eparxiaki Odos Ierapetras Sitia|72200||s2|1iw|o
+Eden Rock Hotel|h||100||72200||z7|24g|o
+Τερρα Μπλου (terra Blu)|h|5|84|Βιγλες Ιεραπετρας Λασηθ.|722 00|||||1
+Τυλισσος Παραλια (tylissos Beach)|h|4|69|Ιεραπετρα Λασιθιου|722 00|||||1
+Αστρον (astron)|h|3|66|Μ.κοθρη 56|722 00|||||1
+Σανταννα Μπιτς (santanna Beach)|h|4|48||72200|||||1
+Γαλαξιας (galaxy)|h|3|47|Ομηρειας 4|722 00|||||1
+Ζακρος (zakros)|h|2|46|Κ.αδριανου 12|722 00|||||1
+Καμηρος (camiros)|h|3|41|Μιχ.κοθρη 17|722 00|||||1
+Ιονιο Σταρ (ionio Star)|h|3|31|Κουτσουρας|722 00|||||1
+Γαλαζιος Ουρανος (blue Sky)|h|3|24|Ιεραπετρα|722 00|||||1
+Ελ Γκρεκο (el Greco)|h|4|21|Μ.κοθρη 40|722 00|||||1
+Παπαματθαιακης (papamattheakis)|h|2|20||72200|||||1
+Κοθρης (kothris)|h|2|18|Ιεραπετρα Λασηθιου Κρητης|722 00|||||1
+Βαρμυ (varmy)|h|2|16|Ιεραπετρα Λασηθ.κρητης|722 00|||||1
+Κοραλ (coral)|h|3|14|Πλατ.ελευθεριας 19|722 00|||||1
+Ζαφειρι (zafiri)|h|1|13|Στρ.σαμουηλ 32|722 00|||||1
+ΚΡΗΤΙΚΗ ΒΙΛΛΑ (CRETAN VILLA (Kritiki Villa)|h|1|9|Λακερδα 16|722 00|||||1
+Ξενοδοχειο Παλιας Πολης (old Town Hotel)|h|1|8|Κατσανεβακη 12|722 00|||||1
+Astron Hotel|h||||||ul|13l|o
+Coriva Beach Hotel|h||||72200||v8|1tw|o
+Cretan Villa|h|||Λακέρδα οπλαρχηγού 16|||uy|131|o
+Enorme Santanna Beach|h|||Sitia road|722 00||t1|19w|o
+Hotel Ostria Beach|h||||||ry|1kd|o
+Hotel Petra Mare|h||||||uh|160|o
+Hotel Porto Belissario|h|3|||||x5|208|o
+Hotel Zafiri|h||||||th|126|o
+Mare Village Crete|h||||||vw|1te|o
+Mare blue Crete|h||||72200||uv|1t8|o
+Motel gorgona|h||||||tl|12b|o
+Old town hotel|h||||||tn|12c|o
+Pignolia Suites|h||||72200||zf|24a|o
+Porfyra village|h||||||zt|23p|o
+Smartline Arion Palace|h||||||u7|19w|o
+Tylissos Beach Hotel|h||||||u0|17k|o
+Γαλήνη Apartments|h|||Ιεράπετρας - Σητείας|||z1|271|o
+Votsalo Little Houses|ap||3||||tl|18t|mo
+Beach Resort complex|ap||||||ud|1s2|mo
+Elia Houses|ch||||||vg|1tr|mo
+Hôtel (nom non renseigné)|h||||||sp|1k6|mo
+Hôtel (nom non renseigné)|h||||||ug|12s|mo
+Hôtel (nom non renseigné)|h||||||y1|1z9|mo
+Hôtel (nom non renseigné)|h||||||s4|1kh|mo

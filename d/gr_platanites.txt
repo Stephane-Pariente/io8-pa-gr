@@ -1,0 +1,4 @@
+@gr_platanites|0|0|gr|Πλατανίτης
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Βασιλευς Μαρων (king Maron Beach)|h|4|48||694 00|||||1
+Διωνη (dioni)|h|3|22|Πλατανιτη 1|694 00|||||1

@@ -1,0 +1,25 @@
+@gr_livadi|37.0|22.7|gr|Livadi
+Asteri Hotel|h|3|8|Avlοmonas|84005||14g|e09|o
+Albatross|h||||||14f|e08|o
+Amalia Apartments-Studios|ah||||||14q|e0d|o
+Archontiko Chioti|h||||||1ad|18u|o
+Archontiko Hatzipanayioti|h||||||1al|17z|o
+Blue dream|h||||||14m|e0h|o
+Costa-Rini|h||||||19l|1a8|o
+Gorgona Studios|ah||||||14p|e0a|o
+Isalos|h||||||150|e1m|o
+Maistrali Hotel Serifos|h||||||14c|e05|o
+Ormos Studios|ah||||||14o|e08|o
+Rocabella|mh||||||1b0|17f|o
+Rockside Getaway|mh||||||1b0|18d|o
+The Valkyries|mh|||Γεωργίου Λάλα|||1al|19l|o
+Dimitris House|ap||4||||1jx|1gk|mo
+Anesis 1|ch||||84005||15h|e0e|mo
+Appartement touristique (nom non renseigné)|ap|||131|||152|e07|mo
+Avlomonas Beach|ap||||||150|e1y|mo
+Bella Vista|ap||||||19t|174|mo
+Blue Sea Villa|ch||||84005||19s|e1i|mo
+Chalet (nom non renseigné)|ch||||||1mg|1h1|mo
+Dimitris Appartment|ap||||||1jy|1gk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||18u|1ao|mo
+Psili Ammos|ch||||84005||195|e26|mo

@@ -1,0 +1,5 @@
+@gr_amudara|35.2|24.9|gr|Амудара
+Castro Hotel|h||53|Ανδρέα Παπανδρέου 301|||11g|1a3|o
+La Palma|h||||||11i|1ah|o
+Lino Mare|h|||Αιόλου 2|71414||11i|1ap|o
+Manos Studios Hotel|h||||||11b|1ao|o

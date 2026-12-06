@@ -1,0 +1,15 @@
+@gr_kavrosgeorgioupolis|35.2|24.1|gr|Kavros Georgioupolis
+Ventale Island Breeze Resort|h||85|Kournas Beach|73007||168|1k9|o
+Aquamar beach|h|||Kavros Beach|73007||16a|1jn|o
+Casa di Notos Beach Hotel|h||||||16d|1le|o
+Cretan Beach Resort|h||||73007||16c|1ix|o
+Happy Days Hotel|h||||73007||16c|1iu|o
+Happy Days room|h||||73007||16c|1j0|o
+Hotel Happy Lights|h||||||14b|1k3|o
+Kavros Beach Hotel|h|||Kavros Beach|73007||16a|1js|o
+Kavros Garden Studios|h||||||15m|1ju|o
+Kournas Village Beach Hotel|h||||||16b|1j5|o
+Yassou Kriti|h|||Kavros Beach|73007||16a|1jj|o
+Appartments DIAZ|ap||||||14w|1jw|mo
+Kavros Pleasure Apartments|ap||||||15x|1j0|mo
+paralia Beachfront Residence|ch||||||16e|1ki|mo

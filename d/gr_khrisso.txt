@@ -1,0 +1,4 @@
+@gr_khrisso|0|0|gr|Χρισσό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δελφοι Καμπινγκ (delphi Camping)|cp|4||Χρυσο Φωκιδας|330 54||||m|1
+Χρισσα – Γκρην Χιλλ (chrissa-green Hill)|cp|3||Χρυσο Φωκιδας|330 55||||m|1

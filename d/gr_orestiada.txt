@@ -1,0 +1,6 @@
+@gr_orestiada|0|0|gr|Ορεστιάδα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βιεννη (vienni)|h|2|70|Ορεστου 50|682 00|||||1
+Ηλεκτρα (electra)|h|3|50|Πανταζιδου 50|682 00|||||1
+Σεληνη (selini)|h|2|41|Σκρα 46|682 00|||||1
+Αλεξανδρος (alexandros)|h|3|32|Βασ.κων/νου 10|682 00|||||1

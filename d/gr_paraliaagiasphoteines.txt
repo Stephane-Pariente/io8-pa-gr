@@ -1,0 +1,3 @@
+@gr_paraliaagiasphoteines|0|0|gr|Παραλία Αγίας Φωτεινής
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ηρω (iro)|h|2|14|Αγ.φωτεινη Νεοχωριου Χιου|821 00|||||1

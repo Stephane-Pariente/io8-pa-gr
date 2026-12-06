@@ -1,0 +1,54 @@
+@gr_kruopege|39.9|23.3|gr|Κρυοπηγή
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κασσανδρας Μελαθρον (kassandra Palace)|h|5|277|Κρυοπηγη Χαλκιδικης|630 77|||||1
+Ακτη Μεγας Αλεξανδρος (alexander The Great Beach)|h|4|208|Κρυοπηγη Χαλκιδικης|630 77|||||1
+Ακτη Κρυοπηγης (kryopighi Beach)|h|4|144|Κρυοπηγη Χαλκιδικης|630 77|||||1
+Παλλαδιον (palladium)|h|4|60|Κρυοπηγη Χαλκιδικης|630 77|||||1
+Αλκυων (alcyon)|h|4|59|Κρυοπηγη Χαλκιδικης|630 77|||||1
+Κασσανδρα Μπεϊ Βιλλατζ (kassandra Bay Village)|h|2|52|Κρυοπηγη Χαλκιδικης|630 77|||||1
+Το Δασος- Φορεστ Παρκ (to Dassos)|h|3|49|Κρυοπηγη Χαλκιδικης|630 77|||||1
+Ποσειδωνιος Θεα (possidonios View)|h|3|44|Τ.θ.35|630 77|||||1
+Κολπος Κασσανδρας (kassandra Bay)|h|2|43||630 77|||||1
+Γεωργιος (george)|h|4|40|Κρυοπηγη Χαλκιδικης|630 77|||||1
+Θεοχαρης -τεο (theo)|h|3|40||630 77|||||1
+Αιγαιον (aegeon)|h|3|39||630 85|||||1
+Παραδεισος (paradissos)|h|3|34||630 77|||||1
+Πασχος (pashos)|h|3|32|Κρυοπηγη Χαλκιδικης|630 77|||||1
+Σκεντος (skentos)|h|1|27|Κρυοπηγη Χαλκιδικης|630 77|||||1
+Πηγη (pighi)|h|3|26|Κρυοπηγη Χαλκιδικης|630 77|||||1
+Ηλιος (ilios)|h|3|25|Κρυοπηγη Χαλκιδικης|630 77|||||1
+Μεδουσα (medusa)|h|3|23|Κρυοπηγη|630 77|||||1
+Εστια (estia)|h|1|22||630 77|||||1
+Μιραμπιλια (mirabilia)|h|3|22||63077|||||1
+Οχανα (ohana)|h|4|22||630 77|||||1
+Αδωνις (adonis)|h|1|18|Κρυοπηγη Χαλκιδικης|630 77|||||1
+Στελλα (stella)|h|2|17||630 77|||||1
+Τζι-τζα-μαρ (tzi-tza Mar)|h|3|13||630 77|||||1
+Aegean|h||||||11o|1di|o
+Aigaio|h||||||11z|1cc|o
+Alkion ****|h||||||11l|1cb|o
+Alkion Hotel|h||||||12h|1d6|o
+Anatolia Studios|h||||||122|1ct|o
+Apartments Monika|h||||||12i|1c7|o
+Avatel eco lodge|h||||||11r|1g5|o
+Avra House|mh||||||13n|1c6|o
+Barbara House|mh||||||13o|1c5|o
+Estia Studios *|h||||||124|1co|o
+Gi Ga Mar|h|3|||||12m|1dk|o
+Hotel Medousa ***|h|3|||||120|1cj|o
+IKYMA (ex-Azur)|h||||||104|1jj|o
+Kassandra Bay|h||||||11w|1e5|o
+Kassandra Palace|h||||||10a|1ib|o
+Kiparissis|h||||||12l|1c6|o
+Kriopigi|h||||||111|1df|o
+Kriopigi Beach|h||||||11i|1dt|o
+Kriopigi Beach Hotel ****|h||||||11o|1c9|o
+Mirabilia Boutique Hotel|h||||||12x|1e2|o
+Ohana|h||||||142|1bl|o
+Pleiades Boutique Villas|h||||||13l|1cg|o
+Skentos Hotel *|h||||||11t|1ca|o
+Theo Hotel|h||||||11t|1e2|o
+Villa George|h||||||109|1j4|o
+Αυρα|h||||||zz|1js|o
+Maison d'hôtes (nom non renseigné)|mh||||||13f|1bu|mo
+Κρυοπηγης Καμπινγκ (kriopigi)|cp|4|||630 77||||m|1

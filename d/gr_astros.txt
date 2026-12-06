@@ -1,0 +1,5 @@
+@gr_astros|0|0|gr|Άστρος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αστρος Μπητς (astros Beach)|h|3|16|Ζαφειροπουλου|220 19|||||1
+Αστρος (astros)|cp|2||Αστρος Αρκαδιας|220 19||||m|1
+Θυρεα (thyrea)|cp|2||Αστρος Αρκαδιας|220 01||||m|1

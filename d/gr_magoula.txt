@@ -1,0 +1,4 @@
+@gr_magoula|0|0|gr|Μαγούλα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Zeυς Ερετρια Ριζορτ (zeus Eretria Resort)|h|5|222|Μαγουλα Ερετριας Ευβοιας|340 08|||||1
+Μιραμαρε (miramare)|h|4|94|Μαγουλα Ευβοιας|340 08|||||1

@@ -1,0 +1,5 @@
+@gr_poluneri|0|0|gr|Πολυνέρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βασιλιτσα Ριζορτ (vasilitsa Resort)|h|1|33|Πολυνερι Γρεβενων|510 32|||||1
+Βαρωνος Κωνσταντινος (don Constantino)|h|3|22|26 Χλμ. Γρεβενων - Βασιλιτσας|511 00|||||1
+Αρχονταρικι (arhontariki)|h|2|19|Πολυνερι Γρεβενων|510 32|||||1

@@ -1,0 +1,45 @@
+@gr_metsobo|39.6|21.0|gr|Μέτσοβο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μεγαλο Δασος Μετσοβο (grand Forest Metsovo)|h|5|62|Μετσοβο|442 00|||||1
+Αστερι Μετσοβου (asteri Metsovou)|h|2|43|Θ. Τοσιτσα 58|442 00|||||1
+Απολλων (apollon)|h|3|40|Κεντρικη Πλατεια|442 00|||||1
+Βικτωρια (victoria)|h|3|37|Μετσοβο|442 00|||||1
+Εγνατια (egnatia)|h|3|33|Τοσιτσα 19|442 00|||||1
+Εγνατια|h||32||||1bp|1ej|o
+Μπιτουνη (bitounis)|h|2|32|Οδος Τοσιτσα|442 00|||||1
+Κασσαρος (kassaros)|h|2|26|Τ.τζουμακα 6|442 00|||||1
+Αρχοντικο Μετσοβου (archontiko Metsovou)|h|4|21|Μετσοβο Ιωαννινων|442 00|||||1
+Ολυμπικ (olympic)|h|5|20|Στανου 3|442 00|||||1
+Διασελο (diasselo)|h|4|18|Μετσοβο|442 00|||||1
+Αρωμα Δρυος Ντιζαϊν (aroma Dryos Design)|h|3|16|Μετσοβο Ιωαννινων|442 00|||||1
+Μαρια (maria)|h|2|16|Μετσοβο|442 00|||||1
+Αδωνις (adonis)|h|2|15|Μετσοβο Ιωαννινων|442 00|||||1
+Κατωγι (katogi)|h|4|15|Μετσοβο Ιωαννινων|442 00|||||1
+Αποστολος (apostolos)|h|2|10|Μετσοβο Ιωαννινων|442 00|||||1
+Γαλαξιας (galaxy)|h|2|10||442 00|||||1
+Αναξ (anax)|h|2|8||442 00|||||1
+Ακροπολις (acropolis)|h|1|6|Αγιας Τριαδος 22|442 00|||||1
+Φλοκα (flokas)|h|2|6|Τσουμακα 12|442 00|||||1
+Apollon Hotel|h||||||1b7|1f5|o
+Aroma Dryos Spa & Eco Hotel|h||||||1bc|1fb|o
+Galaxy|h||||||1ba|1eq|o
+Grand Forest Metsovo|h||||||1cl|1kr|o
+Hotel Etnatia|h||||||1yp|1qx|o
+Kassaros Hotel|h||||||1aw|1ef|o
+La Moara|h|3|||||2bz|23g|o
+Olympic|h|2|||||1bh|1f7|o
+Valia Calda|h||||||2yb|vw|o
+Άναξ|h||||||1cu|1dq|o
+Απόστολος|h||||||1bx|1ea|o
+Αρκουδόρεμα|mh||||||2x6|wc|o
+Αστέρι|h|||Μιχαήλ Τοσίτσα 58|442 00||1c2|1dz|o
+Κάσα Αμέρου|mh||||||1y7|1ro|o
+Μπιτούνη|h||||||1c3|1e1|o
+Ξενοδοχείο Πίνδος Resort|h|3|||||28m|2bg|o
+Ξενώνας Μικρολίβαδο|h||||||2ny|1uo|o
+Οριαδες ντι Αμέρου|mh||||||1y8|1rq|o
+11 Enteka|ap||||44200||1bj|1es|mo
+Hôtel (nom non renseigné)|h||||||18x|1ga|mo
+Hôtel (nom non renseigné)|h||||||2a0|27n|mo
+Hôtel (nom non renseigné)|h||||||1cl|1kr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ay|1f0|mo

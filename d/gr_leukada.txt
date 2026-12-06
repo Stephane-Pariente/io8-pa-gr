@@ -1,0 +1,61 @@
+@gr_leukada|38.5|20.4|gr|Λευκάδα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λευκας (lefkas)|h|4|96|Παναγου 2|311 00|||||1
+Αστερι Ιονιου (ionion Star)|h|4|64|Λευκαδα|311 00|||||1
+Νιρικος (niricos)|h|3|43|Αγια Μαυρα Λευκαδας|311 00|||||1
+Σεμιραμις (semiramis)|h|2|20|Φανερωμενη Λευκαδας|311 00|||||1
+Σαντα Μαυρα (santa Mavra)|h|2|19|Σπ. Βλαντη 2|311 00|||||1
+Ιανος (ianos)|h|3|17|Μαρινα Λευκαδας|311 00|||||1
+Xenia Apartments|mh||15||||10z|1is|o
+Πατραι (patrae)|h|2|8|Μεγανησιου 1|311 00|||||1
+Δε Σικρετ Μπουτικ Χοτελ (the Secret Boutique Hotel)|h|4|7|Βεντουρα 9|31100|||||1
+Orfeas Rooms|mh||6||||yw|1lh|o
+Μποσκετο (bosketo)|h|4|5|Δαιρπφελδ 1|311 00|||||1
+Sivros Stone Cottages|mh||3|Εγκλουβή - Σύβρος|31082||1bx|1wn|o
+Aigli|h||||||2kw|2dr|o
+Akrotiri|h||||31082||zp|1ml|o
+Aloni Studio|mh||||||193|1b7|o
+Argo Apartments|mh||||||10x|1ig|o
+Arodo Apartments|h||||||2ik|2b8|o
+Boschetto|h||||||2l3|2dz|o
+Cosmos|h||||||10u|1il|o
+Eleana|h||||31100||1zu|2gl|o
+Enodia|h|4|||||10q|1jt|o
+Hotel Adani|h||||||2h8|1yp|o
+Ianos|h||||||2jt|2e3|o
+Ionion Star|h||||||2kv|2ee|o
+Kalias|h|3|||||10w|1jv|o
+Kastro Maistro|h||||31100||2iu|25z|o
+Katerina|h||||||11i|1i9|o
+La Casa di Nonna|h||||||229|2gm|o
+Mira Resort Maisonettes|h||||||2ic|22w|o
+Odeon Hotel|h||||||10r|1ja|o
+Pansion Filoxenia|h||||||2h9|1z7|o
+Ponti Beach|h||||||115|1i2|o
+Santa Maura|h||||||2ky|2dy|o
+Studio Sofia|h||||||10o|1hs|o
+Tavern Ionio|mh||||||15e|19r|o
+The Secret Boutique Hotel|h||||||2ks|2e1|o
+Vasiliki Blue|mh||||||yx|1lt|o
+Vassiliki Star Studio|h||||||10r|1iz|o
+Villa Limanaki|mh|||Αγίας Παρασκευής 19|||2l4|2dc|o
+Wildwind Sailing Holidays resort|h||||||10h|1k0|o
+Zenstay|h||||300 02||2tk|31k|o
+Zotos Studio|mh||||||10p|1kx|o
+Κτήμα Μαυροκεφαλου|mh|||Agios Ioannis Beach road|31100||2jv|242|o
+Λευκάς|h||||||2l2|2e4|o
+Νήρικος|h||||||2l4|2e2|o
+Πυροφάνι|h||||||2kz|2dv|o
+Meltemi Studios|ap||6|Νυδρί - Βασιλική|12136||yx|1lp|mo
+Appartement touristique (nom non renseigné)|ap||||||1zm|2gt|mo
+Bay View Suites|ap||||||11z|1ie|mo
+Hôtel (nom non renseigné)|h||||||1zv|2gx|mo
+Kostas Studios|ap||||||yq|1ln|mo
+Lefkas City Apartments|ap|||Σ. Φίλιππα Πανάγου 5|31100||2jo|2cv|mo
+Maison d'hôtes (nom non renseigné)|mh||||||10p|1hq|mo
+Marialenas Apartamant|ap||||||203|2fj|mo
+Mario's Rooms|ap||||||yp|1ln|mo
+Prokemea|ap||||||2ky|2e5|mo
+Roggaki Ionian Villas|ap||||||2hf|2p6|mo
+Villas to rent|ap||||||1b7|1w4|mo
+monika lefkada aparments|ap||||||2gj|1xy|mo

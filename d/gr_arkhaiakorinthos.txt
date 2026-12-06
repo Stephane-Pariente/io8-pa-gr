@@ -1,0 +1,7 @@
+@gr_arkhaiakorinthos|37.7|22.7|gr|Αρχαία Κόρινθος
+Jo Marins Rooms|h||||||1m9|1f9|o
+Korinthian Palace|h||||||1ai|1go|o
+Pegasus|mh||||||1ll|1e9|o
+Rooms Marinos|h||||20007||1lb|1f6|o
+Aoolloino Rooms|ap||||||1le|1ed|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1k5|1ah|mo

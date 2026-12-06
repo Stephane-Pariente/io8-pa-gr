@@ -1,0 +1,23 @@
+@gr_paliouri|39.8|23.5|gr|Παλιούρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μιρατζιο (miraggio)|h|5|300|Κανιστρο|63085|||||1
+Χωριο Χρουσου (chrousso Village)|h|4|217|Παλιουρι Χαλκιδικης|630 85|||||1
+Πορτ Μαρινα (port Marina)|h|3|97|Παλιουρι Χαλκιδικης|630 85|||||1
+Η Θεραμβος (theramvos)|h|2|38|Παλιουρι Χαλκιδικης|630 85|||||1
+Γιαννικος (giannikos)|h|3|28|Παλιουρι Χαλκιδικης|630 85|||||1
+Τρια Αδελφια (three Brothers)|h|1|15|Παλιουρι Χαλκιδικης|630 85|||||1
+Νοστος (nostos)|h|2|12|Παλιουρι Χαλκιδικης|630 85|||||1
+Δευκαλιων (defkalion)|h|1|10||630 85|||||1
+Μισελινο Μπεϊ (michelino Bay)|h|3|5||63085|||||1
+Chrousso Village|h||||63085||16e|1cc|o
+Epos Villas|mh|||Epar.Od. Paliouriou-Afitou|63085||179|1c4|o
+Kappa Resort|h||||||10g|1h2|o
+Kripis Studio Paliouri|mh||||||12u|1a5|o
+Miraggio Thermal Spa Resort|h||||||z3|1l9|o
+Nikos Karagiannis|h||||||145|19n|o
+Porto Valitsa|mh||||||171|1f4|o
+Theramvos|h||||||145|1c6|o
+Γιαννίκος|h||||||14l|1c7|o
+Appartement touristique (nom non renseigné)|ap||||||1aj|1an|mo
+Villa D'Oro - Luxury Villas & Suites|ap||||63085||113|1gg|mo
+Παλιουριου Καμπινγκ (paliouriou)|cp|2|||630 85||||m|1

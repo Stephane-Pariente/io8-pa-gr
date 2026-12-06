@@ -1,0 +1,9 @@
+@gr_siderokhori|40.4|20.9|gr|Σιδηροχώρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λογγας (longas)|h|3|28||520 59|||||1
+Nimbus Guesthouse|h||6||||1ho|2vd|o
+'Ιασπις|mh||||||1ia|2v3|o
+Krystal|mh||||||1tu|1fa|o
+Loggas Hotel|h||||||1gy|2um|o
+Ξενώνας Κορέστεια & Τροϊκα Καφέ - Ψησταριά (Troika Cafe - Grill)|mh||||||1pw|2c5|o
+Vernon Villa Stone 1887|ch||||||1hq|2v8|mo

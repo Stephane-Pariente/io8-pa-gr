@@ -1,0 +1,22 @@
+@gr_akteagiastriadas|40.3|22.7|gr|Ακτή Αγίας Τριάδας
+9 Doors|h||||||1mv|1u1|o
+Aigialos|h||||||1mc|1re|o
+Aktis|h||||||1mb|1rf|o
+Ammos Hotel|h|||Αγίου Δημητρίου 39|570 19||1jw|1fr|o
+AngelBay Bungalow|h||||||1l5|14o|o
+Angelochori Hostel|ah|||Αρχαγγέλων|||1g2|142|o
+Avra|h||||||1m3|1qt|o
+Cabo Verde|h||||||1jr|1d7|o
+Golden Star|h|4|||||1lz|1q4|o
+Hotel Pithari|h|||Κολοκοτρώνη 1|57019||1jq|1dm|o
+Medusa Grand Agia Triada|h|||Κωνσταντίνου Δαβάκη|57019||1jl|1c3|o
+Seventeen Rooms|h||||||1li|1pg|o
+Sky Boutique Hotel|h|||Δευκαλίωνος 4|57019||1mj|1sm|o
+Sun Beach|h|4|||||1jc|1ej|o
+Thermaikos|h||||||1mb|1rd|o
+Wellness Santa Hotel - adults plus12|h|||Λαμπράκη 3|57019||1k4|1ip|o
+Αίγλη|h|||Παύλου Κουντουριώτου 63|||1m1|1qd|o
+Εαητοσ|h||||||1ma|1rg|o
+Appartement touristique (nom non renseigné)|ap||||||1kz|1oe|mo
+Avra Luxury Apartment|ap||||||1la|1t9|mo
+By the sea apartments|ap||||||1md|1rp|mo

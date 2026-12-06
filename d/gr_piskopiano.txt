@@ -1,0 +1,28 @@
+@gr_piskopiano|35.1|25.2|gr|Πισκοπιανό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αστεριας Βιλατζ (asterias Village)|h|4|135|Πισκοπιανο Χερσονησου|700 14|||||1
+Μπελλος Χρηστος (bellos Christos)|h|3|101||700 14|||||1
+Λοφος (lofos)|h|2|45|Ελευθεριας 11|700 14|||||1
+Villaggio Hotel - Adults only|h|4|40|Somara Aloni|||1l6|1bm|o
+Αμαζονες Βιλλατζ (amazones Village)|h|4|37|Πισκοπιανο Ηρακλειου Κρητης|700 14|||||1
+Κορυφη (korifi)|h|2|31||700 14|||||1
+Καζα Μπλου (casa Blu)|h|4|27||70014|||||1
+Καλημερα (kalimera)|h|3|27|Πισκοπιανο Ηρακλειου|700 14|||||1
+Βιλλες Μικα (villes Mika)|h|3|14||700 14|||||1
+Εντελβαις (edelweis)|h|2|13|Ευρωπης 39|700 14|||||1
+Amazones Village Suites|h||||||1lo|1f3|o
+Asterias Village Resort|h|||Europis 59|70014||1lr|1fx|o
+Daidalou 4 Port of Hersonissos|h||||||1ma|1b4|o
+Daidalou 4 Port of Hersonissos|h||||||1lt|1c9|o
+Dream Apartments|h||||||1lo|1gf|o
+Driades Piskopiano|h|4|||||1lh|1f3|o
+Elgoni Apartments "by Checkin" Adults Only|h|||Lyktou Street 2|||1lq|1f1|o
+Kalimera Village|h||||||1ln|1fb|o
+Matheos apartments|h||||||1m1|1eq|o
+Pansion Elena|mh|||50|||ud|13a|o
+Village Heights Golf Resort|h|5|||||1j6|168|o
+Καλλιοπη|h||||||un|127|o
+наша люда|h||||||1i0|18o|o
+Hôtel (nom non renseigné)|h||||||1ll|1fb|mo
+Korifi Suites Collection|ap|||Λύκτου 35|70014||1lh|1ff|mo
+Piskopiano|ap||||||1lt|1fm|mo

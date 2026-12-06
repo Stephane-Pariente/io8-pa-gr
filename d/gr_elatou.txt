@@ -1,0 +1,3 @@
+@gr_elatou|0|0|gr|Ελατού
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Η Ελατου (elatou)|h|2|16|Ελατου Ναυπακτιας|300 24|||||1

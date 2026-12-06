@@ -1,0 +1,38 @@
+@gr_psalidi|36.7|27.1|gr|Psalidi
+Aegean View Aqua Resort|h||||||1d1|1lo|o
+Alexandra Beach|h|||Agios Gavriel|85300||1fc|1lu|o
+Andromeda Hotel|h||||||1f2|1q9|o
+Blue Lagoon Ocean Resort|h||||||1by|1x6|o
+Coni Doris|h||||||1dw|1nf|o
+Denise|h||||||1et|1p7|o
+Dimitra|h|||Agiou Foka|||17n|1wp|o
+Grecotel Kos Imperial Thalasso|h||||||1d3|1wm|o
+Iberostar Kipriotis Panorama & Suites|h||||||1em|1r9|o
+Irene|h|||Οδησσου|||1en|1nf|o
+Iris|h|||Οδησσου|||1f0|1m3|o
+Kipriotis Hippocrates|h||||||1eu|1rt|o
+Kipriotis Maris Suites|h||||||1f2|1rf|o
+Kipriotis Panorama Aqualand|h||||||1e9|1rh|o
+Kipriotis Village Resort|h||||||1f2|1sx|o
+Maritina Mare|h||||||1en|1uk|o
+Mediterranee|h||||||1fx|1l1|o
+Michalis|h|||Karias|||1eq|1na|o
+Michelangelo Resort & Spa|h|||Agios Fokas, Psalidi, 85300|||17f|1vp|o
+Mitsis|h||||||1fg|1sc|o
+Mitsis Ramira|h||||||1fe|1si|o
+Natura Park Village|h||||||1ea|1w0|o
+Nicon|h|||Οδησσου|||1ex|1m6|o
+Nikitas|h||||||1cq|1he|o
+Nirides Beach|h|||Georgiou Papandreou Leoforos|||1fa|1nl|o
+Oceanis Beach & Spa Resort|h||||||1cf|1xj|o
+Olga's Paradise|h||||||1f6|1mc|o
+Platanista|h||||||1f0|1nz|o
+Sandy's Studios|h|||Mikras Asias|||1ef|1k4|o
+Sun Palace Hotel Resort|h||||||1em|1ty|o
+Yiannis|h|||Οδησσου|||1ex|1mc|o
+palm beach hotel|h|||Κωων Ολυμπιονικων|||1ft|1ky|o
+theodorou hotel|h|1||Georgiaou Papandreou Leoforos|||1fz|1ky|o
+Anemos Studios|ap||||||1ev|1tp|mo
+Babis Studio|ap||||||1eo|1tk|mo
+Coralia Studios|ap||||||1es|1tm|mo
+Ενοικιαζομενα Καμαριωτης|ap|||Κυδωνιων|||1ef|1p4|mo

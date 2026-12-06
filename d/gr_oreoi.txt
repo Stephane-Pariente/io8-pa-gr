@@ -1,0 +1,5 @@
+@gr_oreoi|0|0|gr|Ωρεοί
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακρογιαλι (akroyali)|h|1|22|Νεος Πυργος|340 12|||||1
+Πορτο Καιρης (porto Kairis)|h|2|14|Ωρεοι Ευβοιας|340 12|||||1
+Ευδιον (evdion)|h|1|8|Ωρεοι Ευβοιας|340 12|||||1

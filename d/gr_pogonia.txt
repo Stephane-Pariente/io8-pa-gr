@@ -1,0 +1,28 @@
+@gr_pogonia|38.6|20.7|gr|pogonia
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σιγκονια (seagonia)|h|4|58||30012|||||1
+Porto Palmos|h||||||1ao|t0|o
+Porto Varco|h||||||1a8|ud|o
+Varko Luxury Suites|h||||||1az|tx|o
+Akti Appartments|ap||||||1i5|14z|mo
+Amethyst Selene|ch||||||1h6|13z|mo
+Apartments Ionian Nest|ap|||300, 12|||1h8|12p|mo
+Appartement touristique (nom non renseigné)|ap||||||1ib|15e|mo
+Chalet (nom non renseigné)|ch||||||1h8|12o|mo
+Chalet (nom non renseigné)|ch||||||1h0|134|mo
+Chalet (nom non renseigné)|ch||||||1h7|13x|mo
+Chalet (nom non renseigné)|ch||||||1id|127|mo
+Chalet (nom non renseigné)|ch||||||1hk|13o|mo
+Elsa Luxury Appartments|ch||||||1ic|12i|mo
+Villa Alexandra|ch||||||1ih|122|mo
+Villa Atokos|ch||||||1h0|135|mo
+Villa Danai|ch||||||1iw|12j|mo
+Villa Infinitum|ch||||||1h4|13x|mo
+Villa Kalamos|ch||||||1h2|133|mo
+Villa Kastos|ch||||||1h2|13l|mo
+Villa Nea Gi|ch||||||1ii|123|mo
+Villa Oryx|ch||||||1ig|126|mo
+Villa Pastoras|ch||||||1ig|125|mo
+Villa Scorpios|ch||||||1h2|134|mo
+Villa Theresa|ch||||||1id|129|mo
+Μώλος|ap||||||1id|156|mo

@@ -1,0 +1,8 @@
+@gr_skhismaelountas|0|0|gr|Σχίσμα Ελούντας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καγιο (cayo)|h|5|144||72053|||||1
+Αριστεα (aristea)|h|3|33|Σχισμα Ελουντας Λασιθιου|720 53|||||1
+Υψωματα Ελουντας (elounda Heights)|h|2|24|Σχισμα Ελουντας Λασηθιου Κρητης|720 53|||||1
+Καλυψω (calypso)|h|2|16|Σχισμα Ελουντας Κρητης|720 53|||||1
+Ελουντα Στορις (elounda Stories)|h|3|15|Ανδρεα Παπανδρεου  78|72053|||||1
+Ναϊαδες Βιλατζ Ελουντα (naiades Village Eloynta)|h|3|14|Σχισμα Ελουντας Λασηθιου|720 53|||||1

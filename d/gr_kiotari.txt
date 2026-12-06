@@ -1,0 +1,27 @@
+@gr_kiotari|35.9|27.8|gr|Κιοτάρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πριγκιπισσα Ανδριανα (princess Adriana)|h|5|537||851 09|||||1
+Ροδος Βιλλατζ (rodos Village)|h|5|407|Κιοταρι Ασκληπειου Ροδου|851 09|||||1
+Πριγκηπισσα Ροδου (rodos Princess)|h|4|406|Κιοταρι Ροδου|851 09|||||1
+Κολπος Κιοταριου (kiotari Bay)|h|4|279|Κιοταρι Ασκληπειου Ροδου|851 09|||||1
+Μαγια (mayia)|h|5|250|Παραλιακη Οδος Γλυστρα Κιοταρι|85100|||||1
+Πριγκηπισσα Ηλιου (princess Sun)|h|4|214|Κιοταρι Ροδου|851 09|||||1
+Αμπσολουτ Κιοταρι Ρεσορτ (amsolute Kiotari Resort)|h|4|92||851 09|||||1
+Ekaterini Hotel|h|3|67||||154|163|o
+Αικατερινη (ekaterini)|h|3|60|Κιοταρι Ασκληπειου Ροδου|851 09|||||1
+Πεντε 5 (five 5)|h|5|44||851 09|||||1
+Εστε Ελεγκαντ Σουιτς Και Βιλας (este Elegant Suites & Villas)|h|5|35||85100|||||1
+Absolute Kiotari Resort|h||||||145|156|o
+Rodos Maris|h|5|||||16q|1by|o
+Rodos Princess Beach|h|4|||||161|1ay|o
+Seaside Studios Kirania|h||||||14o|16q|o
+Al Mare Villas|ap||||||159|1a1|mo
+Gonos Villas|ap||||||15y|182|mo
+Horizon Line Villas|ap||||||13w|15i|mo
+Hôtel (nom non renseigné)|h||||||148|157|mo
+Hôtel (nom non renseigné)|h||||||14s|16p|mo
+Kiotari Beach|ap||||||13u|157|mo
+Paraktio Beach Apartments|ap||||85109||150|189|mo
+Sea & Sun Apts|ap||||||13p|157|mo
+Tselios Apartments|ap||||||14r|16p|mo
+Villa Nefeli|ap||||||141|15p|mo

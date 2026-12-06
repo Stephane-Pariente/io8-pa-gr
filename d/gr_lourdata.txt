@@ -1,0 +1,10 @@
+@gr_lourdata|37.9|20.5|gr|Λουρδάτα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λα Σινιορα (la Signora)|h|3|37|Λουρδατα Κεφαλληνιας|280 83|||||1
+Αρδαβανη (ardavani)|h|4|29||28100|||||1
+Ευ Ζην (f Zeen)|h|5|20||280 83|||||1
+Θαλασσινο Τριφυλλι (thalassino Trifylli)|h|2|14|Λουρδατα Κεφαλληνιας|280 83|||||1
+Katerina Mare|ap||1|Lourdata 0|28100||1mc|139|mo
+Christina Studios|ap||||||1mg|139|mo
+Erolidae Villas|ap||||||1eh|1pq|mo
+Thomatos Beach Apartments|ap||||||1ms|12s|mo

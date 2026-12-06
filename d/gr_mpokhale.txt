@@ -1,0 +1,4 @@
+@gr_mpokhale|0|0|gr|Μποχάλη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λεσαντε Κεϊπ Ρεσορτ & Βιλλας (lesante Cape Resort & Villas)|h|5|95||29100|||||1
+Λοφος Στρανη (lofos Strani)|h|2|31|Σταυρος Μποχαλης Ζακυνθου|291 00|||||1

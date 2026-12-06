@@ -1,0 +1,4 @@
+@gr_agkistro|0|0|gr|Άγκιστρο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Το Αγκιστρο (to Anghistro)|h|3|23||623 00|||||1
+Ξυλινο Χωριο (wooden Village)|h|3|16||623 00|||||1

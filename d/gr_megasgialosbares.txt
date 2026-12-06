@@ -1,0 +1,6 @@
+@gr_megasgialosbares|0|0|gr|Μέγας Γιαλός-Βάρης
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακρωτηρι (akrotiri)|h|2|31|Μεγας Γυαλος|841 00|||||1
+Αλεξανδρα (alexandra)|h|2|30|Μεγας Γυαλος|841 00|||||1
+Αλκυων (alkyon)|h|2|25|Μεγας Γιαλος Συρου|841 00|||||1
+Δωρα (dora)|h|2|13|Μεγας Γιαλος Συρου|841 00|||||1

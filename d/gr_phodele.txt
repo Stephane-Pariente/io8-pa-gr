@@ -1,0 +1,3 @@
+@gr_phodele|0|0|gr|Φόδελε
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Φοδελε Ακτη (fodele Beach)|h|5|412|Ταχ.θυρ. 1354|715 00|||||1

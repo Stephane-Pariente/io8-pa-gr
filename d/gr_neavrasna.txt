@@ -1,0 +1,12 @@
+@gr_neavrasna|40.6|23.5|gr|Nea Vrasna
+EFI House|mh||||||te|1j1|o
+Hotel Big Dino's Galini|mh||||||sb|1jb|o
+Hotel Luna|h||||||ud|1j9|o
+Makedos Sea View Hotel|h||||||uy|1ks|o
+Villa Xsenia|mh||||||uo|1k8|o
+Κωνσταντινούπολις|h||||||vl|1kh|o
+George Laz Rooms|ap||||||uo|1k2|mo
+Palm Suites|ap||||||up|1jl|mo
+Polys|ap||||||ti|1jx|mo
+Villa Foinikas|ap||||||u4|1jf|mo
+Xenia Palace|ap||||57021||ul|1k0|mo

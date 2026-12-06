@@ -1,0 +1,8 @@
+@gr_neathese|38.9|20.5|gr|Νέα Θέση
+Orizontas hotel|h||8||||1kl|13o|o
+Hotel Nepheli|h||||||1go|199|o
+Hotel »Katerina«|h||||48100||1as|1g2|o
+Iliana Hotel|h||||||2cd|2yl|o
+Ninos Grand Beach Resort|h||||||1ey|1ax|o
+Appartement touristique (nom non renseigné)|ap||||||1hx|12x|mo
+Hôtel (nom non renseigné)|h||||||1ap|1hx|mo

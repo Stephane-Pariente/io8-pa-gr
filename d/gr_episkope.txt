@@ -1,0 +1,3 @@
+@gr_episkope|0|0|gr|Επισκοπή
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ελενη (eleni)|h|3|3|Επισκοπη|740 52|||||1

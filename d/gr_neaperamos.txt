@@ -1,0 +1,13 @@
+@gr_neaperamos|40.7|24.1|gr|Νέα Πέραμος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πλαζ (plage)|h|2|39|Νικης 12|640 07|||||1
+Διονυσος (dionyssos)|h|2|24|Νεα Περαμος Καβαλας|640 07|||||1
+Μιραμαρε (miramare)|h|2|16|Νεα Περαμος Καβαλας|640 07|||||1
+ILIDA apartments|h||||||12e|1kb|o
+Katerina Guest House|mh|||Μεγάλου Αλεξάνδρου 10|||11x|1kw|o
+Open House Suite|mh||||||14y|1lr|o
+Celia`s Studio|ap|||Γεωργίου Παπανδρέου|||11b|1kv|mo
+Lazy Cat Houses|ch||||||17c|1n0|mo
+Lidia Apartments Nea Peramos|ap||||||127|1ku|mo
+N Apartments|ap|||Κολοκοτρώνη 22|64007||12a|1il|mo
+Villa Green House|ch|||Γεωργίου Παπανδρέου 12|640 07||11c|1kd|mo

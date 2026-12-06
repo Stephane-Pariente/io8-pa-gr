@@ -1,0 +1,16 @@
+@gr_kionia|37.4|25.0|gr|Κιόνια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Tinos Beach|h||164||||16k|12d|o
+Ακται Τηνου (tinos Beach)|h|5|151|Κιονια Τηνου|842 00|||||1
+Βιδαλης Στουντιος (vidalis Studios)|h|2|29|Κιονια Τηνου|842 00|||||1
+Aegean Sunset|h||||||15r|14i|o
+Levkes|h||||||1ek|1h1|o
+Paesino|h||||||17d|138|o
+Panorama apartements|h||||||17a|139|o
+Seaside Tinos|mh||||||16f|12k|o
+Studio Ioanna|h||||||16w|125|o
+Vega apartments|h||||||15m|15p|o
+Villa Ioanna|h||||||17e|10b|o
+Απέραντο Γαλάζιο|h||||||15o|14t|o
+Βιδάλης|h|3|||||16z|12c|o
+Didymes Studios|ap||||||16k|135|mo

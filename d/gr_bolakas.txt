@@ -1,0 +1,5 @@
+@gr_bolakas|0|0|gr|Βώλακας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μονοπατι Ε6 (monopati E6)|h|3|15|Βωλακας|660 33|||||1
+Τ’ Αλωνι Του Κυρ’ Θαναση (t'aloni Tou Kyr Thanassi)|h|3|14|Βωλακας Δραμας|660 33|||||1
+Πεταλο (petalo)|h|3|10|Βολακας Δραμας|660 33|||||1

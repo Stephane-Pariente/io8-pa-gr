@@ -1,0 +1,7 @@
+@gr_anabussos|0|0|gr|Ανάβυσσος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Εβερεντεν (evereden Beach)|h|4|259|47 Χλμ Αθηνων-σουνιου|190 13|||||1
+Ακτη Αλεξανδρου (alexander Beach)|h|4|105|47 Χλμ Λεωφ.αθην.-σουνιου|190 13|||||1
+Πλαζα Ρεζορτ (plaza Resort)|h|3|100|51 Χλμ Αθηνων Σουνιου|190 13|||||1
+Καλυψω (calypso)|h|2|70|49 Χλμ Αθηνων Σουνιου|190 13|||||1
+Μαυρο Λιθαρι (mavro Lithari)|h|3|30|47 Χλμ.λεωφ.αθηνων-σουν.|190 13|||||1

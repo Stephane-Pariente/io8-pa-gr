@@ -1,0 +1,3 @@
+@gr_phanai|0|0|gr|Φάναι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ναυτικο Μπλε (nautica Blue)|h|5|305||85100|||||1

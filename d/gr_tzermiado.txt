@@ -1,0 +1,5 @@
+@gr_tzermiado|0|0|gr|Τζερμιάδο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αργουλιας (argoulias)|h|2|7||720 52|||||1
+Αργουλιας Ι (argoulias I)|h|2|7||720 52|||||1
+Κουρητες (kourites)|h|2|7|Τζερμιαδες Λασηθιου|720 52|||||1

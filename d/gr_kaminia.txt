@@ -1,0 +1,4 @@
+@gr_kaminia|0|0|gr|Καμίνια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ποσειδων (poseidon)|h|3|45|Καμινια Αχαιας|250 02|||||1
+Ποσειδων Παλλας Διαμερισματα (poseidon Palace Apartments)|h|4|14|Καμινια Πατρων|250 02|||||1

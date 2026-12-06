@@ -1,0 +1,12 @@
+@gr_agiamarinacoastline|37.6|23.4|gr|Agia Marina Coastline
+Kavos Bay Seafront Hotel|h||27|I. Krassas 48|18010||14f|15s|o
+Kavos Bay Seaview Studios|h||10|I.Krassas 40|18010||14u|14y|o
+Blue Fountain|h||||||12o|117|o
+Erato|h||||||140|118|o
+Eri Studios|h||||||14o|11a|o
+Golden Star|h||||||13w|118|o
+Hotel Apollo|h||||||14u|13t|o
+Hotel Vagia|h||||||1ao|11v|o
+Isidora|h||||||13t|119|o
+Philoxenia|h||||||14d|113|o
+Studio Saronis|h||||||13o|11e|o

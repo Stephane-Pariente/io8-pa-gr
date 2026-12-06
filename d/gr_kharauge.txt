@@ -1,0 +1,3 @@
+@gr_kharauge|0|0|gr|Χαραυγή
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χωριο Της Κερβελης (kerveli's Village)|h|3|50|Κερβελη Σαμου|831 00|||||1

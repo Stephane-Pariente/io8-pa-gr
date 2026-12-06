@@ -1,0 +1,22 @@
+@gr_gerakine|40.1|23.3|gr|Γερακινή
+Akti Liakada Hotel|h||||||1bm|13d|o
+Asteris Village|h||||63100||1a4|18r|o
+Coral Blue Beach Hotel|h|3|||||1df|102|o
+Gmare Studios And Apartments|h||||||1bu|133|o
+Isalos|h||||||1b5|167|o
+Liotrini Beach Hotel|h||||||1b8|14a|o
+Olympion Beach Hotel|h||||||1b9|145|o
+Possidona Beach Hotel|h|||Γερακινή - Παραλία|||1ba|13z|o
+Sea Coast Resort|h||||63100||1bu|11v|o
+Sonia Resort|h||||||19f|18v|o
+Sunday Resort|h||||||19q|18p|o
+Villa Spartandom|mh||||||1b3|15u|o
+Alexandros|ap||||||1e3|yn|mo
+Appartement touristique (nom non renseigné)|ap||||||1at|157|mo
+Appartement touristique (nom non renseigné)|ap||||||1aq|15o|mo
+Appartement touristique (nom non renseigné)|ap||||||1ag|15b|mo
+Camping Kouyoni Bungalows|ch||||||19h|19e|mo
+Dafnes Village|ap||||63100||1di|wb|mo
+Dafni's Home|ap||||||1aw|156|mo
+Gerakini Studios|ap||||||1b1|15a|mo
+Hôtel (nom non renseigné)|h||||||1bf|13q|mo

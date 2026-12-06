@@ -1,0 +1,102 @@
+@gr_paros|36.9|25.0|gr|Πάρος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κολπος Παρου – Παρος Μπει (paros Bay)|h|4|58|Παροικια Παρου|844 00|||||1
+Παρος Αγναντι (paros Agnanti)|h|5|58|Κριος|844 00|||||1
+Αιγαιον (aegeon)|h|3|48|Παροικια Παρου|844 00|||||1
+Πανδροσος (pandrossos)|h|3|46|Παροικια Παρου|844 00|||||1
+Πωλος (polos)|h|3|43|Παροικια Παρου|844 00|||||1
+Ερη (eri)|h|3|42|Λιαροκοπι Παροικιας Παρου|844 00|||||1
+Λουουρα – Παρος Κλιφφ (luura - Paros Cliff)|h|5|39|Αγια Ειρηνη|844 00|||||1
+Αργω (argo)|h|3|38|Παροικια Παρου|844 00|||||1
+Αστεριας (asterias)|h|2|38|Παροικια Παρου|844 00|||||1
+Νικολας (nikolas)|h|3|37|Παρος|844 00|||||1
+Ξενοδοχείο Albatross|h|3|36|Παραλία Λογαρά, Μάρπησσα|84400||11a|1y1|o
+Καπταιν’ς Ροκς (captain's Rocks)|h|3|35||844 00|||||1
+Ψηλος Μυλος (psilos Mylos)|h|4|34|Παροικια Παρου|844 00|||||1
+Γαληνος (galinos)|h|3|33|Παρος|844 00|||||1
+Αιγαιοπελαγιτικο Χωριο Τζωρτζη (aegean Village Georgy)|h|2|32|Φλοια Παροικιας Παρου|844 00|||||1
+Πανοραμα Παρου (panorama Parou)|h|3|31|Βαγια Παροικιας Παρου|844 00|||||1
+Ακρωτηρι (akrotiri)|h|3|30|Παροικια Παρου|844 00|||||1
+Αβαν Μαρ (avant Mar)|h|5|28||84400|||||1
+Οβεα Παρος (ovea Paros)|h|5|28||84401|||||1
+Πυργακι (pyrgaki)|h|4|28|Παροικια Παρου|844 00|||||1
+Απολλων (apollon)|h|3|27|Παροικια Παρου|844 00|||||1
+Αρατος (aratos)|h|2|26||844 00|||||1
+Δουκισσα (doukissa)|h|2|21|Παροικια Παρου|844 00|||||1
+Ερμης (hermes)|h|3|20||844 00|||||1
+Ροδια Στουντιος (rodia Studios)|h|2|20|Παροικια Παρου|844 00|||||1
+Κοντες (kontes)|h|3|19|Παροικια Παρου|844 00|||||1
+Στελλα (stella)|h|1|19|Παροικια Παρου|844 00|||||1
+Αλκυων (alkyon)|h|3|18||844 00|||||1
+Αννας Πλατανου (anna's Platanou)|h|1|18|Παροικια Παρου|844 00|||||1
+Οασις (oassis)|h|2|18|Παροικια Παρου|844 00|||||1
+Παριανο Χωριο Τζωρτζη Παραθαλασσια Μπανγκαλοους (parian Village Georgy Beach Bungalows)|h|4|18|Πισω Μερια Παροικιας Παρ.|844 00|||||1
+Malamas Apartments|h||17|Glafkou 11|84400||1gt|17x|o
+Αργοναυτης (argonauta)|h|3|16|Παροικια Παρου|844 00|||||1
+Ειρηνη (irene)|h|2|16|Παροικια Παρου|844 00|||||1
+Κυκλαδες (cyclades)|h|2|16|Λειβαδι Παροικιας Παρου|844 00|||||1
+Ακροπολις (acropolis)|h|1|15|Παροικια Παρου|844 00|||||1
+Δηλιον (dilion)|h|2|15|Παροικια Παρου|844 00|||||1
+Ελευθερια (eleftheria)|h|1|15|Παροικια Παρου|844 00|||||1
+Ελληνικο (hellinikon)|h|2|15|Παροικια Παρου|844 00|||||1
+Στεργια (stergia)|h|1|15|Παροικια Παρου|844 00|||||1
+Ζαννετ (zannet)|h|2|14|Παροικια Παρου|844 00|||||1
+Καπεταν Μανωλης (kapetan Manolis)|h|2|14|Παροικια Παρου|844 00|||||1
+Παρος (paros)|h|2|14|Παροικια Παρου|844 00|||||1
+Φραγκισκος (frangiskos)|h|2|13|Παροικια Παρου|844 00|||||1
+Ακουα Βατος (acqua Vatos)|h|3|12||84400|||||1
+Λουιζα (louiza)|h|1|12|Παροικια Παρου|844 00|||||1
+Μαργαριτα (margarita)|h|1|11|Παροικια Παρου|844 00|||||1
+Ονειρα (onira)|h|2|9|Παροικια Παρου|844 00|||||1
+Σαντομ (sandom)|h|3|9||84400|||||1
+Marisa Rooms|h|3|8||||1fk|16v|o
+Ντινα (dina)|h|1|8|Παροικια Παρου|844 00|||||1
+Ομιλος Παραθαλασσιο Σπιτι (omilos Beachfront House)|h|1|8|Παροικια Παρου|844 00|||||1
+Παντα Ρει (panta Rei)|h|3|8|Παροικια Παρου|844 00|||||1
+Παρκο (parko)|h|1|7|Παρος|844 00|||||1
+Ανθιππη (anthippi)|h|2|6|Ψηλος Μυλος Παροικιας Παρου|844 00|||||1
+Aloni Hotel|h||||||123|202|o
+Anemones Studios & Suites|h|3|||||17e|20z|o
+Angeliki's Studios Paros|mh||||||1ei|15q|o
+Anna Platanou Hotel & Suites|h||||||1dv|14q|o
+Archipelagos|h||||||197|ud|o
+Asteras Paradise|h||||||1c6|1vs|o
+Christiana|h||||||1ku|21x|o
+Cosmas Paros Pension|ah||||||1fy|171|o
+Eleana studios|h||||||1kh|21a|o
+Elena Studios & Appartements|h||||||12c|201|o
+Fyrogenis Palace|h||||||1lg|21j|o
+Grivas Hotel|h|||Parikia|84400||1g4|17c|o
+High Mill|h||||||1d8|12n|o
+Hotel Acropolis|h||||||1ex|15y|o
+Hotel Galinos|h||||||1ew|15z|o
+Hotel Stella|h||||||1g7|175|o
+Hôtel Pelican|h||||||1fc|15x|o
+Kohili studios|mo||||||12k|205|o
+Miltiadis Apartments|h||||||1l0|21a|o
+Oasis|h||||||1fo|15p|o
+Pandrossos|h||||||1ed|13x|o
+Parocks|h||||||1i1|21e|o
+Passos Rooms|h||||||1fh|15q|o
+Porto Bello Di Paros|mh||||||1ft|178|o
+Villa Katarina|h||||||1ds|14n|o
+Yria Island Boutique Hotel & Spa|h||||||1b6|104|o
+Villa Asterias|ch||6||||1bz|1ww|mo
+Apartments Fragos|ap|||Λάγκερη|84401||1r7|22a|mo
+Appartement touristique (nom non renseigné)|ap||||||12h|1sq|mo
+Blue Horizon|ap||||||12f|209|mo
+Flat 14|ap||||||1fc|15w|mo
+Hôtel (nom non renseigné)|h||||||13n|1x7|mo
+Hôtel (nom non renseigné)|h||||||1q8|20h|mo
+Hôtel (nom non renseigné)|h||||||122|201|mo
+LaSelina|ap||||||1g7|17f|mo
+Makronas|ap||||||13l|1xs|mo
+Sand Key Villas|ap||||84401||1ty|25a|mo
+The Oasis|ap||||||11y|1y8|mo
+Villa Bjorøy|ap||||||1fz|172|mo
+Villa Dyrnes|ap||||||1bb|13k|mo
+Vione Paros|ap||||||1is|215|mo
+Αγια Ειρηνη (aghia Irini)|cp|2||Παροικια Παρου|844 00||||m|1
+Κουλα (koula)|cp|2||Παροικια Παρου|844 00||||m|1
+Κριος Καμπινγκ (krios)|cp|2||Παροικια Παρου|844 00||||m|1
+Παρασπορος (parasporos)|cp|2|||844 00||||m|1

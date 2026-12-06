@@ -1,0 +1,8 @@
+@gr_niphoraiika|0|0|gr|Νιφοραίικα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Παυλινα (pavlina)|h|4|93|Νιφορεικα Αχαιας|252 00|||||1
+Νιφορεικα Ακτη (niforeika Beach)|h|3|51|Θαλασσα Νιφορεικων Αχαιας|252 00|||||1
+Αχαιος (acheos)|h|2|39|Νιφορεικα Αχαιας|252 00|||||1
+Ναϊαδες Βιλλες (naiades Villas)|h|4|36|Νιφοραιικα Αχαιας|252 00|||||1
+Αιθριο (atrium)|h|2|21||252 00|||||1
+Αλυκες (alykes)|cp|2||Κουνουκλα|252 00||||m|1

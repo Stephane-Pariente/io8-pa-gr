@@ -1,0 +1,6 @@
+@gr_amuntaio|40.5|21.5|gr|Αμύνταιο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ατερον (ateron)|h|3|21|1χλμ Αμυνταιο-αγ.παντελεημωνα|532 00|||||1
+Κλειω Ριζορτ (kleio Resort)|h|3|18|1ο Χλμ, Αμύνταιου-Καστοριάς|532 00|||||1
+Κλειώ Resort & Spa|h|||Καστοριάς - Αμύνταιου|53200||1fg|1bt|o
+Hôtel (nom non renseigné)|h||||||1hf|1hf|mo

@@ -1,0 +1,29 @@
+@gr_kokkari|37.6|26.7|gr|Κοκκάρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αριων (arion)|h|4|108|Τ.θ.31|831 00|||||1
+Ακτη Κοκκαρι (kokkari Beach)|h|4|47|Κοκκαρι Σαμου|831 00|||||1
+Αθηνα (athina)|h|2|43|Κοκκαρι Σαμου|831 00|||||1
+Καληδων Πανοραμα (kalidon Panorama)|h|3|33|Κοκκαρι Σαμου|831 00|||||1
+Αρχαγγελος Χωριο (archangelos Village)|h|2|29|Κοκκαρι Σαμου|831 00|||||1
+Ακτη Καληδων (kalidon Beach)|h|2|28|Κοκκαρι Σαμου|831 00|||||1
+Αγγελικη-χριστινα (angela-christina)|h|2|26|Κοκκαρι Σαμου|831 00|||||1
+Χρυσος Ηλιος (golden Sun)|h|2|26||831 00|||||1
+Αντζελα (antzela)|h|2|25|Κοκκαρι Σαμου|831 00|||||1
+Αιολος (aeolos)|h|2|24||831 00|||||1
+Ορμος Αρμονια (armonia Bay)|h|4|24|Θεση Τσαμαδου|831 00|||||1
+Ολυμπια Βιλλαζ (olympia Village)|h|3|23|Κοκκαρι Σαμου|831 00|||||1
+Ελενη-γιολαντα (eleni-giolanda)|h|2|20|Λεμονακια Κοκκαριου Σαμου|831 00|||||1
+Παλμ Μπιτς (palm Beach)|h|2|15|Κοκκαρι Σαμου|831 00|||||1
+Αλκυων (alcyon)|h|2|14|Κοκκαρι Σαμου|831 00|||||1
+Παραλια Ταρσανας (paralia Tarsanas)|h|2|14|Κοκκαρι Σαμου|831 00|||||1
+Βιλλα Μαρια (villa Maria)|h|2|13||831 00|||||1
+Ακτη Ολυμπια (olympia Beach)|h|2|12|Κοκκαρι Σαμου|831 00|||||1
+Λαιμος (lemos)|h|2|12||831 00|||||1
+Ποσειδων (poseidon)|h|1|8|Κοκκαρι Σαμου|831 00|||||1
+Arion Hotel|h||||||1dq|1d9|o
+Armonia Bay|h||||||1fu|1bb|o
+Dina Apartments|ah|||Σάμος - Νέο Καρλόβασι|||1d6|1fe|o
+Hotel Helen Yolanda Kokkari|h|||Σάμος - Νέο Καρλόβασι|||1dy|1d7|o
+Hotel lemonakia|h||||83100||1e3|1d9|o
+Kalidon Panorama|h||||||1e0|1ct|o
+Semeli Boutique Hotel|h||||||1fs|1b2|o

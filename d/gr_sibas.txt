@@ -1,0 +1,4 @@
+@gr_sibas|0|0|gr|Σίβας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σιβας (shivas)|h|4|30|Σιβας Πυργιωτισσας Ηρακλειου|702 00|||||1
+Ο Μικρος Κοσμος Χοτελ Ρεζορτ (o Mikros Kosmos Hotel Resort)|h|3|13||70200|||||1

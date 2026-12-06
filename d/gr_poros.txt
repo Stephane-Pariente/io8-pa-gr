@@ -1,0 +1,54 @@
+@gr_poros|37.4|23.3|gr|Πόρος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σειρηνα (sirene)|h|5|100|Πορος|180 20|||||1
+Ξενια Πορος Ιματζ (xenia Poros Image)|h|4|83|Πορος Τροιζηνιας|180 20|||||1
+Νεον Αιγλη (neon Aegli)|h|3|74|Ασκελι|180 20|||||1
+Χρυση Θεα (golden View)|h|3|56|Ασκελι|180 20|||||1
+Αγκυρα (angyra)|h|2|53|Νεωριο|180 20|||||1
+Κολπος Ρουντα (rouda Bay)|h|3|53|Πορος Λευκαδας|311 00|||||1
+Ακουαλια Χοτελ Πορος (aqualia Hotel Poros)|h|4|52|Ασκελι Πορου Τροιζηνιας|180 20|||||1
+Μακεδονια (makedonia)|h|2|41||280 82|||||1
+Ελενη (helen)|h|2|36|Ασκελι Πορου|180 20|||||1
+Παυλου (pavlou)|h|3|36|Νεωριο Πορου|180 20|||||1
+Μιχαηλα (michaila)|h|2|32|Πορος Κεφαλληνιας|280 82|||||1
+Κεφαλος (kefalos)|h|2|29|Πορος Κεφαλλονιας|280 82|||||1
+Λουιζα (louiza)|h|2|26||280 82|||||1
+Κριστι (kristi)|h|2|25||280 82|||||1
+Σαρων (saron)|h|3|24||180 20|||||1
+Φιλοξενια (filoxenia)|h|2|18|Πορος Κεφαλλονιας|280 86|||||1
+Επτα Αδελφια (epta Adelfia)|h|1|16|Τομπαζη 1|180 20|||||1
+Θεανω (theano)|h|2|16|Λαμπρακη 21|180 20|||||1
+Ωκεανις (oceanis)|h|2|16|Πορος Κεφαλληνιας|280 82|||||1
+Διονυσος (dionyssos)|h|3|15|Ι.παπαδοπουλου 78|180 20|||||1
+Μανεση (manessi)|h|3|13|Πορος|180 20|||||1
+Σπιτι Του Πορου (poros House)|h|1|13|Πορος Κεφαλλονιας|280 82|||||1
+Το Ασπρο Ροδο (the White Rose)|h|2|13|Ασκελι Πορου Τροιζηνιας|180 20|||||1
+Γαληνη (galini)|h|1|10|Πορος Κεφαλληνιας|280 86|||||1
+Δημητρα (dimitra)|h|1|10|Πορος Τροιζηνιας|180 20|||||1
+Ριβιερα (riviera)|h|1|10|Χιονατα|280 82|||||1
+Στο Ρολοι (sto Roloi)|h|4|8|Κωστελενου 34-36|180 20|||||1
+Aegean Villas|h||||||u5|1ba|o
+Alkyoni|h||||||u6|1c3|o
+Cascade Holiday Resort|h||||||uf|1ce|o
+Fedra|h||||||u7|19e|o
+Golden View|h||||||u4|19u|o
+Helen|h||||||ts|1bn|o
+Hotel Panorama|h||||||u9|19l|o
+Kostis|h||||||ul|1b9|o
+Magda's Kamares Apartments|h|||Πόρος - Ναός Ποσειδώνος|||uc|1cb|o
+New Aegli|h||||18020||u6|1a7|o
+Niki's Village|h||||||u1|16p|o
+Nissos Poros Appartments|h||||||ue|1bh|o
+Sirene Blue Resort|h||||||ta|1dr|o
+Stella Studios|h||||||ul|19y|o
+To spiti tis Eirinis|h||||||u2|18e|o
+Vassilis|h||||||uo|1co|o
+Zontanos Studios|h||||||ud|19x|o
+Askeli's Memories|ap||||||un|1c9|mo
+Corina Villa Poros|ap||||||uo|1ce|mo
+Hôtel (nom non renseigné)|h||||||uf|1b5|mo
+Hôtel (nom non renseigné)|h||||||uv|1b1|mo
+Hôtel (nom non renseigné)|h||||||vl|13y|mo
+Panos Studios|ap||||||ur|1ce|mo
+Villa Leta Klapsis|ap||||||up|1cb|mo
+Villa Makria Asia|ap||||||um|1c7|mo

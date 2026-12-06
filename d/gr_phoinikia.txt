@@ -1,0 +1,7 @@
+@gr_phoinikia|0|0|gr|Φοινικιά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σικρετ Βιου (secret View)|h|5|40||84700|||||1
+Φοινικια (finikia)|h|3|24|Φοινικια Οιας Θηρας|847 02|||||1
+Νταναε Σουιτς Σαντορινη (danae Suites Santorini)|h|4|18||84700|||||1
+Αμπελια Παραδοσιακες Βιλλες (ambelia Traditional Villas)|h|5|9|Οια|847 02|||||1
+Κλωστρα (klostra)|h|3|9||84702|||||1

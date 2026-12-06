@@ -1,0 +1,4 @@
+@gr_damnoni|0|0|gr|Δαμνόνι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αννα Αγγελικη (anna Angeliki)|h|2|26||740 60|||||1
+Δαμνονι Παραδεισος (damnoni Paradise)|h|2|23|Δαμνονι Μυρθιου Ρεθυμνου|740 60|||||1

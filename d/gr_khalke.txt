@@ -1,0 +1,7 @@
+@gr_khalke|0|0|gr|Χάλκη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αρετανασσα (aretanassa)|h|3|19||851 10|||||1
+Ατλαντις Σπιτια Χαλκη (atlantis Houses Halki)|h|3|6|Περιοχη Μαυρη Θαλασσα|851 10|||||1
+Βιλλα Ελεγκω (villa Elego)|h|3|3||851 10|||||1
+Μαρκος (markos)|h|2|3|Χαλκη|851 10|||||1
+Ρουλα (roula)|h|3|3|Χαλκη|851 10|||||1

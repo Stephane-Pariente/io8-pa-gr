@@ -1,0 +1,11 @@
+@gr_gabalokhori|35.3|24.0|gr|Γαβαλοχώρι
+Giannis' traditional house|mh||3||||uh|1j3|o
+Elianthos Villas|h||||||sy|1k1|o
+Natalia's Houses|mh||||||zf|1gw|o
+Fabrica|ch||||||tx|1il|mo
+Maison d'hôtes (nom non renseigné)|mh||||||tg|1mn|mo
+Villa Angelos, 4 bedrooms, private pool|ch||||||115|1ne|mo
+Villa Asteria, 4 bedrooms, private pool|ch||||||10x|1nj|mo
+Villa Helios, 4 bedrooms, private pool|ch||||||111|1ng|mo
+Villa Selene, 4 bedrooms, private pool|ch||||||114|1np|mo
+catis stone home|ch||||||ym|1mh|mo

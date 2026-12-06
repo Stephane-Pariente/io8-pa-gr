@@ -1,0 +1,6 @@
+@gr_zakharo|0|0|gr|Ζαχάρω
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ρεξ-μπεμπεκας (rex-bebeka's)|h|3|30|Δημοκρατιας 10|270 54|||||1
+Αλκυωνις (alkionis)|h|2|24||270 54|||||1
+Νεστωρ (nestor)|h|2|24|Σιδηρ.σταθμου 7|270 54|||||1
+Διεθνες (diethnes)|h|1|16|Ζαχαρω Ηλειας|270 54|||||1

@@ -1,0 +1,13 @@
+@gr_agiosstephanosaulioton|39.6|19.3|gr|Άγιος Στέφανος Αυλιωτών
+Perros Hotel|h|4|18|Αγίων Πάντων|49081||168|2pb|o
+Athina Hotel|h||||||174|2nn|o
+Corfu Boutique House|h||||||18j|2ok|o
+Corfu Paradise|h||||||18s|1sw|o
+Delfino Blu|h||||||17k|2nq|o
+Margarita Suits|h||||||16y|2nd|o
+Palman Othonoi Apartments|ah||||||1vh|tn|o
+Romanza Hotel|h||||||18c|2ob|o
+Silver Moon|h||||||175|2oc|o
+Spiros Maria|h||||||17d|2nx|o
+Vicky|h||||||17e|2ns|o
+Ξενοδοχείο Ναυσικά|h|||Agios Stefanos Beach|49081||16p|2mu|o

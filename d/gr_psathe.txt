@@ -1,0 +1,13 @@
+@gr_psathe|36.6|24.4|gr|Ψάθη
+Τόφφοι|mh||4||840 04||1gh|1d7|o
+Το Ραντεβού Της Αλυκής '"Rooms & Apartments"|h||2|Αλυκή|84004||1e1|18p|o
+Alikaki Kimolos|ah||||||1e6|17e|o
+Aliki studios|ah||||||1du|188|o
+Prezanis Rooms|h||||||1hh|1bz|o
+Κεντρικό|ah||||||1dr|17p|o
+Κιμωλίς|h||||||1gc|1d1|o
+Κιμώλια Γη|h||||||1q0|1hi|o
+Μικρό Παρίσι|mh||||||1hn|1d6|o
+Astravi Apartments Kimolos|ap||||||1gz|1ed|mo
+Faros|ap||||||1he|1d8|mo
+Milaki|ap||||||1gp|1d4|mo

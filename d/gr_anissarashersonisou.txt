@@ -1,0 +1,35 @@
+@gr_anissarashersonisou|35.2|25.2|gr|Anissaras Hersonisou
+Hotel Anissa Beach & Village|h|4|310||70014||11n|17q|o
+Alba Bianca Villa|h||||||10j|18l|o
+Allsun Hotel Zorbas Village|h|4|||||11z|192|o
+Anthoula Village Hotel|h||||||10y|153|o
+Asana Hôtels & Resorts|h||||||10q|13y|o
+Athena Classic|h|||19-21|||zy|17s|o
+Bella Beach Hotel|h|5|||||11m|177|o
+Elpida Apartments|h||||||110|15d|o
+Galazio apartment & Suites new emplacement|h||||||11o|14i|o
+Home Hotel|h|3||Oδóς Γορτυνις 1|70014||11m|19z|o
+Hotel Stella Palace|h||||||11c|129|o
+Kasapakis Apts|h||||||11s|12r|o
+Lyttos Beach|h||||||11k|16d|o
+Marianthi Apartments|h||||||11d|19n|o
+Mike's Beach Apartments|mh||||||11z|18b|o
+Nema|h||||||11u|13w|o
+Ntanelis|h||||||10p|140|o
+Oasis Beach Hotel|h||||||115|18e|o
+Oceanis Crete Hotel|h||||||10m|1bn|o
+Panorama Sea View Studio & Apartments|h||||||10b|1bn|o
+Paradise Island Villas|h||||||106|1ah|o
+Paralos Kosta Mare|h|4|||||11w|17z|o
+Paul Marie|h||||||112|14h|o
+Portokali Hotel Apartments|h||||||10u|17p|o
+SENSEANA Sea Side Resort|h|5|||70014||11n|133|o
+Serita Beach|h||||||12a|19p|o
+TUI Sensatori Resort Crete by Atlantica|h|5|||||11b|15f|o
+Tui Blue Insula Alba|h||||||11o|13j|o
+Venus Mare Apartments|h||||||11a|14q|o
+Villa Marina|h||||70014||zz|193|o
+Arion Stables & Apartments|ap|||Archagelou Michail|70014||x6|17u|mo
+Hôtel (nom non renseigné)|h||||||114|14n|mo
+Irene beach|ap||||||12h|1ap|mo
+La Sirenita|ap||||||12h|1aj|mo

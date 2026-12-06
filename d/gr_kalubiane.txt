@@ -1,0 +1,18 @@
+@gr_kalubiane|35.3|23.4|gr|Καλυβιανή
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Μπαλος (balos Beach)|h|3|68|Καλυβιανη Κισσαμου Χανιων|734 00|||||1
+Ελαιωνας (olive Tree)|h|1|12||734 00|||||1
+Fotini's Paradise House|mh||2||||1jr|1nr|o
+Adam Taverna|mh||||||1i5|1f3|o
+Agarathos|h||||||1ni|1lv|o
+Balos Beach|h||||||1pp|1ml|o
+Captain's Beach|h||||||1ns|1pe|o
+Falasarna bay|h||||||1k2|1e0|o
+Hotel Petritos|h||||||1da|1br|o
+Hotel Plakures|h||||73400||1ir|1f6|o
+Kalami Rooms & Apartments|h||||||1iu|1ep|o
+Kaliviani Traditional Hotel|h|3||Kaliviani|73400||1mz|1ls|o
+Kavousi Resort|h|3|||||1dn|1gi|o
+Petalida|ap||20||||1js|1e4|mo
+Doma Apartments|ap||||||1j1|1ev|mo
+Magnolia Apartments|ap||||||1ie|1f5|mo

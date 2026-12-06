@@ -1,0 +1,4 @@
+@gr_gaiospaxon|0|0|gr|Γάιος Παξών
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αγαλι Χοτελ Παξος (agali Hotel Paxos)|h|4|39|Γαιο Παξων|490 82|||||1
+Αδαμαντια (adamantia)|h|3|17|Μπογδανατικα Γαιου Παξων|490 82|||||1

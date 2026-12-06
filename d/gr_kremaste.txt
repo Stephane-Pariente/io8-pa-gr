@@ -1,0 +1,65 @@
+@gr_kremaste|36.3|28.0|gr|Κρεμαστή
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σμαραγδι (emerald)|h|3|172|Κερκυρας 10|851 04|||||1
+Γαλαζιος Ωκεανος (ocean Blue)|h|4|171|Μητρ.αποστ.τρυφωνος|851 04|||||1
+Γη Του Ηλιου Κρεμαστη (sun Land - Kremasti)|h|4|116|Κρεμαστη Ροδου|851 04|||||1
+Κατσαρας Μπει Σαιντ (katsaras Bay Side)|h|4|70|Κρεμαστη Ροδου|851 04|||||1
+Βαλσαμης (valsamis)|h|4|58|Μαρμαρωτο Κρεμαστης Ροδου|851 04|||||1
+Σμαρτ Ακομοντεϊσον Ροδος (smart Accomodation Rhodes)|h|3|51||851 04|||||1
+Μαριταιμ (maritime)|h|2|49|Λ.ελευθεριας 16|851 04|||||1
+Πυλαια (pylaea)|h|3|46||851 04|||||1
+Πυργος (pyrgos)|h|1|44|Κυκλαδων 1ο-12|851 04|||||1
+Αναμνησεις Κρεμαστης (kremasti Memories)|h|2|29|Περιγιαλλενης|851 04|||||1
+Εσμεραλντα (esmeralda)|h|3|26|Λεωφ.ελευθεριας 30|851 04|||||1
+Ανσελι (anseli)|h|2|24|Ηρακλειτου|851 04|||||1
+Αλκυονιδες (alkyonides)|h|1|22|Νηρηιδων 62|851 04|||||1
+Βαλεντινο (valentino)|h|2|19|Δημοκρατιας|851 04|||||1
+Paras Beach Apartments|h||13||||xn|13c|o
+Alkyonides Hotel|h||||||vy|ws|o
+Anseli Hotel|h||||||v9|wd|o
+Cook's Club Ialysos Rhodes|h||||||vn|11x|o
+Esmeralda Hotel|h||||||ve|yg|o
+Filerimos Village|h||||||w0|12r|o
+Green Valley Hotel|h||||||u5|y4|o
+Kremasti Memories|h||||||vv|y0|o
+Maritime|h|||Ελευθερίας|||vt|zg|o
+Pyrgos Hotel Apartments|h||||||wd|yz|o
+Smart Accomodation Rhodes|h|||Δημοκρατίας|||vp|wd|o
+Valentino Hotel|h||||||vm|w3|o
+Alexia Studios|ap||||||ui|vh|mo
+Antonakis Villa|ap||||||wx|xt|mo
+Duo Verde Twin Garden Apartments|ap||||||va|xe|mo
+Filerimos Gardens the perfect retreat|ap||||||ve|11t|mo
+Fotis Appartments|ap||||||w1|wt|mo
+Garden House|ap||||||tg|yn|mo
+Haus auf Rhodos|ap||||||w9|xa|mo
+Kladakis Studios|ap|||Νηρηίδων|||vr|wu|mo
+Kremasti center comfortable studio|ap||||||uu|x2|mo
+Marias Studios and Apartments|ap||||||vq|wi|mo
+Marth House|ap|||Ρήγα Φεραίου 15|||vb|wl|mo
+Martinis Villas|ap||||||wg|xx|mo
+Marvinas seaside Apartment|ap||||||vt|vy|mo
+Mayas House|ap||||||se|y5|mo
+Melpo Apartments|ap|||Ικάρων 39|||su|xd|mo
+Merryland Studios and Apartments|ap|||Μαραθώνος 12|||tc|wz|mo
+Nitsas Studios|ap||||||uo|x3|mo
+Palmeral Luxury Suites|ap||||||uu|vg|mo
+Pergalene Apartments|ap||||||wu|yh|mo
+Quiet cozy house|ap||||||uo|xe|mo
+Retas Apartments|ap|||Αγίας Παρασκευής 12|85104||vx|wb|mo
+Rosetta studio|ap||||||x6|13c|mo
+Simply City Homestay Apartments|ap||||||to|vw|mo
+Sunny & Calmness Apartments|ap|||Λεωφόρος Ελευθερίας 34|85104||vc|y9|mo
+Sunny Breeze Deluxe Villa|ap||||||we|yi|mo
+Sweet Home Kremasti House Rental|ap|||Αγροτών|||u7|x9|mo
+The Sunset Yard Home|ap|||Δαμαγήτου|85104||vh|11d|mo
+Villa Anthea|ap||||||wn|12s|mo
+Villa Bel Air|ap|||Ικάρων 12|85104||u9|xi|mo
+Villa Bianca|ap||||||ve|y3|mo
+Villa Divina|ap||||||tx|y0|mo
+Villa Marane|ap||||||wn|12j|mo
+Villa Rea|ap|||Μαραθώνος 4|85104||tk|wv|mo
+Villa Stergos|ap||||||wk|yr|mo
+Voula Apartments|ap||||||us|x1|mo
+Wonderview|ap||||||tb|yk|mo
+Καμπινγκ Ικαρια (camping Ikaria)|cp|3||Κρεμαστή Φραντάτο Ικαρίας|83302||||m|1

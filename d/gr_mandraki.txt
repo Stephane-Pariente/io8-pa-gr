@@ -1,0 +1,6 @@
+@gr_mandraki|0|0|gr|Μανδράκι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πορφυρις (porfyris)|h|2|38|Μανδρακι Νισυρου|853 03|||||1
+Πολυβωτης (polyvotis)|h|3|20||853 03|||||1
+Χαριτος (haritos)|h|2|11|Μανδρακι Νισυρου|853 03|||||1
+Τα Λιοτριδια (ta Liotridia)|h|2|4||853 03|||||1

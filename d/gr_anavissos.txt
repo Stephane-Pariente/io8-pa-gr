@@ -1,0 +1,5 @@
+@gr_anavissos|37.6|23.8|gr|Anavissos
+Hotel Vincci Evereden|h|4|580|Athens - Sounion Av. 47th km|190 13||zp|ue|o
+Alexander Beach Hotel|h||||||yx|u8|o
+Eden Beach|h||||||zo|u8|o
+Hotel Mavro Lithari|h||||||117|su|o

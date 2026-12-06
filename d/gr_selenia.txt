@@ -1,0 +1,4 @@
+@gr_selenia|0|0|gr|Σελήνια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βοτσαλακια (votsalakia)|h|1|20|Ακτη Θεμιστοκλεους 64|189 02|||||1
+Μπλου Χοτελ Σαλαμινα (blue Hotel Salamina)|h|2|17|Ακτη Θεμιστοκλεους 90|189 02|||||1

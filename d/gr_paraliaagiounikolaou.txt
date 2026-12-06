@@ -1,0 +1,3 @@
+@gr_paraliaagiounikolaou|0|0|gr|Παραλία Αγίου Νικολάου
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Παρκ (park)|h|1|14|Αγιος Νικολαος|343 00|||||1

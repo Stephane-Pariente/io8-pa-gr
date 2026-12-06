@@ -1,0 +1,118 @@
+@gr_kalamaki|34.9|20.7|gr|Καλαμάκι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χρυσος Ηλιος (golden Sun)|h|4|160|Καλαμακι Ζακυνθου|291 00|||||1
+Μπιτζαρο Γκραντε (bitzaro Grande)|h|3|140|Καλαμακι Ζακυνθου|291 00|||||1
+Μαιρηλιν (marelen)|h|4|118||29100|||||1
+Καβο Ντορο (cavo D'oro)|h|4|110|Καλαμακι Ζακυνθου|291 00|||||1
+Βιτζαρο Παλλας (bitzaro Palace)|h|3|96|Καλαμακι Ζακυνθου|291 00|||||1
+Καρεττα Μπητς (karetta Beach)|h|3|93||291 00|||||1
+Εξωτικα (exotica)|h|3|90|Καλαμακι Ζακυνθου|291 00|||||1
+Ντενις Ινν (denny's Inn)|h|3|77|Καλαμακι Ζακυνθου|291 00|||||1
+Μακεδονια (makedonia)|h|3|76||291 00|||||1
+Βενους (venus)|h|4|73|Καλαμακι Ζακυνθου|291 00|||||1
+Γαλαζια Θαλασσα (blue Sea)|h|4|68|Θεμιστοκλεους 49-51|174 55|||||1
+Κρυσταλλινη Ακτη (crystal Beach)|h|4|67|Καλαμακι Ζακυνθου|291 00|||||1
+Ροζελαντ (roseland)|h|4|64|Καλαμακι Ζακυνθου|291 00|||||1
+Κλελια (klelia)|h|3|63|Καλαμακι Ζακυνθου|291 00|||||1
+Σιροκος (sirocco)|h|3|62|Καλαμακι Ζακυνθου|291 00|||||1
+Λουρος Ακτη (louros Beach)|h|4|58|Καλαμακι Ζακυνθου|291 00|||||1
+Ο Ηλιος Της Καρετα (caretta Sun)|h|4|56||29100|||||1
+Αμαρυλλις (amaryllis)|h|4|53|Καλαμακι Ζακυνθου|291 00|||||1
+Ιονιον Μπλε (ionio Blue)|h|3|52|Καλαμακι Ζακυνθου|291 00|||||1
+Κροναλα (kronala)|h|3|50|Καλαμακι Ζακυνθου|291 00|||||1
+Σοφια (sofia)|h|2|49|Καλαμακι Ζακυνθου|291 00|||||1
+Μαρινα Αλιμος (marina Alimos)|h|3|47|Ποσειδωνος 15  &  Δαβακη 1|174 55|||||1
+Γαλαξιας (galaxy)|h|3|46|Λεωφ.ποσειδωνος 39|174 55|||||1
+Μεανδρος Μπουτικ Χοτελ (meandros Boutique Hotel)|h|5|46|Καλαμακι Ζακυνθου|291 00|||||1
+Νεφελη (nefeli)|h|3|44|Φαν Βαικ  &  Βασ.γεωργιου|174 55|||||1
+Πελουζο (pelouzo)|h|2|44||291 00|||||1
+Καβο Ντι Σουιτες (cavo Di Suites)|h|4|40||29100|||||1
+Ιλαρια (ilaria)|h|4|38|Καλαμακι Ζακυνθου|291 00|||||1
+Καρεττα Μπευ (karetta Bay)|h|3|38||291 00|||||1
+Hotel Κωστας (hotel Costas)|h|2|36|Καλαμακι Ζακυνθου|291 00|||||1
+Χωριο Κηπος-γκαρντεν Βιλλατζ Απαρ. (garden Village Apts.)|h|3|36||291 00|||||1
+Μεταξας (metaxa)|h|2|35|Καλαμακι Ζακυνθου|291 00|||||1
+Ντολλας (dollas)|h|2|34||291 00|||||1
+Ακτη Καλαμακι (kalamaki Beach)|h|3|31|Καλαμακι Ζακυνθου|291 00|||||1
+Αναγεννησις Βιλλατζ (anagenessis Village)|h|2|31|Καλαμακι Ζακυνθου|291 00|||||1
+Το Χωριο Της Καρετας (caretta Village)|h|3|31|Καλαμακι Ζακυνθου|291 00|||||1
+Βανεσα (vanessa)|h|2|30|Καλαμακι Ζακυνθου|291 00|||||1
+Δανιηλ (daniel)|h|2|30|Καλαμακι Ζακυνθου|291 00|||||1
+Ξενοδοχειο Γιαννης & Ζωη (ghiannis & Zoe)|h|2|30||291 00|||||1
+Τροπικαλ (tropical)|h|4|29|Λεωφ.ποσειδωνος 74|174 55|||||1
+Αιολος (aeolos)|h|4|26||29100|||||1
+Αλεξανδρος (alexander)|h|1|26|Καλαμακι Ηρακλειου Κρητης|702 00|||||1
+Νικων (nikon)|h|3|25||29100|||||1
+Καληδονιο (kalidonio)|h|2|23|Καλαμακι Ζακυνθου|291 00|||||1
+Διας (dias)|h|2|22|Καλαμακι Ζακυνθου|291 00|||||1
+Καρεττα Μπητς 6 (caretta Beach 6)|h|3|22||29100|||||1
+Ζαντε Χολιντεϊς (zante Holidays)|h|3|21||29100|||||1
+Η Θεα Της Καρεττας (caretta View)|h|2|21||291 00|||||1
+Αρσινοη (arsinoi)|h|2|18||702 00|||||1
+Ελανθη (elanthi)|h|2|16||291 00|||||1
+Ζεν (zen)|h|2|16|Κοτζια 6|174 55|||||1
+Φοινικας (finikas)|h|2|15|Καλαμακι Κρητης|702 00|||||1
+Το Σπιτι (la Maison)|h|2|13|Παυλου Μελα 14|174 55||4rc|pml||1
+Πετραδι (petradi)|h|3|10|Καλαμακι Μαγνησιας|370 10|||||1
+Aelos Boutique Hotel|h||||||lxz|1ky|o
+Alonia|h||||||zf|vbu|o
+Amaryllis aparthotel|h||||||lww|1hj|o
+Bitzaro Grande Hotel & Suites|h||||||lwr|1hk|o
+Bitzaro Palace|h||||||lwf|1ho|o
+Caretta Beach Hotel|h||||||lxv|1ia|o
+Caretta Island Hotel|h||||29100||lwb|1ki|o
+Caretta Sea View|h||||||lvy|1ic|o
+Corinna Mare Suites & Studios|h||||||4qf|p7s|o
+Costas hotel|h||||||lxd|1ka|o
+Cronulla|h||||||lxr|1iz|o
+Dennys Inn Hotel|h||||||lwg|1ia|o
+Elena's Studios|h||||||lxx|1j6|o
+Exotica Hotel & Spa by Zante Plaza|h|4|||||lx7|1in|o
+Golden sun hotel|h||||||lvy|1h8|o
+Hotel Finikas|h||||||109|vbg|o
+Ilios|h||||||zr|vby|o
+Ionion blue|h||||||lwy|1jg|o
+Kalamaki Beach Hotel|h||||||lvx|1hl|o
+Kalamaki court villas|h||||||m0a|1kf|o
+Kalamaki mare suites|h||||73100||4q8|p82|o
+Kalidonio hotel|h||||||lwy|1jn|o
+Katerina Apartments|mh||||||lwj|1jy|o
+Knossos|h||||||zl|vc0|o
+Little Octopus Ka|h|||Kalamaki|70200||zg|vbv|o
+Louros beach hotel|h||||||lw5|1h5|o
+Marelen hotel|h||||||lw5|1hg|o
+Metaxa hotel|h||||||lwq|1hs|o
+Panorama|mh||||||10b|vbk|o
+Paradise|mh||||||zn|vbk|o
+Philharmonie Hotel|h||||||zj|vce|o
+Roseland hotel|h||||||lwm|1hp|o
+Sirocco|h||||||lwq|1k6|o
+Star|h||||||lww|1ha|o
+Studios Anessis|mh||||||zp|vbi|o
+Tasos studio|h||||||lw7|1kg|o
+Tasos villa|h||||||lw9|1ih|o
+Vanessa Hotel|h||||291 00||lxs|1j9|o
+Villa nostos|h||||||lw3|1jr|o
+Villas Alexandros|mh||||||yj|vbq|o
+8 KEYS by Katerina|ap||||||lza|1kp|mo
+Appartement touristique (nom non renseigné)|ap||||||lxv|1kp|mo
+Appartement touristique (nom non renseigné)|ap||||||z8|vcz|mo
+Appartement touristique (nom non renseigné)|ap||||||yr|vc6|mo
+Appartement touristique (nom non renseigné)|ap||||||109|vei|mo
+Arsinoi Apartments|ap||||||101|vbn|mo
+Babis Studios|ap||||||zl|vbk|mo
+Bella Mare|ap||||||zv|vbh|mo
+Ephantasia Living|ap||||||zd|vcr|mo
+Houmeli Appartments|ap||||||z1|vcs|mo
+Hôtel (nom non renseigné)|h||||||lws|1hs|mo
+Hôtel (nom non renseigné)|h||||||lwp|1h7|mo
+KOSTAS apartments|ap||||||zu|vbl|mo
+Kalamaki apartments|ap||||||zs|vbk|mo
+Roula|ap||||||yg|vbv|mo
+Studios Dimitria|ap||||||zi|vbk|mo
+Studios castello|ap|||Kalamaki beach road 1|70200||zj|vbk|mo
+Villa Ammos|ap||||||161|vbp|mo
+Villa Balux|ap||||||z8|vcp|mo
+Villa Beachside|ap||||||158|vb4|mo
+Villa Golden Ammos Sea View|ap||||||zr|vbi|mo
+Καπνάκη Ειρήνη|ap||||||zx|vbj|mo

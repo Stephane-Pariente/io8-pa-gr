@@ -1,0 +1,5 @@
+@gr_trizonia|0|0|gr|Τριζόνια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Τριζονια Ακτη (trizonia Beach)|h|3|34|Τριζονια Ερατεινη|330 58|||||1
+Δρυμνα (drymna)|h|2|11|Νησος Τριζονια Δωριδος|330 58|||||1
+Ιασμος (iasmos)|h|3|6||330 58|||||1

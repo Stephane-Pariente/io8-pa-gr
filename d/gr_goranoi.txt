@@ -1,0 +1,3 @@
+@gr_goranoi|0|0|gr|Γοράνοι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Φαρις (faris)|h|3|10|Γορανοι Λακωνιας|230 54|||||1

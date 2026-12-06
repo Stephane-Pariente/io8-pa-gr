@@ -1,0 +1,28 @@
+@gr_egoumenitsa|39.3|20.1|gr|Ηγουμενιτσα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Hotel El Greco|h||60||||1le|19a|o
+Ελ Γκρεκο (el Greco)|h|2|32|Εθν.αντιστασεως 86|461 00|||||1
+Hotel Astoria|h||30||||1if|199|o
+Hotel Oscar|h||30||||1ij|19b|o
+Οσκαρ (oscar)|h|1|29|Αγιων Αποστολων 31|461 00|||||1
+Jolly Hotel|h||27||||1jx|19h|o
+Τζολυ (jolly)|h|2|27|Εθνικης Αντιστασης 14|461 00|||||1
+Acropolis Hotel|h||26||||1kk|19d|o
+Ακροπολις (acropolis)|h|1|26|Εθνικης Αντιστασης 58|461 00|||||1
+Hotel Aktaion|h||20||||1j5|19k|o
+Ακταιον (aktaeon)|h|2|20|Αγιων Αποστολων 17|461 00|||||1
+Ηλιολουστες Σουιτες Συβοτα 4σ (sivota Sun Side Suites 4s)|h|4|20||46100|||||1
+Ζαβια Ριζορτς (zavia Resorts)|h|5|18||46100|||||1
+Hotel Seleykos Palace|h||13|Γραικών|46100||1qr|176|o
+Σαβου (savoy)|h|3|12|Βορειου Ηπειρου 3|461 00|||||1
+Σταυροδρομι (stavrodromi)|h|1|10|Σουλιου 16|461 00|||||1
+Ηλιοβασιλεμα (iliovasilema)|h|4|7||46100|||||1
+Eleutheria rooms|mo||||||1iw|19n|o
+Holiday Zigos|mo||||||1g2|18p|o
+Hotel Angelica Pallas|h||||||1hf|18p|o
+Hotel Egnatia|h||||||1k2|19z|o
+Hotel Savoy|h||||||1m9|18w|o
+Hotel Stavrodromi|h||||||1ke|1a8|o
+Alexander Room & Apartments|ap|||Ethnikis Antistasis 8|||1js|19h|mo
+Δρεπανο (drepano)|cp|2||Δρεπανο Θεσπρωτιας|461 00||||m|1
+Το Πατρικό Μου|ap||||||1ni|17g|mo

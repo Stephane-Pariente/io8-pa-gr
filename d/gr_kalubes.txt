@@ -1,0 +1,8 @@
+@gr_kalubes|0|0|gr|Καλύβες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Θερετρο Κυανη Ακτη (kiani Beach Resort)|h|5|115|Καλυβες Χανιων|730 03|||||1
+Θερετρο Κυανη Ακτη 2 (kiani Beach Resort 2)|h|5|110||73003|||||1
+Θερετρο Κυανη Ακτη 3 (kiani Beach Resort 3)|h|5|97||73003|||||1
+Ακτη Καλυβες (kalives Beach)|h|4|93|Καλυβες Αποκορωνου Χανιων|730 03|||||1
+Σουϊτες Ανατολη (sunrise Suites)|h|2|31|Καλυβες Δημου Αποκορωνου-χανια|730 03|||||1
+Μαιστραλι (maistrali)|h|3|27|Καλυβες Αποκορωνου-χανια|730 03|||||1

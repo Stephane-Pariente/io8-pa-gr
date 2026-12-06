@@ -1,0 +1,7 @@
+@gr_agioipantes|38.2|22.0|gr|Άγιοι Πάντες
+Έφη Rooms to Let|h||6||33058||17c|2al|o
+Delfhi Beach|h||||||13k|1ka|o
+Foinikas Rooms|mh||||||15s|1o0|o
+Mistral|h||||||18c|1ri|o
+Καλλίπολις|mh||||||2j9|1id|o
+Παράδεισος|h||||33058||17d|2am|o

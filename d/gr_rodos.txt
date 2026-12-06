@@ -1,0 +1,299 @@
+@gr_rodos|35.9|27.8|gr|Ρόδος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γκραντ Οτελ Παλλας (grand Hotel Palace)|h|5|405|Βασ.κων/νου-ακτη Μιαουλη 1|851 00|||||1
+Ατλαντικα Ντριμς Ρεζορτ (atlantica Dreams Resort)|h|5|372||85109|||||1
+Ακτη Ντορετα (doretta Beach)|h|4|353|Θολος|851 06|||||1
+Ροδος Οριζοντας 3 (rhodos Horizon 3)|h|4|261|Βαλαωριτου 2|851 00|||||1
+Hotel Mediterranean|h||241|Κω 35-37|85100||4a5|392|o
+Μεντιτεραννιαν (mediterranean)|h|5|234|Κω 35-37  &  Παντελεημονος|851 00|||||1
+Ροδος Οριζοντας  Ριζορτ 1 (rhodos Horizon  Resort 1)|h|4|223|Ακτη Καναρη 31|851 00|||||1
+Ιπποτων Μελαθρον (chevaliers Palace)|h|4|215|Γ.γριβα 3|851 00|||||1
+Χωριο Φιλερημος (filerimos Village)|h|4|209|Λεωφ.ιαλυσσου 37|851 01|||||1
+ΙΒΙΣΚΟΣ (IBISCUS (Iviskos)|h|4|207|Νισυρου 17|851 00|||||1
+Ροδος Οριζοντας Μαρινα (rhodos Horizon Marina)|h|4|206|Γ.μαυρου  & Κωνσταντινιδη|851 00|||||1
+Μπλου Σκαι (blue Sky)|h|4|182|Πλατεια Ψαροπουλας|851 00|||||1
+Σεμιραμις (semiramis)|h|4|182|Ιωαννου Μεταξα 18|851 00|||||1
+Λινδος Γκραντ Ρεσορτ (lindos Grand Resort)|h|5|181||85107|||||1
+Κακτος (cactus)|h|4|173|Κω 14|851 00|||||1
+Cactus Hotel|h||172|Κω 14|85131||4ad|38q|o
+Αρτε (arte)|h|4|171||85100|||||1
+Εσπερια (esperia)|h|3|169|Στρ.γριβα 7|851 00|||||1
+Ροδος Οριζοντας  Ριζορτ 2 (rhodos Horizon  Resort 2)|h|4|168|Ακτη Καναρη 19 - Τθ 114|851 00|||||1
+Ξενοδοχειο Αμιρα Ροδος (amira Hotel Rhodes)|h|3|163|3 Χλμ Λ.ροδου-καλλιθεας|851 00|||||1
+Καστελλουμ Σουιτς (castellum Suites)|h|4|154|Αγιου Ιωαννου 8|851 00|||||1
+Ροδος Οριζοντας Πολης (rhodos Horizon City)|h|4|149|Αμερικης 65|851 00|||||1
+Αθηνα (athina Palace)|h|3|144|Γ.λεοντος 27  &  Αμαλιας|851 00|||||1
+Αλεξια Πρεμιερ Σιτι (alexia Premier City)|h|4|141|Ορφανιδου 54|851 00|||||1
+Πλαζα (plaza)|h|4|136|Αμερικης  &  Ιερ.λοχου 7|851 00|||||1
+Κοστα Λινδια Μπλου Σταρ (costa Lindia Blue Star)|h|5|134||851 09|||||1
+Μανουσος Σιτυ Χοτελ (manousos City Hotel)|h|3|130|Γεωργιου Λεοντος 25|851 00|||||1
+Κοραλι (corali)|h|4|126|Γ.παπανικολαου 28|851 00|||||1
+Aquamare City and Beach|h|4|118|Κω 7|85100||49t|391|o
+Ακουαμαρε (aquamare)|h|4|116|Κω 7|851 00|||||1
+Ευρωπη (europa)|h|3|100|28ης Οκτωβριου 94|851 00|||||1
+Καστελλο (castello-castello Di Rodi)|h|3|95|Λεωφ.καλλιθεας|851 00|||||1
+Θεα Ενυδρειου (aquarium View)|h|4|93|Πλ.γαβρ.χαριτου|851 00|||||1
+Παρθενων (parthenon)|h|2|92|Ανθουλας Ζερβου 4|851 00|||||1
+Ελενα (helena)|h|3|91|Γριβα 78|851 00|||||1
+Ακαντια (acandia)|h|4|85|Ηρωων Πολυτεχνειου 6|851 00|||||1
+Ουρανιο Τοξο (rainbow)|h|2|85|Χ.μοσχου 3|851 00|||||1
+Αμφιτρυων Σιτυ (amphitryon City)|h|3|82|Αλεξ.διακου 10|851 00|||||1
+Αφρικα (africa)|h|2|76|Αλεξ.διακου 63|851 00|||||1
+Ελ Γκρεκο (el Greco)|h|2|76|Γεωργιου Ευσταθιου 4|851 00|||||1
+Ουρανος Καλλιθεας (kallithea Sky)|h|2|76|Λεωφορος Καλλιθεας|851 00|||||1
+Μαζεστικ (majestic)|h|3|75|Ανθουλας Ζερβου 3|851 00|||||1
+Ροδος Παρκ (rodos Park)|h|5|75|Ρηγα Φερραιου 12|851 00|||||1
+Αντζελα (angela)|h|3|71|28ης Οκτωβριου 7|851 00|||||1
+Αθηναιον (athineon)|h|4|70|Καναδα 12  &  Βυρωνος 17|851 00|||||1
+Ροδος Οριζοντας Μπουτικ Χοτελ (rhodos Horizon Boutique Hotel)|h|4|65|Καστελλοριζου 4-6|851 00|||||1
+Ριβιερα (riviera)|h|4|64|Ακτη Μιαουλη 2|851 00|||||1
+Καρινα (carina)|h|2|62|Γ.γριβα 56|851 00|||||1
+Μιμοζα (mimosa)|h|2|62|Γεωργιου Ευσταθιου 4|851 00|||||1
+Λυδια (lydia)|h|3|60|25ης Μαρτιου 31|851 00|||||1
+Κεντρο Της Πολης (city Center)|h|3|56|Ηρωων Πολυτεχνειου 2|851 00|||||1
+Σαουθ Χομ (south Home)|h|3|56||85100|||||1
+Καθυς (kathy's)|h|2|55|Κ.ν.κωνσταντινιδη Ο.τ.239|851 00|||||1
+Αγκυρα (agkyra)|h|4|52|Στρατηγου Ζηση 76|85100|||||1
+Ανναπολις (annapolis)|h|3|52|28ης Οκτωβριου 13|851 00|||||1
+Αϊλαντ Σιτυ (island City)|h|4|51|25ης Μαρτιου 1|851 00|||||1
+Αλς (als)|h|2|50|Πλατεια Γαβριηλ Χαριτου 10|851 00|||||1
+Αμπασαντερ (ambassadeur)|h|2|50|Νικ.μανδηλαρα 53|851 00|||||1
+Elite Hotel|h||48|Ψερίμου 15|85100||4a1|38z|o
+ΑΦΡΟΔΙΤΗ (APHRODITE (Venus)|h|4|48|Νικηφορου Μανδηλαρα 50|851 00|||||1
+Ατλαντις (atlantis)|h|4|48|Ιωνος Δραγουμη 29|851 00|||||1
+ΔΙΕΘΝΕΣ (DIETHNES (International)|h|3|47|Ιωαννου Καζουλλη 12|851 00|||||1
+Οκτωβριος Κεντρο (oktober Downtown)|h|3|47|28ης Οκτωβριου 15|851 00|||||1
+Σαβου (savoy)|h|2|46|Εθελ.δωδεκανησιων 9|851 31|||||1
+Αμαρυλλις (amaryllis)|h|2|45|Μανδηλαρα 44|851 00|||||1
+ΠΕΤΑΛΟΥΔΑ-ΜΠΑΤΕΡΦΛΑΙ (PETALOUDA (Butterfly)|h|2|45|Αμμοχωστου 15|851 00|||||1
+Annapolis Inn|h|3|44|28ης Οκτωβριου 13|85100||48r|38i|o
+Αστρον (astron)|h|3|43|Ι.καζουλη 10|851 00|||||1
+Σιτι Πλας Ροδος Χοτελ (cityplus Rhodes Hotel)|h|2|42|Κολοκοτρωνη 114|851 00|||||1
+Βασιλεια (vassilia)|h|2|41|Νικηφ.μανδηλαρα 55|851 00|||||1
+Μεγαλο Ξενοδοχειο Των Ροδων (grande Albergo Delle Rose)|h|5|41|Γ.παπανικολαου 4|851 00|||||1
+Χρυσος Ηλιος (golden Sun)|h|2|41|Διοσκουριδου 18|851 00|||||1
+ΒΑΣΙΛΙΚΟΝ (ROYAL (Vassilikon)|h|2|40|Γρηγοριου Λαμπρακη 50|851 00|||||1
+Ναυσικα (nausika)|h|2|40|Παροδ.συλλογ.αμερικης 8|851 00|||||1
+Ισκας Ευηλιον (iskas Evilion)|h|2|39|Κωνσταντινιδη 9|851 00|||||1
+ΜΑΡΓΑΡΙΤΑΡΙ (PEARLE (Margaritari)|h|2|38|Γ. Γριβα 15|851 00|||||1
+Γαλαξιας (galaxy)|h|3|37|Εθνικης Αντιστασης 72|851 00|||||1
+Μαριν Κογκο (marine Congo)|h|2|36|Ν. &  Λ. Τηλιακου 145|851 00|||||1
+Ανεση (comfort)|h|2|34|Κωνσταντινιδου 5|851 00|||||1
+Εσπερια Απαρτμεντς (esperia Apartments)|h|4|34|Ιωνος Δραγουμη 5|851 00|||||1
+Οριον Ιι (orion Ii)|h|2|33|Αθηναδωρου|851 00|||||1
+Τσεντο Παλμε (cento Palme)|h|5|33|Γαβριηλ Χαριτου 14|851 32|||||1
+The Apartments by Esperia|h||32|Ionos Dragoumi 5|85100||49h|38p|o
+Ερμης (hermes)|h|2|32|Νικ.πλαστηρα 1|851 00|||||1
+Ησαιας (issaias)|h|2|31|Πατριαρχου Αθηναγορα 8|851 00|||||1
+Μοσχος (moschos)|h|2|31|Εθελοντων Δωδεκανησιων 5|851 00|||||1
+Santa Maria City Hotel|h||30|Ionos Dragoumi 5|85100||49d|38o|o
+Αϊλαντ Σι Σαϊντ Χοτελ (island Seaside Hotel)|h|3|30|Ορφανιδου 57|851 00|||||1
+Ανιτα (anita)|h|2|29|Λεωφ.ηρακλειδων 49|851 01|||||1
+Ιμπαλα (impala)|h|2|29|Παπαιωαννου 72|851 00|||||1
+ΑΓΙΟΣ ΑΝΤΩΝΙΟΣ (SANT' ANTONIO (Agios Antonios)|h|2|28|Ιωνος Δραγουμη 7|851 00|||||1
+Νεα Υορκη (new York)|h|2|28|Ιωνος Δραγουμη 36|851 00|||||1
+Ντιανα (diana)|h|2|28|Στρατηγου Γριβα 68|851 00|||||1
+Πανοραμα (panorama)|h|4|28|Παρθενοπης 41|851 00|||||1
+Νεγια Ελεμεντς (neya Elements)|h|2|27||85100|||||1
+Σβεα (svea)|h|2|27|Μανδηλαρα 51|851 00|||||1
+Villa Rhodos|h||26|Γεωργίου Λέοντος 36|85100||49b|386|o
+Βιλλα Ροδος (villa Rhodos)|h|1|26|Γ.λεοντος 36|851 00|||||1
+Ηλιακον (iliakon)|h|1|26|Νικηταρα 66|851 00|||||1
+Πεφκιαν Ηθος (pefkian Ethos)|h|4|25||85107|||||1
+Βικτωρια (victoria)|h|2|24|25ης Μαρτιου 22|851 00|||||1
+Ελαφος (elafos)|h|4|24|Προφητη Ηλια|851 00|||||1
+Φιλοξενια (filoxenia)|h|2|24|Σαββα Διακου 28|851 00|||||1
+Ζεφυρος (zephyros)|h|1|22|Δενδρινου 135|851 00|||||1
+Μιραζ Απαρτμεντς (mirage)|h|2|22|Πλατεια Φωκιαλη 1|851 00|||||1
+Βυζαντιο (byzance)|h|2|21|Πατρων 12|851 00|||||1
+Τηλος (tilos)|h|2|21|Εθναρχου Μακαριου 46|851 00|||||1
+Σταρ (star)|h|1|20|Δενδρινου 129|851 00|||||1
+Σαννυ Απαρτμεντς (sunny Apts)|h|2|19|Ακτη Καναρη|851 00|||||1
+Φλωριδα (florida)|h|2|19|Αμαραντου 5|851 00|||||1
+Δωρις – Ντοριαν (dorian Apartments)|h|1|18|Κοδρικτωνος 55|851 00|||||1
+Ευα (eva)|h|2|18|Ηρωων Πολυτεχνειου 22|851 00|||||1
+Ηλακατη Μπουτικ Χοτελ (elakati Boutique Hotel)|h|3|18|Λοχαγου Φανουρακη 29|85100|||||1
+Μαριεττ (mariette)|h|3|18|Θεμ.σοφουλη 30|851 00|||||1
+Μπαρμπι (barbie)|h|2|18|Μυκηνων|851 01|||||1
+Παρις (paris)|h|1|18|Αγ.φανουριου 88|851 00|||||1
+Αλεξανδρος (alexandros)|h|3|17|Αγιου Γεωργιου 21|851 00|||||1
+Καλουα (kaloua)|h|2|17|Νικ. Μανδηλαρα 51-53|851 00|||||1
+Λευκα (lefka)|h|2|17|Κοκκιδη 4|851 00|||||1
+Amalia Sea|h||16|Κω 25|851 31||4a1|395|o
+Εμπονα (embona)|h|2|16|Γ.γριβα 61|851 00|||||1
+Μινως (minos)|h|2|16|Αλεξ.διακου 8|851 00|||||1
+Μπελβου Σουιτες (bellevue Suites)|h|5|16|Ακτη Μιαουλη  &  Τηλου|851 00|||||1
+Στεϊ (stay)|h||16|Λοχαγου Φανουρακη 19-21|851 00|||||1
+Ακαϊ Ροδος (acai Rhodes)|h|3|15|Παπαλουκα 18|851 00|||||1
+Γουαϊν Μπουτικ Χοτελ (wine Boutique Hotel)|h|4|15|Πλατωνος 41|851 00|||||1
+Ξενοδοχειο Φαμπριτζιο Ντελ Καρρεττο (albergo Fabrizio Del Carretto)|h|5|15|Αλεξανδριδου 40|85131|||||1
+ΤΟ ΔΩΔΕΚΑ (THE 12th)|h|2|15|Ταρπον Σπρινγκς Και Καρπαθου Οτ 64|85100|||||1
+Δεκα 10γρ Αρτ Ξενοδοχειο (10gr Art Hotel)|h|5|14|Πολυδωρου 16|85100|||||1
+Επτα Βαγιες (seven Palms)|h|2|14|Προεκταση Δενδρινου 1β-τθ 142|851 00|||||1
+Εμμανουελ (emmanuel)|h|3|13|Κεννεντυ 37|851 00|||||1
+Οι Δωδεκα Αισθησεις (the 12 Senses)|h|2|13|Ταρπον Σπρινγκς 11|85100|||||1
+Σαν-ραιζ (sunrise)|h|3|13|Ακτη Μιαουλη 16-18|851 00|||||1
+Ναϊλακ (naillac)|h|4|12|Λερου 8|85100|||||1
+Χρυσος Θολος (chryssos Tholos)|h|3|11|Κισθινιου 15|851 00|||||1
+Σ.νικολης (s.nicolis)|h|1|10|Ιπποδαμου 61|851 00|||||1
+Σταθης (stathis)|h|1|10|Ομηρου 60|851 00|||||1
+Αναστασια (anastassia)|h|1|9|28ης Οκτωβριου 46|851 00|||||1
+Ιν Καμερα (in Camera)|h|4|9|Σοφοκλεους 35 Μεσαιωνικη Πολη|851 00|||||1
+Σποτ (spot)|h|1|9|Περικλεους 21|851 00|||||1
+Αβαλον (avalon)|h|4|8|Χαρητος 9|851 00|||||1
+Βια-βια (via-via)|h|1|8|Πυθαγορα 45|851 00|||||1
+Καζα Νατουρα (casa Natura)|h|3|8|Απολλωνιου Ροδιου 20|85131|||||1
+Ξενοδοχειο Μεντιεβαλ Ροζ (medieval Rose Hotel)|h|3|8|Μενεκλεους 147|851 00|||||1
+Σπερβερι (sperveri)|h|4|8|Δηλμπερακη 65-67|851 00|||||1
+Καζα Αντικα (casa Antika)|h|3|7|Αμαραντου 8|851 00|||||1
+Κοκκινη Πορτα Ροσσα (kokkini Porta Rossa)|h|5|7|Αρχιεπισκοπου Ευθυμιου 24|851 00|||||1
+Μαρκο Πολο (marco-polo)|h|4|7|Αγ.φανουριου 40-42|851 00|||||1
+Μπελβου Σουιτες 1 (bellebue Suites 1)|h|2|7|Τηλου 1|85100|||||1
+Avalon|h|4|6|Χάρητος 9|851 00||47b|3a7|o
+Αλληγορια (allegory)|h|4|6|Αντιφανους 11|85100|||||1
+Ανδρεας (andreas)|h|3|6|Κωνσταντοπαιδος 6|851 00|||||1
+Αττικη (attiki)|h|1|6|Θεοφιλισκου 2  &  Χαριτος|851 00|||||1
+Ευδοκια (evdokia)|h|3|6|Ευδοξου 75|851 00|||||1
+Κουκος (koykos)|h|4|6|Καθοπουλη 19|851 00|||||1
+Πνευμα Των Ιπποτων (spirit Of The Knights)|h|4|6|Αλεξανδριδου 14|851 00|||||1
+Τρινιτι (trinity)|h|4|6|Περικλέους 35|85131|||||1
+Αγιος Μιχαηλ (saint Michel)|h|3|5|Περικλεους 68|851 00|||||1
+Ευχη Σουιτες -1904 (efchi Suites -1904)|h|4|5|Ι. Κωνσταντόπαιδος 11|851 00|||||1
+Κομισσα Χριστινα (countess Kristina)|h|3|5|Κλεισθενους  8|85100|||||1
+Πορολιθος (porolithos)|h|2|5|Μινωος|85100|||||1
+Ροδος Νιοχωρι Ελιτ Σουιτς (rodos Niohori Elite Suites)|h|4|5|Δηλμπερακη 47-49|851 00|||||1
+Ελικ (ellique)|h|4|4||85100|||||1
+Μοντ Φλερυ Ρεσορτ (mont Fleury Resort)|h|3|4||85100|||||1
+Νικος – Τακης (nikos-takis)|h|4|4|Παναιτιου 26|851 00|||||1
+Ντομους Απολλωνιου (domus Apolonioy)|h|4|4|Απολλωνιων 11|851 00|||||1
+Πετρινο (petrino)|h|4|4|Αριστοφανους 31 Παλια Πολη|851 00|||||1
+Ελαια-φως (elaia-fos)|h|3|3|Αγιου Φανουριου 104|85100|||||1
+Ζακωστα Βιλλα (zakosta Villa)|h|4|3|Ξενοφωντος 23-παλια Πολη|851 00|||||1
+Καμελοτ (camelot)|h|3|3|Θεμιστοκλεους 18|851 00|||||1
+Μυστικ (mystic)|h|3|3|Θουκιδιδου 5 Παλαια Πολη|851 00|||||1
+Νικος – Τακης Μπουτικ (nikos-takis Boutique)|h|4|3|Παλαια Πολη Ροδου|851 00|||||1
+Ροδι Παλαια Πολη (rodi Old Town)|h|3|3|Μινωος|85131|||||1
+Βιλα Η Παλια Αυλη (villa Il Vecchio Cortile)|h|2|2|Στρατηγου Ζηση 2|85100|||||1
+Καμελοτ Κλασικ (camelot Classic)|h|3|2|Θεμιστοκλεους 42-παλια Πολη|851 00|||||1
+10GR Hotel|h||||||475|3aj|o
+92 City Hotel|h||||||48h|39m|o
+Acandia Hotel|h|||Ηρώων Πολυτεχνείου 6|85100||49g|393|o
+Afroditi Superior Apartments|h|||Αρχάγγελος - Παραλία Στεγνά|85102||2e4|2mi|o
+Akti Imperial|h||||||41u|32c|o
+Amphitryon|h||||||487|398|o
+Anastasia's Garden|mh||||||2dp|2m0|o
+Angela Hotel|h||||||48r|38o|o
+Appartments Panos|mh||||||2e1|2ml|o
+Aquarium View Hotel|h|4||Πλατεία Γαβριήλ Χαρίτου|85131||4ac|38x|o
+Athena|h|||Γεωργίου Λέοντος 27|85131||49e|383|o
+Atlantis Boutique Annex|h|||Γεωργίου Λέοντος|||494|382|o
+Atrium Platinum Resort|h|||Iliados Street|85100||42f|33g|o
+Attiki Hotel|h||||||478|3aa|o
+Açai|h|||Παπαλουκά 7|||482|37o|o
+Bamboo Suites & Restaurant|h||||||41j|334|o
+Beach Hotel Delfini|h||||||2e4|2mm|o
+Belvedere Beach|h|4|||||481|372|o
+Blugreen Stegna b&b|mh||||||2ei|2m5|o
+Boutique 5 Hotel & Spa|h|5|||||185|1e6|o
+Camelot|h|||Themistokleous 18|85100||46u|3b5|o
+Caravel Apartment Hotel|h||||||402|2yn|o
+Castellum Suites|h||||||46l|38q|o
+Cava ď Oro|h||||||46u|3c5|o
+City Center Hotel|h|||Ηρώων Πολυτεχνείου 2|85100||49l|394|o
+Cook's Club Rhodes ( More Meni)|h||||||49n|39u|o
+Dionysos|h|4|||||41c|32n|o
+Domus Rodos|h||||||46w|3ap|o
+Eco Beach And Magic Garden|h||||85109||w3|yh|o
+Eden Roc Resort|h||||85100||3us|3c5|o
+Efchi Suites 1904|h|||Κωνσταντινοπαίδος Ι. 11|85100||499|38q|o
+Eleni Rooms|h||||||46k|3bd|o
+Eva|h||||||496|393|o
+Evdokia Hotel|ap|||Ευδόξου|||470|3ai|o
+Florida|h||||||49d|391|o
+Grande Albergo Delle Rose|h|||Γεωργίου Παπανικολάου 4|85100||49t|39d|o
+Helea Family Beach Resort|h|5|||||3u5|3bq|o
+Helena Christina|h||||||3ug|2za|o
+Hotel Achillion|h||||||4a2|38x|o
+Hotel Anastasia|h|||28ης Οκτωβρίου 52|||48v|38f|o
+Hotel Andreas|mh|||Ομήρου 28D|85100||46a|3am|o
+Hotel Filmar|h||||||405|2yj|o
+Hotel Ibiscus|h|||Νισύρου 17|85100||4a7|38z|o
+Imperial Hotel (closed)|h||||||49m|391|o
+In Camera Luxury Boutique Hotel|h||||||46i|3au|o
+International Hotel|h||||||49f|39a|o
+Iris Apartments|mh|||Stegna, Rhodes, Archangelos 85102|||2do|2m5|o
+Island Boutique Hotel|h||||||49w|392|o
+Isoles|h||||||46y|3ah|o
+Kallithea Hotel|h||||||3u7|3ay|o
+Kamiros|h||||||48o|39u|o
+Kokkini Porta Rossa|h||||||462|3b1|o
+Koukos|h|||Μανδηλαρά 20-22|85100||495|38q|o
+Labranda Kiotari Bay|h||||||19e|1g2|o
+Lindos Imperial|h||||||19j|1ge|o
+Lydia|h||||||48q|399|o
+Majestic|h|||Ανθ. Ζερβού 1|||48f|37s|o
+Mango|h||||||46j|3ag|o
+Marine Congo Hotel|h||||||43t|3d3|o
+Mayia Exclusive Resort & Spa|h|5|||||18y|1fw|o
+Medieval Inn|mh||||||469|3a8|o
+Mike's Hostel|ah|||Μενεκλέους 28|||46x|3a1|o
+Minos Pension|h||||||46b|3as|o
+Miraluna Kiotari Seaside|h|4|||85109||19c|1g2|o
+Miraluna Village|h|5|||||19e|1g2|o
+Mitsis La Vita Beach Hotel|h|||Παπανικολαου 28|85100||49v|38i|o
+NEP Urban Hotel|h||||||48g|399|o
+Naillac Boutique Hotel|h||||||49t|38u|o
+Nautilus City Studios|h||||||44a|3ch|o
+Panagiotis|h|||Αγίας Αναστασίας 85100|85100||455|3ae|o
+Panorama|h||||||44b|36t|o
+Paradise Village|h|5|||||3tx|3ci|o
+Poseidonia Apartments|h|4||Ηρακλειδών 95|||406|2yt|o
+Princess Flora|h||||||3xi|39z|o
+Rainbow|h||||||444|3co|o
+Rhodes Youth Hostel|ah|||Εργείου 12|85100||46w|3aa|o
+Rhodian Gallery|h|||Kastelorizou 4 Str|||49x|38z|o
+Rhodos Horizon Blu|h|||Αριστ. Βαλαωρίτου 2|85131||488|37d|o
+Rhodos Horizon Marina|h|||Γεωργίου Μαύρου|||43h|3cz|o
+Rhodos Horizon Resort|h|3|||||488|376|o
+Rhodos Lykia|h||||||3ti|3ce|o
+Riviera|h||||||49x|38i|o
+Rodos Palace|h|5|||||41i|325|o
+Rodos Park Suites & Spa|h|||Ρήγα Φεραίου 12|85100||47e|38o|o
+Romantza Mare Hotel|h||||||3ua|3b8|o
+Royal Hotel|h||||||48l|397|o
+STAY Rhodes Hotel|h|||Πλατεία Γ. Χαρίτου 10|85100||49v|38v|o
+Salora Studios & Apartments|mh||||||2dn|2m5|o
+San Antonio Apt|h|||Ionos Dragoumi 7|85100||49b|38o|o
+Semiramis|h||||||485|37f|o
+Sofitel Capsis|h|5|||||41y|32c|o
+Sol by Melia Cosmopolitan|h||||||42i|32k|o
+Star Hotel|h||||||43u|3cj|o
+Sunprime Miramare Beach|h||||85101||409|2y1|o
+Sunwing Resort and Spa Kalithea|h||||||3wl|3ax|o
+Trinity Boutique Hotel|h|||Περικλέους 31-39|||46e|3bf|o
+Villa Di Mare|h|||Ηρακλειδών 84|85100||408|2yf|o
+Virginia|h||||||3v5|3al|o
+Virginia Family Resort|h||||||3v6|3au|o
+Zefyros hotel|h||||||43s|3cr|o
+Ancient Knights Luxury Suite|ap|||Αγίου Φανουρίου|||46x|3ad|mo
+Anemos Villa Stegna|ap||||||2e1|2mh|mo
+Anima Del Sol|ap||||||41p|339|mo
+Anssami Villa|ap||||||43b|355|mo
+Casa de Raphael|ap|||Βελισαρίου|||3x4|37d|mo
+East Coast Apartment Ilios Rhodes|ap|||Βελισαρίου 5|||3x5|37f|mo
+Essence Downtown Suites|ap|||Δ. Θέμελη|||48l|39c|mo
+Euphoria Blue Villa|ch||||||41v|33d|mo
+Finestra Apartment|ap||||||46m|3a7|mo
+Halide Luxury Villa|ap||||||41y|337|mo
+Hôtel (nom non renseigné)|h||||||46i|3b2|mo
+Hôtel (nom non renseigné)|h||||||46u|38p|mo
+Hôtel (nom non renseigné)|h||||||48g|39l|mo
+KYANO Lux Studio Apartment|ap|||Μιχαήλ Ψελλού 10|||3x7|37o|mo
+Lucia's Secret Garden|ap||||||3vr|31h|mo
+Maison d'hôtes (nom non renseigné)|mh||||||vs|y6|mo
+Metropolis Residences Rhodes|ap||||||44z|3ar|mo
+Monte Mare Rhodes Holiday Villa|ap||||||40a|31t|mo
+Parko Studios|ap|||Μ. & Κ. Χαραλάμπους 14|||472|38q|mo
+Saint George Studios|ap||||||473|39d|mo
+Villa Lolis|ap||||||3vn|31n|mo
+Vista Sgourou|ap||||||3vw|31n|mo

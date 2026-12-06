@@ -1,0 +1,4 @@
+@gr_erateine|0|0|gr|Ερατεινή
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακται Δελφων (delphi Beach)|h|4|176|Ερατεινη Φωκιδος|330 58|||||1
+Μιστραλ (mistral)|h|2|21|Ερατεινη Φωκιδας|330 58|||||1

@@ -1,0 +1,4 @@
+@gr_anoixe|0|0|gr|Άνοιξη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ουρανιο Τοξο (ouranion Toxo)|h|3|38|Αγιου Αθανασιου 5|145 69|||||1
+Ανοιξις (anixis)|h|2|22|Λεωφ.μαραθωνος 17|145 69|||||1

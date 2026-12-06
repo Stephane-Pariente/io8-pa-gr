@@ -1,0 +1,6 @@
+@gr_diafani|35.6|27.0|gr|Diafani
+Hotel Apgrodite|h||||||135|1bv|o
+Irene's House|mh||||||12t|1c9|o
+Kalliópis Studios|mh||||||13a|1c0|o
+Nikos Hotel|h||||85700||170|1m1|o
+Ólympos Archipélagos|h||||||13k|1bh|o

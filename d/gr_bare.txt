@@ -1,0 +1,16 @@
+@gr_bare|37.7|23.7|gr|Βάρη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Stefanakis Hotel|h||56|Αφροδίτης 17|16672||xe|rw|o
+Στεφανακης (stefanakis)|h|3|41|Αφροδιτης 17|166 72|||||1
+Απολλωνια (apollonia)|h|4|37|Ναξου 9|166 72|||||1
+Συρος Χολιντεϊς (syros Holidays)|h|2|28||841 00|||||1
+Αρμια Εξπιριενς Χοτελ (armia Experience Hotel)|h|4|26||84100|||||1
+Καμελο (kamelo)|h|2|21|Βαρη Συρου|841 00|||||1
+Αμφιτρυων (amfitryon)|h|2|20|Τ.θ. 524|841 00|||||1
+Συρος Ατλαντις (syros Atlantis)|h|3|18|Ορμος Βαρης Συρου|841 00|||||1
+Εμιλυ (emily)|h|3|11||841 00|||||1
+Πνοη Βιλλες (pnoe Villas)|h|3|11||84100|||||1
+Διακοπες (holidays)|h|3|5|Λ.ποσειδωνος 22  &  Λητους|166 72|||||1
+Appartement touristique (nom non renseigné)|ap||||||xg|rv|mo
+Maison d'hôtes (nom non renseigné)|mh||||||uk|156|mo
+Αϊλαντ (island)|cp|4||27 Χλμ Αθηνων-σουνιου|166 72||||m|1

@@ -1,0 +1,6 @@
+@gr_markopoulo|0|0|gr|Μαρκόπουλο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλκυονις (alcyonis)|h|2|86|Παραλια Μαρκοπουλου Ωρωπο|190 15|||||1
+Φλοισβος (flisvos)|h|2|60||190 15|||||1
+Πανθεον (pantheon)|h|2|15|31 Χλμ Αθηνων - Λαυριου|190 03|||||1
+Αιθερια (aetheria)|h|4|12|Ρεμπουσκου 15|19003|||||1

@@ -1,0 +1,4 @@
+@gr_mandra|0|0|gr|Μάνδρα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πετρινος Λοφος (stone Hill)|h|3|10|Μανδρα Ξανθης|694 00|||||1
+Νατουρα (natura)|cp|2||Μανδρα Αβδηρων|670 61||||m|1

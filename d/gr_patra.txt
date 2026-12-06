@@ -1,0 +1,61 @@
+@gr_patra|38.1|21.6|gr|Πάτρα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μερκιουρ Πατρας Αστηρ (mercure Patras Astir)|h|4|116|Αγιου Ανδρεα 16|262 23|||||1
+Μοξυ Πατρα Μαρινα (moxy Patra Marina)|h|3|116|Ηρωων Πολυτεχνειου-κυπρου|265 00|||||1
+Αχαια Μπητς (achaia Beach)|h|4|84|Καστελλοκαμπος|264 42|||||1
+Μεντιτερανε (mediterranee)|h|3|84|Αγ.νικολαου 18-ρ.φερραιου|262 21|||||1
+Δελφινι (delfini)|h|2|71|Ηρωων Πολυτεχνειου 1ο2|264 42|||||1
+Μαϊ Γουεϊ Χοτελ & Εβεντς (my Way Hotel & Events)|h|4|62|Οθωνος Αμαλιας 15|262 23|||||1
+Γαλαξιας (galaxy)|h|3|56|Αγ.νικολαου 9|262 21|||||1
+Αδωνις Σιτυ (adonis City)|h|3|54|Ζαιμη & Καψαλη 9|262 23|||||1
+Σμαρτ (smart)|h|3|51|Ακτη Δυμαιων 9και Ευμηλου|262 22|||||1
+Τζακι (to Tzaki)|h|3|50|Παραλια Προαστειου|265 00|||||1
+Ολυμπιακο Αστερι (olympic Star)|h|2|34|Αγιου Νικολαου 46|265 00|||||1
+Μαρι Παλαι (marie Palais)|h|2|26|Γουναρη 6|262 22|||||1
+Βυζαντινο (vyzantino)|h|4|25|Ρ.φερραιου 106|262 21|||||1
+Ατλαντα (atlanta)|h|2|24|Ζαιμη 10|262 21|||||1
+Ελ Γκρεκο (el Greco)|h|2|24|Αγ.ανδρεου 145|262 21|||||1
+Αγιος Γεωργιος (aghios Georgios)|h|1|23|Αγιου Ανδρεου 73|262 21|||||1
+Σιτυ Λοφτ (city Loft)|h|3|20|Βαλτετσιου 4-6|23223|||||1
+Castello City Hotel|h||17|Αγίου Ανδρέου 118|26221||14m|10i|o
+Καστελο Σιτυ (castello City)|h|3|17|Αγ. Ανδρεου  118|26221|||||1
+Πριμαρολια Αρτ Οτελ (primarolia Art Hotel)|h|3|14|Οθωνος-αμαλιας 33|262 21|||||1
+Ανφιδες (anfides)|h|4|10|Ερμου 57|26221|||||1
+Δε Μπολντ Ταϊπ Χοτελ (the Bold Type Hotel)|h|5|10|Παλαιων Πατρων Γερμανου 10|26225|||||1
+Ελληνικο Σπιτι (maison Grecque)|h|4|10|25ης Μαρτιου 116|262 25|||||1
+Εραμαι (eramai)|h|3|10|Κορινθου 322|26222|||||1
+Κωνσταντινος Παλαιολογος (konstantinos Paleologos)|h|4|10|Γεροκωστοπουλου 20|262 21|||||1
+Ελληνικο Σπιτι Ιι (maison Grecque Ii)|h|4|6|25ης Μαρτιου 114|262 25|||||1
+Achaia Blue Bay AE|h||||||14f|10s|o
+Airotel Patras Smart|h||||||12v|z6|o
+Casa Di Faro|h||||||130|z6|o
+Days City Suites|h||||||14c|106|o
+Galaxy City Center Hotel|h||||||15b|11n|o
+Hamlet Student Flats|h||||||147|11t|o
+Hotel Adonis|h||||||161|124|o
+Hotel Astir|h||||||15r|11x|o
+Hotel Byzantino|h||||||14s|115|o
+Hotel El Greco|h||||||14h|10h|o
+Ilias Rooms|ah||||||wy|11t|o
+Maison Grecque|h|4|||||13p|11i|o
+Marie Palace|h||||||14i|10a|o
+Mediterrane|h|||Αγίου Νικολάου 18|26221||154|11q|o
+My Way Boutique Hotel|h|||Όθωνος-Αμαλίας 16|26221||166|120|o
+Olympic|h||||||14u|124|o
+Patras -Thomais apartment|ah||||||13v|14k|o
+Pension Nicos|h||||||14t|10v|o
+Primarolia Art Hotel|h||||||15o|11t|o
+Second Home|ah||||||11j|126|o
+The Bold Type Hotel|h|5|||||13q|125|o
+Κεντρα Ξενων Γλωσσων Κουτσαντωνη|mh||||||zk|13n|o
+Μαρία Πάτρα|mh||||||13w|131|o
+Airbnb|ap||||||zf|12q|mo
+Appartement touristique (nom non renseigné)|ap||||||163|150|mo
+Blue apartment|ap||||||10m|11q|mo
+Green Apartment|ap||||||10m|11p|mo
+Green Cactus apartment|ap||||||10m|11p|mo
+House Full of Colors|ap||||||164|14f|mo
+Hôtel (nom non renseigné)|h||||||14g|107|mo
+Maison d'hôtes (nom non renseigné)|mh|||Βασιλείου Ρούφου 61|||13b|12h|mo
+Patras Port Apartment|ap||||||10z|125|mo
+Sunny Apt near the ♥️ of Patras|ap||||||149|108|mo

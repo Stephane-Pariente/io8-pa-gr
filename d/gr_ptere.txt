@@ -1,0 +1,4 @@
+@gr_ptere|0|0|gr|Πτέρη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αραχθος Χαγιατι (arahthos Hayati)|h|3|12||47100|||||1
+Φτερες (fteres)|h|2|11||251 00|||||1

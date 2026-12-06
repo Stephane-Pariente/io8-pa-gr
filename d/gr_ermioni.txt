@@ -1,0 +1,10 @@
+@gr_ermioni|37.2|23.1|gr|Ermioni
+Dardiza Boutique Hotel|h||5||||1kv|19x|o
+Barceló Hydra Beach Resort|h||||||1ns|1tl|o
+Club Marmara Lena Mary|h||||21051||14o|11v|o
+Makis Inn Resort|h||||||1kz|1pc|o
+Philoxenia|h||||||1f2|16k|o
+Ακτη|h||||||1fa|160|o
+Appartement touristique (nom non renseigné)|ap||||||15i|15i|mo
+Hôtel (nom non renseigné)|h||||||14q|11y|mo
+Hôtel (nom non renseigné)|h||||||14d|15j|mo

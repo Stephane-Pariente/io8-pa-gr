@@ -1,0 +1,3 @@
+@gr_monolithi|0|0|gr|Μονολίθι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γεφυρι Πλακας (gefyri Plakas)|h|3|25|Μονολιθι Ιωαννινων|440 13|||||1

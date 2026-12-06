@@ -1,0 +1,8 @@
+@gr_limeni|0|0|gr|Λιμένι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χωριο Λιμενι (limeni Village)|h|3|38||230 62|||||1
+Αριà Εστεϊτ (arià Estate)|h|4|28||23062|||||1
+Πυργος Μαυρομιχαλη (pyrgos Mavromichali)|h|4|13|Λιμενι Αρεοπολης|230 62|||||1
+Τραπελα Λουξουρι Σουιτες (trapela Luxury Souites)|h|4|9||23062|||||1
+Μαυρομιχαλαι (mavromichalai)|h|3|6|Λιμενι Λακωνιας|230 62|||||1
+Αλμυρα (almyra)|h|3|3||230 62|||||1

@@ -1,0 +1,29 @@
+@gr_kephisia|37.9|23.6|gr|Κηφισιά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πεντελικον (pentelikon)|h|5|101|Θ.δεληγιαννη 66|145 62|||||1
+Θεοξενια Παλλας (theoxenia Palace)|h|5|86|Φιλαδελφεως 2 & Κολοκοτρωνη|145 62|||||1
+Πευκα (pines)|h|2|65|Αρτεμιδος Και Χελιδωνους|145 62|||||1
+Σεμιραμις (semiramis)|h|5|51|Χαριλαου Τρικουπη Και Φιλαδελφεως|145 62|||||1
+Το Υ Ξενοδοχειο (the Y Hotel)|h|4|43|Μυκονου 3 (κεφαλαρι)|145 62|||||1
+Των Ροδων (des Roses)|h|2|37|Μιλτιαδου 4|145 62|||||1
+Χρηστος (chris)|h|2|32|Ποταμου 6|145 64|||||1
+Σεϊ (say)|h|4|28|Χαριλαου Τρικουπη 67|14562|||||1
+Ληδα (lida)|h|2|22|Τατοιου 103|145 64|||||1
+Τουεντι Ουαν (twenty One)|h|4|21|Κολοκοτρωνη 21|145 62|||||1
+Αστρον (star)|h|1|19|Ελευθερων 20|145 64|||||1
+Κοκο-ματ Ναυσικα (coco-mat Nafsika)|h|3|18|Πελλης 6|145 61|||||1
+Κεφαλαρι Σουιτες (kefalari Suites)|h|4|13|Κολοκοτρωνη & Πεντελης 1|145 62|||||1
+Chris|h||||||1ju|1mr|o
+Domotel Kastri Hotel|h||||||1i8|1q8|o
+Hotel des Roses|h||||||1bq|1n6|o
+Lida|mo||||||1hm|1m1|o
+Pentelikon|h||||||1cl|1pw|o
+Pines Hotel|h|||Χελιδονούς 78|14564||1gz|1h3|o
+Semiramis Hotel, Athens|h|||Charilaou Trikoupi str. 48|14562||1ch|1pi|o
+Star Hotel|h|||Ελευθέρων 20|14564||1jo|1lz|o
+Theoxenia House Hotel|h||||||1c7|1ph|o
+Theoxenia Palace|h|||Filadelfeos Str. 2|14562||1ce|1p2|o
+Ακραίον|h|||Πεντέλης 143|||167|1wc|o
+Ναυσικά Coco-Mat Ξενοδοχείο|h||||||1b1|1k5|o
+Hôtel (nom non renseigné)|h||||||1bd|1je|mo
+Διονυσιωτης (dionissiotis)|cp|2||18 Χλμ Εο Αθηνων-λαμιας|145 64||||m|1

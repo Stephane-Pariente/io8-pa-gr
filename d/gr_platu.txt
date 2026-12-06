@@ -1,0 +1,5 @@
+@gr_platu|0|0|gr|Πλατύ
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λημνιακο Χωριο (limnos Village)|h|5|156|Πλατυ Λημνου|814 00|||||1
+Πλατυ Μπητς (platy Beach)|h|3|22|Πλατυ Λημνου|814 00|||||1
+Ντινα (dina)|h|2|12|Πλατυ Λημνου|814 00|||||1

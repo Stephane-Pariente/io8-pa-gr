@@ -1,0 +1,3 @@
+@gr_nopegeia|0|0|gr|Νωπήγεια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Νωπηγεια (nopigia)|cp|2|||734 00||||m|1

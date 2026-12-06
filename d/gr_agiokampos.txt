@@ -1,0 +1,8 @@
+@gr_agiokampos|0|0|gr|Αγιόκαμπος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χρυση Ακτη (golden Beach)|h|3|68|Αγιοκαμπος Λαρισης|400 03|||||1
+Κυανη Ακτη (kyani Akti)|h|2|18||343 00|||||1
+Ελαιων Θροϊσμα (ellaeon Throesma)|h|3|11||34300|||||1
+Ολιβια (olivia)|h|2|8||343 00|||||1
+Αιγεας (aegeas)|cp|2||Αγιοκαμπος Λαρισας|400 03||||m|1
+Φιλοξενια Καμπινγκ (filoxenia)|cp|2|||400 03||||m|1

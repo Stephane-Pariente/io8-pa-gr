@@ -1,0 +1,214 @@
+@gr_thessalonike|40.3|22.3|gr|Θεσσαλονίκη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καψης (capsis)|h|4|407|Μοναστηριου 16|546 29|||||1
+Μακεδονια Παλλας (makedonia Palace)|h|5|276|Λεωφ.μεγ.αλεξανδρου 2|546 40|||||1
+Grand Hotel Palace|h||260|Μοναστηρίου 305|54628||2q7|4ow|o
+Μεγαλο Παλατι (grand Hotel Palace)|h|5|243|Μοναστηριου 305-307|546 28|||||1
+Δε Μετ (the Met)|h|5|212|26ης Οκτωβριου 48|546 27|||||1
+Χολιντευ Ιν Θεσσαλονικη (holiday Inn Thessaloniki)|h|5|178|Μοναστηριου 8|546 29|||||1
+Παλατι Λιμενος (porto Palace)|h|5|175|26ης Οκτωβριου 65|546 27|||||1
+Βασιλισσα Ολγα (queen Olga)|h|3|148|Βασιλ.ολγας 44|546 41|||||1
+Ηλεκτρα Παλλας (electra Palace)|h|5|138|Πλατ.αριστοτελους 9|546 24|||||1
+Βεργινα (vergina)|h|3|133|Μοναστηριου 19|546 29|||||1
+Σιτυ (city)|h|4|133|Κομνηνων 11|546 24|||||1
+Νυξ Ξενοδοχειο Θεσσαλονικη (nyx Hotel Thessaloniki)|h|4|130|Τσιμισκη Ιωαννου 1|54625|||||1
+Μεντιτερανεαν Παλλας (mediterranean Palace)|h|5|118|Σαλαμινος 3 & Καρατασου|546 26|||||1
+Μετροπολιταν (metropolitan)|h|4|110|Βασ.ολγας 65|546 42|||||1
+Μοναστυ (monasty)|h|5|104|Βασιλεως Ηρακλειου 45|54623|||||1
+Imperial Plus|h||103|Εγνατία 8|54626||2m9|4wz|o
+Α.δ. Ιμπεριαλ Πλας (a.d. Imperial Plus)|h|4|103|Εγνατια Και Τανταλιδου 8|54626|||||1
+Αβc (abc)|h|3|100|Αγγελακη 41|546 21|||||1
+Αστορια (astoria)|h|3|97|Τσιμισκη & Σαλαμινος 9|546 26|||||1
+Ολυμπια (olympia)|h|3|97|Ολυμπου 65  &  Παπαγεωργιου|546 31|||||1
+Ελ Γκρεκο (el Greco)|h|3|90|Εγνατιας 23|546 30|||||1
+Συγκεντρωση (assembly)|h|3|88|17 Χλμ Θες/νικης-εδεσσας|570 03|||||1
+Φιλιππειον (philippion)|h|3|87|Δασος Σεϊχ-σου|566 10|||||1
+Ονομα (onoma)|h|5|83|Μοναστηριου 24|54629|||||1
+Αδ Ιμπεριαλ Παλλας (ad Imperial Palace)|h|4|82|Αντιγονιδων 13|546 30|||||1
+Λουιζα (louisa)|h|4|81|Λεοντος Σοφου 9|54626|||||1
+Τελειωνη (telioni)|h|3|80|Αγ.δημητριου 16-καλβου|546 30|||||1
+Rotonda|h||79|Μοναστηρίου 97|546 27||2nz|4tn|o
+Πελλα (pella)|h|2|79|Ιωνος Δραγουμη 63|546 30|||||1
+Ροτοντα (rotonda)|h|3|79|Μοναστηριου 97|546 27|||||1
+Πέρινθος|h||77|12ο χλμ.Π.Ε.Ο. Θεσσαλονίκης - Έδεσσας|57008||355|3u7|o
+Μανδρινο (mandrino)|h|3|76|Εγνατιας Καιαντιγονιδων 2|546 30|||||1
+Park Hotel|h|3|75|Ίωνος Δραγούμη 81|54630||2mh|4yp|o
+Lazart Hotel|h|5|74|Κολοκοτρώνη 16|56430||2rn|4vi|o
+a.d. Imperial Palace Hotel|h|4|72|Αντιγονιδών 13|54630||2me|4xm|o
+Εσπερια (esperia)|h|2|70|Ολυμπου 58|546 31|||||1
+Ανατολια (anatolia)|h|4|68|Λαγκαδα 13|546 29|||||1
+Αθηνα (athina)|h|3|67|13 Χλμ Οδ.θεσσαλ.-περαιας|570 01|||||1
+Αμαλια (amalia)|h|2|66|Ερμου 33|546 24|||||1
+Ον Ρεζιντενς (on Residence)|h|5|60|Λ Νικης 5|54624|||||1
+Στεϊ Χοστελ (stay Hostel)|h||60|Ιωνος Δραγουμη  61|54630|||||1
+Ηλιος (ilios)|h|1|59|Εγνατιας 27|546 30|||||1
+Ρεξ (rex)|h|2|59|Μοναστηριου 39|546 27|||||1
+The Tobacco Hotel|h|4|57|Αγίου Δημητρίου 25|54632||2n5|4xr|o
+Ξενοδοχειο Ταμπακο (the Tobacco Hotel)|h|4|57|Αγ.δημητριου 25|546 32|||||1
+Παλλας (palace)|h|3|56|Τσιμισκη 12|546 24|||||1
+Μοντερν Ριβαϊβαλ Λαξαρι Χοτελ (modern Revival Luxury Hotel)|h|4|51|Εγνατιας 41  & Συγγρου|546 30|||||1
+Αιγαιον (aegeon)|h|3|50|Εγνατιας 19|546 30|||||1
+Εγνατια (egnatia)|h|3|50|Αντιγονιδων 16|546 30|||||1
+Πευκα (pefka)|h|3|50|Πανοραμα Θεσσαλονικης|552 00|||||1
+Ανεσις (anessis)|h|3|49|26ης Οκτωβριου 20|546 27|||||1
+Δαϊος (daios Hotel)|h|5|49|Λεωφ.νικης 59|546 22|||||1
+Δε Οσκαρ Ολυμπικ Χοτελ (the Oscar Olympic Hotel)|h|3|48|Εγνατιας 25|546 30|||||1
+Βανορο (vanoro)|h|5|45|Δωδεκανησου 6|54626|||||1
+Νο 15  ΟΔΟΣ ΕΡΜΟΥ (ΝΟΥΜΕΡΟ 15, ΟΔΟΣ ΕΡΜΟΥ) (No 15 ERMOU STR. (NUMBER 15, ERMOU STREET)|h|5|45|Ερμου 15|54624|||||1
+Τεητ (teight)|h|4|45|Μητροπολιτου Ιωσηφ 8|54622|||||1
+Vanoro|h||44|Δωδεκανήσου 6|||2ma|4wn|o
+Ανδρομεδα (andromeda)|h|4|44|Κομνηνων 5|546 24|||||1
+Ελισαβετ Μπουτικ Χοτελ (elisabeth Boutique Hotel)|h|4|44|Καθολικων  2|54624|||||1
+Εγνατια Παλλας (egnatia Palace)|h|4|43|Εγνατια 61|546 30|||||1
+Καστορια (kastoria)|h|1|43|Εγνατιας  &  Λ.σοφου 17|546 26|||||1
+Δε Μαβιλι Ερμπαν Στεϊ (the Mavili Urban Stay)|h|3|42|Κωστη Παλαμα 1|54631|||||1
+Παρκ (park)|h|3|42|Ιωνος Δραγουμη 81|546 30|||||1
+Δε Μοντερνιστ (the Modernist)|h|4|41||54623|||||1
+Ζους Ισ Λους Χοστελ (zeus Is Loose Hostel)|h||41|Κλεισουρας 13|54631|||||1
+Λουξεμβουργον (luxembourg)|h|3|41|Κομνηνων 6|546 24|||||1
+Νοα (noa)|h|4|39|Ναυάρχου Κουντουριώτου 7|54625|||||1
+Αντιγκον Ουρμπαν Σικ (antigon Urban Chic)|h|5|38|Αντιγονιδων  15|54630|||||1
+Ορεστιας Καστοριας (orestias Kastoria)|h|2|37|Αγνωστου Στρατιωτου 14|546 31|||||1
+Μινερβα (minerva)|h|4|36|Εγνατιας  &  Συγγρου 12|546 25|||||1
+Νεα Μητροπολις (nea Metropolis)|h|3|36|Συγγρου 22|546 30|||||1
+Πλαζα (plaza)|h|3|36|Παγγαιου 5 & Δοξας|546 25|||||1
+Υπερτατο (excelsior)|h|5|36|Κομνηνων 10  &  Μητροπολεως|546 24|||||1
+Αφροδιτη (afroditi)|h|2|29|19 Χλμ Θες/κης -μουδανιων|570 01|||||1
+Σ Ξενοδοχειο (s Hotel)|h|5|28|Καλαποθακη 5|54624|||||1
+Αλεξανδρεια (alexandria)|h|1|27|Εγνατιας 18|546 26|||||1
+Κολορς Ερμπαν (colors Urban)|h|4|26|Τσιμισκη  13|54624|||||1
+Ηλυσια (ilissia)|h|1|25|Εγνατια 24|546 25|||||1
+Ευρωπη (europa)|h|1|24|Λεοντος Σοφου 24|546 25|||||1
+Μονογκραμ (monogram)|h|4|24|Ρογκοτή  5|54624|||||1
+Ζαλικη (zaliki)|h|1|23|Γρ.ζαλικη 6|546 31|||||1
+ΦΙΛΟΞΕΝΕΙΑ (FILOXENIA (ex Elisabeth)|h|3|22|Μοναστηριου 293|546 28|||||1
+Maroon Bottle Luxury e Suites|h||21|Φιλίππου 9|54631||2m6|4yg|o
+Αργω (argo)|h|1|21|Ελ.σβορωνου 1|546 30|||||1
+Κολορς Αγιου Μηνα (colors Agiou Mina)|h|4|21|Αγιου Μηνα 18|54624|||||1
+Το Πορφυρο Μπουκαλι (the Maroon Bottle)|h|4|21|Ιωνος Δραγουμη Και Φιλιππου 9|54631|||||1
+Ατλας (atlas)|h|3|20|Εγνατιας 40|546 25|||||1
+Καψης-μπριστολ (capsis-bristol)|h|5|20|Κατουνη 6 & Οπλ.ηλια 2|546 24|||||1
+Μπλε Μπουκαλι (blue Bottle)|h|3|20|Συγγρου & Αμβροσιου 16|546 30|||||1
+Σουπεριορ Ουαν (souperior One)|h|4|20|Ι. Δραγουμη 28|54630|||||1
+Αυγουστος (avgoustos)|h|3|18|Πτολεμαιων  & Ελ.σβορωνου 4|546 30|||||1
+Μπαχαρ (bahar)|h|4|18|Εδεσσης 10|54625|||||1
+Hipsters|h||17|Παπαδοπούλου 2|54624||2li|4xv|o
+Χιπστερς (hipsters)|h|3|17|Ιωνος Δραγουμη|54624|||||1
+Οντ Χοστελ (odd Hostel)|h||16|Bakxoy 4|54629|||||1
+Seven Pocket House|mh||7|Ακρίτα 8|546 33||2nd|500|o
+Kripis Studio Thessaloniki|mh||5|Ακροπόλεως 28C|54634||2mh|529|o
+Τζετπακ (jetpak)|h||5|Συγγρου & Εγνατιας 42|54625|||||1
+ABC Hotel|h|||Αγγελάκη 41|54621||2ju|51g|o
+Airbnb Thesaloniki|h||||||2ft|524|o
+Ambassador|h||||||1i8|545|o
+Antigon Urban Chic Hotel|h|||Αντιγονιδών 15|54630||2mf|4xn|o
+Argo Hotel|h|||Ελένης Σβορώνου 1|||2md|4x1|o
+Assembly|h||||||36h|3jo|o
+Astoria|h||||||2lg|4wo|o
+Blue bottle|h||||||2m5|4y2|o
+Capsis Hotel Thessaloniki|h|4||Μοναστηρίου 16|||2n3|4vs|o
+City Gate Hotel Airport Thessaloniki|h|||Anikseos Str. 13 Km|||1pg|5dp|o
+City Hotel|h||||||2kr|4xs|o
+City Plaza Apartments & Rooms|h|||Γυμν Ευστ Μπουντονα|54632||2n5|4xw|o
+CityDome|h||||||2qa|4nc|o
+Colors Urban Hotel|h|||Ιωάννου Τσιμισκή 13|||2l3|4xj|o
+Crossroads Guesthouse - Hostel|ah|||Αθανασιου Διακου 1|||2mh|53a|o
+Diamond Suites|h||||||2l4|4wo|o
+Egnatia Hotel|h|||Αντιγονιδών 16|54630||2md|4xq|o
+Egnatia Palace|h|||Εγνατία 61|||2l6|4zd|o
+El Greco|h|||Εγνατία 23|54630||2m8|4xb|o
+Electra Palace|h|5||Αριστοτέλους|||2kk|4y3|o
+Elisabeth Boutique Hotel|h|||Καθολικών 2|||2lt|4xc|o
+Esther Suites Nilie|h||||||2m0|4yh|o
+Excelsior|h|||Κομνηνών 12|54624||2ko|4xu|o
+Four Seasons Hotel|h||||||1he|562|o
+Gatto Perso Luxury Studio Apartments|h||||54631||2lk|4zs|o
+Holiday Inn Thessaloniki|h|5||Μοναστηρίου 8|54629||2mx|4w2|o
+Hostel Arabas|ah|||Σαχτούρη 28|54632||2nm|4yx|o
+Hotel Bristol|h|5||Οπλοποιού 2|546 25||2kw|4x2|o
+Hotel Esperia|h|||Ολύμπου 58|54631||2mb|4yq|o
+Hotel Filippos|h||||||37s|27n|o
+Hotel Kastoria|mh||||||2m3|4xa|o
+Hotel Le Palace|h||||||2kx|4xo|o
+Hotel Maison|h|3|||||39w|2da|o
+Hotel Nea Metropolis|h|||Συγγρού 22|||2m1|4y2|o
+Hotel Olympia|h||||||2m6|4z6|o
+Hotel Villa Sevasti|h||||||2ia|56t|o
+Hotel Ζαλίκη|h|4||Γρηγορίου Ζαλίκη 6|54631||2m0|4yh|o
+Hyatt Regency|h|5||Θεσσαλονίκης - Περαίας 13 kilometres|57001||1pr|5eb|o
+Hôtel Bahar Boutique|h||||||2lc|4x9|o
+IL Conformista Casa Storica|h|||Αγίου Μηνά 1|546 25||2ld|4xd|o
+Jetpak Alternative|ah|||Συγγρού 15|54623||2lv|4xr|o
+Kornilios Hotel|h|4|||||38j|27q|o
+Kornilios Palace Hotel|h||||||35b|3pg|o
+Little Big House|ah|||Ανδοκίδου 14|||2m6|52s|o
+Mandrino|h|||Αντιγονιδών 2|||2m5|4xj|o
+Mediterranean Palace Hotel|h||||||2lc|4wk|o
+Metropolitan Hotel|h||||||2eg|51o|o
+Minerva Premier|h||||||2lu|4xs|o
+Modern Revival|h|||Εγνατία 4|546 30||2ly|4xu|o
+MonAsty|h|||Βασιλέως Ηρακλείου 45|54623||2ks|4yp|o
+NYX Hotel Thessaloniki|h|||Tsimiski 1|546 25||2l9|4x9|o
+Nikos House|mh||||||2kd|50m|o
+Noa|h|||Ναυάρχου Κουντουριώτου 7|54625||2l2|4wl|o
+Olympic|h|||Εγνατία 25|54630||2m7|4xc|o
+Orestias Kastorias Hotel|h|||Αγνώστου Στρατιώτη 14|||2lw|4zv|o
+Pella Hotel|h||||||2ma|4yg|o
+Philippion|h|4||Ανώνυμη Οδός Σέιχ Σου|||2o7|5am|o
+Plaza Hotel|h|||Παγγαίου 5|||2l5|4wp|o
+Porto Palace|h||||||2n9|4pf|o
+Porto Sea View Apartments|mh|||Ναυάρχου Κουντουριώτου 13|546 25||2ky|4ws|o
+Queen Olga|h|3||Βασιλίσσης Όλγας 44|54641||2es|51k|o
+Rentrooms Thessaloniki|ah|||Κωνσταντίνου Μελενίκου 9|546 35||2kc|51l|o
+Rex|h|2||Μοναστηρίου 39|||2n2|4vc|o
+STAY Hybrid Youth Hostel & Common Place|ah|||Ίωνος Δραγούμη 61|||2m8|4ye|o
+Salonica baby|mh||||||2jv|4zs|o
+Sigma Suites Hotel|h||||||2oj|502|o
+Teight Hotel|h|||Μητροπολίτου Ιωσήφ 8|54622||2jj|4zc|o
+Telioni|h|||Αγίου Δημητρίου 16|||2n7|4xh|o
+The Caravan|h||||||2lv|4y7|o
+The Mavili Urban Stay|h|||Κωστή Παλαμά 1|54360||2mr|4xc|o
+The Met|h||||||2mn|4sc|o
+The Modernist Thessaloniki|h|||Ερμού 32|54623||2kw|4yq|o
+The Mood|h|||Κατούνη 31|||2le|4xc|o
+Vergina|h|3||Μοναστηρίου 19|54627||2mw|4vo|o
+Villa Ampelos|h||||||1m0|5f0|o
+Welcome City Apartment PL|h|||Πολυζωΐδου 4|||2n6|4wn|o
+Zeus is Loose|ah|||Κλεισούρας 13|54631||2ln|4yp|o
+colors|h||||||2lx|4xh|o
+thesshostel|ah|||Αγίων Πάντων 12|54629||2og|4u7|o
+Άτλας|h|||Εγνατία 40|546 25||2lw|4xo|o
+Α' Μονιμη|mh|||Εγνατία 57|546 31||2lj|4yi|o
+Αιγαίον|h|||19|||2ma|4x8|o
+Ανατόλια|h|3||Μίκη Θεοδωράκη|||2n8|4wc|o
+Ατλαντίς|h|||Εγνατία 14|||2m6|4x5|o
+Αφροδιτη|h||||||1if|5fu|o
+Ηλύσια|h||||||2m1|4xe|o
+Ιστρον|h||||||3jp|1bf|o
+Μακεδονία Παλλάς|h|5||Μεγάλου Αλεξάνδρου 2|54640||2gg|518|o
+Ξενοδοχείο Αυγούστος|h||||||2mf|4x5|o
+Ξενοδοχείο Βυζάντιο|h||||56510||2ud|547|o
+Ξενοδοχείο Τσαλώνης|h||||||3c6|2cy|o
+Υπηρεσίες|ah|||Αθανασίου Διάκου 1|||2mh|53a|o
+La Place De La Gare Suites|ap||10|Καρυοφύλλη Ι 4|546 27||2n7|4u7|mo
+A' Φοιτητική Εστία (ΑΠΘ)|ap|||Στίλπωνος Κυριακίδη 17|54636||2jm|54r|mo
+Appartement touristique (nom non renseigné)|ap||||||2lb|50n|mo
+Aristotelous Downtown Suites|ap|||Εγνατία 66|54624||2lh|4yg|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Ανδρέα Παπανδρέου 144|||2pr|503|mo
+Avocado Balcony Suites|ap||||||2mb|4wr|mo
+Hôtel (nom non renseigné)|h||||||2kn|4xy|mo
+Hôtel (nom non renseigné)|h||||||1m8|5es|mo
+Hôtel (nom non renseigné)|h||||||2o7|5am|mo
+Hôtel (nom non renseigné)|h||||||37w|27m|mo
+Hôtel (nom non renseigné)|h||||||363|254|mo
+Maison d'hôtes (nom non renseigné)|mh|||Μάρκου Μπότσαρη 12|||2d8|51m|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ολύμπου 113|54635||2lb|50t|mo
+Olvios Lofts @Ladadika|ap|||Ναυμαχίας Ελλης 6|54625||2l1|4wt|mo
+Pyrgiou Suites|ap||||||2pd|4vo|mo
+Savvas mini apartment|ap|||Λυσικράτη 11|54643||2cm|52p|mo
+The White Lotus|ap|||Αγίας Σοφίας 60|||2l9|502|mo
+ZH Luxury Apartments|ap||||||2jw|4zf|mo
+double suites #8|ap||||||2ky|4xt|mo
+Λατομεία Ταγαράδων|ch||||||13z|5qd|mo
+Μπουκλόσπιτο|ap|||Φιλίππου 3|||2m9|4yc|mo
+Υπουργού Φιλίππου Δραγούμη 17|ap|||Φιλίππου Δραγούμη 17|||2la|515|mo

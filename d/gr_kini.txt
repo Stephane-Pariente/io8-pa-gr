@@ -1,0 +1,6 @@
+@gr_kini|0|0|gr|Κίνι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λουμε Ντορο (lume Doro)|h|3|30|Κινι Ανω Συρου|841 00|||||1
+Μπλε Αρμονια (blue Harmony)|h|3|14|Κινι Συρου|841 00|||||1
+Αφροδιτη (aphrodite)|h|2|12|Παρ.ασκληπιου 5|841 00|||||1
+Ηλιοβασιλεμα (sunset)|h|2|9||841 00|||||1

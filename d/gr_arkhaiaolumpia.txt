@@ -1,0 +1,55 @@
+@gr_arkhaiaolumpia|37.3|21.5|gr|Αρχαία Ολυμπία
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αμαλια (amalia)|h|4|147|Ολυμπια(αρχαια)|270 65|||||1
+Αντωνιος (antonios)|h|4|65|Επαρχιακη Οδος Φλοκα|270 65|||||1
+Ολυμπια Παλλας (olympia Palace)|h|4|65|Πραξιτελους-κονδυλη|270 65|||||1
+Αρτι Γκραντ (arty Grand)|h|5|61|Αρχαια Ολυμπια Ηλειας|270 65|||||1
+Ηλις (ilis)|h|3|57|Πραξιτελους Κονδυλη 59|270 65|||||1
+Ξενοδοχειο Ολυμπιακο Χωριο (olympic Village Hotel)|h|4|57|Αρχαια Ολυμπια|270 65|||||1
+Νεδα (neda)|h|3|43|Κ.καραμανλη 1|270 65|||||1
+Ευρωπη (europa)|h|4|42|Αρχαια Ολυμπια|270 65|||||1
+Νεα Ευρωπη (nea Evropi)|h|3|40|Αρχαια Ολυμπια Ηλειας|270 65|||||1
+Κρονιον (kronion)|h|3|24|Τσουρεκα 1|270 65|||||1
+Οινομαος (inomaos)|h|2|23|Αρχαια Ολυμπια|270 65|||||1
+Ολυμπιαν Αλτις (olympian Altis)|h|2|20|Πραξητελους Κονδιλη 89|270 65|||||1
+Πελοψ (pelops)|h|2|18|Αρχαια Ολυμπια|270 65|||||1
+Ηρακλης (hercules)|h|2|13|Τσουρεκακαισπηλιοπουλου|270 65|||||1
+Ποσειδων (possidon)|h|1|10|Αρχαια Ολυμπια|270 65|||||1
+Leonidaion Guest House|h||8|Spiliopoulou 3|27065||2nb|yk|o
+Ερμης (hermes)|h|1|7|Κονδυλη 63|270 65|||||1
+Archaia Sami|mh||||||1o5|v1|o
+Arty Grand Hotel|h||||||2mi|wn|o
+Athina|h||||||29s|zu|o
+Elena guest House|mh||||||28r|xl|o
+Holiday Garden|ah||||||1e6|z4|o
+Hotel Europa|h||||||2n6|x5|o
+Hotel Hermes|h||||||2pa|yx|o
+Jenny|mh||||||1n8|wc|o
+Kaiafas Lake|h|3|||||1l2|zr|o
+Kalogeropoulos|mh||||||1nb|wg|o
+Lalunda|ah||||||24n|103|o
+Neda Hotel|h|||Καραμανλή 1|27065||2nt|yl|o
+Olympia Palace|h||||||2n6|yv|o
+Olympian Altis Hotel|h|||Πραξιτέλη Κονδύλη 89|27065||2p9|yy|o
+Olympic Village|h||||27065||2p7|zf|o
+Olympion Asty Hotel|h||||||2mx|vw|o
+Olympion Village|ah||||||1dx|z7|o
+Paraliako|h||||||183|13p|o
+The Mansion of Dionisos and Dimitra|h||||||2oh|1ed|o
+Βάκχος|h|||Αρχαία Πισα (Μιράκα)|27065||2ny|16i|o
+Διεθνές|h||||||1ft|15i|o
+Κοχύλι|h||||||174|139|o
+Anna Apartments|ap||||||1n5|wh|mo
+Hôtel (nom non renseigné)|h||||||2nl|yi|mo
+Hôtel (nom non renseigné)|h||||||1nj|rt|mo
+Hôtel (nom non renseigné)|h||||||1fm|10c|mo
+Hôtel (nom non renseigné)|h||||||2mh|w0|mo
+Hôtel (nom non renseigné)|h||||||2n7|x5|mo
+Papadimas Apartments|ap||||||17e|13q|mo
+Sideris|ap||||||1o3|ve|mo
+Theodore Apartments|ap||||||1dd|z9|mo
+Villa Argos|ap||||||191|13c|mo
+Αλφειος Καμπινγκ (alfios Camping)|cp|3||Αρχαια Ολυμπια|270 65||||m|1
+Ασφόδελος|ap||||||17s|13r|mo
+Ντιανα (diana)|cp|2||Αρχαια Ολυμπια-χουνες|270 65||||m|1
+Τα Πέτρινα|ch||||||18u|13y|mo

@@ -1,0 +1,12 @@
+@gr_stelida|0|0|gr|Στελίδα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ναξος Γκραντ (naxos Grand)|h|4|54||84300|||||1
+Μαγικο Χωριο Ναξου (naxos Magic Village)|h|3|49|Στελιδα Αγ.αρσενιου Ναξου|843 00|||||1
+Χρυσος Ηλιος (golden Sun)|h|3|41||843 00|||||1
+Καβος (kavos)|h|3|27|Στελιδα Ναξου|843 00|||||1
+Μεσογειος (mediterranean)|h|3|24|Στελιδα Ναξου|843 00|||||1
+Ακρε (akre)|h|2|22|Στελιδα Ναξου|843 00|||||1
+Αρετη Στον Λοφο (virtu On The Hill)|h|4|20||843 00|||||1
+ΚΟΥΡΟΣ ΑΡΤ ΧΟΤΕΛ (KOUROS art hotel)|h|4|17|Στελιδα Ναξου|843 00|||||1
+Μπλε Θαλασσα (blue Sea)|h|2|12||84300|||||1
+Ναξος Ροκ Βιλας (naxos Rock Villas)|h|3|10||84300|||||1

@@ -1,0 +1,4 @@
+@gr_piperies|0|0|gr|Πιπεριές
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γαια Καϊμακτσαλαν (gaia Kaimaktsalan)|h|3|16|Πιπερια Πελλας|584 00|||||1
+Οαση (oassi)|h|1|13||584 00|||||1

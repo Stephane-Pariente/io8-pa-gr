@@ -1,0 +1,3 @@
+@gr_kiato|0|0|gr|Κιάτο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Παππας (pappas)|h|2|44|Σικυωνος 31καισωτηριου Κροκιδα|202 00|||||1

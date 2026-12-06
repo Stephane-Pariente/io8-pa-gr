@@ -1,0 +1,19 @@
+@gr_mouzaki|39.2|21.5|gr|Μουζάκι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Οσκαρ (oscar)|h|3|48|Μουζακι Ζακυνθου|290 92|||||1
+Υακυνθος (yakinthos)|h|3|44|Μουζακι Ζακυνθου|290 92|||||1
+Μουζακι (mouzaki)|h|4|43|Μουζακι Καρδιτσας|430 60|||||1
+Montanema|mh||39||43060||14z|14z|o
+Πορτεγκο (portego)|h|2|29|Μουζακι Ζακυνθου|291 00|||||1
+Σερενιτι Λαξερι Χοτελ Αγριλια (serenity Luxury Hotel Agrilia)|h|3|16||29092|||||1
+Ηρα (hera)|h|2|14||29092|||||1
+Αρχοντικον Ελληνοπυργου (archontikon Ellinopirgou)|h|5|9|Ελληνοπυργος|430 60|||||1
+Πανοραμα (panorama)|h|2|6||430 60|||||1
+Apolis Hotel|h|||Ευρώπης 06|43060||1r2|17v|o
+Babanara|h||||||1zx|wv|o
+Hotel Pyli|h||||||20n|tk|o
+Mouzaki Palace|h||||||1u4|18r|o
+Κεραμαριό|h||||||1mg|t8|o
+Κονάκι|h||||||152|15i|o
+Hôtel (nom non renseigné)|h||||||1u0|1bw|mo
+Hôtel (nom non renseigné)|h||||||1zx|ww|mo

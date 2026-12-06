@@ -1,0 +1,8 @@
+@gr_neaepidauros|0|0|gr|Νέα Επίδαυρος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ελλας (hellas)|h|2|19|Παλαια Επιδαυρος|210 59|||||1
+Αγγελικα Βιλλας (angelika Villas)|h|2|14|Γιαλασι|210 59|||||1
+Αυρα (avra)|h|1|9|Νεα Επιδαυρος|210 54|||||1
+Μαριλενα (marilena)|h|1|7|Νεα Επιδαυρος|210 54|||||1
+Διαμαντης (diamantis)|cp|2|||210 54||||m|1
+Νεα Επιδαυρος (nea Epidavros)|cp|2||Ν.επιδαυρος Αργολιδας|210 54||||m|1

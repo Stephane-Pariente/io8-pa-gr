@@ -1,0 +1,8 @@
+@gr_skalaphourkas|0|0|gr|Σκάλα Φούρκας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ολυμπιον Ηλιοβασιλεμα (olympion Sunset)|h|5|65|Παραλια Φουρκας Χαλκιδικης|630 77|||||1
+Αριστοτελης (aristotelis)|h|1|45|Παραλια Φουρκα Χαλκιδικης|630 77|||||1
+Στουντιο Τζουλιας (julia Studios)|h|2|37||630 77|||||1
+Βενους (venus)|h|1|23|Παραλια Φουρκα Χαλκ/κης|630 77|||||1
+Γκρικ Πραϊντ Σαν Τζορτζιο Απαρτμεντς (greek Pride San Giorgio Apartments)|h|1|19|Παραλια Φουρκας Χαλκιδικης|630 77|||||1
+Ιδεα (idea)|h|1|17|Παραλια Φουρκας|630 77|||||1

@@ -1,0 +1,4 @@
+@gr_sapounakaiika|0|0|gr|Σαπουνακαίικα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γαλαζια Θαλασσα (blue Sea)|h|2|20||223 00|||||1
+Ωκεανις (oceanis)|h|1|14|Παραλια Σαπουνακαιικων|223 00|||||1

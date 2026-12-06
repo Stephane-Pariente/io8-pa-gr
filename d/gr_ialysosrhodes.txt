@@ -1,0 +1,16 @@
+@gr_ialysosrhodes|36.3|28.0|gr|Ialysos, Rhodes
+Afrodite Wing|h||||||y7|160|o
+Apollon Wing|h||||||y6|163|o
+Artemis Wing|h||||||y7|167|o
+Blue Horizon|h||||||y4|16u|o
+Electra Palace Hotel Rhodes|h|4|||||xu|14v|o
+Evani Boutique Hotel|h|||Φερενίκης|||y0|165|o
+Hera Wing|h||||||xr|16i|o
+Ialyssos Bay Suneo Club|h||||||xu|158|o
+Reception|h||||||xz|16c|o
+Sun Beach 1 Hotel|h||||||y5|16f|o
+Sun Beach 2 Hotel Resort|h|||Ialysos beach|85101||xx|16d|o
+Sun Beach Apart Hotel|h|4||Ialysos beach|85101||yb|16e|o
+Sun Beach Holiday Club|h||||||y7|163|o
+The Residence|h|4|||||xy|16k|o
+Zeus Wing|h||||||xr|16b|o

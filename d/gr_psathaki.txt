@@ -1,0 +1,4 @@
+@gr_psathaki|38.8|20.6|gr|Ψαθάκι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Νταλουζ (daluz)|h|4|35|Δωριδος 2|481 00|||||1
+daLUZ Boutique Hotel|h|||Δωρίδος 2|48100||1cw|19u|o

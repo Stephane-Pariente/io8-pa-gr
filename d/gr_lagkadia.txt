@@ -1,0 +1,4 @@
+@gr_lagkadia|0|0|gr|Λαγκάδια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κεντρικον (kentrikon)|h|2|20|Λαγκαδια Αρκαδιας|220 03|||||1
+Λαγκαδια 4 Εποχες (lagadia Four Seasons)|h|3|12||220 03|||||1

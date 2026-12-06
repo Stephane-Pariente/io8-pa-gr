@@ -1,0 +1,5 @@
+@gr_bourboulos|0|0|gr|Βουρβούλος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μαγκμα Ριζορτ Σαντορινη (magma Resort Santorini)|h|5|59||84700|||||1
+Ανεμα Σαντορινη (anema Santorini)|h|4|21|Vourvoulos|84700|||||1
+Βιλλες Σαντορινης (santorini Villas)|h|3|10|Βουρβουλος Σαντορινης|847 00|||||1

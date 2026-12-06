@@ -1,0 +1,3 @@
+@gr_murtia|0|0|gr|Μυρτιά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Νταλλας (dallas)|h|2|6|Κατω Μυρτια Θερμου|300 08|||||1

@@ -1,0 +1,7 @@
+@gr_stauroupole|41.0|24.4|gr|Σταυρούπολη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ζευς Θεσσαλονικη Λαζαρτ (zeus Thessaloniki Lazart)|h|5|97|Κολοκοτρωνη 16|564 30|||||1
+Αρτεμις (artemis)|h|3|11|Μαργαριτη|670 62|||||1
+Nessos|h||||||22z|su|o
+Ξένιος Ζεύς|mh|||Ταξιαρχών|||1j7|2d3|o
+Το Αρχοντικό|mh||||||1il|2d3|o

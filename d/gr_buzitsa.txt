@@ -1,0 +1,10 @@
+@gr_buzitsa|0|0|gr|Βυζίτσα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Στωικος (stoikos)|h|3|16|Βυζιτσα Πηλιου|370 10|||||1
+Αρχοντικο Κοντου (archontiko Kontou)|h|4|10|Βυζιτσα Πηλιου|370 10|||||1
+Σαμπουκο (sabouko)|h|4|10||37010|||||1
+Αρχοντικο Σαντικος (archontiko Santikos)|h|4|8|Βυζιτσα Πηλιου|370 10|||||1
+Θετις (thetis)|h|3|8||370 10|||||1
+Αρχοντικο Καραγιαννοπουλου (archontiko Karagianopoulou)|h|3|6|Βυζιτσα Πηλιου|370 10|||||1
+Σειριος (sirios)|h|4|5|Βυζιτσα Μαγνησιας|370 12|||||1
+Αρχοντικο Μπλανα (archontiko Blana)|h|3|4|Βυζιτσα Πηλιου|370 10|||||1

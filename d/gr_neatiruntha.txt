@@ -1,0 +1,3 @@
+@gr_neatiruntha|0|0|gr|Νέα Τίρυνθα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αμαλια (amalia)|h|4|173|Νεα Τιρυνθα Αργολιδος|211 00|||||1

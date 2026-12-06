@@ -1,0 +1,10 @@
+@gr_maniakoi|40.3|20.9|gr|Μανιάκοι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Διαμαντενιο Ποταμι (diamond River)|h|4|14|Αρμενοχωριου 23|521 00|||||1
+Diamond River Resort & Spa|h|4||Αρμενοχωρίου 23|52100||1jh|2m7|o
+Elanthi Hostel|h||||||1in|2mp|o
+Nostos Hotel|h|||Εγνατίας 118|52100||1kz|2mn|o
+Βάττυνα|mh||||||10v|1i9|o
+Δημοτικός Ξενώνας Χιονάτου|mh||||||1cx|w2|o
+Μούσες|mh||||||1fy|2ga|o
+Ξενώνας Ομορφοκκλησιάς|mh||||||10i|1ow|o

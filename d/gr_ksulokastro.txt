@@ -1,0 +1,12 @@
+@gr_ksulokastro|37.9|22.4|gr|Ξυλόκαστρο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αριων (arion)|h|4|74|Κ.καραμανλη 3|204 00|||||1
+Ριβιερα (riviera)|h|4|44|Αγιου Μακαριου 2|204 00|||||1
+Μιραμαρε (miramare)|h|2|32|Ι.ιωαννου 29|204 00|||||1
+Δε Γκαρντενς Γκαλερυ Χοτελ (the Gardens Gallery Hotel)|h|3|16|Αγιου Μακαριου 1|204 00|||||1
+Βιλλα Κρεολη (villa Kreoli)|h|2|13|Ξυλοκαστρο|204 00|||||1
+Ερμης (hermes)|h|1|13|Ιωαννου 95|204 00|||||1
+Isola Apartments|h||8||||1jt|1at|o
+Κυανη Ακτη (kyani Akti)|h|3|8|Τσαλδαρη 68|204 00|||||1
+Serenity Residence|ap|||Αντωνοπούλου 5|20400||1dk|1qz|mo
+Κτήμα Νοόσφαιρα|ap||||20400||1az|xb|mo

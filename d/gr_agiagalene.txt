@@ -1,0 +1,68 @@
+@gr_agiagalene|34.9|24.5|gr|Αγία Γαλήνη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ειρηνη Μαρε (irini Mare)|h|4|128|Αγια Γαληνη Ρεθυμνης|740 56|||||1
+Παραλος Δε Μαξιν (paralos The Maxine)|h|4|49||74056|||||1
+Φεβρω (fevro)|h|2|49|Αγ.γαληνη Ρεθυμνης|740 56|||||1
+Αρετη (areti)|h|2|43|Αγια Γαληνη Ρεθυμνης|740 56|||||1
+Πετρα (petra)|h|4|34|Αγ.γαληνη Ρεθυμνου|740 56|||||1
+Γλαρος (glaros)|h|2|33|Αγια Γαληνη Ρεθυμνης|740 56|||||1
+Αδωνις 2 (adonis Ii)|h|2|31|Ραφηνα|740 56|||||1
+Νεος Ικαρος (neos Ikaros)|h|3|31|Αγια Γαληνη|740 56|||||1
+Παλατσο Γκρεκο Μπουτικ Ξενοδοχειο (palazzo Greco Boutique Hotel)|h|4|31|Αγια Γαληνη Ρεθυμνου|740 56|||||1
+Ανδρομεδα (andromeda)|h|2|30|Αγια Γαληνη Ρεθυμνου|740 56|||||1
+Αστορια (astoria)|h|2|26|Μπιζανιου 8|740 56|||||1
+Ηλιαχτιδα-σαν Λαιτ (sun Light)|h|3|25|Αγια Γαληνη Ρεθυμνης|740 56|||||1
+Στελλα (stella)|h|3|25|Αγια Γαληνη Ρεθυμνης|740 56|||||1
+Αδωνις (adonis)|h|2|24|Αγια Γαληνη Ρεθυμνου|740 56|||||1
+Πορτο Γαληνη (porto Galini)|h|2|22|Αγ.γαληνη Ρεθυμνου|740 56|||||1
+Sunningdale Bungalows|h||20||||1jf|1io|o
+Γιομα (ghioma)|h|2|20|Αγ.γαληνη Ρεθυμνου|740 56|||||1
+Θαλασσα Γαληνης (galini Mare)|h|2|20|Αγ.γαληνη Ρεθυμνης|740 56|||||1
+Στελλα Αστερι (stella Asteri)|h|1|20||740 50|||||1
+Οστρια (ostria)|h|2|18|Αγια Γαληνη Ρεθυμνης|740 56|||||1
+Παλλαδα (pallada)|h|1|18|Αγ.γαληνη Ρεθυμν.κρητης|740 56|||||1
+Ρεα (rea)|h|2|18|Αγια Γαληνη Ρεθυμνης|740 56|||||1
+Ηρω (iro)|h|1|16|Αγ.γαληνη Ρεθυμνης|740 56|||||1
+Αστηρ (astir)|h|1|14|Αγια Γαληνη Ρεθυμνου|740 56|||||1
+Σκαι Μπητς (sky Beach)|h|3|14|Αγια Γαληνη Ρεθυμνου|740 56|||||1
+Αδωνις Οασις (adonis Oasis)|h|2|11|Αγια Γαληνη Ρεθυμνου Κρητης|740 56|||||1
+Μινως (minos)|h|3|10|Αγια Γαληνη Ρεθυμνης|740 56|||||1
+Hotel Hariklia|h||7|Τυμπάκι - Αγία Γαλήνη|74056||1io|1gh|o
+Rozmari|h||7|Αγία Γαλήνη|74056||1iv|1gh|o
+Adonis|h|||Αγία Γαλήνη|74056||1ix|1gi|o
+Akteon|h||||||1ik|1gd|o
+Antigoni|h||||||1iw|1gg|o
+Erofili Rooms|h||||||1iu|1g7|o
+Hotel Gioma|h||||||1iu|1fl|o
+Hotel Glaros|h||||||1j5|1fq|o
+Hotel Idi|h||||74056||1ir|1gl|o
+Hotel Maxine|h||||||1k2|1iv|o
+Hotel Minos|h||||74056||1ir|1gn|o
+Hotel Rea|h||||||1ii|1g4|o
+Hotel Sky Beach|h||||74056||1j9|1h2|o
+Irini Mare|h||||||1ja|1iw|o
+Iro|h|2|||||1iu|1gb|o
+Kissandros|h||||||1iw|1fk|o
+Little Inn Hotel|h||||||1en|1ut|o
+Manolis|mh||||||1ef|1v4|o
+Neos Ikaros|h||||||1j8|1f6|o
+Palazzo Greco|h||||||1is|1gp|o
+Pela|h||||||1ip|1fv|o
+Petra|h||||||1iw|1g1|o
+Porto Galini|h||||||1j9|1in|o
+Rooms Selena|h||||||1ik|1gc|o
+Stochos|h||||||1j4|1hb|o
+Sunlight|h|2|||||1j0|1fi|o
+Agapitos Apartments|ap||||||1j3|1fu|mo
+Athena|ap||||||1is|1g3|mo
+Christof|ch||||||1ip|1ge|mo
+Diamont|ap||||||1iy|1gx|mo
+Galini Mare|ap||||||1is|1gr|mo
+Galini Rondorf|ap||||||1lv|1kh|mo
+Golden Sun|ap||||||1ee|1uw|mo
+Kalypso|ap||||||1is|1g4|mo
+Panos|ap||||||1iw|1gv|mo
+Romantika|ap||||74056||1ix|1i8|mo
+Stelios|ap||||||1it|1gs|mo
+Αγια Γαληνη (aghia Galini)|cp|2||Αγια Γαληνη Ρεθυμνης|740 56||||m|1
+Μιχαήλ|ap||||||1ip|1gl|mo

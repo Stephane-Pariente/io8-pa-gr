@@ -1,0 +1,3 @@
+@gr_kontias|0|0|gr|Κοντιάς
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Εβγατης (evgatis)|h|3|22|Παραλια Εβγατης|814 00|||||1

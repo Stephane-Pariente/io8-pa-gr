@@ -1,0 +1,7 @@
+@gr_bothonas|0|0|gr|Βόθωνας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Νικκι Μπιτς Ρεζορτ Σαντορινη (nikki Beach Resort Santorini)|h|5|62|Βοθωνας Θηρας (αγια Παρασκευη)|847 00|||||1
+Ολυμπικ Σεντερ (olympic Center)|h|4|45|Βοθωνας Σαντορινης|847 00|||||1
+Καλησπερης (kalisperis)|h|3|32|Βοθωνας Θηρας|847 00|||||1
+Το Καλιτσι (to Kalitsi)|h|4|7|Βοθωνας Θηρας|487 00|||||1
+Εντεν Αϊλαντ (eden Island)|h|5|5||84700|||||1

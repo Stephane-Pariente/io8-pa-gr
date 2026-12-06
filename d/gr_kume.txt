@@ -1,0 +1,9 @@
+@gr_kume|38.4|23.8|gr|Κύμη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μπεης (beis)|h|2|38|Κυμη Ευβοιας|340 03|||||1
+Κοραλι (korali)|h|2|21|Κυμη Ευβοιας|340 03|||||1
+Corali|h||||||1qh|2ge|o
+Panorama|h||||34003||1na|2gj|o
+Valledi Village Hotel|h||||||1qo|2h0|o
+Hôtel (nom non renseigné)|h||||||1s5|2cj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1cn|1il|mo

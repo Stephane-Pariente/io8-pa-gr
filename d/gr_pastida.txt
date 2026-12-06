@@ -1,0 +1,11 @@
+@gr_pastida|36.2|28.0|gr|Παστίδα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κηπος (garden)|h|2|51|Παστιδα Ροδου|851 06|||||1
+Παραδεισος Μαριεττας (marieta's Paradise)|h|2|37|Γραμμου 124|851 06|||||1
+Χριστινα Ονειρικο Χωριο (christina Dream Village)|h|3|22||851 06|||||1
+Marietta Hotel|h||||||1f8|12a|o
+Hilltop Luxury Villa|ap||||||1g4|14u|mo
+MeFomi Villa|ap||||||1c3|16r|mo
+Nama Retreat|ap||||||1fp|12o|mo
+Oliveto Experientia Villa|ap||||||1h9|12v|mo
+Villa Pastida|ap||||||1fg|11n|mo

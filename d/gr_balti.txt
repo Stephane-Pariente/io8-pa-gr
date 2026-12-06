@@ -1,0 +1,3 @@
+@gr_balti|0|0|gr|Βαλτί
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βαλτι (valti)|cp|2|||630 72||||m|1

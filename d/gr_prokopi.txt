@@ -1,0 +1,4 @@
+@gr_prokopi|0|0|gr|Προκόπι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Οσιος Ιωαννης Ο Ρωσσος (osios Ioannis O Rossos)|h|2|58|Προκοπι Ευβοιας|340 04|||||1
+Κανδηλι (kandili)|h|3|9||340 04|||||1

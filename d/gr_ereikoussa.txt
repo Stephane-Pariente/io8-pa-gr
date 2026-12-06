@@ -1,0 +1,3 @@
+@gr_ereikoussa|0|0|gr|Ερεικούσσα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ερεικουσα (erikoussa)|h|2|20|Ερεικουσα Κερκυρας|491 00|||||1

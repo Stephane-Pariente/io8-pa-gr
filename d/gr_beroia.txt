@@ -1,0 +1,21 @@
+@gr_beroia|40.3|21.9|gr|Βέροια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βεροια (veria)|h|2|62|6 Χλμ Βεροιας-ναουσας|591 00|||||1
+Αιγες (aeges)|h|4|58|Νεα Περιφερ.βεροιας-ναους|591 00|||||1
+Μακεδονία|h|4|39|Κοντογεωργάκη 50|59100||1pg|2cv|o
+Μακεδονια (makedonia)|h|3|39|Κοντογεωργακη 50|591 00|||||1
+Βιλλα Εληα (villa Elia)|h|3|31|Εληας 10|591 00|||||1
+Εν Εαρι (en Eari)|h|2|20|Π.μελα  & Μ.καρακωστη|591 00|||||1
+Λοζιτσι (lozitsi)|h|3|12||591 00|||||1
+Βερητας (veritas)|h|4|6|Αριστοτελους 8|591 00|||||1
+Κοκκινο Σπιτι (kokkino Spiti)|h|3|6|Ολγανου 10|591 00|||||1
+Aigon hotel|h||||||1fr|37s|o
+Aigon hotel|h||||||1f7|38g|o
+Boutique Hotel Kokkino Spiti|h||||||1pi|2b5|o
+Hotel Manthos|h|3|||||2jm|45i|o
+Pension Vergina|h||||||1h0|38x|o
+Αιγές Μέλαθρον|h||||||1om|2ey|o
+Βίλλα Ελιά|h||||||1q1|2d3|o
+Εν Έαρι|h|||Λεωφόρος Ανοίξεως 82|591 00||1ql|2db|o
+Ντουκάτα|h||||||1ac|1eh|o
+Hôtel (nom non renseigné)|h||||||1ql|2db|mo

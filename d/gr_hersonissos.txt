@@ -1,0 +1,51 @@
+@gr_hersonissos|35.2|25.2|gr|Hersonissos
+Porto Greco Village Beach Hotel|h|4|316|Kolokotroni 1|70014||us|1jt|o
+Albatros Spa & Resort Hotel|h|4|206||||xx|1gd|o
+Dimitra|h|2|44||||t3|1lj|o
+Elmi Suites Beach Hotel|h|4|38|Kolokotroni 2|70014||ur|1jq|o
+(9110-9120)|h||||||u1|1l0|o
+AKS Annabelle Beach Resort|h||||70014||11o|1ef|o
+Adams|h||||||u1|1jp|o
+Aldemar Knossos Royal|h||||||11l|1ex|o
+Alia Club|h|3||Navarchou Nearchou 20|70014||y0|1h0|o
+Anna Maria Apartments|h||||||11c|1ef|o
+Annabelle Beach Resort|h||||||11s|1ee|o
+Aqua Blu|h|||Oδóς Επιδαυρου|70014||120|1bl|o
+Aquis Silva Beach Hotel|h|||Eleftheriou Venizelou 193|70014||v3|1jg|o
+Creta Maris Beach Resort|h||||70014||yd|1g4|o
+Creta Maris Beach Resort|h|5|||||yi|1fo|o
+Cretan Garden|h||||||11l|1cy|o
+Cretan Garden Apartments|h||||||11u|1cj|o
+Eleonora Boutique Hotel|h|3|||||11r|1bq|o
+Elina Apartments|h||||||x0|1g3|o
+Eri Beach & Village|h||||||uf|1ki|o
+Eri Hotels|ap||||||ud|1ko|o
+Golden Dream Apartments|h|||Anissaras|70014||114|1dz|o
+Haris apartments|h||||||wy|1ge|o
+Hermes (9001-9008)|h||||||tx|1l6|o
+Heronissos Hotel|h|4||Filonidou Zotou 14|70014||xo|1gy|o
+Hersonissos Palace|h||||||xt|1gm|o
+Hotel Galini|h||||||119|1cm|o
+Hotel Theodora|h||||||tg|1l2|o
+Infinity Blue Boutique Hotel and Spa|h|||Dedalou 9|70014||y0|1gi|o
+Kassavetis Center - Hotel Studios & Apartments|h||||||wu|1h3|o
+Kreta Natur Apartments|h|3|||||114|1ck|o
+Manos Maria hotel|h||||||xv|1gf|o
+Marianna Hotel|h|2|||||xo|1gd|o
+Mitsis Cretan Village|h|4|||||123|1di|o
+Mitsis Royal Mare|h|5|||||11e|1dx|o
+Mitsis Selection Laguna|h|5|||||12f|1ck|o
+Neptune apts|h||||||uz|1jp|o
+Onira Suite Dreams|h||||||10g|1c0|o
+Pollis Hotel|h||||||xj|1gv|o
+Star Beach City|h||||||to|1ki|o
+Star Beach Village|h||||||tx|1l8|o
+Star Beach Village & Water Park|h||||||tt|1kv|o
+Villa Sonia|h|||Navarchou Nearchou 18|70014||y2|1gy|o
+Zorbas|h|2|||||y0|1h6|o
+anna maria village|h||||||11b|1ec|o
+Artemis Apartments|ap||18|Kosti Palama 5|||xo|1gr|mo
+Hôtel (nom non renseigné)|h||||||x7|1gf|mo
+Hôtel (nom non renseigné)|h||||||11p|1ef|mo
+Hôtel (nom non renseigné)|h||||||tt|1js|mo
+Simple hersonissos sun (vasso)|ap||||||wv|1g4|mo

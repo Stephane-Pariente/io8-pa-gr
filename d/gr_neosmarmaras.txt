@@ -1,0 +1,66 @@
+@gr_neosmarmaras|39.9|23.6|gr|Νέος Μαρμαράς
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Μελιτων (meliton Beach)|h|5|486|Νεος Μαρμαρας Χαλκιδικης|630 81|||||1
+Ποσειδων (possidon)|h|4|138|Νεος Μαρμαρας Χαλκιδικης|630 81|||||1
+Sun Set|h|2|46||||1jz|1cz|o
+Ηλιοβασιλεμα (sunset)|h|2|43|Νεος Μαρμαρας Χαλκιδικης|630 81|||||1
+Αρετη (areti)|h|2|40|Παρθενωνας Ν.μαρμαρα Χαλκιδικης|630 81|||||1
+Κελυφος (kelyfos)|h|4|40|Ν.μαρμαρας Χαλκιδικης|630 81|||||1
+Μιρα Μαρε (miramare)|h|2|40|Παραδεισος|630 81|||||1
+Μελιτων Ινν (meliton Inn)|h|3|30|Ν.μαρμαρας Χαλκιδικης|630 81|||||1
+Βιλλα Γαληνη (villa Galini)|h|5|29|Νεος Μαρμαρας Χαλκιδικης|630 81|||||1
+Ανεσις (anessis)|h|2|27||630 81|||||1
+Αστερι Παραδεισου (star Paradise)|h|3|26|Ν.μαρμαρας Χαλκιδικης|630 81|||||1
+Ντιρε (dire)|h|1|24|Νεος Μαρμαρας Χαλκ/κης|630 81|||||1
+Κηπος Παραδεισου (paradise Garden)|h|2|22|Παραδεισος Ν.μαρμ.χαλκιδ.|630 81|||||1
+Αστρι (astri)|h|1|20||630 81|||||1
+Μπαρα (bara)|h|3|20||630 81|||||1
+Βιλλα Καραβιτσι (villa Karavitsi)|h|2|19|Ν.μαρμαρας Χαλκιδικης|630 81|||||1
+Ραχωνα (rachona)|h|1|19|Ν.μαρμαρας Χαλκιδικης|630 81|||||1
+Πετουνια (petounia)|h|2|18|Ν.μαρμαρας Χαλκιδικης|630 81|||||1
+Αρια Σισαϊντ Ριτριτ (aria Seaside Retreat)|h|3|17|Ν.μαρμαρας Χαλκιδικης|630 81|||||1
+Κλειω (cleo)|h|2|17|Ν.μαρμαρας Χαλκιδικης|630 81|||||1
+Ολυμπος (olympos)|h|1|17|Ν.μαρμαρας Χαλκιδικης|630 81|||||1
+Ακρωτηρι (akrotiri)|h|1|16|Ν.μαρμαρας Χαλκιδικης|630 81|||||1
+The Roses|h||15||||1l5|1d2|o
+Γλυκο Σπιτι (sweet Home)|h|2|15|Ν.μαρμαρας Χαλκιδικης|630 81|||||1
+Καζα Ντι Εστελα (casa Di Estella)|h|2|15||630 81|||||1
+Μαρμαρας (marmaras)|h|2|15|Ν.μαρμαρας Χαλκιδικης|630 81|||||1
+Ελληνικο Σπιτι (helliniko Spiti)|h|2|14|Νεος Μαρμαρας Χαλκ/κης|630 81|||||1
+Ιωαννα (ioanna)|h|1|13||630 81|||||1
+Πανοραμα (panorama)|h|2|13|Νεος Μαρμαρας Χαλκιδικης|630 81|||||1
+Παπαγαλος (papagalos)|h|2|13||630 81|||||1
+Παρθενωνας (parthenonas)|h|4|11|Νεος Μαρμαρας Χαλκιδικης|630 81|||||1
+Πελλα (pella)|h|1|10|Νεος Μαρμαρας Χαλκιδικης|630 81|||||1
+Σπιτι Του Ζεππου (zeppo's House)|h|2|10||630 81|||||1
+To Kastro|h||7|Beach Road|63081||1fd|1hi|o
+Αμυντας (amyntas)|h|3|6||63081|||||1
+Adriana's House|mh|||Γράμμου 81|||1hc|1gb|o
+Aegean Blue|mh||||||1hy|1fu|o
+Areti|h||||||1k6|1d0|o
+Bara|h||||||1jv|1cw|o
+Clio|h||||||1hy|1fq|o
+Hotel Marmaras|ap||||||1i5|1d7|o
+Hotel Miramare|h||||||1ke|1cz|o
+House Mistral|h||||||1iv|1eq|o
+House Roula|ah||||||1hl|1fz|o
+Kelyfos Hotel|h||||||1f0|1lg|o
+Likithos Village|h||||63081||x5|1r6|o
+Meliton Inn|h||||||1k2|1cy|o
+Paradise Holiday|h||||||1lb|1cx|o
+Pella Hotel|h|||Παρθενώνος|63081||1id|1dp|o
+Porto Carras Grand Resort|h||||||1cl|1ig|o
+Porto Carras Meliton|h||||63081||1d7|1hk|o
+Poseidon Village|h||||||yq|1sk|o
+Regos|h||||||1k8|1cz|o
+Saint George Hotel|h||||||xx|1oz|o
+Sithonia|h||||||1e4|1ht|o
+Sithonia RS|mh||||||1ic|1db|o
+michel-mar|mh|||paradeisos|||1kh|1d7|o
+KisKis|ap||||||xc|1ra|mo
+Simonitiko Apartments|ap||||||14g|1np|mo
+Vista Luxury Suites Paradisos|ap||||||1k5|1db|mo
+Αρετη (areti)|cp|3||Νεος Μαρμαρας Χαλκιδικης|630 81||||m|1
+Καστελλο (castello)|cp|3||Νεος Μαρμαρας Χαλκιδικης|630 81||||m|1
+Πανος (panos)|cp|2|||630 74||||m|1
+Σταυρος (stavros)|cp|2|||630 81||||m|1

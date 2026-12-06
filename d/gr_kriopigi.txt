@@ -1,0 +1,6 @@
+@gr_kriopigi|39.9|23.3|gr|Kriopigi
+Alexander the Great Beach Hotel|h||208|Κρυοπηή|63075||169|1ar|o
+Forest Park Hotel|h|3|||||167|19q|o
+Palladium Hotel|h||||||16n|19j|o
+Poseidon View|h||||||14s|1ck|o
+Villa Pefka|h||||||14w|1cc|o

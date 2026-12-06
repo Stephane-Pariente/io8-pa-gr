@@ -1,0 +1,5 @@
+@gr_agkhialos|0|0|gr|Αγχίαλος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλεξανδρος (alexandros)|h|3|76|Αγχιαλος Θες/νικης|570 11|||||1
+Σιβρης Χοτελ Περινθος (sivris Hotel Perinthos)|h|4|67||570 08|||||1
+Κορνηλιος Παλλας (kornilios Palace)|h|4|50|14χλμ.θες/κης-χαλκηδονας|570 11|||||1

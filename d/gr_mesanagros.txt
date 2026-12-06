@@ -1,0 +1,7 @@
+@gr_mesanagros|35.8|27.8|gr|Μεσαναγρός
+Filoxenia Villas - Agnes|h||4||||1fv|t3|o
+Filoxenia Villas - Alex|mh||4||||1fw|t3|o
+Cedrus and Sea Beachfront House|mh||||||1fx|ta|o
+Villa Dimitra|ap||||||1ft|sz|mo
+Villa Dyonis|ap||||||1fp|sx|mo
+Villa Olympia|ap||||||1gl|t5|mo

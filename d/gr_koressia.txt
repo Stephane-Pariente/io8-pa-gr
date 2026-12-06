@@ -1,0 +1,9 @@
+@gr_koressia|0|0|gr|Κορησσία
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πορτο Κεα Σουϊτες (porto Kea Suites)|h|5|38|Αγ.γεωργιος Κορησσιας Κεας|840 02|||||1
+Καρθαια (karthea)|h|2|35|Κορησια Κεας|840 02|||||1
+Η Τζια Μας (i Tzia Mas)|h|2|24||840 02|||||1
+Λαμπερη Ζωη (lamberi Zoi)|h|3|20||840 02|||||1
+Κορησσια (korissia)|h|1|16|Κορησσια Κεας|840 02|||||1
+Κεα Μπλισς (kea Bliss)|h|3|10||840 02|||||1
+Αιγις Σουιτες Κεα (aigis Suites Kea)|h|4|9||84002|||||1

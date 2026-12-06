@@ -1,0 +1,4 @@
+@gr_neaerakleia|0|0|gr|Νέα Ηράκλεια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Φιλοξενια Ν. Ηρακλεια (filoxenia N. Iraklia)|h|1|23|Ν.ηρακλεια Χαλκιδικης|630 80|||||1
+Ηρακλεια Σουιτες (heraclia Suites)|h|3|22||63080|||||1

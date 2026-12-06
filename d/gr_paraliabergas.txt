@@ -1,0 +1,4 @@
+@gr_paraliabergas|0|0|gr|Παραλία Βέργας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μεσσηνιαν Αϊκον (messinian Icon)|h|5|38|Evaggelistrias 89-91, Káto Vérga|24100|||||1
+Φωτεινη (fotini)|h|3|35|Τερμα Ναυαρινου|24100|||||1

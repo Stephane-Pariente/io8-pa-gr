@@ -1,0 +1,63 @@
+@gr_agiapelagia|35.3|24.8|gr|Αγία Πελαγία
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αουτ Οφ Δε Μπλου Ριζορτ (out Of The Blue Resort)|h|5|490|Αγ.πελαγια Ηρακλειου|715 00|||||1
+Το Παραθαλασσιο (sea Side)|h|5|278|Αγια Πελαγια Ηρακλειου|715 00|||||1
+Πανοραμα (panorama)|h|4|209|Αγ.πελαγια Ηρακλειου|715 00|||||1
+Πενινσουλα (peninsula)|h|4|204|Αγ.πελαγια Γαζιου Ηρακλειου Κρητης|715 00|||||1
+Γαλαζιος Κολπος (blue Bay)|h|4|128|Κυλληνης 8|713 05|||||1
+Αλεξαντερ Χαουζ (alexander House)|h|4|99|Αγ.πελαγια Ηρακλειου Κρ.|715 00|||||1
+Φιλοξενια (filoxenia)|h|3|50|Αγ.πελαγια Κυθηρων|802 00|||||1
+Γαλαζιος Κολπος Ανεξ (blue Bay Annex)|h|4|45|Αγ.πελαγια Ηρακλ.κρητης|715 00|||||1
+Ιριδα (irida)|h|4|41|Ταχ.θυριδα 1172|715 00|||||1
+Πενινσουλα Ρεσορτ (peninsula Resort)|h|3|40|Αγια Πελαγια Ηρακλειου|715 00|||||1
+Κυθεα Θερετρον (kythea Resort)|h|4|32|Αγια Πελαγια Κυθηρων|801 00|||||1
+Περλα (perla)|h|3|32|Αγια Πελαγια Ηρακλειου|715 00|||||1
+Βεναρδος (venardos)|h|3|28|Αγια Πελαγια Κυθηρων|802 00|||||1
+Καστελλο “ινφινιτι” Σουιτες (castello Infinity Suites)|h|5|28||71500|||||1
+Πελαγια-αφροδιτη (pelagia-afroditi)|h|3|26|Αγια Πελαγια Κυθηρων|802 00|||||1
+Ρομαντικα Απαρτμεντς (romantica Apts)|h|3|24||801 00|||||1
+Σκαλα (scala)|h|4|23|Αγ.πελαγια Αχλαδας Ηρακλειου|715 00|||||1
+Ανατολη (anatoli)|h|3|21||801 00|||||1
+Ανατολη (anatoli)|h|2|18|Αγια Πελαγια Κρητης|715 00|||||1
+Ανεσις (anesis)|h|3|18||802 00|||||1
+Θαλεια Μπλουμ Βιλλα Απαρτμεντς (thalia Bloom Villa Apartments)|h|2|18|Αγια Πελαγια Ηρακλειου|715 00|||||1
+Μαρου (marou)|h|4|16|Αγ.πελαγια Κυθηρων|802 00|||||1
+Ρομαντικα Ιι (romantica Ii)|h|3|16||802 00|||||1
+Υδροχοος (aquarius)|h|3|15|Αγια Πελαγια Ηρακλειου|715 00|||||1
+Ιριδα (irida)|h|3|13|Αγια Πελαγια Κυθηρων|802 00|||||1
+Renia Studios|h|3|10|Arkadiou|71500||tm|1o5|o
+Ειρηνη (irini)|h|2|10|Αγια Πελαγια Ηρακλειου|715 00|||||1
+Εννεα Μουσες (ennea Mousses)|h|2|10||801 00|||||1
+Κυθερεια (kytheria)|h|1|10|Αγ.πελαγια Κυθηρων|802 00|||||1
+Λειντι Μ (lady M.)|h|1|3||715 00|||||1
+1001-1030|h||||||vu|1ow|o
+901-939|h||||||vu|1od|o
+Alexander House|h||||||u2|1o6|o
+Attalos Studios & Apts|h||||||te|1mv|o
+Belvedere|h||||||tc|1o6|o
+Blue Bay|h|4|||||w6|1o0|o
+Capsis|h||||||ua|1ol|o
+Creta Sun|h||||||tu|1my|o
+Eva|h||||||tj|1oc|o
+Eva Mare Hotel & Suites ADULTS ONLY|h|||Psaromoura Beach|71500||vo|1oj|o
+Fodele Beach & Water Park Holiday Resort|h||||||sd|166|o
+Hotel Thalia|h||||||uq|1ni|o
+Hôtel Ambelos|h||||||wf|1m3|o
+Joanna apts|h|||Kapetan Michali|71500||tm|1od|o
+Maison Meltem|h||||||ug|1hx|o
+Marel apartments|h||||||to|1ob|o
+Miss Soula|h||||||tu|1o6|o
+Nicolas Villas 3*|h||||||w2|1kx|o
+Nymphes Luxury Apartments|h||||||uk|1nq|o
+Out of the Blue|h|5|||||ud|1ou|o
+Pelagia Bay|h||||||uu|1n3|o
+Sea Side Resort & Spa|h|5|||||wy|1oo|o
+Sirena apartments|h||||||to|1of|o
+Sirena apts|h||||||to|1oe|o
+Thania Studios|h||||||tf|1oj|o
+Zorbas Apartments & Studios|h||||||tj|1oe|o
+Όραντζ|h||||||s9|176|o
+Amazona|ap||||71500||u4|1o2|mo
+Evita Apartments|ap||||||v7|1o6|mo
+Hôtel (nom non renseigné)|h||||||tk|1oi|mo
+Maison d'hôtes (nom non renseigné)|mh||||||u5|1pr|mo

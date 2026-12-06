@@ -1,0 +1,27 @@
+@gr_mpatsi|37.7|24.6|gr|Μπατσί
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χρυση Ακτη (chryssi Akti)|h|3|61|Μπατσι Ανδρου|845 03|||||1
+Επαμεινωντας Θεα & Θαλασσα (epaminondas-view & Sea)|h|3|47|Μπατσι Ανδρου|845 03|||||1
+Ανερουσα Μπητς (aneroussa Beach)|h|3|30|Απροβατο Μπατσιου Ανδρου|845 01|||||1
+Αγιος Γεωργιος (st George)|h|2|22||845 00|||||1
+Καρανασος (karanassos)|h|2|22|Μπατσι Ανδρου|845 03|||||1
+Γαλαζιος Κολπος (blue Bay)|h|2|21|Δελαβογιας|845 01|||||1
+Κρινος (krinos)|h|3|17|Μπατσι Ανδρου|845 00|||||1
+Μελτεμι (meltemi)|h|1|15|Μπατσι Ανδρου|845 03|||||1
+Amorani studio|h||||||17e|1gi|o
+Aneroussa Beach|h||||||152|1h5|o
+Belvedere|h||||||186|1du|o
+Blue Bay Hotel|h||||||15c|1h4|o
+Cavo Doro|mh||||||186|1e9|o
+Chryssi Akti Hotel|h||||||186|1fg|o
+Dora I|h||||||17c|1gd|o
+Elpida studios|h||||||17i|1dg|o
+Iliades Luxury Boutique Suites&Pools|h|||Epar.Od. Androu-Mpatsiou|845 02||19x|1eb|o
+Karanasos|h|||Batsion 845|||18e|1ew|o
+Mare Blue|h||||||1aj|1c6|o
+Mare Vista Hotel|h||||||180|1dy|o
+Villa Nefeli|h||||||17g|1gg|o
+Καντούνι|mh||||||188|1ec|o
+Το Γαλάζιο|h||||||17x|1e8|o
+Maison d'hôtes (nom non renseigné)|mh||||||16p|1g7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||14l|1h8|mo

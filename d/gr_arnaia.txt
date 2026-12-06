@@ -1,0 +1,15 @@
+@gr_arnaia|40.3|23.4|gr|Αρναία
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κονακι (konaki)|h|3|18|Αρναια Χαλκιδικης|630 74|||||1
+Πρασινο Χωριο (green Village)|h|2|14||630 74|||||1
+Οικια Μητσιου (ikia Mitsiou)|h|3|9|Αρναια Χαλκιδικης|630 74|||||1
+"Αλεξάνδρου"|mh||||||1g4|1if|o
+Green Village|h||||||1gp|1e5|o
+Ελατόδασος|mh||||||146|vy|o
+ΚΕΔΡΟΣ Αυτοδιαχειριζόμενες κατοικίες μέσα στο δάσος|mh||||||1rs|299|o
+Κονάκι|h||||||1go|1k3|o
+Οικία Μήτσιου|h||||63074||1fo|1i0|o
+Χάνι Αγραμάδα|mh||||||18f|1yn|o
+Χοροστάσι|mh||||||1g4|1ic|o
+Hôtel (nom non renseigné)|h||||||1g8|1uc|mo
+Hôtel (nom non renseigné)|h||||||1go|1e8|mo

@@ -1,0 +1,4 @@
+@gr_ermione|0|0|gr|Ερμιόνη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αμανζοε (amanzoe)|h|5|94|Αγιος Παντελεημονας Ερμιονιδας|213 00|||||1
+Ακτη (akti)|h|1|6||210 51|||||1

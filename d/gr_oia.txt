@@ -1,0 +1,93 @@
+@gr_oia|36.3|25.2|gr|Οία
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ανδρωνης Αρκαδια (andronis Arcadia)|h|5|56||84702|||||1
+Σαντο Πιουρ (santo Pure)|h|5|55|Οια Σαντορινη|84700|||||1
+Σαντο Μαϊν (santo Mine)|h|5|37||84702|||||1
+Σουλης (soulis)|h|2|37|Κουλουμπος|847 00|||||1
+Αιθριο Σαντορινης (aethrio Santorinis)|h|4|34|Οια Σαντορινης|847 02|||||1
+Επιτομη Σουιτες (epitome Suites)|h|5|32||84702|||||1
+Περιβολας (perivolas)|h|5|32|Οια Σαντορινης|847 02|||||1
+Μυστικ (mystique)|h|5|27|Οια Θηρας|847 00|||||1
+Κατοικιες (katikies)|h|5|25|Οια Θηρας|847 02|||||1
+Επιτομη (epitome)|h|5|24||84702|||||1
+Κυρηνη (kirini)|h|5|22|Οια Θηρας|847 02|||||1
+Ουαϊτ Περλ Λαοκαστη Σουιτες (white Pearl Laokasti Suites)|h|4|22|Οια Θηρας|847 02|||||1
+Καναβες Οια Σουιτες (canaves Oia Suites)|h|5|21||847 02|||||1
+Τερρα Βερντε Οια (terra Verde Oia)|h|2|20|Οια Θηρας|847 02|||||1
+Ανδρωνης (andronis)|h|3|19|Οια Θηρας|847 00|||||1
+Οιας Μιστ (oia's Myst)|h|4|19||84702|||||1
+Μανκεϊβ Σανκτουμ Καλντερα Σουιτες (mancave Sanctum Caldera Suites)|h|5|17||84702|||||1
+Σαντορινη Σικρετ Σουιτες (santorini Secret Suites)|h|5|17||84702|||||1
+Απεραντο Σουιτς (aperanto Suites)|h|4|16||84700|||||1
+Δουκατο (ducato)|h|4|16||84700|||||1
+Ανεμομυλος (anemomylos)|h|2|15|Οια Θηρας|847 02|||||1
+Καναβες Ενα (canaves Ena)|h|5|15|Οια Σαντορινης|847 02|||||1
+Νοστος (nostos)|h|4|15|Οια Θηρας|847 02|||||1
+Περλα (perla)|h|5|15|Οια Θηρας|847 02|||||1
+Μυστικ Σουιτες (mystique Suites)|h|4|13|Οια Θηρας|847 00|||||1
+Λαμπετια Βιλλας (lampetia Villas)|h|4|12|Οια Θηρας|847 00|||||1
+Ριμιδα (rimida)|h|4|12|Οια Θηρας|847 02|||||1
+Armenaki|h||11||84702||18r|1cr|o
+Παραδεισος (paradissos)|h|1|10|Οια Θηρας|847 02|||||1
+Αρμενη (armeni)|h|3|9|Οια Θηρας|847 02|||||1
+Φαναρι Βιλλες (fanari Villas)|h|4|9|Γαρμπινοι Μυλοι|847 00|||||1
+Ανδρωνης Λουξουρυ Σουιτες (andronis Luxury Suites)|h|5|8|Οια Θηρας|847 00|||||1
+Χελιδονια (helidonia)|h|4|7|Οια Θηρας|847 00|||||1
+Χομ Σαντορινη (hom Santorini)|h|4|7||84702|||||1
+Αμπις (abyss)|h|5|6||84700|||||1
+Γκαμπιανος (gabbiano)|h|4|6|Οια|847 00|||||1
+Κυκλαντια (cycladoia)|h|4|6|Οια Θηρας|847 02|||||1
+Σικρετ Λετζεντ Σουιτς (secret Legend Suites)|h|5|6||84702|||||1
+Ειρηνη (irene)|h|3|5|Οια Θηρας|847 02|||||1
+Ζωη (zoe)|h|3|5|Οια Θηρας|847 02|||||1
+Καπετανοσπιτο 1864 (the Sea Captain's House)|h|4|5|Οια Θηρας|847 02|||||1
+Οναρ Βιλες (onar Villas)|h|3|5|Οια Κυκλαδων|847 00|||||1
+Βιλλες Χρυσου Ηλιοβασιλεματος Ι (golden Sunset Villas I)|h|3|4|Οια Θηρας|847 00|||||1
+Μελαχρινος (melahrinos)|h|4|4|Οια Θηρας|847 02|||||1
+Aristos Life|h||2||||18n|1cb|o
+Βιλλες Χρυσου Ηλιοβασιλεματος (golden Sunset Villas)|h|3|2|Οια Θηρας|847 02|||||1
+Κεντρικο Χοστελ Οια (central Hostel Oia)|h||1||84702|||||1
+Adorno Oia Suites|h||||847 02||1a5|1dg|o
+Aethrio Hotel Oia|h||||||192|1ct|o
+Alta Mare by Andronis|h|||Οία|847 02||18y|1dn|o
+Ambelia Traditional Villa|h||||||19g|1hm|o
+Ambition Suites|h||||||18w|1f4|o
+Andronis Boutique|h||||||190|1df|o
+Andronis Luxury Suites|h||||||18z|1e2|o
+Anemomilos|h||||||193|1fp|o
+Aris Caves|h||||||18u|1d6|o
+Aspaki by Art Maisons|h||||847 02||18s|1cy|o
+Best Western|h||||||18y|1co|o
+Canaves Oia Suites|h||||||18x|1ev|o
+Danae Suites|mh||||||19v|1hv|o
+Elea Resort - adults only|h||||||1a6|1bx|o
+Esperas Hotel Oia|h|4|||84702||18r|1bv|o
+Evanthia Best View Suites|h||||||11m|14f|o
+Fanari Villas|h||||||18s|1bx|o
+Hector Cave House|h||||||18o|1c7|o
+Klostrá Hotel - Foinikia Oias|h|||Φοινικιά|847 02||19i|1ic|o
+Lioyerma Cave Villa & Hot Tub|h||||||18u|1bq|o
+Mancave Sanctum Caldera Suites|h|||Νικολάου Νομικού|847 02||192|1e3|o
+Marizan Caves & Villas|h||||84700||18x|1bm|o
+MaryLou John villas|h||||||193|1em|o
+Menias Cave House|h||||||18s|1ci|o
+Myst Boutique Hotel Santorini|h|||Tholos|847 02||1b5|1dl|o
+Onar Villas|h||||84702||190|1fg|o
+Opsis Cave House|h|||Nikolaou Nomikou, Oia 84702|||18r|1cd|o
+Santo Mine Oia Suites|h||||847 02||197|1bh|o
+Tramonto Secret Villas|h||||847 02||196|1co|o
+Vogue Suites|h||||847 02||18s|1cf|o
+Zacharo Rooms (Jimmy's)|mh||||||10e|141|o
+gemini cave villa|h|||finikia la foinikia|84700||19i|1i7|o
+Aplai Dome|ap||||||1a7|1dh|mo
+Chelidonia Luxury Suites|ap||||||18z|1d5|mo
+Chelidonia Traditional Villas|ap|||Nikolaou Nomikou|84702||18z|1d5|mo
+Elias Cave House 270o Caldera View Oia|ap|||658|84702||18p|1cd|mo
+Georgis Apartments|ap|||Finikia|84702||19f|1id|mo
+Hôtel (nom non renseigné)|h||||||18y|1bp|mo
+Ianthe Apartments & Villa|ap||||||193|1fe|mo
+Kastro Oia Houses|ch||||84702||18m|1c4|mo
+Oia's Sunset appartements|ap||||||195|1cx|mo
+Terracotta Sunset Suites|ap|||Eparchiaki Odos Firon-Oias|84702||197|1dz|mo
+The Dream Santorini|ap||||84702||18q|1cd|mo
+The San (new: '26.08.20.-)|ap||||847 02||18s|1ca|mo

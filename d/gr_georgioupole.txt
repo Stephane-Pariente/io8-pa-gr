@@ -1,0 +1,83 @@
+@gr_georgioupole|35.2|24.1|gr|Γεωργιούπολη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Πιλοτος Θερετρον (pilot Beach Resort)|h|5|455|Γεωργιουπολη Χανιων|730 07|||||1
+Ανεμος Μεγαλο Πολυτελες Θερετρο (anemos Luxury Grand Resort)|h|5|240||73007|||||1
+Παλατι Βανταρις (vantaris Palace)|h|4|225|Γεωργιουπολη Χανιων|730 07|||||1
+Παλατι Μυθου (mythos Palace)|h|5|206|Γεωργιουπολη Χανιων|730 07|||||1
+Μαρε Μοντε (mare Monte)|h|4|200|Γεωργιουπολη Χανιων|730 07|||||1
+Ακτη Βανταρης (vantaris Beach)|h|4|169|Γεωργιουπολη Χανιων|730 07|||||1
+Ελυρος Θαλασσα (eliros Mare)|h|5|143|Γεωργιουπολη Χανιων|730 07|||||1
+Γεωργιουπολη Ρηζορτ (georgioupolis Resort)|h|5|142|Καβρος|730 07|||||1
+Φερενικη (fereniki)|h|3|133||73007|||||1
+Ακτη Δελφινα (delfina Beach)|h|4|111|Γεωργιουπολη Χανιων|730 07|||||1
+Γεωργιουπολης  Σουιτες (georgioupolis Suites)|h|5|104||73007|||||1
+Γεια Σου Κρητη (yassu Kriti)|h|2|100|Καβρος|730 07|||||1
+Καβρος Γκαρντεν (kavros Garden)|h|2|87|Καβρος|730 07|||||1
+Βενταλε Αϊλαντ Μπριζ Ρεζορτ (ventale Island Breeze Resort)|h|5|85||73007|||||1
+Κορισσια Αρμονια Χοτελ (corissia Harmony Hotel)|h|4|76||73007|||||1
+Πριγκιπισσα Κορισσια (corissia Princess)|h|4|69|Γεωργιουπολη Αποκ.χανιων|730 07|||||1
+Κορισσια (korissia)|h|4|64|Γεωργιουπολη Χανιων|730 07|||||1
+Σπιτι Της Αννας (anna's House)|h|2|59|Γεωργιουπολη Χανιων|730 07|||||1
+Ακτη Γεωργιουπολη (georgioupolis Beach)|h|4|52|Γεωργιουπολη Χανιων|730 07|||||1
+Δελφινα (delfina)|h|4|50|Καβρος|730 07|||||1
+Μυθολογια (mithology)|h|2|47|Γεωργιουπολη Χανιων|730 07|||||1
+Φερενικη Α’ (ferenikh A')|h|3|45|Γεωργιουπολη Χανιων|730 07|||||1
+Epos Luxury Hotel|h|5|42||73007||18y|196|o
+Επος Λαξερι Μπιτς Χοτελ (epos Luxury Beach Hotel)|h|5|42||73007|||||1
+Χρυσος Κολπος (golden Bay)|h|2|38||730 07|||||1
+Ρομαντικα (romantika)|h|1|37||730 07|||||1
+Νοσταλγια (nostalgie)|h|2|36|Γεωργιουπολη Χανιων|730 07|||||1
+Παπαδακης (papadakis)|h|2|33|Γεωργιουπολη Χανιων|730 07|||||1
+Λαβυρινθος (lavyrinthos)|h|2|30|Γεωργιουπολη Χανιων|730 07|||||1
+Πιλοτος Αμφορα (pilot Amphora)|h|5|30||73007|||||1
+Κηπος Βανταρης (vantaris Garden)|h|1|28|Καβρος|730 07|||||1
+Αθηνα (athina)|h|3|25|Γεωργιουπολης Χανιων|730 07|||||1
+Εκο (e.k.o.)|h|2|22|Γεωργιουπολη Χανιων|730 07|||||1
+Αφροδιτη (afroditi)|h|2|19|Γεωργιουπολη Χανιων|730 07|||||1
+Νικολας (nikolas)|h|2|18|Γεωργιουπολη Χανιων|730 07|||||1
+Ταρρα (tarra)|h|2|18|Γεωργιουπολη Χανιων|730 07|||||1
+Μαρε Μπλου & Σουιτς (mare Blue & Suites)|h|1|16||730 07|||||1
+Δροσια (drossia)|h|2|12|Γεωργιουπολη Χανιων|730 07|||||1
+Φως Του Ηλιου (sun Light)|h|2|11||730 07|||||1
+Ροδανθη (rodanthi)|h|3|4||730 07|||||1
+Corissia Harmony|h||||||18x|18w|o
+Corissia Princess|h||||||18q|19g|o
+Georgioupolis Beach Hotel|h||||||19f|18t|o
+Haris Studio's - Apartments|h||||||191|18j|o
+Hotel Athena|ap||||||188|18p|o
+Hotel Drosia|ap||||||19a|185|o
+Labyrinthos|h||||||189|18k|o
+Mare Monte Beach Hotel|h||||||17q|1bp|o
+Mare blue & suites|h|4|||||18m|19k|o
+Mare boutique hotel|h||||||18x|198|o
+Mytologia|h||||||197|182|o
+Paradise Hotel|h||||||198|184|o
+Pilot Amphora|h|5|||||193|183|o
+Pilot Beach Resort|h||||||172|1c8|o
+Summer Beach|h||||||18j|18y|o
+Sun Light Hotel|ap||||||191|196|o
+Tarra|h||||||196|18w|o
+Zorbas Lifestyle Hotel|h||||||194|18q|o
+Aetherion|ap||||||193|18v|mo
+Andy's Holidays|ap||||||191|18r|mo
+Appartement touristique (nom non renseigné)|ap||||||19a|18o|mo
+Appartement touristique (nom non renseigné)|ap||||||18o|18h|mo
+City Nest Apartments|ap||||||19f|18e|mo
+Deep Blue Sea|ap||||||18w|198|mo
+Egeon Apts|ap||||||19f|18d|mo
+Eko Suites|ap||||||18e|192|mo
+Eligas apartments|ap||||||19c|18o|mo
+Glaros|ap||||||18r|18q|mo
+Kokalas Resort|ap||||||187|18y|mo
+Leonidas Apartments|ap||||||18g|18z|mo
+Mouragio Apts|ap||||||19e|18n|mo
+Nostalgie|ap||||||18g|18k|mo
+Papadakis studios - apts|ap||||||18w|18r|mo
+Plaza suites|ap||||||194|18g|mo
+River Side Studios & Apartments|ap||||||19e|18h|mo
+Romantica apartments|ap||||||18l|18i|mo
+Venus Apartments|ap||||||193|191|mo
+Villa Krini|ap||||||199|18t|mo
+erasmia suites|ap||||||199|18k|mo
+Διαμερισματα Sofia|ap||||||19g|18p|mo
+ΕΛΕΥΘΕΡΙΑ Studios|ap||||||19f|18a|mo

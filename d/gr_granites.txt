@@ -1,0 +1,8 @@
+@gr_granites|41.1|23.8|gr|Γρανίτης
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γρανιτης (granitis)|h|3|12|Γρανιτης|660 33|||||1
+Grand Chalet|h||||66033||1gu|zn|o
+Granitis Hotel|h||||||1gs|10o|o
+Αλώνι του Κυρ-Θανάση|h|3|||||1ns|1jn|o
+Μονοπάτι Ε6|h||||||1ni|1jm|o
+Πέταλο Resort Center|mh||||||1lb|1m4|o

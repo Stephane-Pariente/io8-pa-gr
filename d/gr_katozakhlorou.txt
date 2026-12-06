@@ -1,0 +1,4 @@
+@gr_katozakhlorou|0|0|gr|Κάτω Ζαχλωρού
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ολυμπιος Ζευς (olympios Zeus)|h|3|11|Κατω Ζαχλωρου Καλαβρυτων|250 01|||||1
+Ρομαντζο (romantzo)|h|1|8|Ζαχλωρου Αχαϊας|250 01|||||1

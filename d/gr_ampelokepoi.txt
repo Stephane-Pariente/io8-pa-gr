@@ -1,0 +1,5 @@
+@gr_ampelokepoi|0|0|gr|Αμπελόκηποι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ριλαξ (relax)|h|2|53||290 92|||||1
+Αγριλια (agrilia)|h|3|32|Αγριλια Ζακυνθου|290 92|||||1
+Οασις (oassis)|h|3|10||521 00|||||1

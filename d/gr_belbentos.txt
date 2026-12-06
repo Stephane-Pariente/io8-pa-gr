@@ -1,0 +1,4 @@
+@gr_belbentos|0|0|gr|Βελβεντός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αγναντι (agnanti)|h|3|26||504 00|||||1
+Νικολετα (nikoleta)|h|3|16|Βελβεντο Κοζανης|504 00|||||1

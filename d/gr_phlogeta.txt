@@ -1,0 +1,13 @@
+@gr_phlogeta|40.1|23.1|gr|Φλογητά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μαυριδης (mavrides)|h|3|31|Νεα Φλογητα Χαλκιδικης|632 00|||||1
+Μαριαλενα (marialena)|h|2|24|Ν.φλογητα|632 00|||||1
+Κορφου (corfu)|h|1|22|Φλογητα Χαλκιδικης|630 00|||||1
+Σαντι Σισαϊντ Σουιτς (sandy Seaside Suites)|h|4|19||63200|||||1
+Χοτελ Πυργιωτη (hotel Pirgioti)|h|1|18|Ν.φλογητα Χαλκιδικης|632 00|||||1
+kink's house|mh||2||||18p|ya|o
+Akrolithos Luxury Suites|h||||||190|zc|o
+Callista Suites|h||||||17g|yl|o
+GreyStone Suites|h||||||16w|11m|o
+Anna Luxury Villas|ap||||63200||19j|yk|mo
+Mirna oaza 1|ap||||||169|12i|mo

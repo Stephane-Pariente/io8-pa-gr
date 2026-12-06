@@ -1,0 +1,18 @@
+@gr_amphikleia|38.4|22.3|gr|Αμφίκλεια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πανοραμα (panorama)|h|3|16|Αμφικλεια Λοκριδος|350 02|||||1
+Αμφικαια (amfikaia)|h|2|13|Παλαβιτσα|350 02|||||1
+Κυριακη (kyriaki)|h|4|13|Αμφικλεια Φθιωτιδας|350 02|||||1
+Οφιτεια (ofiteia)|h|4|13|Αμφικλεια Φθιωτιδος|350 02|||||1
+Δαδι Αρχοντικο Παρνασσου (dadi Archontiko Parnassou)|h|3|12|Φιλιας 41|350 02|||||1
+Ανδρεας (andreas)|h|1|9|Αμφικλεια Λοκριδος|350 02|||||1
+Guest House Waterfall|mh||3||||1if|1i2|o
+Asimina|mh||||||1iq|1hc|o
+Dadi Parnassos|h|||Φιλίας 41|35002||1um|27m|o
+Elatos resort & Health club|h||||||1e3|1t6|o
+Ftalofi|h||||||1ib|1h0|o
+Hotel Polydrosos|h||||||1vx|1sc|o
+Kyriaki Hotel & Studio|h||||||1tb|28m|o
+Lileas Castle|h|||Eparchiaki Odos Gravias-Fthiotidas Central Street 12|||1to|1ib|o
+Mavrodimos Guest House|h||||||1il|1h6|o
+Κτήμα Αμφίκαια|h||||||1mw|2mm|o

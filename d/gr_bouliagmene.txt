@@ -1,0 +1,22 @@
+@gr_bouliagmene|37.7|23.6|gr|Βουλιαγμένη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αστέρας Βουλιαγμένης|h||445||||t8|1bk|o
+Διβανη Απολλων Παλλας Καβουρι (divani Apollon Palace Kavouri)|h|5|336|Αγιου Νικολαου 10|166 71|||||1
+Αριων Αστηρ Παλλας (arion Astir Palace)|h|5|169|Απολλωνος 40|166 71|||||1
+Ναυσικα Αστηρ Παλλας (nafsika Astir Palace)|h|5|136|Απολλωνος 40|166 71|||||1
+Αμαριλια (amarilia)|h|4|100|Αγ.νικολαου 13|166 71|||||1
+Το Μαρτζι (the Margi)|h|5|90|Λητους 11|166 71|||||1
+Πλαζα Στραντ (plaza Strand)|h|3|72|Λητους 14|166 71|||||1
+Αθενιαν Ριβιερα (athenian Riviera)|h|4|47|Αρμονιας Και Δαναης 7|166 71|||||1
+Αζουρ (azur)|h|4|35|Δεκελειας Και Δαναης 10|16671|||||1
+Αθενς Ριβιερα Δε Ροκ Κλαμπ Βουλιαγμενη (athens Riviera The Roc Club Vouliagmeni)|h|5|34|Πανος 8 Και Χλοης|166 71|||||1
+Σαμγουερ Βουλιαγμενη (somewhere Vouliagmeni)|h|5|11|Διος 2|166 71|||||1
+Athenian Riviera Hotel|h|||Αρμονίας|||w3|1d6|o
+Azur Boutique Hotel|h||||||w1|1d2|o
+Divani Apollon Palace & Thalasso|h|5||Αγίου Νικολάου 10|16671||zp|1bn|o
+Divani Escape|h|||Αγίου Νικολάου 11|16671||zi|1bw|o
+The Margi|h|5||Λητούς 11|16671||vm|1ca|o
+Vouliagmeni Suites|h||||||uj|1f6|o
+Αμαρίλια|h|||Αγίου Νικολάου 13|16671||zi|1br|o
+Γαλήνη|h||||||128|19r|o
+Hôtel (nom non renseigné)|h||||||t2|1aq|mo

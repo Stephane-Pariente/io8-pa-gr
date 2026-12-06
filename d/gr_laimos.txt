@@ -1,0 +1,5 @@
+@gr_laimos|0|0|gr|Λαιμός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αριαδνη (ariadni)|h|2|15|Λαιμος Πρεσπων|530 77|||||1
+Μιμαλλωνες (mimallones)|h|3|11||530 77|||||1
+Το Λιακωτο (to Liakoto)|h|2|8||530 77|||||1

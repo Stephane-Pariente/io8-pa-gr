@@ -1,0 +1,5 @@
+@gr_karystos|37.9|24.3|gr|Karystos
+Αιγαία Ξενοδοχείο|h|3|16||||xv|11r|o
+Casa Kleoniki|mh||4||34000||x7|10i|o
+Casa Angelika|mh||2||34000||x8|10j|o
+Montofoli Estate|h|3|||||z9|zs|o

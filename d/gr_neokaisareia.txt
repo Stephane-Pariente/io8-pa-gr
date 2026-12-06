@@ -1,0 +1,4 @@
+@gr_neokaisareia|0|0|gr|Νεοκαισάρεια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γιωτης (giotis)|h|4|26|11 Xλm Ε.ο.ιωαννινων-αθηνων|455 00|||||1
+Καισαρεια (cezaria)|h|4|13|Νεοκαισαρεια Ιωαννινων|455 00|||||1

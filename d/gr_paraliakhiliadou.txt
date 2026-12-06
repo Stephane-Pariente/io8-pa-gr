@@ -1,0 +1,17 @@
+@gr_paraliakhiliadou|38.4|23.6|gr|Παραλία Χιλιαδού
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καζα Λαϊος (kasa Laios)|h|2|15||340 14|||||1
+The Life Suites Limnionas|mh||4||||2eg|174|o
+Casa Laios|h||||34014||22n|2i7|o
+Dream Apartments Limnionas|mh||||||2eb|177|o
+Hotel Steni|h||||||1ey|1u0|o
+Kalogirou Stone House|mh||||||2ef|160|o
+Plextari Bed and Breakfast|mh||||||1zk|2qi|o
+Μουσικό Πανδοχείο|mh||||||1eu|1tv|o
+Μπογρης|ah||||||1xs|2pk|o
+Νακαράκη|mh||||||1e9|1u2|o
+Ξενώνας Βασιλική|h||||||1ed|1te|o
+Frictories σταθμός διαμονής|ap||||||2cn|18f|mo
+Hôtel (nom non renseigné)|h||||34014||22t|2ho|mo
+Kapetaniou Apartments|ap||||||2cq|18c|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ee|1tf|mo

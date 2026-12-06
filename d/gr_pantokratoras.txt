@@ -1,0 +1,3 @@
+@gr_pantokratoras|0|0|gr|Παντοκράτωρας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σαρακινα (sarakina)|h|2|26||290 92|||||1

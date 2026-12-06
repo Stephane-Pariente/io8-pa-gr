@@ -1,0 +1,3 @@
+@gr_kokkinorrakhe|0|0|gr|Κοκκινόρραχη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μελιες Βιου Ρεζορτ (melies View Resort)|h|4|21||231 00|||||1

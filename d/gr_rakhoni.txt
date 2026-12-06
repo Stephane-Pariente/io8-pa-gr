@@ -1,0 +1,4 @@
+@gr_rakhoni|0|0|gr|Ραχώνι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Φιλιππος (filippos)|h|3|33|Ραχωνι Θασου|640 10|||||1
+Ραχωνι Αμεϊζινγκ (rachoni Amazing)|h|3|28||64004|||||1

@@ -1,0 +1,3 @@
+@gr_agalas|0|0|gr|Αγαλάς
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Οτελ Κερι Βιλατζ (hotel Keri Village)|h|4|84|Αγαλας-κερι Ζακυνθου|290 92|||||1

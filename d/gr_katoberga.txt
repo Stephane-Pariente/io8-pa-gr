@@ -1,0 +1,7 @@
+@gr_katoberga|0|0|gr|Κάτω Βέργα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ελιτ Βιλλας (elite Villas)|h|4|100|Ναυαρινου 2|241 00|||||1
+Μεσσηνιακος Κολπος (messinian Bay)|h|4|72|Αλμυρος Καλαματας|241 00|||||1
+Ελιτ Σιτυ (elite City)|h|4|57|Ναυρινου 2-παραλια Φαρων|241 00|||||1
+Πανοραμα (panorama)|h|2|19|Βεργα Καλαματας|241 00|||||1
+Μπελβεντερε (belvedere)|h|4|18|Θεση Ρητο|241 00|||||1

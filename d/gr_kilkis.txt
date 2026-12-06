@@ -1,0 +1,6 @@
+@gr_kilkis|0|0|gr|Κιλκίς
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κρηστωνια (kristonia)|h|3|58|Ελ.βενιζελου 69|611 00|||||1
+Ευριδικη (evridiki)|h|4|40|Σολωνος 15|611 00|||||1
+Χαμπιτατ (habitat)|h|3|36|Σπαρτης 11  &  Αγ.γεωργιου|611 00|||||1
+Βικτωρια (victoria)|h|3|33|Τ.θ. 23|611 00|||||1

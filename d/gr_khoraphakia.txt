@@ -1,0 +1,3 @@
+@gr_khoraphakia|0|0|gr|Χωραφάκια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλωνι Σουϊτες (aloni Suites)|h|2|35|Χωραφακια Χανιων Κρητης|731 00|||||1

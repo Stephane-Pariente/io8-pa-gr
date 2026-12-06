@@ -1,0 +1,127 @@
+@gr_corfu|39.3|19.5|gr|Corfu
+Paramonas Hotel|h|3|22|ParamonasBeach 1|||1jw|2q9|o
+Ionian Eye Design Studios and Spa|h|4|18|Messonghi|49080||1bn|3de|o
+Carpofoli Corfu Luxury Rentals|h|4|4|Kiprou 9-11|49100||2f7|37t|o
+Ionian Pearl|h|5|4|Messonghi 0|49080||1bj|3de|o
+VillaThalassa|h||3||||3ue|2yy|o
+Anastasia|mh||||||39m|19v|o
+Anemone|mh||||||2ae|2fd|o
+Angelos Rooms|mh||||||39g|1a4|o
+Apraos Bay Hotel|h||||||3tx|30e|o
+Aquarius Aparthotel|h||||||1cn|3co|o
+Archontiko Loukis|h||||||1pz|2oz|o
+Arion|h||||||2ds|3a0|o
+Athina Apartments|h||||||1bp|3dc|o
+Belle Helene Hotel|h|||Agios Georgios Pagi|49083||38q|1ct|o
+Casa Lamacchia|h|||Κολοκοτρώνη 41|49100||2fd|37x|o
+Christina Beach Hotel|h||||||1d9|3cm|o
+Corfu Palace|h|5||Leoforos Dimokratias 2|49100||2gq|39f|o
+Courti Estate|h||||||1ce|3c1|o
+Da Sofia|mh||||||2ag|2em|o
+Dimis apt|mh||||||29v|2i8|o
+Dinos Green Place|h||||||1bx|3d8|o
+Domes of Corfu, Autograph Collection|h|||Glyfada|49100||291|2e9|o
+Eleni|mh||||||391|1bu|o
+Evridiki Apartments|h||||||1bw|3cz|o
+Galini Beach Studios|h||||||1c2|3d8|o
+Gemini Hotel|h|3|||||1d7|3c9|o
+Glyfada Beach Hotel|h|3|||||29v|2cl|o
+Hawaii|mh||||||2aa|2gh|o
+Hotel Bella Venezia|h|||Ναπολέοντος Ζαμπέλη 4|||2h7|399|o
+Hotel Corfu Secret|h||||||35f|2lx|o
+Hotel Yannis|h|3|||||336|2lp|o
+Ipsos Beach|h||||||32d|2lm|o
+Jason|h||||||32t|2ks|o
+Kostas Golden Beach Hotel|h||||||38n|1cx|o
+Laguna Holiday Resort Corfu|h||||||3yc|2si|o
+Levant|h||||||29m|2h7|o
+Malibu|mh||||||2ao|2eb|o
+Mareblue Beach Resort|h||||||3yk|2tg|o
+Mega|h||||||32z|2m6|o
+Minore Apartments|h||||||1ck|3cf|o
+Mon Repos Palace|h|4|||||2e5|3an|o
+Palms & Spas Boutique Apartments|h||||||1bk|3dn|o
+Paramonas Villas|mh||||||1kk|2qp|o
+Paraskevi Apartments|h|||Ipsos - Analipsi|49083||326|2j6|o
+Robolla Beach Aparthotel|ap||||||3t1|25r|o
+Rossis Hotel & Appartements|h||||||1dd|3cl|o
+San George Cove|mh||||||39e|1ag|o
+San Remo|h||||||31h|2kf|o
+San Stelianos|mh||||||39d|1as|o
+Seaside Studios|h||||||1cq|3cw|o
+Skala|mh||||||1jj|2qh|o
+Spiros House|mh||||||39k|1a1|o
+Sunset house|mh||||||3ur|2we|o
+The Olivar Suites|h||||||1cy|3c9|o
+Tzovana|h||||||2d9|2eq|o
+Vasso Studio|h||||||1ci|3cz|o
+Villa Akis|h||||||391|1cr|o
+Villa Olive|mh||||||33i|2l4|o
+Villa Savallas (AirBnB)|mh||||||33v|2mn|o
+Vistonia|mh||||||38e|1dd|o
+Vrachos|h||||||39h|19y|o
+escape|ah||||||35f|2mb|o
+Μυρτιοτισσα|h|||Mirtiotissa street 3|49100||2bf|2bp|o
+"m"|ap|||1601 - 1650|||3yx|2ti|mo
+"q"|ap|||1501 - 1550|||3yu|2tj|mo
+Agrilia Studios|ap|||Agios Georgios Pagon Agrilia Studios|||38u|1dh|mo
+Alessandro Appartments|ap||||||34d|2lx|mo
+Andrioti|ap||||||1kh|2q5|mo
+Appartement touristique (nom non renseigné)|ap||||||21t|2ou|mo
+Appartement touristique (nom non renseigné)|ap||||||1nx|2pl|mo
+Appartement touristique (nom non renseigné)|ap||||||3xz|2rl|mo
+Appartement touristique (nom non renseigné)|ap||||||3z6|2tk|mo
+Appartments Michalis, Mario and Stavroula|ch||||||393|1bs|mo
+Apxontapiki|ap||||||21t|2ou|mo
+Blofeld|ch|||2401 - 2460|||3yu|2tc|mo
+Chalet (nom non renseigné)|ch||||||2ch|2bc|mo
+Chalet (nom non renseigné)|ch||||||29k|2d1|mo
+Chalet (nom non renseigné)|ch||||||3z7|2tx|mo
+Chalet (nom non renseigné)|ch||||||2c9|2br|mo
+Chalet (nom non renseigné)|ch||||||29j|2dk|mo
+Chalet (nom non renseigné)|ch||||||2bf|2br|mo
+Chalet (nom non renseigné)|ch||||||2bi|2cn|mo
+Corfu 9 Muses Ipsos|ap||||||32l|2jy|mo
+Despina|ap||||||243|2o7|mo
+Dr. No|ap|||1201 - 1230|||3yp|2tl|mo
+Electra|ap|||1101 - 1130|||3yj|2tl|mo
+Gilina|ap||||||3ba|1bo|mo
+Goldfinger|ap|||2601 - 2630|||3z0|2ta|mo
+Hamre Apartments & Studios|ap||||||39b|1b8|mo
+House Alexander Glyfada|ch||||||2cc|2cp|mo
+Hôtel (nom non renseigné)|h||||||2d9|2eq|mo
+James Bond|ap|||1801 - 1850|||3z2|2th|mo
+Jaws|ap|||2201 - 2230|||3yq|2td|mo
+Kontis Apts|ap||||||29b|2hc|mo
+Luxury Villa Aphrodite|ap|||Agios Spyridon, Perithia|49081||3yq|2tr|mo
+Luxury Villa Hera|ap|||Agnos|49081||3tc|26a|mo
+Luxury Villa Jupiter|ap|||Agios Spyridon, Perithia|49081||3yt|2ua|mo
+Maison d'hôtes (nom non renseigné)|mh||||||288|2gc|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2aj|2gj|mo
+Marias Apartments|ap||||||38f|1db|mo
+Miss Moneypenny|ap|||2701 - 2730|||3z1|2ta|mo
+Neptune Sea House|ap|||Agios Spyridon, Perithia|49081||3z7|2tw|mo
+Nick Nack|ap|||2301 - 2230|||3ys|2tc|mo
+Octopussy|ap|||1401 - 1450|||3ys|2tl|mo
+Old Mansion|ap||||||228|2og|mo
+Phoenix|ap||||||2en|388|mo
+Pussy Galore|ap|||1701 - 1750|||3z0|2ti|mo
+Pyramid City Apartments|ap|||Agios Spyridon, Perithia|49081||3yy|2tx|mo
+San Marco Appartements|ap|||Τζάβρου - Σιδαρίου|||35m|2m5|mo
+Scaramanga|ap|||2101 - 2130|||3yq|2ta|mo
+Solitaire|ap|||1301 - 1330|||3yl|2tl|mo
+Sophia Apartment|ap|||Agios Spyridon, Perithia|49081||3z6|2tk|mo
+Spactre|ch|||2501 - 2550|||3yy|2tb|mo
+Stefano's house|ap|||Sinarades village|49100||22i|2o1|mo
+Stefanos house|ap||||||21s|2op|mo
+Summertime|ap||||||39u|1bj|mo
+The Little Prince Luxury Suites|ch||||||34a|2l1|mo
+Villa Ares|ap|||Agios Spyridon, Perithia|49081||3xv|2td|mo
+Villa Artemis|ap|||Agios Spyridon, Perithia|49081||3xx|2td|mo
+Villa Lena|ap||||||1kd|2r0|mo
+Villa Myrto|ch||||||2cb|2bq|mo
+Villa Nikolas|ap||||||1km|2qg|mo
+Villa Poseidon|ap|||Agios Spyridon, Perithia|49081||3yt|2u2|mo
+Villa Vasiliki|ap||||||1o9|2pq|mo
+Villa Venus|ap|||Agios Spyridon, Perithia|49081||3xy|2td|mo
+White house|ap||||||398|1b6|mo

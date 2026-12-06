@@ -1,0 +1,4 @@
+@gr_katotithorea|0|0|gr|Κάτω Τιθορέα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Τριανταφυλλου (triantafyllou)|h|1|16||350 15|||||1
+Ζακας (zakas)|h|2|10|Κατω Τιθορεα Φθιωτιδος|350 15|||||1

@@ -1,0 +1,31 @@
+@gr_agiosgeorgiossouth|39.3|19.8|gr|Agios Georgios South
+Kairaba Sandy Villas|h|5|92||||11i|13x|o
+Sportclub Paradise|h||59||||10b|14d|o
+Alex Beach|h||||||z4|16q|o
+Ananias Studios|h||||||yt|15w|o
+Anastasia apartments|h||||||zx|143|o
+Andriana Apartments|mh||||||yx|18i|o
+Blue Diamond Studios|h||||||z3|15b|o
+Blue Sea|h||||||z1|160|o
+Elena Pool|h||||||102|16k|o
+Flora's Apartments|h||||49080||zz|145|o
+Flower Villa's|mh||||||ze|16r|o
+Foivos Apartments|h||||||yl|17q|o
+Gongis Studios|mh||||||z7|16i|o
+Hotel Golden Sands|h||||||yx|16y|o
+Labranda Sandy Beach Resort|h|4|||||10i|13c|o
+Likithos|h||||||zj|17y|o
+Pension Dionysos|h||||||10c|14b|o
+Sportclub San Georgio|h||||||zp|13k|o
+Tony's Apartments|h||||||yo|187|o
+Tzevenos|h||||||zo|15c|o
+Villa Maria|h||||||yo|18u|o
+Villa Nefeli|h||||||yi|19v|o
+Villa Nico|mh||||||zq|149|o
+Villa Paradise Nest|h||||||z0|178|o
+Harry's Studios|ch||||||ym|18y|mo
+Konkolos|ch||||||yi|18q|mo
+Maison d'hôtes (nom non renseigné)|mh||||||zx|14d|mo
+Pelagos|ch||||||yc|18s|mo
+Seaview|ap||||||zu|135|mo
+Studios Makis|ch||||||yf|199|mo

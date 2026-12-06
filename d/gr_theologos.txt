@@ -1,0 +1,35 @@
+@gr_theologos|36.2|27.9|gr|Θεολόγος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Θασος Γκραντ Ριζορτ (thassos Grand Resort)|h|5|138||64004|||||1
+Καλοκαιρινο Ονειρο (summer Dream)|h|3|87|Θεολογος Ροδου|851 06|||||1
+Σαμπινα (sabina)|h|3|77|Θεολογος Ροδου|851 00|||||1
+Ελεφαντοστουν (ivory)|h|2|53|Θεολογος Ροδου|851 06|||||1
+Μελιτον (meliton)|h|3|50|Θεολογος Ροδου|851 06|||||1
+Ακτη Νιρβανα (nirvana Beach)|h|3|47|Θεολογος Ροδου|851 06|||||1
+Ευτυχισμενες Μερες (happy Days)|h|3|46|Θεολογος Ροδου|851 06|||||1
+Αστεριας Μπεϊ (asterias Bay)|h|3|37|Θεολογος Ροδου|851 06|||||1
+Γαλαξιας (galaxy)|h|2|30|Θεολογος Φθιωτιδας|350 05|||||1
+Αλκμηνη (alkmini)|h|3|20|Θεολογος Ροδου|851 06|||||1
+Ψαρρας (psarras)|h|2|11||350 01|||||1
+Alkmini Hotel|h||||||1d7|10z|o
+Asterias|h||||||1g4|12q|o
+Evi Apartments and Studios|h||||||1gt|145|o
+Filoxenia Apartments & Studios|h||||||1fk|139|o
+Filoxenia Hotel Apartments|h|||19th Km Rhodes - Kameiros, Paradisi 851 06, Grèce|||1fo|135|o
+IVORY hotel|h||||||1cc|114|o
+Meliton Hotel|h||||||1c3|ys|o
+Nirvana Beach|h||||||1g2|12d|o
+Sabina Hotel|h||||||1er|107|o
+Sea View|h||||||1et|10p|o
+Summer Dream|h||||||1e1|11e|o
+Summer View|h||||||1fc|13q|o
+Sunlight Studios|h||||||1df|108|o
+Annabel Apartments|ap||||||1gx|144|mo
+Atheneon Rhodes|ap||||||1fo|12h|mo
+Gemini Villas|ap||||||1en|10p|mo
+Kyra Beachfront House|ap||||||1ev|yz|mo
+Nautilus Beach House|ap||||||1hk|157|mo
+Panaxia Villas|ap||||||1gm|131|mo
+Serenity Luxury Villa|ap||||||1h5|14o|mo
+Theologos Traditional House|ap||||||1cb|11p|mo
+Viva Tourismo Resort (Naturist Club)|ap||||||1ik|16n|mo

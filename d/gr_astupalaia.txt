@@ -1,0 +1,36 @@
+@gr_astupalaia|36.4|26.2|gr|Αστυπάλαια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πυλαια (pylaia)|h|3|23|Σισεμες Χωρας|859 00|||||1
+Καστελλανο (castellano)|h|3|20|Διαπορα|859 00|||||1
+Αστυνεα (astynaea)|h|2|18|Μιχαηλ Καραγεωργη 21|859 00|||||1
+Καστιλλιο (castillio)|h|2|17|Αναληψη Αστυπαλαιας|859 00|||||1
+Παραδεισος (paradissos)|h|2|17|Μιχ.καραγεωργη 24|859 00|||||1
+Χρυσαλις (chrysalis)|h|3|16||859 00|||||1
+Καλντεριμι (kalderimi)|h|3|14|Αρχηστρατηγος Αστυπαλαιας|859 00|||||1
+Καραβο (karabo)|h|2|14|Λιβαδι Αστυπαλαιας|859 00|||||1
+Vithos Aparthotel|ap||13|Πέρα Γυαλός|85900||15e|16s|o
+Θολαρια (tholaria)|h|2|12|Αστυπαλαια|859 00|||||1
+Φιλντισι (fildissi)|h|3|10|Αγιος Βασιλειος-λειβαδι|859 00|||||1
+Αρχιτεκτονικη (architektoniki)|h|2|9|Αγ.νεκταριος|859 00|||||1
+Αστυπαλαια Χωριο (astypalaia Village)|h|2|9||859 00|||||1
+Ανδρομεδα (andromeda)|h|2|8|Αστυπαλαια|859 00|||||1
+Ιχθυοεσσα (ithioessa)|h|2|8||859 00|||||1
+Μαγγανας (manganas)|h|2|8|Λιβαδι|859 00|||||1
+Βοτσαλο (votsalo)|h|2|6|Πουντα Αστυπαλαιας|859 00|||||1
+Σαλουτι Ντα Σταμπαλια (saluti Da Stampalia)|h|2|6||85900|||||1
+Νησιδες Σουιτες (nisides Suites)|h|3|5||85900|||||1
+Astynea|h||||||155|16e|o
+Chrysalis Boutique Hotel|h||||||15l|17g|o
+Paradissos;Blue Star Ferries|h||||||152|16h|o
+Punta Nera resort suites|h||||||164|17l|o
+Viva Mare|h||||||15c|167|o
+Avra Studios|ap||||||15h|16l|mo
+Caldera Studios|ap||||||15j|17c|mo
+Casa Tholari Al Mare|ap||||||154|16e|mo
+John Venetos|ap||||||15m|17c|mo
+Kalimera Studios|ap||||||15j|16q|mo
+Karlos Rooms|ap||||||15g|16z|mo
+Niriides|ap||||||15k|16j|mo
+Άντζελα Studios|ap||||||15k|172|mo
+Αστυπαλαια (astypalea)|cp|2||Δευτερο Μαρμαρι-αστυπαλαια|859 00||||m|1
+Μαϊστράλι|ap||||||152|16e|mo

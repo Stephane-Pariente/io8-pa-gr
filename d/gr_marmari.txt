@@ -1,0 +1,83 @@
+@gr_marmari|36.7|24.1|gr|Μαρμάρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καραβια Μπητς (caravia Beach)|h|4|392|Ταχ.θυριδα 28|853 00|||||1
+Ακτη Κοουστ Κλαμπ (akti Coast Club)|h|4|341|Μαρμαρι-κως|853 00|||||1
+Ακτη Μαρμαρι (marmari Beach)|h|4|322|Μαρμαρι Κως|853 00|||||1
+Καζα Παραντισο (casa Paradiso)|h|4|268|Μαρμαρι Πυλιου - Κως|853 00|||||1
+Αμμωδης Ακτη (sandy Beach)|h|4|225|Μαρμαρι Κως|853 00|||||1
+Παλατι Της Θαλασσας (palazzo Del Mare)|h|5|169|Μαρμαρι Κω|853 00|||||1
+Καλοκαιρινο Χωριο Του Ιπποκρατη (summer Village Of Hippokrates)|h|4|134|Μαρμαρι Πυλιου Κω|853 00|||||1
+Μαρμαρι (marmari)|h|3|107|Μαρμαρι Ευβοιας|340 13|||||1
+Οκου Κω (oku Kos)|h|5|103||85300|||||1
+Εσπερια (esperia)|h|3|98|Μαρμαρι Δικαιου- Κως|853 00|||||1
+Ευβοια (evia)|h|3|86|Μαρμαρι|340 13|||||1
+Γιακαλης (giakalis)|h|3|85|Μαρμαρι Κω|853 00|||||1
+Η Λιμνοθαλασσα Του Ανδρεα (d'andrea Lagoon Kos)|h|5|80||85300|||||1
+Summer Village|h|3|78||||1cu|nkk|o
+Νινα (nina)|h|3|76||853 00|||||1
+Γιαννης (ghiannis)|h|2|68|Μαρμαρι Κω|853 00|||||1
+Μπλου Τζευ (blue Jay)|h|2|54|Μαρμαρι Πυλιου- Κως|853 00|||||1
+Μαργαριταρενια Ακτη (pearl Beach)|h|4|49||85300|||||1
+Ερμης (hermes)|h|2|46|Μαρμαρι Πυλιου - Κως|853 00|||||1
+Αλυκες (alykes)|h|3|38|Αλυκες|340 13|||||1
+Ασλανης|h|2|35|Ιωαννη Καποδιστρια|||1dd|nmw|o
+Δελφινι Ιι (delfini Ii)|h|1|32|Μαρμαρι Ευβοιας|340 13|||||1
+Καβο Ντορο (cavo D'oro)|h|3|30||853 00|||||1
+Θεα (thea)|h|3|29||34013|||||1
+Στελλα Μαρις 2 (stella Maris 2)|h|1|29|Μαρμαρι Πυλιου Κως|853 00|||||1
+Χωριο Μπουραντανης (bouradanis Village)|h|3|29|Μαρμαρι Πυλιου Κω|853 00|||||1
+Χωριο Ασλανης (aslanis Village)|h|2|25||853 00|||||1
+Μαριλιζα (mariliza)|h|3|24|Ταχ.θυριδα 133 - Κως|853 00|||||1
+Ανθια (anthia)|h|2|20|Μαρμαρι Πυλιου - Κως|853 00|||||1
+Δελφινι (delfini)|h|3|20|Μαρμαρι Ευβοιας|340 13|||||1
+Gikas Apartments|h|3|10|Ag Konstantinou|34013||ae1|1pz|o
+Akti Coast Club|h||||||1bw|ng9|o
+Anthia Apartments|h||||||1dr|njt|o
+Camping Sails On Kos|h||||||1aw|nhc|o
+Captains Apartments|h|||Μαρμαριου|||1dj|nha|o
+Caravia Beach|h||||||1ee|nkd|o
+Castello Rosso|h|4|||||bb4|ve|o
+Cavo Mediterrano|h||||||1d0|nkz|o
+Cavo d'Oro|h||||||1ea|njs|o
+Celini Suites Hotel|h||||||amh|1nh|o
+Esperia|h||||||1ct|nin|o
+Evia Hotel & Suites|h||||||ae3|1qk|o
+Filoxenia|h|||Ποσειδωνος|||1dm|nlp|o
+Giakalis|h||||||1dv|nlr|o
+Grecotel Royal Park|h||||||1be|nf6|o
+Hermes|h||||||1c1|nl3|o
+Hotel Delfini|h||||||bel|tx|o
+Marebello Beach Resort|h|||Μαρμαριου|||1du|ni7|o
+Marmari Beach|h|||Μαρμαριου|||1dj|nia|o
+Michalis|mh||||||1bu|nj1|o
+OKU Kos|h||||||1a5|ncg|o
+Palladium|h||||||1ci|nkz|o
+Pyli Bay|h||||||1d6|nj2|o
+Pyli Bay|h||||||1d1|nik|o
+Ralitsa Studios|h|||Ποσειδωνος|||1dk|nlq|o
+Roseland's|h||||||1c7|njq|o
+Sandy Beach Hotel|h|4|||||1d5|nh3|o
+Seaside Beach Μαρμάρι|h||||85300||1e1|ni1|o
+Stella Maris Apartments|h|||Μαρμαριου|||1dz|ni1|o
+Sunday Boutique Hotel|h||||||beu|u1|o
+TUI SENSIMAR Palazzo del Mare|h||||||1by|ngf|o
+Venos Apartments|h|||Διονυσου|||1bz|nk0|o
+Venus Beach|h|3|||||ban|uu|o
+Zikas Apartmens|h|||Ποσειδωνος|||1e2|nlm|o
+Zikas Apartments|h||||||1e2|nll|o
+Zoi Apartments|h|||Nηρηιδων|||1cw|nl1|o
+Γιακαλης|h|||Ποσειδωνος|||1dv|nlq|o
+Γιαννης|h|||Ιωαννη Καποδιστρια|||1cw|nmr|o
+Δελφινι|h||||||aem|1pd|o
+Διονυσια Διαμερισματα|h|||Ιωαννη Καποδιστρια|||1bm|njc|o
+Μαριλιζα|h|||Ποσειδώνος|||1er|nlq|o
+Μπουραντανης|h|||Ιωαννη Καποδιστρια|||1dm|nn0|o
+Ξενοδοχείο Θέα - Studios & Suites|h|||1η Περιφερειακή Οδός Μαρμαρίου|34013||af2|1ok|o
+Σεβαστιαννα Καννη|h|||Ποσειδωνος|||1dy|nln|o
+Aurora Rooms|ap|||Μικρασιατων Προσφυγων|||1aw|nlk|mo
+Hôtel (nom non renseigné)|h||||||19g|nhq|mo
+Hôtel (nom non renseigné)|h||||||bej|ty|mo
+Hôtel (nom non renseigné)|h||||||bd8|uu|mo
+Little Mandraki|ch||||||b96|tt|mo
+Μπανος studios|ap||||||afe|1p8|mo
+Σεϊλς Ον Κω (sails On Kos)|cp|4||31 Μαρτιου|85300||||m|1

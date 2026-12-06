@@ -1,0 +1,5 @@
+@gr_spelia|0|0|gr|Σπηλιά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Οι Δυο Αδελφες (le Due Sorelle)|h|3|24|Σπηλια Τριζονιων Φωκιδας|330 58|||||1
+Σπηλια Βιλλατζ-χωριο Σπηλια (spilia Village)|h|4|19|Σπηλια Χανιων|730 06|||||1
+Ξενοδοχειο Μετοχι (hotel Metohi)|h|3|12|Σπηλια Λαρισας|400 06|||||1

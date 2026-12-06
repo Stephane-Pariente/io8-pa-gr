@@ -1,0 +1,5 @@
+@gr_paiania|37.8|23.7|gr|Παιανία
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χολιντεη Ινν Αθενς Αιρπορτ (holiday Inn Athens Airport)|h|4|194|40χλμ Αττικης Οδου Παιανι|190 02|||||1
+Holiday Inn Attica Avenue|h|||Αττική Οδός|19002||1bq|1e3|o
+St. Thomas'|mh||||||16c|1be|o

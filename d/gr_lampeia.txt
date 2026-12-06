@@ -1,0 +1,6 @@
+@gr_lampeia|37.7|21.7|gr|Λάμπεια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λαμπεια Ορη (lambia Mountains)|h|2|21|Λαμπεια Ηλειας|270 63|||||1
+Δήμητρα|h||||||w1|2i2|o
+Λάμπεια Όρη|h||||27063||19e|u9|o
+Ορεινό σεργιάνι|h||||||18b|ts|o

@@ -1,0 +1,5 @@
+@gr_lakethra|0|0|gr|Λακήθρα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χωριο Μουϊκης (mouikis Village)|h|2|41||281 00|||||1
+Διος (dios)|h|4|18||28100|||||1
+Ποιηση (poesia)|h|3|10|Επαρ.Οδ. Αργοστολιού - Λακήθρας - Πεσσάδων, Κεφαλονιά 281 00|28100|||||1

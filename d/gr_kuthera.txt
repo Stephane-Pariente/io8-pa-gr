@@ -1,0 +1,17 @@
+@gr_kuthera|36.0|22.8|gr|Κυθηρα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Φιλυρα Διακοπες (philira Holidays)|h|2|14|Αγια Πελαγια Κυθηρων|802 00|||||1
+Μαργαριτα (margarita)|h|3|12|Χωρα Κυθηρων|801 00|||||1
+ARONIS Ενοικιαζόμενα Διαμερίσματα|h||10|Κύθηρα - Καψάλι|80100||14o|1if|o
+Anemes|mh||||||1r4|24z|o
+DonQuihotel Chalet|ch||||||1ls|1cv|o
+El Sol|h||||||15t|1i2|o
+Kalliopi's Rooms|mh||||||1hg|1h2|o
+Kythea Resort|h||||||2jz|1cz|o
+Romantica Apartments|h||||||2j3|1dd|o
+studiozografies|mh|||Μανιτοχωρι Κυθηρων|80100||17y|1e2|o
+Ξενοδοχείο Πόρτο Δελφίνο|h||||||14g|1ko|o
+Kytherian Harmony - Paleopolis Estate|ap||7||||1rw|213|mo
+Kytherian Harmony - Avlemonas Cove|ap||2||||1qz|25z|mo
+Contaratos Holiday Lettings|ap||||||1e2|1hd|mo
+Undomiciled person|ap||||||26z|1p4|mo

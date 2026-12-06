@@ -1,0 +1,48 @@
+@gr_lardos|35.9|27.8|gr|Λάρδος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πριγκιπισσα Της Λινδου (lindos Princess)|h|4|639|Λαρδος|851 09|||||1
+Ολους Λινδος Ροδος (aulus Linds Rhodes)|h|5|189|Λαρδος Ροδος|851 09|||||1
+Ηλυσιο (ilyssion)|h|4|173||851 09|||||1
+Κοστα Λινδια (costa Lindia)|h|5|165|Λοθιαρικα Λαρδου Ροδου|851 09|||||1
+Ανατολη (sunrise)|h|4|142|Λοθιαρικα Λαρδου Ροδου|851 07|||||1
+Ακτη Κοστα Λινδια (costa Lindia Beach)|h|5|124|Λοθιαρικα Λαρδου Ροδου|851 09|||||1
+Ακτη Καμαρι (kamari Beach)|h|4|121|Παραλια Λαρδου-ροδος|851 09|||||1
+Κολπος Λαρδου- Λαρδος Μπευ (lardos Bay)|h|3|119|Νενετος Λαρδου|851 09|||||1
+Αιωρα Ρεσορτ (aiora Resort)|h|3|88|Λαρδος Ροδου|851 09|||||1
+Ακτη Ηλιου Λινδος (sunbeach Lindos)|h|3|80||851 09|||||1
+Ολιβ Γκαρντεν (olive Garden)|h|4|72|Λαρδος Ροδου|851 09|||||1
+Σταφυλια (stafylia)|h|3|70|Σταφυλια Λαρδου Ροδου|851 09|||||1
+Ακτη Ελ Βιτα (el Vita Beach)|h|3|63||851 09|||||1
+Ωραια Θαλασσα (bel Mare)|h|4|50||851 09|||||1
+Ανατολη Κολπος (sunrise Bay)|h|1|42|Λοθιαρικα|851 07|||||1
+Ελιουλα (elioula)|h|3|35||851 09|||||1
+Λαμπερος Ηλιος (sun Shine)|h|2|25||851 09|||||1
+Αντωνης (antonis)|h|1|21||851 09|||||1
+Λοστας (lostas)|h|2|15|Λαρδος Ροδου|851 09|||||1
+Alia mare|h||||||1di|1r9|o
+Bel Mare|h||||||1do|1q3|o
+Cosmos Maris Hotel|h|||Lardos Lotharkia, Rhodes, Rodos 851 09, Greece|||1dx|1pp|o
+Costa Lindia Beach|h||||||1dq|1pl|o
+Costa Lindia Blue Star|h||||||1dw|1pk|o
+Elioula Hotel|h||||||1du|1o2|o
+Elvita|h|3|||||1de|1qd|o
+Ilyssion|h|3|||||1dh|1tv|o
+Kamari Beach|h|4|||||1cw|1ns|o
+Lardos Bay|h|3|||||1d7|1nh|o
+Lindos Breeze|h||||||19r|1gl|o
+Lindos Imperial Suites|h|5|||||1a1|1gp|o
+Lindos Princess|h|4|||||1dh|1ot|o
+Montemar Beach Resort|h|3|||||1e0|1pd|o
+Olive Garden|h|3|||||1dv|1nj|o
+Saint George Hotel|ap||||||1el|1p6|o
+Saint James Hotel|ap||||||1df|1qi|o
+Stafilia Beach|h|3|||85109||19g|1h2|o
+Sun Beach|h|3|||||1dg|1pf|o
+Sunrise|h|3|||||1db|1t1|o
+Sunshine Hotel|ap||||||1ds|1py|o
+smartline Ellia|h|3|||||1e5|1p0|o
+Katikies Studios & Apartments|ap||||||1dk|1q6|mo
+Lindos Seastone Villas|ap||||||1dx|1qz|mo
+Pefki Sea View Villas|ap||||||1dm|1rb|mo
+Sunset Studios|ap||||||1dm|1r8|mo
+The Pefkos Residences|ap||||||1dg|1s8|mo

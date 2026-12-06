@@ -1,0 +1,33 @@
+@gr_neamoudania|40.1|23.1|gr|Νεα Μουδανια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ικος Ωκεανια (ikos Oceania)|h|5|290|Ν.μουδανια Χαλκιδικης|632 00|||||1
+Φιλιππος (filippos)|h|2|25|Ν.μουδανια Χαλκιδικης|632 00|||||1
+Σωκρατης (socratis)|h|2|20|Ελευθεριας 22 Τθ 58|632 00|||||1
+Villa Bambola|mh||9|Πλαζ Ν.μουδανιων|63200||13t|1b6|o
+Afroditi|h||||||15y|15a|o
+Aristotelis Apartments|h||||||15t|162|o
+Artemis Apartments|h||||||15u|166|o
+Cavo d'oro|h||||||12k|1er|o
+Dionisos Apartments|h||||||15k|16p|o
+Dionisos Apartments 2|h||||||15z|15e|o
+Dionisos Elia Apartments|h||||||161|150|o
+Dionisos Palms Apartments|h||||||15v|162|o
+Eleni|h||||||15y|157|o
+Enastro|h||||||15z|153|o
+Faros|h||||||15p|14p|o
+Hotel Melissanthi|h||||||15y|167|o
+House Chrisi|h||||||15x|15c|o
+IKOS Oceania|h||||||14e|1al|o
+Maria|h||||||15z|15a|o
+Milonas House|h||||||15v|159|o
+Oceania|h||||||14k|1as|o
+Pontos Apartments|h||||||15u|14n|o
+Tania Apartments|h||||||15p|16n|o
+Vicky Apartments|h||||||160|14s|o
+Vila Zorbas|h||||||15i|16a|o
+Villa California|h||||||15u|151|o
+Villa Gorozidis|h||||||15w|16l|o
+Zimmer Apartments|h||||||160|16c|o
+Δύμυτρα|h||||||160|157|o
+Hôtel (nom non renseigné)|h||||||15v|16s|mo
+Ακτη Ουζουνη (ouzouni Beach)|cp|2|||63200||||m|1

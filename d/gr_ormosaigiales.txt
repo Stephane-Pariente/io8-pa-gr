@@ -1,0 +1,4 @@
+@gr_ormosaigiales|0|0|gr|Όρμος Αιγιάλης
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αγναντι (agnadi)|h|2|19||84008|||||1
+Υπερια (yperia)|h|3|18||84008|||||1

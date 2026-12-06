@@ -1,0 +1,7 @@
+@gr_libanates|0|0|gr|Λιβανάτες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Εντελβαις (edelweiss)|h|3|52|Λειβανατες Φθιωτιδας|350 07|||||1
+Μπατης 2 (batis Ii)|h|2|31|Λιβανατες Φθιωτιδας|350 07|||||1
+Αχιλλειον (achillion)|h|2|25|Λιβανατες Φθιωτιδας|350 07|||||1
+Ακτη (akti)|h|2|24|Λιβανατες Λοκριδος|350 07|||||1
+Φλωρακης (florakis)|h|2|9||350 07|||||1

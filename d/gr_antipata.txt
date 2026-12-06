@@ -1,0 +1,3 @@
+@gr_antipata|0|0|gr|Αντιπάτα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δαφνουδι (dafnoudi)|h|2|18|Αντυπατα Σαμης Κεφαλλην.|280 84|||||1

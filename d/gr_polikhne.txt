@@ -1,0 +1,3 @@
+@gr_polikhne|0|0|gr|Πολίχνη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βυζαντιο (vyzantio)|h|3|30|Δυτ.περιφ.οδος Θεσσαλονικης|565 32|||||1

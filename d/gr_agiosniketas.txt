@@ -1,0 +1,57 @@
+@gr_agiosniketas|38.6|20.5|gr|Άγιος Νικήτας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σαντα Μαρινα (santa Marina)|h|3|64|Αγ.νικητας Λευκαδας|310 80|||||1
+Οδυσσεια (odyssia)|h|2|37|Αγιος Νικητας Λευκαδας|310 80|||||1
+Αγιος Νικητας (agios Nikitas)|h|2|33|Αγιος Νικητας Λευκαδας|310 80|||||1
+Καλυψω (kalypso)|h|2|32|Αγ.νικητας Λευκαδας|310 80|||||1
+Ελαιοδεντρο (olive Tree)|h|2|26|Αγ.νικητας Λευκαδας|310 80|||||1
+Ιονις (ionis)|h|2|23||310 80|||||1
+Νεφελη (nefeli)|h|2|20|Αγ.νικητας Λευκαδας|310 80|||||1
+Σεληνη (selini)|h|2|12|Αγ.νικητας Λευκαδας|310 80|||||1
+Afroditi Pansion|mh||||31080||1g3|vd|o
+Akron luxury living|mh||||||1g7|vm|o
+Alerto Villa|mh||||||1fy|v5|o
+Araucaria Guesthouse|mh||||||1gm|w4|o
+Argo Rooms|mh||||||1g7|vc|o
+Caltabania Suites|mh||||||1gp|vq|o
+Central Studios|mh||||||1gn|vj|o
+Elena Rooms|mh||||||1gk|ve|o
+En Plo Appartments|mh||||||1g6|v2|o
+Eolos Apartments|mh||||||1g3|vb|o
+Fetsis Apartments|mh||||||1gs|vd|o
+Green View Apartments|mh||||||1g6|v4|o
+Hotel Agatha|h||||||1gn|vr|o
+Hotel Agios Nikitas|h||||||1gj|vr|o
+Hotel Averto|h||||||1g2|ve|o
+Hotel Kalypso|h||||||1g7|v1|o
+Hotel Nefeli|h||||||1gc|v9|o
+Hotel Odyssey|h||||||1gd|v5|o
+Hotel Selini|h||||||1gb|vc|o
+Ionis|h||||||1go|vd|o
+Iris Studios|mh||||||1gi|vp|o
+Konstantina Studios|mh||||||1gj|ve|o
+Lagadia Stone Houses|mh||||||1gb|vi|o
+Lefkas Petra|mh||||||1fy|ux|o
+Milos Bay Villas|h||||||1g9|ul|o
+Nature Villas|h||||||1gd|x3|o
+Olive Tree|h||||||1gg|vl|o
+Ostria Pension|h||||||1gq|vs|o
+Pansion Vasso|mh||||||1g5|vc|o
+Pantazis Studios|mh||||||1gh|vi|o
+Pension Mistral|mh||||||1gc|vg|o
+Tellion Suites|mh||||||1gp|vd|o
+The Ionian View|h||||||1go|vy|o
+Vagias Studios|mh||||||1gb|v0|o
+Villa Christianna Studios|mh||||||1gk|vx|o
+Villa Margarita|mh||||||1g5|va|o
+Villa Milia|mh||||||1g2|ve|o
+Villa Milia 2|mh||||||1g4|v6|o
+Villa Milos|mh||||||1gk|va|o
+Wild Sea Apartments|mh||||||1gj|vi|o
+idilli villas lefkada|h||||31080||1fn|wd|o
+Chalet (nom non renseigné)|ch||||||1fy|um|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1fm|uf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1gs|vd|mo
+Maria Filippa Rooms|ap||||||1gl|w3|mo
+Myrto Apartments|ap||||||1g7|wd|mo
+Ακτη Καθισμα (akti Kathisma)|cp|2||Δεσκα|310 80||||m|1

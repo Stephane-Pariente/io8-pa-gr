@@ -1,0 +1,710 @@
+@gr_athena|37.8|23.0|gr|Αθήνα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αθηναιον Ιντερκοντινενταλ (athenaeum Inter-continental)|h|5|563|Συγγρου 89-93|117 45|||||1
+Γκραντ Χαϊατ Αθενς (grand Hyatt Athens)|h|5|548|Συγγρου 113-115|117 45|||||1
+Intercontinental Atheneaum Hotel|h||547|Λεωφόρος Ανδρέα Συγγρού 89-93|11745||18a|5kg|o
+Πρεζιτεντ (president)|h|4|513|Κηφισιας 43|115 23|||||1
+Hilton Athens|h|5|506|Λεωφόρος Βασιλίσσης Σοφίας 46|11528||1cs|5sf|o
+Διβανη Καραβελ (divani Caravel)|h|5|471|Βασ.αλεξανδρου 2|161 21|||||1
+Κονραντ Αθενς, Δε Ιλισιαν (conrad Athens, The Ilisian)|h|5|461|Βασ.σοφιας 46|106 76|||||1
+Τιτανια (titania)|h|4|398|Πανεπιστημιου 52-54|106 78|||||1
+Στανλευ (stanley)|h|4|369|Οδυσσεως 1|104 37|||||1
+Μεγαλη Βρεττανια (grande Bretagne)|h|5|321|Βασ.γεωργιου Α' 1|105 63|||||1
+Conrad Athens The Ilisian|h||278|Βασιλίσσης Σοφίας 46|11528||1cy|5si|o
+Γουινταμ Γκραντ Αθενς (wyndham Grand Athens)|h|5|276|Αχιλλεως Kai Μεγαλου Αλεξανδρου 2-4-6|104 37|||||1
+Ρουαγιαλ Ολυμπικ (royal Olympic)|h|5|264|Αθ. Διακου 28-34|117 43|||||1
+Διβανη Παλλας Ακροπολις (divani-palace Acropolis)|h|5|242|Παρθενωνος 19-25|117 42|||||1
+Ηλεκτρα Μητροπολις (electra Metropolis)|h|5|216|Μητροπολεως 15|10557|||||1
+Αντια Αλουμα Χοτελς (adia Aluma Hotels)|h|5|215|Λυκουργου 18|10552|||||1
+Νυξ Ξενοδοχειο Εσπερια Παλλας Αθηνων (nyx Esperia Palace Hotel Athens)|h|5|212|Σταδιου 22  &  Εδ.λω|105 64|||||1
+Σκαϊλαρκ Αλουμα Χοτελς (skylark Aluma Hotels)|h|4|206|Μαρικας Κοτοπουλη 3|104 31|||||1
+Μοξυ Αθενς Σιτι (moxy Athens City)|h|3|201|Σταδιου 65|10551|||||1
+Skylark Hotel|h|4|199|Κοτοπούλη 3|10431||1fb|5m2|o
+Νοβοτελ Αθηνων (novotel Athenes)|h|4|196|Μιχαηλ Βοδα 4-8|104 39|||||1
+Κραουν Πλαζα Αθενς Σιτι Σεντρ (crowne Plaza Athens City Centre)|h|5|193|Μιχαλακοπουλου 50|115 28|||||1
+Αθενς Ζαφολια (athens Zafolia)|h|4|191|Λεωφ.αλεξανδρας 87-89|114 74|||||1
+Ξενοφων (xenophon)|h|4|186|Αχαρνων 340|111 45|||||1
+Αθενς Πλαζα – Νjv (athens Plaza - Njv)|h|5|183|Βασ.γεωργιου Α'2 Αθηνα|105 63|||||1
+Αθενς Καπιταλ Χοτελ-μγκαλερυ Κολεξιον (athens Capital Hotel-mgallery Collection)|h|5|177|Ελευθεριου Βενιζελου 4|10671|||||1
+Μπραουν Ακροπολ Χοτελ (brown Acropol Hotel)|h|4|165|Πειραιως 1|105 52|||||1
+Παρκ (park)|h|5|159|Λεωφορος Αλεξανδρας 10|106 82|||||1
+Αγιος Γεωργιος Λυκαβηττου (saint George Lycabettus)|h|5|154|Κλεομενους 2  &  Δεινοκρατους|106 75|||||1
+Ηλεκτρα Παλλας (electra Palace)|h|5|149|Ναυαρχου Νικοδημου 18|105 57|||||1
+Το Φρεσκο (fresh)|h|4|148|Σοφοκλεους 26-κλεισθενους|105 52|||||1
+Ντοριαν Ιν (dorian Inn)|h|3|146|Πειραιως 17|105 52|||||1
+ΗΡΑΚΛΕΙΟΝ – ΚΑΝΤΙΑ (CANDIA (Heraklion)|h|4|142|Δεληγιαννη 40|104 38|||||1
+Μελια Αθηνα (melia Athens)|h|4|136|Χαλκοκονδυλη 14|106 77|||||1
+Αστορ (astor)|h|4|131|Καραγεωργη Σερβιας 16|105 62|||||1
+Ιντερνατιοναλ Ατενε (international Atene)|h|4|131|Βερανζερου 26|104 32|||||1
+Μπομπ Νταμπλουγιου Αθενς Σταδιου (bob W Athens Stadiou)|h|4|129|Σταδιου 54|10564|||||1
+Οσκαρ (oscar)|h|3|124|Σαμου  &  Φιλαδελφειας 25|104 39|||||1
+Elia Ermou|h||123||||1cv|5na|o
+Ελια Ερμου Αθενς Χοτελ (elia Ermou Athens Hotel)|h|4|123||10563|||||1
+Χρυσους Αιων (golden Age)|h|4|122|Μιχαλακοπουλου 57|115 28|||||1
+Κοσμος (cosmos)|h|2|117|Ψαρρων 16 & Βικτ.ουγκω|104 38|||||1
+Λεοναρντο Χοτελ Αθενς Σιτυ Σεντερ (leonardo Hotel Athens City Center)|h|4|117|Βεραντζερου  12|10432|||||1
+Αθηνα Κυπρια (athens Cypria)|h|4|115|Διομειας 5|105 63|||||1
+Κινγκ Ιασων (king Jason)|h|3|114|Κολωνου 26  &  Κεραμεικου|104 37|||||1
+Αθενς Τιαρ (athens Tiare)|h|4|111|Πειραιως 2|104 31|||||1
+Ηλεκτρα (electra)|h|4|101|Ερμου 5|105 63|||||1
+Κινγκ Τζωρτζ (king George)|h|5|101|Βασ.γεωργιου Α' 3|105 64|||||1
+Σελινα Αθηνα Θεατρου (selina Athens Theatrou)|h||101|Πλατεια Θεατρου 18|10673|||||1
+Πολις Μεγα (polis Grand)|h|4|99|Βερανζερου 10|104 32|||||1
+Αμαλια (amalia)|h|4|98|Ξενοφωντος -αμαλιας 10|105 57|||||1
+Πυλη Των Αθηνων (athens Gate)|h|4|98|Λεωφορος Συγγρου 10|117 42|||||1
+Γκολντεν Σιτυ (golden City)|h|3|91|Μαρνη 46 &  Φαβιερου|104 38|||||1
+Ιλισια (ilisia)|h|4|91|Μιχαλακοπουλου 25|115 28|||||1
+Ιλισσος (ilissos)|h|4|91|Καλλιροης 72|117 41|||||1
+Αλεξανδρος (alexandros)|h|4|90|Τιμ.βασσου 8|115 21|||||1
+Ηρωδειον (herodion)|h|4|90|Ροβερτου Γκαλη 4-6|117 42|||||1
+Αθενς Ρουτς (athens Routes)|h|4|89|Λ. Βουλιαγμενης 109|11636|||||1
+Γουινταμ Αθενς Ρεζιντενς (wyndham Athens Residence)|h|5|89|Αχιλλεως 2-4|10437|||||1
+Στρατος Βασιλικος (stratos Vassilikos)|h|4|88|Μιχαλακοπουλου 114 Και Ποντ|115 27|||||1
+Αρετουσσα (arethusa)|h|3|87|Μητροπολεως  &  Νικης 12|105 63|||||1
+Μαξ Μπραουν Νταουνταουν (max Brown Downtown)|h|3|87|Βεραντζέρου 25 & Μαρίκας Κοτοπούλη 11|104 32|||||1
+Νοβους (novus)|h|4|87|Καρολου 23|104 37|||||1
+Μουσειον (museum)|h|4|86|Μπουμπουλινας 16|106 82|||||1
+Αθηναια Καλλιροη (athenian Callirhoe)|h|4|84|Πετμεζα 15  &  Καλλιροης|117 43|||||1
+Αθηναις (athinais)|h|3|84|Λεωφ.βασιλισσης Σοφιας 99|115 21|||||1
+Κεντρικο (central)|h|3|84|Απολλωνος 21|105 57|||||1
+Κρυσταλ Σιτυ (crystal City)|h|3|84|Κολωνου 68  &  Αχιλλεως 4|104 37|||||1
+Μπαλασκα (balaska)|h|3|83|Λιοσιων 45|104 39|||||1
+Αλασια (the Alassia)|h|3|82|Σωκρατους 50|104 31|||||1
+Ιασων Πραιμ (jason Prime)|h|4|82|Νικηφορου 3-5|104 37|||||1
+Μαρινα (marina)|h|3|81|Βουλγαρη 13|104 37||cgd|19j||1
+Εβιτα Αστυ (evita Asty)|h|4|79|Χαλκοκονδυλη 44|10432|||||1
+Νιου Χοτελ (new Hotel)|h|5|79|Φιλελληνων 16|105 57|||||1
+Παρθενων (parthenon)|h|4|79|Μακρη 6-μακρυγιαννη|117 42|||||1
+Ατταλος (attalos)|h|3|78|Αθηνας 29|105 54|||||1
+Αθενς Κι Χοτελ (athens Key Hotel)|h|5|77|Χαλκοκονδυλη 12|10677|||||1
+Λιντο (lido)|h|2|75|Ζηνωνος & Νικηφορου 2|104 37|||||1
+Κοκο-ματ Αθενς Μπι Σι (coco-mat Athens Bc)|h|5|74|Φαληρου  5|11742|||||1
+Ακροπολις Σελεκτ (acropolis Select)|h|3|72|Φαληρου 37-39 Μακρυγιαννη|117 42|||||1
+Πλακα (plaka)|h|3|71|Καπνικαρεας 7|105 56|||||1
+Αθενς Χοκς Ουρμπαν (athens Hawks Urban)|h|2|70|Ροδου 183|10443|||||1
+Plaka|h|3|67||||1cu|5mb|o
+Αχιλλειον (achillion)|h|3|63|Αγιου Κωνσταντινου 32 -νικηφορου|104 37|||||1
+Γκρεκοτελ Παλλας Αθηνα (grecotel Pallas Athena)|h|4|63|Αθηνας & Λυκουργου|105 52|||||1
+Βιεννη (vienna)|h|2|62|Πειραιως 20|104 31|||||1
+Ευριπιδης (evripides)|h|2|62|Ευριπιδου 79 & Επικουρου|105 53|||||1
+Ακαδημιας Ξενοδοχειον-οτογκραφ Κολεξιον Οτελ (academias Hotel-autograph Collection Hotels)|h|5|60|Ακαδημιας 38 & Ομηρου 19|10672|||||1
+Αθενς Χοουκς Ξενωνας Φιλοξενιας Νεων (athens Hawks Hostel)|h||59|Μενανδρου 25|105 53|||||1
+Αλμα (alma)|h|2|59|Δωρου 5|104 32|||||1
+Κοσμοπολιτ (cosmopolite)|h|1|59|Μαρικας Κοτοπουλη 7|104 31|||||1
+Τζεισον Ινν (jason Inn)|h|3|58|Ασωματων 12-14|105 53|||||1
+Anise Aluma Athens, Tapestry Collection by Hilton|h|4|57|Ευριπίδου 82|||1e6|5l1|o
+Αθηνα Επιλογη (athens Choice)|h|2|57|Βερανζερου 45|104 32|||||1
+Αναϊς Αλουμα Χοτελς (anise Aluma Hotels)|h|4|57|Ευρυπιδου  82|10561|||||1
+Αθενς Ατριουμ (athens Atrium)|h|4|56|Ωκεανιδων 21|117 45|||||1
+Κιουμπικ (kubic)|h|4|56|Αγιου Κωνσταντινου  26|10437|||||1
+ΟΙΚΟΝΟΜΙΑ (ECONOMY (Economia)|h|2|56|Κλεισθενους 5|105 52|||||1
+Οντεον (odeon)|h|3|56|Πειραιως 42|104 37|||||1
+Πυθαγορειον (pythagorion)|h|4|56|Αγ.κων/νου 28|104 37|||||1
+Κλαριτζ (claridge)|h|2|55|Δωρου 4|104 31|||||1
+Μαϊ Αθενς Χοτελ (my Athens Hotel)|h|3|55|Ζηνωνος  &  Κεραμεικου 3|104 37|||||1
+Αθηνα Κεντρο Πλατεια (athens Center Square)|h|3|54|Αριστογειτονος 15|105 52|||||1
+Ριγκαλ (regal)|h|4|54|Μητροπολεως 60|10563|||||1
+Ξενοδοχειο Λεκκα (the Lekka Hotel)|h|4|53|Λεκκα 31|10562|||||1
+Κατερινα (katerina)|h|3|52|Καρολου 20|104 37|||||1
+Πλάι Αθενς (play Athens)|h|1|52|Θεατρου 3-5-7|10559|||||1
+Arion Hotel|h|3|51|Αγίου Δημητρίου 18|||1dv|5ll|o
+Απολλων (apollon (ex Rivoli)|h|3|51|Αχιλλεως 10|104 36|||||1
+Αριων Αθενς (arion Athens)|h|3|51|Αγ.δημητριου 18|105 54|||||1
+ΕΠΙΔΑΥΡΟΣ (EPIDAVROS (Epidaurus)|h|2|51|Ζηνωνος 16 & Κουμουνδουρου 14|104 37|||||1
+Μιραμπελο Των Αθηνων (the Athens Mirabello)|h|3|50|Γερανιου 49|104 31|||||1
+Πριαμος (priamos)|h|2|50|Φωκιανου 26-28|116 35|||||1
+Σεντροτελ Πλατειας Βικτωριας (centrotel Sq Victoria)|h|2|50|Παιωνιου 11|104 40|||||1
+Σολωμου (solomou)|h|3|50|Σολωμου 72|104 32|||||1
+Δε Αθινιουμ Ε Λαξαρι Εξπιριaνς (the Athenaeum A Luxury Experience)|h|5|49|Λ.βουλιαγμενης 4|11743|||||1
+Εξαρχειον (exarhion)|h|2|49|Θεμιστοκλεους 55|106 83|||||1
+Λουβιαν (luwian)|h|4|49|Ζηνωνος 3|10431|||||1
+Απολλο Παλμ (apollo Palm)|h|3|48|Κραναου 3|10553|||||1
+Παρνων (parnon)|h|3|48|3ης Σεπτεμβριου 20 & Χαλκοκονδυλη 21|104 32|||||1
+Ντανλιν (dunlin)|h|3|47|Κουμουνδουρου 13|104 37|||||1
+Σωκρατης (socrates)|h|3|47|Νεοφυτου Μεταξα 29|104 39|||||1
+Γκρεκοτελ Δε Ντολι (grecotel The Dolli)|h|5|46|Μητροπολεως 49|10556|||||1
+Hermes Hotel|h|3|45|Απόλλωνος 19|10557||1ci|5n5|o
+Sparta Team Hotel|h|1|45|Μενάνδρου 21|10552||1eh|5l9|o
+Διρος (diros)|h|3|45|Αγ.κων/νου 21|104 31|||||1
+Ερμης (hermes)|h|3|45|Απολλωνος 19|105 57|||||1
+Κοκο-ματ Αθηνα Διδυμο (coco-mat Athens Jumelle)|h|1|45|Υψηλαντου 2|10675|||||1
+Μανσιον (mansion)|h|1|45|Σατωβριανδου 28|104 32|||||1
+Ντελις (delice)|h|4|44|Βασιλεως Αλεξανδρου 3  &  Βρασιδα|115 28|||||1
+Σπαρτα Τιμ (sparta Team)|h|1|44|Μενανδρου 21|105 53|||||1
+Τρεντυ Μπαϊ Αθενς Πραϊμ Χοτελς (trendy By Athens Prime Hotels)|h|4|44|Κλεισοβης 8|10677|||||1
+Milos|h||43|Κολοκοτρώνη 3-5|14562||1d7|5nn|o
+Αρτεμισιον (artemission)|h|1|43|Βερανζερου 20|104 32|||||1
+Δελφοι Αρτοτελ (delphi Art Hotel)|h|3|43|Αγιου Κωνσταντινου 27|104 37|||||1
+Μιλος (milos)|h|5|43|Κολοκοτρωνη 3-5|10561|||||1
+Φιλιππος (philippos)|h|3|43|Μητσαιων 3|117 42|||||1
+Αθενς Ονε Χοτελ (athens One Hotel)|h|4|42|Βεραντζερου  50|10438|||||1
+Αμαζων (amazon)|h|3|42|Μητροπολεως & Πεντελης 7|105 57|||||1
+Μινωα (minoa)|h|3|42|Καρολου 12|104 37|||||1
+Αθενς Σιτυ (athens City)|h|3|41|Πατησιων 232|112 56|||||1
+ΝΑΥΣΙΚΑ (NAUSIKA (Nafsika)|h|2|41|Καρολου 21|104 37|||||1
+Ακροπολιαν Σπιριτ (acropolian Spirit)|h|4|40|Συγγρου 7|11743|||||1
+Βικτωρ Ουγκω (victor Hugo)|h||40|Βικτωρος Ουγκω 16|104 38|||||1
+Γκριν Σουιτς (green Suites)|h|5|40|Μακ Μιλαν 8|11144|||||1
+Εντιτορ (editor)|h|4|40|Βορεου 5-7|10551|||||1
+Αθηνιαν Μονταζα (athenian Montaza)|h|3|39|Λ. Συγγρού 156|17671|||||1
+Αρης (ares)|h|2|39|Πειραιως 7|105 52|||||1
+Ηριδανος (eridanus)|h|4|39|Πειραιως 78|104 35|||||1
+Κοκο-ματ Αθηνα (coco-mat Athens)|h|4|39|Πατριαρχου Ιωακειμ 36|10675|||||1
+Ορφευς (orpheus)|h|2|39|Χαλκοκονδυλη 58|104 32|||||1
+Περιανθ (perianth)|h|5|39|Βασιλικης , Σκουζε & Λιμπονα|10560|||||1
+Σεσιλ (cecil)|h|2|39|Αθηνας 39|105 54|||||1
+Δε Μοντερνιστ Αθενς (the Modernist Athens)|h|4|38|Ι. Γενναδιου 4|10676|||||1
+Εργον Χαουζ (ergon House)|h|4|38|Μητροπολεως 23|10557|||||1
+Νεον Αμαρυλλις (new Amaryllis)|h|1|38|Βερανζερου 43|104 32|||||1
+Omiros|h|3|37|Απόλλωνος 18|10557||1cj|5n9|o
+Ακροπολης Λοφος (acropolis Hill)|h|3|37|Μουσων 7-ακροπολις|117 42|||||1
+Ευρωπη (europa)|h|2|37|Σατωβριανδου 7|104 31|||||1
+Ηρα (hera)|h|4|37|Φαληρου 9|117 42|||||1
+ΝΙΣ ΜΠΟΥΤΙΚ ΧΟΤΕΛΣ ΕΝΤ ΣΟΥΙΤΣ (niche BOUTIQUE HOTELS AND SUITES)|h|4|37|Λεωφορος Συγγρου 21|11743|||||1
+Ομηρος (omiros)|h|3|37|Απολλωνος 15|105 57|||||1
+Ροη (roy)|h|3|37|Ροδου 15|112 52|||||1
+Αμαρις Χοτελ Μπαϊ Αθενς Πραϊμ Χοτελς (amaris Hotel By Athens Prime Hotels)|h|5|36|Χαβριου 7|10562|||||1
+Ελιτ (elite)|h|2|36|Πειραιως 23|105 52|||||1
+Κολορς Χοτελ Αθενς (colors Hotel Athens)|h|4|36|Εμμ. Μπενακη 27-29|10678|||||1
+Μπιλλ (bill)|h|2|36|Κεραμεων 33|104 36|||||1
+ΑΧΙΛΛΕΑΣ (ACHILLEAS (Achilles)|h|3|35|Λεκκα 21|105 62|||||1
+Αθηνα Ευκολη Προσβαση (athens Easy Access)|h|1|35|Σατωβριανδου 26|104 32|||||1
+Αριστον (ariston)|h|4|35|Διληγιαννη 50 & Μεταξα 35|104 39|||||1
+Ετερνιτυ (eternity)|h|5|35|Μητροπολεως 62|10563|||||1
+Ζεμ Σοσαϊετυ Χοτελ (gem Society Hotel)|h|4|35|Αριστειδου 3|10559|||||1
+Μινιον (minion)|h|2|35|Μαιζωνος 3|104 38|||||1
+Σικ (chic)|h|3|35|Πειραιως 25|105 52|||||1
+Συναντηση -αθενς Κονεξιον (athens Connection)|h|1|35|Ιουλιανου 20|106 82|||||1
+Χελλενικ Βαϊμπς Σμαρτ Χοτελ (hellenic Vibes Smart Hotel)|h|5|35|Αγιας Ειρηνης 7|10551|||||1
+Χεριτεϊτζ Χιλλ (heritage Hill)|h|4|35|Λεωφ. Συγγρου 61|11745|||||1
+ΒΙΚΤΟΡΥ ΙΝ (VICTORY INN (ex Troikon)|h|2|34|Τροιας 20|112 57|||||1
+Νταρια-τζεϊ (darya-j)|h|3|34|Βουλιαγμένης  88|11743|||||1
+Χολιντεη Σουιτες (holiday Suites)|h|4|34|Αρνης 4 -ιλισια|115 28|||||1
+Γκατσμπυ Αθενς (gatsby Athens)|h|5|33|Λεκκα 18|10542|||||1
+Παν (pan)|h|3|33|Μητροπολεως 11|105 57|||||1
+Περγαμος (pergamos)|h|2|33|Αχαρνων 14|104 33|||||1
+Ακροπολεως Θεα (acropolis View)|h|3|32|Γουεμστερ 10|117 42|||||1
+Β4β Αθενς Σιγκνατσουρ Χοτελ (b4b Athens Signature Hotel)|h|4|32|Θεοφιλοπουλου 18|11743|||||1
+Καρολινα (carolina)|h|3|32|Κολοκοτρωνη 55|105 60|||||1
+Οκουπα Αθενς (ocupa Athens)|h|3|32|Σαμουηλ Καλογηρου  9|10553|||||1
+Πριβε (prive)|h|2|32|Κεραμεων 26|104 37|||||1
+Δελτα (delta)|h|2|31|Κεραμεων 27|104 37|||||1
+Εμπασυ (embassy)|h|4|31|Τιμ.βασσου 22|115 21|||||1
+Λωζανη (lausanne)|h|2|31|Καποδιστριου 54|104 32|||||1
+Λωτος (lottus)|h|4|31|Χιου 9 - Μεταξουργειο|104 38|||||1
+Πιουρ Μπαϊ Αθενς Πραϊμ Χοτελς (pure By Athens Prime Hotels)|h|4|31|Νικιου 8|10560|||||1
+Σταλις (stalis)|h|2|31|Ακομινατου 10|104 37|||||1
+Αρτ Οτελ Αθενς (art Hotel Athens)|h|4|30|Μαρνη 27|104 32|||||1
+Εργον Μπεϊκ Χαουζ (ergon Bake House)|h|4|30|Μητροπολεως 27|10557|||||1
+Νεον Βικτορυ (neon Victory)|h|2|30|Νικαιας 5|104 34|||||1
+Ακροπολις Γκριντ Αθενς (acropolis Grid Athens)|h|4|29|Αιολου 81|10551|||||1
+Νικολα (nicola)|h|2|29|Ωλενου 14|113 62|||||1
+Αρτα (arta)|h|1|28|Νικηταρα 12|106 78|||||1
+Μοκα (moka)|h|2|28|Στουρναρη 38|104 33|||||1
+Ριον (rio)|h|2|28|Οδυσσεως 13|104 36|||||1
+Μενη (meni)|h|3|27|Ψαρρων 9|10437|||||1
+Νιουελ Κολωνακι (newel Kolonaki)|h|4|27|Καναρη 5|10673|||||1
+Ρογιαλτι Χοτελ Αθενς (royalty Hotel Athens)|h|4|27|Αθηνας Και Αγιας Ειρηνης 43|10551|||||1
+Αδωνις (adonis)|h|2|26|Κοδρου 3|105 58|||||1
+Αθηναϊκης Αγορας Πορτρετο (athens Market Portrait)|h|1|26|Ευριπιδου 40|105 52|||||1
+Εξις (exis)|h|2|26|Σπαρτης 1|112 52|||||1
+Ξενοδοχειο @ Συγγρου Φιξ (hotel @ Syngrou Fix)|h|3|26|Λ.συγγρου 94|117 42|||||1
+Τριακοσια Εξηντα (360) Χοτελ (360 Hotel)|h|3|26|Μιαούλη 5|10555|||||1
+Χαπιμαγκ Αθηνα (hapimag Athen)|h|2|26|Κωνσταντινου Τσατσου 12|105 58|||||1
+Αθενς Ιρις (athens Iris)|h|3|25|Δομοκου 2|10440|||||1
+Αθηνα Ψυρρη (athens Psiri)|h|2|25|Σοφοκλεους 32|105 52|||||1
+Εφ Ζιν Αθενς (fzeen Athens)|h|5|25|Περικλειους 46|10562|||||1
+Σουιτες Τεχνης Κοραη (art Suites Korai)|h|4|25|Σολωμου 78|104 32|||||1
+Φερουτελς (ferutels)|h|1|25|Ψαρρων 18|104 38|||||1
+Ανασα Χοτελ Αθηνα (anasa Hotel Athens)|h|3|24|Καρορη 9|10551|||||1
+Ελικων (helicon)|h|2|24|Δωρου 3|104 31|||||1
+Εργον Χαουζ Ερμου (ergon House Ermou)|h|4|24|Ερμου  98|10555|||||1
+Ζευς (zeus)|h|1|24|Σοφοκλεους 27|105 52|||||1
+Ινοη (inoe)|h|3|24|Λευκωσιας 14|112 52|||||1
+Λοζεν (lozenge)|h|4|24|Βαλαωριτου 6|106 71|||||1
+Μπλεντ (blend)|h|4|24|Βυσσης 2& Αιολου 59|10551|||||1
+Νικη (niki)|h|3|24|Νικης 27|105 57|||||1
+Ξενοδοχειο Δε Σοσιαλ, Αθηνα (the Social Hotel Athens)|h|4|24|Βουκουρεστιου 30|10671|||||1
+Τεμπη (tempi)|h|1|24|Αιολου 29|105 51|||||1
+Αβα (ava)|h|4|23|Λυσικρατους 9-11|105 58|||||1
+Αθενς Σταρ Λαϊτ Χοτελ (athens Star Light Hotel)|h|3|23|Αγαθωνος 9|10552|||||1
+Αλβυων (albion)|h|2|23|Ακομινατου 20|104 37|||||1
+Απολλωνειον (apollonion)|h|2|23|Λεωνιδου 1|104 37|||||1
+Βυρων (byron)|h|2|23|Βυρωνος 19|105 58|||||1
+Δε Ρεζιντενς Αιολου Χοτελ (the Residence Aiolou Hotel)|h|3|23|Αιολου 41|10551|||||1
+Διεθνες (diethnes)|h|2|23|Παιωνιου 52|104 40|||||1
+Κανιγγος Ρετροβερς Γιουθ Χοστελ (kaniggos Retroverse Youth Hostel)|h||23|Κανιγγος 11|10677|||||1
+Οβ (ob)|h|4|23|Λεωκοριου 7 Θησειο|105 54|||||1
+Παμε Γουαϊλντ (pame Wild)|h|1|23|Ιουλιανου 20|10559|||||1
+Φοιβος (fivos)|h|1|23|Αθηνας 23|105 54|||||1
+Χομτελ Ακροπολις Μουσειο Χοτελ (homtel Akropolis Museum Hotel)|h|3|23|Λεωφ.συγγρου 48|117 42|||||1
+Niki|h|3|22|Νίκης 27|10557||1ca|5nn|o
+Periscope, Athens|h||22|Χάρητος 24|||1di|5qn|o
+Αδριανος (adrian)|h|3|22|Αδριανου 74|105 56|||||1
+Αρτ Γκαλλερυ- Στοα Τεχνης (art Gallery)|h|1|22|Ερεχθειου 5|117 42|||||1
+Ερεχθειον (erechthion)|h|1|22|Αγιας Μαρινας  &  Φλαμαριων 8|118 51|||||1
+Μητροπολις (metropolis)|h|2|22|Μητροπολεως 46|105 63|||||1
+Περισκοπιο (periscope)|h|4|22|Χαριτος 22|106 75|||||1
+Σεμελη (semeli)|h|2|22|Θηρας 16|112 57|||||1
+Υπνος Ιν Αθενς (hypnos Inn Athens)|h|4|22|Λαμπρου Κατσωνη 9|114 72|||||1
+Αθενς Γουοζ (athens Was)|h|5|21|Διονυσιου Αεροπαγιτου 5|11742|||||1
+Ακροπολις Χαουζ (acropolis House)|h|2|21|Κοδρου 6-8|105 58|||||1
+Ερατω (erato)|h|2|21|Ηρακλειδων 72|118 51|||||1
+Πελλα Ινν (pella Inn)|h|1|21|Ερμου 104|105 54|||||1
+Φαιδρα (phaedra)|h|1|21|Χαιρεφωντος 16|105 58|||||1
+Αλβα (alva)|h|3|20|Πειραιως 27|105 53|||||1
+Μπελλεν Αθενς (bellen Athens)|h|4|20|Καραισκακη 7|10554|||||1
+Σεϊφ Στεϋ Αθενς Χοστελ (safestay Athens Hostel)|h||20|Θεκλας  10|10554|||||1
+Τινς (tins)|h|4|20|Αριστοτελους 12|10432|||||1
+Βιλλα Μπραουν Αθηνας (villa Brown Athinas)|h||19|Αθηνας 60|10551|||||1
+Βραζιλια (brazil)|h|2|19|Φυλης 62|104 34|||||1
+Δωδωνη (dodoni)|h|1|19|Μαγιερ 17 & Μαιζωνος|104 38|||||1
+Φερρων (feron)|h|1|19|Φερρων 43|104 40|||||1
+Αθως (athos)|h|3|18|Πατρωου 3|105 57|||||1
+Ακροπολις Αμι (acropolis Ami)|h|3|18|Ηρας 10  &  Δεσπ.σεχου|117 43|||||1
+Αρκεϊντ (arcade)|h|3|18|Αιολου 68|10551|||||1
+Βεργινα (vergina)|h|1|18|Μαρνης 48|104 38|||||1
+Μωσαϊκον (mosaikon)|h||18|Κολοκοτρωνη 61|10560|||||1
+Νεφελη (nefeli)|h|2|18|Αγγελικης Χατζημιχαλη 2|105 58|||||1
+Ξενοδοχειο Το Ανθολογιο (anthology Hotel)|h|5|18|Συγγρου 4|11742|||||1
+Ουρμπαν Φρεϊμ Χοτελ Ακροπολις (urban Frame Hotel Acropolis)|h|3|18|Καλλιροης 26|11743|||||1
+Ριο Αθηνας Ιι (rio Athens Ii)|h|3|18|Οδυσσεως 15-17|104 36|||||1
+Τιερ Κολεξιον (tier Collection)|h|1|18|Βικτωρος Ουγκω 31|104 37|||||1
+Αλτερ Αθενς (alter Athens)|h|2|17|Ζωοδοχου Πηγης 100|114 73|||||1
+Αττικη (attiki)|h|3|17|Τσιμισκη 37|114 72|||||1
+Δε Κιου Χοτελ (the Q Hotel)|h|2|17|Ζωσιμου 2 & Βατατζη|114 72|||||1
+Λεων (lion)|h|4|17|Αναπηρων Πολεμου 2  &  Ευζωνων 7|115 21|||||1
+Σιτυ Σερκους (city Circus)|h|4|17|Σαρρη 16-16α|105 53|||||1
+Φειδιας (phedias)|h|3|17|Αποστ.παυλου 39-θησειο|118 51|||||1
+Home and Poetry|h|4|16|Λυσικράτους 10|10558||1bf|5n1|o
+Αργω (argo)|h|1|16|Βικτωρος Ουγκω 25|104 37|||||1
+Βασιλικον (vassilikon)|h|1|16|Ικτινου 5|105 52|||||1
+Βικτορυ (victory)|h|2|16|Μονης Προδρομου 12|104 34|||||1
+Δε Πινακλ Αθενς (the Pinnacle Athens)|h|5|16|Αιολου 75|10551|||||1
+Δε Ρεζιντενς Χριστοκοπιδου Χοτελ (the Residence Christokopidou Hotel)|h|2|16|Χριστοκοπιδου 19|10563|||||1
+Λητω (lito)|h|1|16|Καποδιστριου 40|104 32|||||1
+Λιμπερτι (liberty)|h|2|16|Αριστοτελους 3|104 32|||||1
+ΜΑΡΜΑΡΙΝΟ ΣΠΙΤΙ (MARBLE HOUSE (Marmarino Spiti)|h|1|16|Αναστασιου Ζηνη 35 Κουκακι|117 41|||||1
+Νοτ (not)|h|5|16|Βουταδων 16|11854|||||1
+Πινδαρος (pindaros)|h|1|16|Σοφοκλεους 24|105 52|||||1
+18 Micon str|h||15||||1dh|5l2|o
+Γλυκο Σπιτι (sweet Home)|h|2|15|Πατρωου 5|105 57|||||1
+Δρυαδες (dryades)|h|2|15|Δρυαδων 4|114 73|||||1
+Ελιζαμπεθ (elizabeth)|h|2|15|Αρκαδιας 46 - Αμπελοκηποι|115 27|||||1
+Ζαππειον (zapion)|h|2|15|Ηρωνδα 4|116 35|||||1
+Ικαρος (ikaros)|h|1|15|Σατωβριανδου 48|104 37|||||1
+Κιμων (kimon)|h|1|15|Απολλωνος 27|105 56|||||1
+Ουρμπαν Φρεϊμ Χοτελ (urban Frame Hotel)|h|3|15|Νικης 40|105 53|||||1
+Αδαμ (adam's)|h|2|14|Χαιρεφωντος 6|105 58|||||1
+Αθηνα 1890 (athens 1890)|h|4|14|Πλατεία Αγίας Ειρηνης 10|10563|||||1
+Διοσκουροι (dioskouri)|h|1|14|Πιττακου 6|105 58|||||1
+Εθερ Αθενς (aether Athens)|h|4|14|Γ. Καφανταρη 27|11631|||||1
+Ηβης 4 Μπουτικ Χοτελ (ivis 4 Boutique Hotel)|h|4|14|Ηβης 4|10554|||||1
+Νιουγιορκερς (newyorkers)|h|1|14|Μενανδρου 31|105 53|||||1
+Νομα (noma)|h|3|14|Αθηναϊδος 11-12|10563|||||1
+Ωριων (orion)|h|2|14|Εμμ.μπενακη 105|114 73|||||1
+Αθενς Χαουζ (athens House)|h|2|13|Αριστοτελους 4|104 32|||||1
+Εφεσσος (ephessos)|h|1|13|Αγιου Κωνσταντινου 30|104 37|||||1
+Νουμπιαν (nubian)|h||13|Μαυρομιχαλη 47|10680|||||1
+Ντομ Αθηνων (athens Dom)|h|4|13|Νικιου  12|10560|||||1
+Αθηνα Ξενωνας Νεοτητος Παγκρατιον (pagration Athens Youth Hostel For Backpackers)|h||11|Δαμαρεως 75|11633|||||1
+Σουϊτες Τεχνης Αθηνων (art Suites Athens)|h|4|11|Σεβαστειας 3|115 28|||||1
+Ευβοια (evia)|h|3|10|Βεραντζερου 20α|10432|||||1
+Μαντισον (madison)|h|2|10|Λεωφ. Κατεχακη 68|11525|||||1
+Μορους Ακροπολης (morus Acropolis)|h|4|10|Σαρρη  34|10554|||||1
+Οικογενειακο (family Inn)|h|2|10|Γ.παπανδρεου  &  Λουλουδιων 27|157 73|||||1
+The House|h||9|Ιάκχου 7|11854||1dy|5i8|o
+Αθενς Χαμπ Χοστελ (athens Hub Hostel)|h||9|Αγιας Ελεουσης 7|10554|||||1
+Γκαζι Χαμπ Χοστελ (gazi Hub Hostel)|h||9|Ευμολπιδων 24|11854|||||1
+Γουεν Ιν Αθενς Χοστελ (when In Athens Hostel)|h||9|Βαλτετσιου 17|10680|||||1
+Δε Τσιλλερς (the Zillers)|h|4|9|Μητροπολεως 54|105 63|||||1
+Μνημειο Ξενοδοχειο Αθηνων (monument Hotel Athens)|h|4|9|Αγιου Δημητριου 11|10554|||||1
+Μπεντμποξ (bedbox)|h||9|Πολυκλειτου 11|10551|||||1
+Νομπλε Σουιτες (noble Suites)|h|3|9|Ερεχθειου 45|11742|||||1
+Ξενοδοχειο Αθηνας Εννεα (nine Athens Hotel)|h|4|9|Παλαιολογου Βενιζελου 11-5|10566|||||1
+Φιλια Ξενοδοχειο Αθηνων (philia Hotel Athens)|h|3|9|Αγιου Δημητριου 16|10554|||||1
+Μπαλου Χοστελ (baloo Hostel)|h||8|Φαβιερου 4|10438|||||1
+Μπεντγουεϊ Αθενς Χοστελ (bedway Athens Hostel)|h||8|Κριτίου 30|11744|||||1
+Αθενς Ζουμελ 2 (athens Jumelle 2)|h|5|7|Ηροδοτου 2|10675|||||1
+Σαν Ρεμο (san Remo)|h|1|7|Νισυρου 8|104 38|||||1
+Generation 6 Boutique Apartments|h||6|Βεΐκου 6|11742||1ai|5mc|o
+Θησειον (thission)|h|3|6|Απ.παυλου 25  &  Αγ.μαρινας 2|118 51|||||1
+Κουιντα Της Αθηνας (athens Quinta)|h||6|Μεθωνης 13|106 80|||||1
+Ορτσαρντ (orchard)|h|3|6|Οδυσσεως 14|10437|||||1
+Σανι Χοστελ (suny Hostel)|h||6|Χευδεν 6|10434|||||1
+Athens Central Station SmArt Stay|mh||5|Νεοφύτου Μεταξά 30|10439||1h1|5kg|o
+Τουιν Σερκλ Αθενς (twin Circle Athens)|h||5|Ηλιου  10|10438|||||1
+Χουαν Ροντριγκεζ Χασιεντα (juan Rodriguez Hacienda)|h|3|5|Παλλαδος  3|10554|||||1
+Athens SmArt Shared Home|h||3|Σάμου 25-27|10438||1gm|5kb|o
+The Frogs Guesthouse|h||3|Αριστοφάνους 4|||1do|5ld|o
+Athens SmArt Stay Apartment|h||2|Νεοφύτου Μεταξά 30|10439||1h1|5kh|o
+14 reasons why|h||||||1dg|5lf|o
+360 degrees hotel|h||||||1d7|5lk|o
+44 Athens|h|||Έβρου 44|11527||1eu|5v4|o
+A for Athens|h|||Μιαούλη 2|||1d5|5ln|o
+AS City Hostel|ah|||Γεωργίου Καφαντάρη 27|11631||17m|5ou|o
+AboV Athens|h|||Φωκίωνος 3|||1cu|5mw|o
+Academias Hotel, Autograph Collection|h||||10672||1dx|5oh|o
+Achillion|h|||Αγίου Κωνσταντίνου 32|||1fd|5l7|o
+Acro&Polis|mh||||||1c2|5mi|o
+Acropolian Spirit|h|||Ανδρέα Συγγρού 7|||1al|5n4|o
+Acropolis Ami Boutique Hotel|h|||Ήρας 10|11743||19p|5mx|o
+Acropolis City Life Boutique Hotel|h||||||1d8|5la|o
+Acropolis Hill|h|||7|||1ad|5kx|o
+Acropolis House|h|||Κόδρου 6|10558||1c6|5nd|o
+Acropolis Select Hotel|h|||Φαλήρου 37-39|11742||1a2|5m2|o
+Acropolis Stay|h||||||1ab|5mi|o
+Acropolis View hotel|h||||||1aw|5l3|o
+Acropolis Vision|mh|||Βασίλης 2|11851||1ct|5jt|o
+Adams Hotel|h|||Χαιρεφώντος 1|10558||1bm|5n6|o
+Adrian|h||||||1cj|5m6|o
+AirBnB|mh|||Ραζηκότζικα 2|||19w|5nv|o
+Airotel Alexandros Hotel|h|||Τιμολέοντος Βάσσου 8|11521||1ez|5uc|o
+Airotel Stratos Vassilikos|h||||||1ec|5uw|o
+Alice Inn|h|||Κωνσταντίνου Τσάτσου 9|||1bt|5nj|o
+Altar Suites|h|||Άστιγγος 11|10555||1d4|5kp|o
+Alter Athens|h|||Ζωοδόχου Πηγής 100|11473||1fy|5pn|o
+Amazon Hotel|h||||||1co|5nb|o
+Ancient Agora Plaka|h|||Αδριανού 27|||1cw|5l4|o
+Anthology of Athens|h|||Συγγρού 4|11742||1b2|5n6|o
+Antonio|ah||||||179|5md|o
+Aphrodite's House|ah||||||1i2|5ld|o
+Apollo|h|||Αχιλλέως 10|||1fg|5k0|o
+Apollo Palm|h|||Κραναού 3|||1du|5ko|o
+Arcade|h|||Στοά Παππού|10559||1e0|5mj|o
+Ares|h|||Παναγή Τσαλδάρη 7|10552||1ev|5lq|o
+Ariston|h|||Θεόδωρου Δηληγιάννη 53|||1gz|5k7|o
+Aristotelian|h||||||1ga|5lt|o
+Art Gallery Hotel|h|||Ερεχθείου 5|117 42||1a6|5lh|o
+Art Suites Korai|h|||Μάρνη 27|10432||1g4|5m5|o
+Asomaton|h|||Αγίων Ασωμάτων 10|10553||1dk|5k8|o
+Athenaeum|h||||||1ae|5no|o
+Athenaeum Smart Hotel|h|||Ανδρέα Συγγρού 127|11745||17f|5j4|o
+Athenian Lofts|h||||||1dk|5km|o
+Athens 21|h|||Αθηνάς 23|||1df|5lq|o
+Athens Atrium|h|||Ωκεανίδων 21|11745||16x|5je|o
+Athens Capital|h||||||1d4|5oj|o
+Athens Center Square Hotel|h|||Αριστογείτονος 15|10552||1e3|5lr|o
+Athens Choice|h|||Βερανζέρου 45|10432||1fm|5lr|o
+Athens City|h|||Πατησίων 232|||1lq|5o9|o
+Athens Cypria Hotel|h|||Διομείας 5|10563||1d0|5n9|o
+Athens Diamond Plus|h||||||1cq|5nh|o
+Athens Eleven Apartments|ah||||||1da|5nd|o
+Athens Hawks|ah|||Μενάνδρου 25|10553||1ei|5la|o
+Athens Hawks Urban|ah|||Serinou 5|||1ks|5il|o
+Athens Hub Hostel|ah||||||1dg|5ln|o
+Athens International Youth Hostel|ah|||Βίκτωρος Ουγκώ 16|10438||1fs|5l1|o
+Athens Iris|h||||||1hu|5ke|o
+Athens Ivy Suites|h|||Petraki 11|||1cr|5n6|o
+Athens La Strada|h||||||1ct|5mz|o
+Athens Lotus Hotel|h|||Χίου 9|10438||1g4|5kv|o
+Athens Lotus Hotel|h|||Χίου 9|10438||1g2|5kd|o
+Athens Lydia|h|||Λιοσίων 121|10445||1ip|5kk|o
+Athens Mosaico|h||||||1g4|5k9|o
+Athens Plaza|h|||Κολοκοτρώνη 2|||1d1|5o3|o
+Athens Quinta Hostel|ah|||Μεθώνης 13|10680||1fd|5p9|o
+Athens Residence Apartments|h|||Τσάμη Καρατάσου 47|11741||1a7|5ky|o
+Athens Retro|h||||||1dl|5m3|o
+Athens Signature|h||||||1a2|5n3|o
+Athens Stories|mh|||Μιαούλη 19|||1dg|5lf|o
+Athens Studios|ah|||Makri Street 12|||1ah|5mf|o
+Athens Tiare|h|||Παναγή Τσαλδάρη 2|||1f3|5m1|o
+Athens Tower|h|||Αθηνάς 2|||1d4|5ls|o
+Athens Way|h||||||1f1|5oz|o
+Athens backpackers|h|||Μακρή 12|11742||1au|5mx|o
+Athens house|ah||||||1ft|5m3|o
+Athens market portrait boutique hotel|h|||Ευριπίδου 40|10552||1e0|5ls|o
+Athensotel|h||||||1df|5ln|o
+Athensway Lofts|mh|||Κ. Νερη 8|||1aa|5ns|o
+Athinais Hotel|h|||Λεωφόρος Βασιλίσσης Σοφίας 99|||1ey|5ud|o
+Attalos Hotel|h|||Αθηνάς 29|10554||1dl|5ls|o
+Attiki Evans Hotel|h|||Τσιμισκή 37|||1fu|5pu|o
+Ava Hotel|h|||Λυσικράτους 9,11|10558||1bf|5n4|o
+Balasca Hotel|h|||Λιοσίων 45|||1gy|5l2|o
+Baloo Hostel|ah||||||1fv|5li|o
+Be My Guest Athens|h|||Νηλέως 33|118 51||1cm|5j3|o
+Bedbox|ah||||||1dr|5m3|o
+Bedway Hostel Athens|ah||||||17z|5mt|o
+Bedway hostel|ah|||Κριτίου 30|||17w|5mk|o
+Ben's Place|ah||||||1lk|5ho|o
+Best Western|h|||Κεραμεικού 3|||1f2|5l2|o
+Best Western Plus Embassy Hotel|h|||Timoleontos 22|11521||19y|5no|o
+Best Western Plus Embassy Hotel|h|||Τιμολέοντος Βάσσου 22|11521||1f3|5u0|o
+Bonnie|h|||Μίκωνος 17|||1di|5l6|o
+Boss Boutique|h|||Χαλκοκονδύλη 33|10432||1fq|5ly|o
+Boutique Apartments|mh|||Ευμορφοπούλου 6|||1e1|5kx|o
+Breeze Boutique|h|||Χαλκοκονδύλη 46|10432||1fs|5m5|o
+Brown Acropol|h|||Παναγή Τσαλδάρη 1|||1f0|5m1|o
+Byron|h|||Βύρωνος 19|10558||1b9|5mu|o
+Candia|h|||Θεόδωρου Δηληγιάννη 40|10438||1gk|5k4|o
+Casual Kubic Athens Hotel by Casual Hoteles|h|||Αγίου Κωνσταντίνου 28|10437||1fd|5la|o
+Central Athens Hotel|h|3||Απόλλωνος 21|10557||1ci|5n3|o
+Central stay|ah|||8|||1dg|5kv|o
+Chic|h|||Παναγή Τσαλδάρη 25|10552||1eq|5lf|o
+Christiana|h||||||1fk|5m0|o
+City Circus Athens|ah||||||1dw|5kx|o
+Claridge|h|||Δώρου 4|||1fb|5mj|o
+Clyde|h|||Μίκωνος 16|10554||1dh|5l4|o
+Coco-Mat Athens BC|h|||Φαλήρου 5|||1ah|5mk|o
+Colors|h|||Εμμανουήλ Μπενάκη 25-27|10678||1f9|5ni|o
+Cosmopolit|h|2||Κοτοπούλη 7|||1fg|5m5|o
+Cosmos|h||||||1fv|5ko|o
+Crafoord Place|ah|||Βασιλίσσης Αμαλίας 26|||1bx|5nx|o
+Crowne Plaza|h|||Μιχαλακοπούλου 50|11528||1d5|5ts|o
+Crystal City|h|||Αχιλλέως 4|10437||1fi|5k6|o
+DAVE Red Athens|h|||Βερανζέρου 25|||1fk|5m5|o
+Delice|h|||Βρασίδα 13|11528||1cj|5sl|o
+Delice Family Apartments|h|||Βασιλέως Αλεξάνδρου 3|11528||1ch|5sk|o
+Delphi Art Hotel|h||||||1fa|5l8|o
+Delta Hotels|h||||||1fy|5js|o
+Devotion Twins|h||||||1qb|5k2|o
+Diamona Suites|h||||||1ja|5ns|o
+Diethnes|h||||||1ht|5kj|o
+Diros Hotel|h|||Αγίου Κωνσταντίνου 21|||1f8|5lm|o
+Divani Palace Acropolis|h|||Παρθενώνος 19-25|11742||1ak|5lm|o
+Dorian Inn|h|||Μενάνδρου 15-19|||1et|5lk|o
+Downtown lofts|h||||||1dj|5kq|o
+Dunlin Hotel|h|||Κουμουνδούρου 13|104 37||1f5|5la|o
+Dynasta Central Suites|h|||Πραξιτέλους 15-19|10562||1dj|5mu|o
+Eden hotel|h||||||1f3|5l7|o
+Elaia Athens Boutique Hotel|h||||||1du|5k8|o
+Electra Hotel|h|||Ερμού 5|10563||1cs|5nm|o
+Electra Metropolis Hotel|h||||||1co|5ne|o
+Electra Palace Athens|h|5|||||1cb|5n8|o
+Elikon|h|||Δώρου 3|10431||1fc|5mg|o
+Elite|h|||Παναγή Τσαλδάρη (Πειραιώς) 23|||1er|5lh|o
+Elizabeth|h|||Αρκαδίας 46|||1g1|5x4|o
+Enattica Syntagma Living|h|3||Ξενοφώντος 14|10557||1cg|5no|o
+Eridanus|h|||Παναγή Τσαλδάρη 78|10553||1e1|5jl|o
+Esse Athens|h||||||1cg|5ml|o
+Evia|h|||Βερανζέρου 20|104 32||1fk|5mg|o
+Evita Asty|h||||||1fs|5m6|o
+Evripides Hotel|h|||Ευριπίδου 79|10553||1e3|5l0|o
+Exis|h|2|||||1kb|5np|o
+Figleaf Kypseli|h|||Τροίας 17|11257||1ig|5o0|o
+Fix|h|||Ανδρέα Συγγρού 64|||19w|5m0|o
+Flats & roof garden|mh|||17|||1de|5kz|o
+Fresh Hotel, Athens|h|4|||10552||1ed|5lx|o
+Frida|h||||||1gf|5q5|o
+Gatsby Athen|h||||||1d5|5nc|o
+Golden Age|h|||Μιχαλακοπούλου 57|11528||1dk|5tt|o
+Golden City|h|||Μάρνη 46|10438||1ft|5lh|o
+Great Athens|h||||||1fj|5mm|o
+Great Stay-Melpomeni Muses Suite-Pedion Areos Park|h||||||1ii|5ns|o
+Grecotel Pallas Athena|h|||Αθηνάς 65|10552||1eq|5m0|o
+Green Suites|h|||Μακ Μίλαν 8|11144||1ps|5o9|o
+Hapimag Stadtresidenz Athen|h|||Κωνσταντίνου Τσάτσου 12|||1bu|5ng|o
+Helita Travel|h|||Κωνσταντίνου Τσάτσου 5|||1bt|5nm|o
+Hellenic Vibes Smart Hotel|h|||Αγίας Ειρήνης|||1d5|5m1|o
+Hera Hotel|h|||Φαλήρου 9|11742||1ae|5mj|o
+Heritage Hill Hotel|h|||Ανδρέα Συγγρού 61|11741||195|5l7|o
+Herodion Hotel|h|||Ροβέρτου Γκάλλι 4|||1as|5lz|o
+Holiday Suites|h|||Άρνης 4|11528||1dc|5tj|o
+Hotel Alma|h|||Δώρου 5|10432||1ff|5mh|o
+Hotel Astor|h|||Καραγιώργη Σερβίας 16|10562||1d2|5ng|o
+Hotel Dioskouros|h|||Πιττακού 6|10558||1bl|5ng|o
+Hotel Dryades|h|||Δρυάδων 4|11473||1g4|5oy|o
+Hotel Economy|h|||Κλεισθένους 5|10552||1eg|5lu|o
+Hotel Nefeli|h|||Υπερείδου 16|10558||1c2|5n6|o
+Hotel New Victory|h|||Νίκαιας 5|||1ic|5ms|o
+Hotel Orion|h|||Ανεξαρτησίας 105|11473||1g2|5p0|o
+Hotel Parnon|h|3||Χαλκοκονδύλη 21|||1fo|5mg|o
+Hotel Phaedra|h|||Χαιρεφώντος 16|10558||1bj|5mx|o
+Hotel Rio Athens|h|3|||||1fi|5jz|o
+Hotel Solomou|h|||Σολωμού 72|10432||1g2|5mb|o
+Hotel Tony|ap|||Ζαχαρίτσα 26|||19y|5kx|o
+Hotel Xenophon|h|||Αχαρνών 340|11145||1ns|5mg|o
+Hotel Zeus|h|||Σοφοκλέους 27|||1eb|5lu|o
+Iconic Athens Hostel|ah|||Ευμολπιδών 24|11854||1dz|5hs|o
+Ilisia Hotel|h|||Μιχαλακοπούλου 25|11528||1cw|5sw|o
+International Atene Hotel|h|||Βερανζέρου 26|104 32||1fn|5m4|o
+J.k|h|||Ηλία Ηλιού 71|||17o|5mc|o
+Jason Inn|h|3||Αγίων Ασωμάτων 12|||1dn|5k7|o
+Katerina|h||||||1fp|5kn|o
+Kefi Hub|ah|||Λάμπρου Κατσώνη 13|114 71||1gd|5rn|o
+Kimon Athens Hotel|h|||Απόλλωνος 27|10556||1ci|5mv|o
+King George, a Luxury Collection Hotel, Athens|h|||Βασιλέως Γεωργίου Α' 3|10564||1d0|5o6|o
+Koniama Akropolis Hotel|h|||Ηρακλέους 10|||19h|5m8|o
+L'Avventura Athens|h||||||1db|5kw|o
+L'Avventura Suites|mh||||||1da|5kw|o
+La Divina|h||||||1d4|5kg|o
+Leochares Lifestyle Apartments|h|||Λεωχάρους 4|10562||1dg|5ms|o
+Live in Athens|ah||||||1dk|5la|o
+Loom|h|||Μυκάλης 54|||1el|5ij|o
+Lotus Center|h|||Ερμού 95|||1d4|5lc|o
+Lotus Inn|h||||||1d7|5ld|o
+Luwian|h|||Παναγή Τσαλδάρη 10|||1ey|5lq|o
+Magenta Luxury Suites|h|||Ανδρέα Συγγρού 56|||1a1|5m6|o
+Malliott Apartment|h|||Νίκης 20|10557||1ch|5nm|o
+Mansion Hotel|ah|||Σατωβριάνδου 18|||1fh|5lu|o
+Marble House Hotel & apartments|h|||Αναστασίου Ζίννη 35|117 41||19j|5l6|o
+Marina Hotel|h|||Βούλγαρη 13|10437||1ez|5l5|o
+Medley|h|||Αγίου Δημητρίου 13|10554||1ds|5lj|o
+Meliã|h|||Χαλκοκονδύλη 14|||1fp|5mv|o
+Meni|h||||||1fp|5kk|o
+Met34|h||||||1cr|5n6|o
+Metropolis Hotel|h||||||1cr|5mz|o
+Minoa Hotel|h||||||1fo|5kt|o
+Mona|h||||||1dc|5lp|o
+Mona Hôtel|h|||Αθηναΐδος 11|||1d5|5m7|o
+Morus|h||||||1dq|5kn|o
+Moxy Athens City|h|||Πλατεία Ομονοίας 14|10551||1ey|5mc|o
+NLH Kerameikos|h|||Samouil Kalogirou 6|||1e0|5k7|o
+NYX Esperia Palace|h|||Σταδίου 22|10564||1dq|5nl|o
+Neapolis 1897|h|||Mavromichali 78|||1ff|5pb|o
+Neoma|h|||Μουσών 13|11741||1aa|5kt|o
+New Hotel, Athens|h|||Filellinon Street 16|10557||1c6|5nr|o
+Newel Metaxourgeio|h|||Ψαρόν 31|||1g6|5ko|o
+Niche|h||||||1af|5mv|o
+Nin & Bau|h||||||1e1|5l5|o
+Noble Suites Hotel|h||||||1av|5le|o
+Novotel Athens|h|||Μιχαήλ Βόδα 4|||1gn|5lf|o
+Novus City Hotel|h|||Καρόλου 23|10437||1fl|5kr|o
+Nubian Hostel|ah|||Μαυρομιχάλη 47|||1f7|5os|o
+O&B Athens Boutique Hotel|h|4||Λεωκορίου 7|10554||1dc|5kj|o
+Ochres Brown|h||||||1dc|5ki|o
+Odeon|h|||Παναγή Τσαλδάρη (Πειραιώς)|||1em|5kw|o
+Okupa|ah||||||1dw|5k6|o
+Old Town Hall Suites and Apartments|h|||Ικτίνου 2|10552||1el|5lu|o
+Pallada Athens|h||||||1dk|5lk|o
+Pame|h||||||1dg|5lf|o
+Pame wild Athens|h|||Ιουλιανού 20|10682||1h4|5ni|o
+Pan|h||||||1co|5ni|o
+Parthenon Hotel|h|||Μακρή 6|11742||1ay|5mw|o
+Pella Inn|ah|||Ερμού 104|||1d7|5l1|o
+Pergamos|h|||Αχαρνών 14|||1ge|5lx|o
+Phidias Hotel|h|||Αποστόλου Παύλου 39|||1cn|5jv|o
+Philia Boutique Hotel|h||||||1dw|5lm|o
+Philosofia Athens Suites|h|||Πεσμαζόγλου 8|||1e7|5my|o
+Plaka Arch Suites|h|||Φρυνίχου 2|10558||1bf|5my|o
+Play|h|||Αγίων Αναργύρων 31|||1dq|5kx|o
+Play Hotel|h|||Θεάτρου 5|||1e6|5lj|o
+Plexi Space|h|||Ιερά Οδός 39|11854||1e0|5i4|o
+Polis Grand Hotel|h|4||Βερανζέρου 10|10432||1fj|5mn|o
+Pool & View Athens Hill|h||||||1l1|5so|o
+Praxitelous Luxury Suites|h|||Ιωάννου Παπαρηγοπούλου 17|10561||1dk|5my|o
+President|h|||Κηφισίας 43|11523||1gl|5w4|o
+Priamos|h||||||107|5qo|o
+Psiri|h|||Σοφοκλέους 32|10552||1ee|5ls|o
+Radisson Blu Park|h||||||1h5|5np|o
+Retroverse Hostel|ah|||Κάνιγγος 11|||1ff|5mx|o
+Royal Olympic|h||||||1ai|5nh|o
+Royalty|h|||Αγίας Ειρήνης 43|10551||1d7|5lt|o
+Royalty Suites|h|||Κραναού 2|10553||1dt|5kr|o
+SOHO Hotel|h|||Μενάνδρου 25|10552||1ek|5la|o
+Safestay Athens Monastiraki|ah||||||1d9|5le|o
+San Remo|ah||||||1gf|5k4|o
+Semeli|h|2||Θήρας 16|11257||1jz|5o1|o
+Socrates|h|||Νεοφ. Μεταξά 27-29|||1gz|5kc|o
+Soho|h|||Αθηνάς 60|||1ew|5m7|o
+Sokio|h|||Αγίου Μελετίου 175|||1jz|5ke|o
+SpotApart|mh|||Σόλωνος 139|10677||1fm|5nf|o
+St George Lycabettus Boutique Hotel|h|||Κλεομένους 2|10675||1du|5q9|o
+Stanley|h|3|||||1fo|5ka|o
+Still Athens|h|||Αγάθωνος 11|10551||1dk|5m2|o
+Sweet home|h||||||1cl|5n4|o
+Syngrou Fix|h|||Φαλήρου 79|||19g|5lf|o
+The Alassia|h||||||1fe|5lz|o
+The Artisan Suites|h||||||1dd|5lh|o
+The Artist Athens|h|||Καλαμίδα 7|105 54||1du|5lq|o
+The Athenian Callirhoe|h|||Καλλιρόης 32|11742||1a1|5mm|o
+The Athens Gate Hotel|h|||Λεωφόρος Συγγρού (Εθνική Οδός Αθηνών - Π.Φαλήρου) 10|11742||1aw|5n6|o
+The Dorians|h||||||1ab|5ns|o
+The Duke Boutique Suites|h|||Χερσώνος 8|10672||1ea|5pl|o
+The Foundry|h|||Σαρρή 40|10560||1dp|5ki|o
+The Foundry Suites|h|||Σαρρή 40|||1dm|5ki|o
+The Fountain Athens|h|||Protogenous 12|||1di|5ll|o
+The Gem Society Boutique Hotel & Spa|h|||Αριστείδου 3|||1dy|5mp|o
+The Lekka Hotel & Spa|h|||Λέκκα 31|||1da|5n5|o
+The Marblous Athens|h||||||1cq|5ng|o
+The One Acropolis|h||||||1al|5of|o
+The Residence|h||||||1df|5kx|o
+The Square|h|||Θεμιστοκλέους 55|||1fq|5nz|o
+Thision|ah||||||1dm|5kk|o
+Tiko Nina by Greece Apartments|mh|||Αλκαίου 37|||1d0|5uq|o
+Tins|h|||Αριστοτέλους 12|10432||1fx|5m3|o
+Titania|h|4||Πανεπιστημίου 52|10678||1ev|5n3|o
+Trendy hotel|h|||klisovis 8|||1fi|5nd|o
+Urban Frame Hotel|h||||||1a1|5ms|o
+Urban Nest|mh||||||1dh|5lc|o
+Vasí|h|||Βλαχάβα 5|10551||1dq|5m0|o
+Vergina|h|||Μάρνη|||1fr|5lf|o
+Victory Inn Hotel|h|||Τροίας 20|11257||1ih|5ny|o
+Vision Omonia|h|||Χαλκοκονδύλη 36|||1fr|5mb|o
+Welcommon|ah|||Καποδιστρίου 4|10682||1fr|5nd|o
+When in Athens|ah||||||1f3|5oq|o
+White lotus|h|||Φαβιέρου 56|||1g2|5ka|o
+Wyndham Grand|h|||Μεγάλου Αλεξάνδρου 2|||1fd|5ka|o
+Wyndham Grand Athens Residence & Suites|h||||||1fj|5k9|o
+YellowSquare Athens|ah||||||1e9|5lg|o
+Yellowsquare|h|||Theatrou 18|||1e9|5lg|o
+Zafolia|h|||Αλεξάνδρας 87|||1go|5rf|o
+Zeus Essence|h|||Χαλκοκονδύλη 12|10677||1fo|5my|o
+Zorbas Hotel|ah|||Γκυιλφόρδου 10|10434||1hj|5n0|o
+athensdot|h|||Αριστοφάνους 19|10554||1dy|5l7|o
+hoteli|h|||Τομπάζη 12|||1dr|5kc|o
+Αμαλία|h|4||Λεωφόρος Βασιλίσσης Αμαλίας 10|10557||1cc|5o5|o
+Αρετούσα|h|||Μητροπόλεως 6|10563||1cp|5nn|o
+Αρτεμίσιον|h|||Βερανζέρου 20|||1fk|5mf|o
+Αχιλλέας|h|||Λέκκα 21|10562||1d6|5na|o
+Επίδαυρος|h|||Κουμουνδούρου 14|10437||1f3|5lb|o
+Ερεχθείον|h|||Φλαμαριων 8|11851||1cc|5jv|o
+Θησείο|h|||Αποστόλου Παύλου 25|||1cd|5jy|o
+Ιnoh|h||||||1km|5nj|o
+Λωζάνη|ah|||Καποδιστρίου 54|10432||1fy|5lz|o
+Μεγάλη Βρεταννία|h|||Βασιλέως Γεωργίου Α' 1|10564||1d2|5o9|o
+Ξενοδοχείο Άρεως|h|||Μπουμπουλίνας 19|||1h1|5nv|o
+Ξενώνας Νεότητας Παγκρατίου|ah|||Δαμάρεως 75|11633||19z|5ry|o
+Ορφεύς|h||||||1fu|5lr|o
+Φίλιππος|h|||Μητσαίων 3|||1aj|5lz|o
+Panorama Project|ap||54|Ευελπίδων 77|||1il|5q2|mo
+Athens SmArt Three-Room Apartment|ap||3|Σάμου 25-27|10438||1gn|5kb|mo
+Athens Greek Style Apartment|ap||2|Αιγέως 7|10446||1j1|5lg|mo
+Arghenti Home|ap||1|Αργέντη 5-7|11743||194|5m1|mo
+Acropolis View Dream|ap|||Μιχαήλ Βόδα 17|10439||1h3|5lc|mo
+Airbnb Athina|ap|||Τζαφέρη 2-6|11854||1cq|5gw|mo
+Airbnb Pipinou 23|ap||||||1im|5nm|mo
+Amvrosia|ap|||Σωκράτους 52|||1ff|5lz|mo
+Ancient Agora Apartments|ap||||||1d5|5ko|mo
+Apartathens|ap||||||1fw|5k5|mo
+Appartement touristique (nom non renseigné)|ap||||||1b7|5qy|mo
+Appartement touristique (nom non renseigné)|ap||||||1hc|5me|mo
+Appartement touristique (nom non renseigné)|ap||||||12v|5q7|mo
+Appartement touristique (nom non renseigné)|ap||||||1e3|5um|mo
+Appartement touristique (nom non renseigné)|ap|||Δοξαπατρή 13|||1f0|5px|mo
+Appartement touristique (nom non renseigné)|ap||||||19q|5mz|mo
+Argo|ap|||Βίκτωρος Ουγκώ 25|10437||1fv|5k1|mo
+Athens City View Urban Suites|ap|||Αιόλου 31|10551||1da|5m5|mo
+Athens Point|ap||||||1ci|5sk|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Μυλλέρου 16|||1ej|5k0|mo
+B48|ap||||||16o|5on|mo
+Casa grecia airbnb|ap||||||1ji|62n|mo
+Central Apartments In Psiri|ap||||||1e2|5ky|mo
+City Life Athens Apartments|ap||||10554||1dl|5kt|mo
+CityZoe Athens Suites|ch||||||1bg|5my|mo
+Hestia|ap|||Ρόμβης 9|10560||1d5|5ms|mo
+Hestia|ap||||||1eu|5oe|mo
+Hestia|ap|||Αβέρωφ 7|10433||1ge|5mp|mo
+Hôtel (nom non renseigné)|h||||||1ea|5p3|mo
+Hôtel (nom non renseigné)|h||||||1af|5m5|mo
+Hôtel (nom non renseigné)|h|||Κοζάνης 29|||1dg|5fm|mo
+Hôtel (nom non renseigné)|h||||||1f4|5l8|mo
+Hôtel (nom non renseigné)|h||||||1ep|5mb|mo
+Hôtel (nom non renseigné)|h|||Πατρώου 3|10557||1cl|5n4|mo
+Hôtel (nom non renseigné)|h|||Θεωρίας 8|||1c2|5lr|mo
+Kallimarmaro Apartment|ap|||plateia varnava 7|11636||19w|5qj|mo
+M&D Luxury Suites in central Athens|ap|||Σάμου 10|||1ga|5ka|mo
+Maison d'hôtes (nom non renseigné)|mh|||Αγίου Δημητρίου 23|||17v|5v1|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1fr|5jr|mo
+Maison d'hôtes (nom non renseigné)|mh|||Παπαδόπουλου Χρ. 7|||1fl|5ts|mo
+Motel (nom non renseigné)|mo||||||1d8|5so|mo
+My Greek Vacations City Apartments|ap||||||1f1|5ok|mo
+Newel|ap||||||1ad|5ns|mo
+O!live apartments|ap|||Gladstonos 8|10677||1f8|5mv|mo
+Spacious apt in Koukaki FIX 500 meter to Acropolis|ap||||||19b|5l3|mo
+The Homis|ap||||||1ad|5n7|mo
+Thission Luxury Homes|ap||||||1dh|5kb|mo
+Tuji and Jennifer - 65 Louliana|ap||||||1ha|5m3|mo
+V 1935|ap|||Βουλής 29|10557||1cm|5nh|mo
+ZEUS Apartment|ap|||Αχιλλέως 23 A|10436||1fe|5k3|mo
+place for staying|ap||||||1fy|5qh|mo

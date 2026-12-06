@@ -1,0 +1,3 @@
+@gr_skaphidia|0|0|gr|Σκαφιδιά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ολυμπιακο Χωριο Αλντεμαρ (aldemar Olympian Village)|h|5|682|Σκαφιδια Ηλειας|271 00|||||1

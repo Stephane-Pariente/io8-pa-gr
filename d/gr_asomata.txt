@@ -1,0 +1,3 @@
+@gr_asomata|0|0|gr|Ασώματα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βεροιοπολις (veriopolis)|h|4|27|Ασωματα Βεροιας|591 00|||||1

@@ -1,0 +1,3 @@
+@gr_exantheia|0|0|gr|Εξάνθεια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πολιτεια (politia)|h|3|32|Εο Αγ.νικητα-καθισματος|310 80|||||1

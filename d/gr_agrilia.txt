@@ -1,0 +1,3 @@
+@gr_agrilia|0|0|gr|Αγριλιά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βιολογικο Χωριο Σωκρατες-αγριλια (socrates Organic Village-wild Olive)|h|3|12|Αγριλια|30200|||||1

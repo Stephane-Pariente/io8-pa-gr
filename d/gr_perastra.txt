@@ -1,0 +1,3 @@
+@gr_perastra|0|0|gr|Περάστρα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Περαστρα (perastra)|h|3|3||842 00|||||1

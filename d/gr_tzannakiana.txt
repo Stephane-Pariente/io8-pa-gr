@@ -1,0 +1,3 @@
+@gr_tzannakiana|0|0|gr|Τζαννακιανά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αναστασια Σπιτι Των Κουρητων (anastasia House Of Kourites)|h|3|8||740 52|||||1

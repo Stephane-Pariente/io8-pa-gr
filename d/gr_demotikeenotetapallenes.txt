@@ -1,0 +1,15 @@
+@gr_demotikeenotetapallenes|39.8|23.4|gr|Δημοτική Ενότητα Παλλήνης
+ApartHotel “EllinFos”|ap||7|Greece, Halkidiki Hanioti 63085 Греция|63085||1j2|1ds|o
+Daphne Holiday Club|h|3|||||1i1|1df|o
+Grecotel Margo Bay and Club Turquoise|h|3|||63085||1ji|1do|o
+Hanioti Grand Victoria|h|3|||||1io|1dr|o
+Hotel & Spa Hanioti Village|h||||||1if|1ez|o
+Hotel Ampelia|h||||||1hc|1dg|o
+Hotel Polis|h||||||1j1|1do|o
+Lesse|h|4|||||1ii|1fb|o
+Macedonia Sky|h|1|||||1io|1dy|o
+Olimpic Kosma|h||||||1is|1e7|o
+Paradise Bay|h||||||1im|1e7|o
+Pegasus|h|2|||||1iv|1dz|o
+Tropical|h|3|||||1iq|1d9|o
+Victor Eleni Hotel|h|2|||||1j3|1dm|o

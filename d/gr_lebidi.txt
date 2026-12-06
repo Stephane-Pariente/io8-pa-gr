@@ -1,0 +1,10 @@
+@gr_lebidi|37.5|22.1|gr|Λεβίδι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Νορια Ριτριτ (noria Retreat)|h|4|20|Levidi Suites|220 02|||||1
+Αρτεμις (artemis)|h|3|16||220 02|||||1
+Καλλιστω (kallisto)|h|4|16|Λεβιδι Τριπολης|220 02|||||1
+Βιλλα Βαγγερ (villa Vager)|h|4|10|Λεβιδι Αρκαδιας|220 02|||||1
+Αρχοντικο Παρχα (archontiko Parcha)|h|5|8|Λεβιδι Αρκαδιας|220 02|||||1
+Μεγαλη Μαντινεια-μεγαλο Καφενειο (megalh Mantineia-megalo Kafeneio)|h|4|4|Αναγνωστη Στριφτομπολα  Ο.τ. 80|22002|||||1
+Ostra Menalon Luxury Suites|h||||||zf|1hk|o
+Παραδοσιακός ξενώνας Άρτεμις|h||||22002||1ee|1ix|o

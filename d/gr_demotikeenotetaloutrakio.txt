@@ -1,0 +1,23 @@
+@gr_demotikeenotetaloutrakio|37.8|22.8|gr|Δημοτική Ενότητα Λουτρακίου - Περαχώρας
+Achillion|h||||||1d2|1d8|o
+Aegli|h||||||1e5|1cb|o
+Bakos|h||||||1by|1d5|o
+Club Hotel Casino Loutraki|h|||Poseidonos Str 48|20300||18s|1b1|o
+Diolkos Studios|h||||||19j|1bj|o
+Excelsior|h|||martiou 25|||1df|1d7|o
+Grand Olympic|h|||El. Venizelou 1|||1db|1db|o
+Hotel Cristina Maris|h||||||1an|1c4|o
+Hotel Marko|h||||||1cn|1d5|o
+Loutraki Palace|h||||||1e7|1c6|o
+Mantas|h||||||1c1|1da|o
+Marion|h||||||1ee|1c4|o
+Mon Repo|h||||||1e4|1cd|o
+Pappas|h|3|||||1fx|17k|o
+Petit Palais|h|||G. Lekka 48|20300||1ek|1c0|o
+Plaza|h||||||1de|1d7|o
+Poseidon Resort|h||||||1i5|156|o
+Theoxenia|h||||||1e6|1c9|o
+Vassilikon Hotel|h||||||1di|1dc|o
+Ακτή|h||||||1dn|1d4|o
+Aegean View Villa|ap||||||1ki|129|mo
+Hôtel (nom non renseigné)|h||||||1fa|19x|mo

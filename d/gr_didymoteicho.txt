@@ -1,0 +1,5 @@
+@gr_didymoteicho|41.2|26.3|gr|Didymoteicho
+Ξενοδοχείο Ερμής|h|3|48||||16m|1hh|o
+Hotel Ilektra|h||||||2bt|1st|o
+Plotini Hotel|h|3||Αγίας Παρασκευής 36|68300||12q|1h6|o
+Εστία|h||||||2a6|1m8|o

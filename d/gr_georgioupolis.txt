@@ -1,0 +1,31 @@
+@gr_georgioupolis|35.2|24.1|gr|Georgioupolis
+Vantaris Blue|h||56|Kavros|||15p|1ie|o
+Astrostudio Apartments|h||5|Argyromouri|73008||1ch|153|o
+Alkion apartments|h||||||1c6|14c|o
+Anemos|h||||||16i|1ea|o
+Anna's Rooms|h||||||19o|182|o
+Anna's house (apartments)|h||||730 07||1ak|175|o
+Apollo|h||||||153|1iw|o
+Delfina Boutique Hotel|h||||||15w|1ij|o
+Georgioupolis Resort|h||||||167|1fm|o
+Georgioupolis suites|h||||||167|1fs|o
+Hotel Riverhouse|h||||||19s|17u|o
+Hotel Sofia|h||||||14j|1j5|o
+Irida appartments|h||||||1cc|14s|o
+Marika's apartments|h||||||1cc|14e|o
+Mythos Palace|h||||||16j|1gz|o
+Olive Garden|h||||||14o|1gx|o
+River side|h||||||19s|17r|o
+Sunday Beach|h||||||1a4|17m|o
+Vantaris Garden|h||||||15z|1hd|o
+Villa Galini / Sifis apartments|h||||||1b1|14y|o
+Villa Jannis|h||||||145|1jk|o
+Granny's House|ch||||||14o|1ck|mo
+Perla villas|ch||||||113|1el|mo
+Pinelopi Apartments|ap||||||13z|1co|mo
+Pinelopi Studios|ap||||||16m|1g6|mo
+Porto Kalivaki Studios|ap||||||1ag|18g|mo
+Profilio apartments|ap||||||1bw|13t|mo
+Villa Eirini|ch||||||12r|1d3|mo
+Villa Gerrito|ch|||Καλύβες - Κεφαλάς 730 08|||1l6|177|mo
+Villa Solaris|ch||||||15e|1hv|mo

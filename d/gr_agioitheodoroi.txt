@@ -1,0 +1,6 @@
+@gr_agioitheodoroi|0|0|gr|Άγιοι Θεόδωροι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ισλα Μπραουν Κορινθια (isla Brown Corinthia)|h|5|166|Αγ.θεοδωροι Κορινθιας|200 03|||||1
+Ηλιοχαρη (iliochari)|h|3|140|63 Χλμ Πεο Αθηνων-κορινθου|200 03|||||1
+Σιαγκας Μπητς (siagas Beach)|h|3|101|62χλμ Αθηνων-κορινθου|200 03|||||1
+Γλαρος (glaros)|cp|2||Παλαιά ΕΟ Αθηνών Κορίνθου 59|19100||||m|1

@@ -1,0 +1,4 @@
+@gr_pakheiaammos|0|0|gr|Παχεία Άμμος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χρυση Ακτη (golden Beach)|h|2|12|Παχεια Αμμος Ιεραπετρας|722 00|||||1
+Ξενιος Ζευς (xenios Zeus)|h|1|6|Παχεια Αμμος Ιεραπετρας|722 00|||||1

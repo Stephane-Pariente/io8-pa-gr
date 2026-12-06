@@ -1,0 +1,88 @@
+@gr_erakleio|35.2|24.9|gr|Ηράκλειο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ατλαντις (atlantis)|h|5|163|Υγειας 4|712 02|||||1
+Αστορια (astoria)|h|4|131|Πλατεια Ελευθεριας 11|712 01|||||1
+Γαλαξιας (galaxy)|h|5|127|Δημοκρατιας 75|713 06|||||1
+El Greco Hotel|h|2|90|1821 4|71201||12h|1so|o
+Ελ Γκρεκο (el Greco)|h|2|90|Οδος 1821 Αριθ.4|712 01|||||1
+Σεντραλ (central)|h|4|72|Κορωναιου 26|71202|||||1
+Σοφια (sofia)|h|3|69|Σταδιου 57|716 01|||||1
+Καστελλο (castello)|h|4|68|62 Μαρτυρων 1|713 04|||||1
+Ολυμπιακον-ολυμπικ (olympic)|h|4|68|Πλ.κορναρου|712 01|||||1
+Αγια Ελενη (santa Elena)|h|2|65|Εβρου 18|713 03|||||1
+Αστεριων (asterion)|h|3|60|Νεα Αλικαρνασσος|716 01|||||1
+Ατριον (atrion)|h|3|60|Χρονακη 9|712 02|||||1
+Irini|h|2|59|Ιδομενέως 4|71202||137|1th|o
+Ειρηνη (irene)|h|3|59|Ιδομενεως 4 & Κοραη|712 02|||||1
+Μεγαρον Τζι Ντι Μι (gdm Megaron)|h|5|58|Δουκος Μποφωρ 9|712 02|||||1
+Ερα Χοτελ Χερακλιον (era Hotel Heraklion)|h|4|55|Σμυρνης 1|712 01|||||1
+Γκλορια (gloria)|h|2|52|Αιγαιου 15|713 07|||||1
+Λατω (lato)|h|4|52|Επιμενιδου 15|712 02|||||1
+Αιθεριο Λευκο Θερετρο (ethereal White Resort)|h|5|50|Αποκορωνου 1770, 24|71202|||||1
+Ολιβ Γκριν (olive Green)|h|4|48|Ιδομενεως 18|712 02|||||1
+Πρασινος Λοφος (green Hill)|h|2|46|Αμαρουσιου 36|141 22|||||1
+Μαριν (marin)|h|3|44|Επιμενιδου 46|712 02|||||1
+Μαρεβα (mareva)|h|1|43|Αγ.βασιλειου 21|700 14|||||1
+Νισιαν Πλαζα (nesean Plaza)|h|4|42|Μονοφατσιου 2|71201|||||1
+Αθηναικον (athinaikon)|h|2|40|Εθν.αντιστασεως 89|713 06|||||1
+Ηρακλειον (heracleion)|h|3|38|Καλοκαιρινου 128|712 02|||||1
+Καστρο (kastro)|h|3|38|Θεοτοκοπουλου 22|712 02|||||1
+Ντομ (dom)|h|4|37|Αλμυρου  14|71202|||||1
+Ροκαμαρε (roccamare)|h|5|35||71303|||||1
+Ντιμαρτζιο (dimargio)|h|5|34|Κατεχακη 17|71201|||||1
+Κρονος (kronos)|h|2|32|Βενιζελου  & Αγκαραθου 2|712 02|||||1
+Ποσειδων (poseidon)|h|2|26|Ποσειδωνος 46|712 02|||||1
+Μιραμπελο (mirabello)|h|2|25|Θεοτοκοπουλου 18|712 02|||||1
+Μετροπολ (metropole)|h|4|23|Πλατεια Αγιας Αικατερινης Οτ 176|71201|||||1
+Λαιφ – Ζωη (life)|h|3|19|Λεωφορος Ικαρου 50|713 07|||||1
+Πασιφαη (passiphae)|h|2|19|Ποσειδωνος 34|713 07|||||1
+Αρκαδι (arcadi)|h|1|15|Λεωφ.καλοκαιρινου 235|712 01|||||1
+Λενα (lena)|h|1|15|Λαχανα 10|712 02|||||1
+Ρεα (rea)|h|1|15|Καλημερακη & Χορτατσων|712 02|||||1
+Λεντας (lentas)|h|2|12|Λεντας Ηρακλειου|700 09|||||1
+Μεταξα (metaxa)|h|5|12|Πλατεια Ελευθεριας 42|71201|||||1
+Αρτιον Σιτι Χοτελ (artion City Hotel)|h|3|8|Μονης Καρδιωτισσης 40|71202|||||1
+Βεσπερα Σιτυ Χοτελ (vespera City Hotel)|h|3|8|Σκορδυλων Και 1878 1|71202|||||1
+Παγοποιειον Εξκλουσιβ Σουιτς (pagopoieion Exclusive Suites)|h|3|8|Παπαπαμαλη 1|71202|||||1
+Ξενωνας Νεοτητος Ηρακλειου (heraklion Youth Hostel)|h||7|Βυρωνος 5|71202|||||1
+Ιντρα Μουρος Χοστελ (intra Muros Hostel)|h||6|Μονης Καρδιωτισσης  50|71201|||||1
+Σεκερια Χαμαμ Και Σουιτες (sekeria Hammam & Suites)|h|3|6|Αποκορωνου 11-13|71202|||||1
+Σοου Γιανγκ Μπεντ Στεϊσον (so Young Bed Station)|h||5|Αλμυρου 22|71202|||||1
+Agapi Beach Resort|h|4||Ανδρέα Παπανδρέου 76|71414||120|1dd|o
+Asterion|h|||Ικάρου 50|71601||12h|1zr|o
+Atrion|h|3||Χρονάκη 9|||13c|1sg|o
+Candia Suits|h|||Λαχανά 13-15|||13i|1sv|o
+Capsis Astoria|h|||Eleftherias Sq. 11|||12h|1to|o
+Castello City Hotel|h|||62 Μαρτύρων 1|713 04||11v|1q4|o
+Creta Beach Hotel and Bungalows|h|||Ανδρέα Παπανδρέου 74|714 14||11z|1e4|o
+Daidalos|h||||||12j|1t5|o
+Dimargio Luxury Hotel And Spa|h|5||Κατεχάκη 17|71201||127|1sg|o
+Evans|h||||||12v|1yp|o
+Heraklion Youth Hostel|ah|||Vyronos 5|||13b|1st|o
+Hotel Kastro|h|3||Θεοτοκόπουλου 22|71202||136|1sm|o
+Hotel Lato Boutique|h|||Epimenidou 15|71202||137|1tz|o
+Hotel Olive Green|h|4|||||12u|1tl|o
+Ibis Styles|h|4|||||134|1tg|o
+Infinity City Boutique|h|||Αριάδνης 9|71202||138|1tq|o
+Kronos Hotel|h||||||13o|1sr|o
+Marilena|h||||||11h|1dn|o
+Marin Dream Hotel|h|3|||||137|1tw|o
+Megaron|h|5||9, D. Beaufort 9 D|71202||136|1u5|o
+Metropole Urban|h||||||12c|1s1|o
+Mirabello Hotel|h||||||138|1sk|o
+Pagopoieion Exclusive Suites|h||||||130|1t6|o
+Porta Suites|h||||||124|1qq|o
+Rea|h|||Οδός Χορτατσών 1|71202||136|1s5|o
+So Young Bed Station|ah|||Almyrou 22|||137|1sq|o
+Troulis|ah||||||126|1d1|o
+Veneziano Boutique Hotel|h|||N. Kazantzaki & 1|||12m|1s2|o
+centrovero-suites.gr|h|||Αγίου Τίτου 14|71202||12u|1t8|o
+Ηράκλειο|h|||Λεωφόρος Καλοκαιρινού 128|71202||12d|1rl|o
+Λένα|h|||Λαχανά 10|||13d|1sq|o
+Alcyone|ap|||Τυρταίου 35|71303||12s|1pk|mo
+Ariadni Sea Wiew Apartment|ap|||Αριάδνης 2|71202||13b|1tn|mo
+City Stories|ap||||||123|1so|mo
+Cozy Little Home|ap|||Μιχελιδάκη 21|||12m|1s8|mo
+Luxury Apts Heraklion Center|ap|||Sapfous 3|71202||136|1tq|mo
+Maison d'hôtes (nom non renseigné)|mh|||Κυταίου 58|71303||12i|1ov|mo
+Motel (nom non renseigné)|mo||||||12e|1rn|mo

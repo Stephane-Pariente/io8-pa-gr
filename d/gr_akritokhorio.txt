@@ -1,0 +1,4 @@
+@gr_akritokhorio|0|0|gr|Ακριτοχώριο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βιλλα Μπελλες (villa Belles)|h|3|32|Ακριτοχωρι Ν. Σερρων|620 43|||||1
+Μελινα (melina)|h|3|12|Ακριτοχωρι Σερρων|620 43|||||1

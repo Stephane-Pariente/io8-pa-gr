@@ -1,0 +1,33 @@
+@gr_purgi|36.9|25.1|gr|Πυργί
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γιαννης (ghiannis)|h|3|56|Πυργι Αγ.μαρκου Κερκυρας|490 83|||||1
+Ανναλιζα (anna-liza)|h|3|36|Πυργι Κερκυρας|490 83|||||1
+Κερκυραϊκο Μυστικο (corfu Secret)|h|3|23|Αγ.μαρκος|490 83|||||1
+Μινα (mina)|h|1|22|Πυργι-αγ.μαρκου Κερκυρας|490 81||1ot|10x||1
+Τεο (theo)|h|1|21|Πυργι Κερκυρας|490 83|||||1
+Αγιος Νικολαος (aghios Nikolaos)|h|3|19|Πυργι Αγ.μαρκου Κερκυρας|490 83|||||1
+Ομονοια (omonia)|h|2|14|Πυργι Κερκυρας|490 83|||||1
+Το Λιμανι (the Port)|h|2|7|Πυργι Κερκυρας|490 83|||||1
+Βιλλα Κατερινα (villa Katerina)|h|1|6|Πυργι Αγ.μαρκου Κερκυρας|490 83|||||1
+Το Πουντι (to Pounti)|h|3|2||821 02|||||1
+8 keys residence|h||||||1pv|12y|o
+Aspasia Maria Hotel|h||||||1qc|13y|o
+Bungalows Marina|mh||||||1qe|13b|o
+Casa Lea Paros|h||||||1hn|123|o
+Cosme, a Luxury Collection Resort, Paros|h||||||1qj|15c|o
+Hotel Kalypso|h||||||1qg|147|o
+Hotel Manos|h||||||1pc|110|o
+Kallisti|h||||||1po|13m|o
+Kamara rooms and studios|ah||||||1pa|138|o
+Ovea Paros|h||||||1oz|15u|o
+Parian|h|||46FV+VJ Paros, Greece|||1qf|141|o
+Salt Suites|h||||||1qo|140|o
+Villa Irena Bianca Paros|h|||Main Street|||1ov|131|o
+Villa Joseph Paros|mh||||||1nq|15g|o
+Yades Suites|h||||||1pk|11a|o
+Zefi|h||||||1pn|138|o
+seaview retreat II|mh||||||1ou|10v|o
+Αρκούλης|h||||||1ol|145|o
+Barbarigos|ap||||||1ps|12r|mo
+Hôtel (nom non renseigné)|h||||||1po|13c|mo
+Kosmitis Suites & Villas|ap||||||1q6|15j|mo

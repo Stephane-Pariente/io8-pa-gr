@@ -1,0 +1,24 @@
+@gr_stenebala|39.0|23.7|gr|Στενή Βάλα
+Maria Studios|h||10||||143|1ad|o
+Alkyon|h||||||147|19x|o
+Casa Kalypso|mh||||37005||1ho|1ra|o
+Casa Nina|h||||||146|1a8|o
+Chiliadromia|h|||Παλιά Χώρα, Αλόννησος|||15k|13x|o
+Galaxy|h||||||13k|198|o
+Hotel Kavos|h||||||141|1ac|o
+Hotel Liadromia|h||||||144|1a9|o
+Hotel Mahi Studios|h||||||15b|1bb|o
+Hotel Stella Studios|h||||||15g|1ba|o
+Hotel Studios Elena|h||||||15g|1b6|o
+Hotel Yalis|h||||||15j|1bt|o
+Ikion Eco Boutique Hotel|h||||||14l|1ah|o
+Paradise Hotel|h||||||145|1ad|o
+Rooms Apostolis|h||||||153|1ay|o
+Studios Nelli|mh||||||15f|1b7|o
+Villa Melini|mh||||||15j|1b7|o
+Πανσιόν Νίκος|h||||||154|1ax|o
+Appartement touristique (nom non renseigné)|ap||||||1gn|1qh|mo
+Elena Studios|ap||||||14i|1ac|mo
+Kalithea Studios|ap||||||14j|1ag|mo
+Marianna Studios|ap||||||1gk|1qd|mo
+Villa Oceanis|ch||||||1m9|1ss|mo

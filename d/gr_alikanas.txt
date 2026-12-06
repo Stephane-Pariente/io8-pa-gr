@@ -1,0 +1,10 @@
+@gr_alikanas|0|0|gr|Αλικανάς
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλυκανας Βιλλατζ (alykanas Village)|h|3|189|Αλυκανας Ζακυνθου|290 90|||||1
+Λετσος (letsos)|h|4|173||29090|||||1
+Αλυκανας Μπητς (alykanas Beach)|h|3|135|Αλυκανας Ζακυνθου|290 90|||||1
+Αλυκανας Βιλλατζ Ρεζορτ (alykanas Village Resort)|h|4|60||29090|||||1
+Νταννυ’ς Οτελ (danny's Hotel)|h|2|43||290 90|||||1
+Βαλαης (valais)|h|3|34|Αλικανας Ζακυνθου|290 90|||||1
+Καλη Πηγη (kali Pighi)|h|2|34||290 90|||||1
+Βιλλα Μανταλενα (villa Mantalena)|h|2|18|Αλικανας Ζακυνθου|291 00|||||1

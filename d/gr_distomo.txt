@@ -1,0 +1,4 @@
+@gr_distomo|0|0|gr|Δίστομο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αμερικα (america)|h|1|11|Καστριτι 1|320 05|||||1
+Κουτριαρης (koutriaris)|h|1|10|Πλατ.εθνικης Αντιστασης 6|320 05|||||1

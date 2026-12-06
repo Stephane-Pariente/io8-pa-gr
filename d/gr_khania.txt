@@ -1,0 +1,255 @@
+@gr_khania|35.2|23.8|gr|Χανιά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Τζεϊ Νταμπλιγιου Μαριοτ Κρητη Ρεσορτ (jw Marriott Crete Resort)|h|5|160||73500|||||1
+Θολοι Ζην Χανιων (domes Zeen Chania)|h|5|125||73100|||||1
+Κυδων (kydon20)|h|4|114|Πλατεία Σοφ. Βενιζέλου & Στρ. Τζανακάκη 2|731 34|||||1
+Κρητη (kriti)|h|3|84|Ν.φωκα 10|731 32|||||1
+Σαμαρια (samaria)|h|4|84|Κυδωνιας 69|73135|||||1
+Ακαλη Μελαθρον (akali Melathron)|h|4|81|Κισσαμου 55|731 36|||||1
+Αρκαδι (arcadi)|h|4|66|Πλατεια 1866 12-14|731 36|||||1
+Ρουαγιαλ Σαν-βασιλικος Ηλιος (royal Sun)|h|3|66|Χαλεπα Χανιων|731 00|||||1
+Θαλασσα Μαλεμε (maleme Mare)|h|4|63|Μαλεμε Χανιων|731 00|||||1
+Φορουμ (forum)|h|2|62|Χρυση Ακτη|730 02|||||1
+Κεδρισος (kedrissos)|h|3|59|Παρηγορια Ν.κυδωνιας Χανιων|731 00|||||1
+Ενετικο Λιμανι (porto Veneziano)|h|3|57|Ακτη Ενωσεως  &  Γλαυκου|731 34|||||1
+Χαλεπα (halepa)|h|4|49|Ελευθ.βενιζελου 164|731 33|||||1
+Χιλτον Γκαρντεν Ινν Χανια Σιτι (hilton Garden Inn Chania City)|h|4|48|Κυδωνιας & Ζυμβρακακηδων 65|73135|||||1
+Εντεν Λεμον Γκαρντεν (eden Lemon Garden)|h|2|45||73014|||||1
+Αϊρις (airis)|h|4|44||73004|||||1
+Χριστινα (christina)|h|4|44|Σελινου 114|731 00|||||1
+Καζα Ντελφινο (casa Delfino)|h|5|43|Θεοφανους 9|731 31|||||1
+Νεφελη (nefeli)|h|3|41|Ζημβρακακηδων 47|731 35|||||1
+Ακτη Χριστινα (christina Beach)|h|4|40|Σελινου 114|731 00|||||1
+Αρτεμις (artemis)|h|2|40||73100|||||1
+Κλεινακης (klinakis)|h|1|40|Τερμα Σελινου-ν.χωρα Χανιων Κρητης|731 00|||||1
+Μανθος (manthos)|h|4|40|Χανια Πηλιου|370 11|||||1
+Ξενοδοχειο Τα Χανια (the Chania Hotel)|h|5|39|Πλατεια 1866 16|731 36|||||1
+Αναμαρ Πηλιο Ριζορτ (anamar Pilio Resort)|h|4|38|Χανια Πηλιου|370 11|||||1
+Λουκια (lucia)|h|2|36|Ακτη Κουντουριωτου|731 00|||||1
+Δαναος (danaos)|h|2|34|Ακτη Παπανικολη 23|731 31|||||1
+Μορουμ (morum)|h|4|34|Μανουσογιαννακηδων 8|731 00|||||1
+Χανια Φλερ Μπουτικ Ξενοδοχειο, Ταπεστρυ Κολεκτιον Της Χιλτον (chania Flair Boutique Hotel, Tapestry Collection By Hilton)|h|5|34|Πετρωφ 61|73131|||||1
+Ελληνις (hellinis)|h|2|33|Τζανακακη 68|731 00|||||1
+Χανι Του Ζηση (hani Zissi)|h|2|33|Χανια Πηλιου|370 11|||||1
+Ροδον (rodon)|h|3|32|Ακρωτηριου 92|731 33|||||1
+Χαϊπεριον Ξενοδοχειο Πολης (hyperion City Hotel)|h|4|32|Ελευθεριου Βενιζελου 75 -77|73132|||||1
+Μαρρον Ξενοδοχειο Τροπου Ζωης (marron Lifestyle Hotel)|h|3|30|Ιωνιας 8|731 36|||||1
+Φρυνη (fryni)|h|1|30|Ακτη Παπανικολη 30|731 31|||||1
+Φαλασαρνα (falasarna)|h|2|29|5η Παροδος Σελινου & Μονης Γωνιας|731 31|||||1
+Κρετα Ελενα (creta Helena)|h|2|28|Ι.σφακιανακη 42|731 34|||||1
+Μπλου Ελεφαντ (blue Elephant)|h|4|28||73008|||||1
+Αυρα Σιτυ (avra City)|h|4|27|Τζανακακη 23|731 34|||||1
+Αλεξης (alexis)|h|2|26|Παρηγορια Ν.κυδωνιας Χαν.|731 00|||||1
+Δωμα (doma)|h|4|25|Ελ.βενιζελου 124|731 32|||||1
+Μοντε Βαρδια (monte Vardia)|h|3|25|Προφητης Ηλιας Χανιων Κρ.|731 00|||||1
+Χανια (chania)|h|3|25||370 11|||||1
+Αρχοντικη (archontikh)|h|3|24|Μυλωνογιαννη 12 &  Κριαρη|731 35|||||1
+Λαγκον Λαϊφ Σπιριτ Χοτελ (lagon Life Spirit Hotel)|h|5|24|Πρ. Ηλία ΧΑΛΕΠΑ 132|73133|||||1
+Λιβα (liva)|h|1|24|Μεσολογγιου & Αγιας Λαυρα|731 00|||||1
+Ιριδα (irida)|h|2|23|Ελ.βενιζελου  &  8ης Δεκεμ.|731 31|||||1
+Σανσαλ (sansal)|h|4|23|Ακτη Καναρη & Μελετιου Μεταξακη|73100|||||1
+Αμφορα (amphora)|h|4|21|Θεοτοκοπουλου 20|731 31|||||1
+Τασια (tassia)|h|3|21||370 11|||||1
+Χανια Παλλας (chania Palace)|h|4|21|Χανια Πηλιου|370 11|||||1
+Βυρσοδεψεια (the Tanneries)|h|5|20|Βιβιλακη 19-25|73133|||||1
+Ελια Θαλασσα Σουιτες (elia Sea Suites)|h|4|20|Ακτη Καναρη|73100|||||1
+Ελια Μπετολο (elia Betolo)|h|3|20|Επισκοπου Δωροθεου 1|731 32|||||1
+Σεραμις Σουιτς (ceramis Suites)|h|4|18||73132|||||1
+Γκολντεν Μπητς (golden Beach)|h|2|17|Μακρυς Τοιχος Ν.κυδων.χαν|731 00|||||1
+Ελ Γκρεκο (el Greco)|h|3|17|Θεοτοκοπουλου 45-47-51|731 31|||||1
+Θεοφιλος (theofilos)|h|1|17|Παπαναστασιου 100|731 00|||||1
+Ποσειδωνιο (possidonio)|h|2|17|Ακτ.παπανικολη  &  Γωνιανεα|731 00|||||1
+Αμφιτριτη (amphitriti)|h|2|16|Λιθινων 31|731 00|||||1
+Βιλλα Ανδρομεδα (villa Andromeda)|h|3|16|Ελευθ.βενιζελου 150|731 33|||||1
+Καντια (candia)|h|1|16|Μαλαξης &  Σκινερ|731 31|||||1
+Μονες Βενετσιανικο Λιμανι (mones Venetian Harbor)|h|5|15|Σαρπακη 40-42|73100|||||1
+Τινα (tina)|h|1|15|Μπονιαλη 3|731 34|||||1
+Καζα Βενετα (casa Veneta)|h|2|14|Θεοτοκοπουλου 55-57|731 31|||||1
+Λευκα Ορη (lefka Ori)|h|1|14|Μ.μποτσαρη 56|731 00|||||1
+Μαλμο Ιστορικο (malmo Historic)|h|3|14|Μαλμο & Χατζημιχαλη Νταλιανη 16|73132|||||1
+Πανδωρα (pandora)|h|4|14|Λιθινων 29|731 00|||||1
+Ηλυσια (elysia)|h|5|13||73132|||||1
+Αζαδε – Χανια (azade - Chania)|h|5|12|Ζαμπελιου 69|73131|||||1
+Ακρωτηρι (akrotiri)|h|2|12|Ακρωτηρι Χανιων|731 00|||||1
+Νοστος (nostos)|h|3|12|Ζαμπελιου 46|731 31|||||1
+Ντομους Μπλαν (domus Blanc)|h|5|12|Μαυρογενηδων 4-6|73100|||||1
+Ντομους Ρενιερ (domus Renier)|h|4|12|Ακτη Κουντουριωτη 41-42|73100|||||1
+Περιπλους (periplous)|h|1|12|Νικηφορου Φωκα 493|73100|||||1
+Εμ Σιτυ Χοτελ (m City Hotel)|h|3|11|Πλατεια Κολοκοτρωνη 8|73135|||||1
+Ξενοδοχειο Τα Χανια Πορτο Αντικο (chania Hotel Porto Antico)|h|5|11|Ακτη Κουντουριωτη 17|74100|||||1
+Πλειαδες (pleiades)|h|3|11||370 11|||||1
+Marika's Guest House|mh||10|Φούμηδων 4|||2ep|1m5|o
+Ελια Παλατσο (elia Palazzo)|h|4|10|Θεοτοκοπουλου 54|731 31|||||1
+Λιμανι Του Κολομβου (porto Del Colombo)|h|4|10|Μοσχων  &  Θεοφανους 6|731 31|||||1
+Casa Veneta|h||9|Θεοτοκοπούλου 55–57|73131||2gb|1nq|o
+Βιλελμινη (vilelmini)|h|3|9|Μπετολο 32|731 32|||||1
+Ιωνας (ionas)|h|3|9|Καλλινικου Σαρπακη|731 31|||||1
+Κοκουν Σιτι Χοστελ (cocoon City Hostel)|h||9|Κυδωνιας  145|73100|||||1
+Μπελμοντο (belmondo)|h|3|9|Ζαμπελιου 10|731 31|||||1
+Σκαλα Ντε Φαρο (scala De Faro)|h|5|9|Ζαμπελιου 28|73131|||||1
+Φιλοξενια (filoxenia)|h|2|9|Δωδεκαννησου 36  &  Κυπρου|731 32|||||1
+Δογης (dogis)|h|4|8|Κονδυλακη 14-16|731 31|||||1
+Ελια Ζαμπελιου Σουιτες (elia Zampeliou Suites)|h|3|8|Ζαμπελιου 32|73100|||||1
+Μορφεας (morfeas)|h|2|8|Εισοδιων 13-15|731 00|||||1
+Μποτζαλι (bozzali)|h|4|8|Γαβαλαδων 5|731 32|||||1
+Μπουτικ Ξενοδοχειο Αλκανεα (alcanea Boutique Hotel)|h|4|8|Αγγελου  2|73131|||||1
+Παλαζο Δουκα (palazzo Duca)|h|4|8|Δουκα 27-29|731 31|||||1
+Σπλανζια (splanzia)|h|3|8|Δασκαλογιαννη 20|731 00|||||1
+Αμπασαντορ Ρεζιντενς (ambassador Residence)|h|5|7|Ακτη Τομπαζη 12-30|73132|||||1
+Ανατολια (anatolia)|h|3|7|Ψαρομιλιγκων 1|73132|||||1
+Αϊσα (aisha)|h|3|7|Λιθινων 19-23|73100|||||1
+Ελενα (elena)|h|3|7|1η Παροδος Θεοτοκοπουλου 14|731 31|||||1
+Νεαρχου (nearchou)|h|5|7|Νεαρχου 10|73134|||||1
+Σερενισιμα (serenissima)|h|5|7|Σκουφων 4|731 00|||||1
+Καπεταν Βασιλης (captain Vassilis)|h|4|6|Χελιδωνακη Σαλη 12|731 31|||||1
+Κοντεσσα (contessa)|h|4|6|Θεοφανους 15|731 31|||||1
+Μαντονα (madona)|h|3|6|Αντ.γαμπα 33|731 00|||||1
+Μοναστηρι (monastiri)|h|4|6|Αγιου Μαρκου 18|731 00|||||1
+Ο Οντας Της Φατμε Χανουμ (o Ontas Tis Fatme Hanoum)|h|4|6|Σκουφων 9-11-13|731 31|||||1
+Αελιος (aelios)|h|2|5|Ζαμπελιου 58|73131|||||1
+Καζα Λεονε (casa Leone)|h|3|5|1 Παροδος Θεοτοκοπουλου 18|731 00|||||1
+Φορτινο (fortino)|h|3|5|Ραδαμανθους 10|731 32|||||1
+Ενετικο (enetiko)|h|3|4|Δουκα  &  Ζαμπελιου 57|731 00|||||1
+Ηρα (hera)|h|3|4|Θεοτοκοπουλου 58|731 00|||||1
+Οντας (ontas)|h|3|4|Επιμενειδου & Ικαρου|731 00|||||1
+Πετρινο Σπιτι (casa Di Pietra)|h|3|4|Θεοτοκοπουλου 37|731 00|||||1
+Υδραμων Στουντιος (hydramon Studios)|h|3|3|Ελευθεριου Νουφρακη 58|731 32|||||1
+Καζα Λατινα (casa Latina)|h|3|2|Θεοτοκοπουλου 20|731 00|||||1
+Λενα (lena)|h|3|2|Ριτσου 5|731 31|||||1
+11 City Rooms|mh||||||2ft|1ob|o
+Aelios hotel|h||||||2g0|1nt|o
+Akali|h||||||2ej|1mu|o
+Alcanea Hotel|h||||||2gd|1ny|o
+Alena Apartments|h|||Koroneou 13|73136||2ew|1ob|o
+Amphitrite Hotel|h||||||2g6|1op|o
+Anais Holiday|h||||||2dw|1gh|o
+Anais Suites|h||||||2e0|1gd|o
+Anais summer star|h||||||2e1|1g9|o
+Anemones Rooms|mh|||Θεοφάνους 5|73100||2g1|1nw|o
+Antel Suites|mh|||Παρθενίου Κελαϊδή 34|||2et|1o9|o
+Arkadi hotel|h||||||2f2|1oc|o
+Azade|h||||||2fz|1ny|o
+Belmondo|h||||||2fv|1oe|o
+Blue Studios|mh|||Πάροδος Αγίας Λαύρας 9-11|||2fp|1re|o
+Captain Vasilis|h|||12|||2g7|1ny|o
+Casa Bene Suites|h||||||2fm|1p4|o
+Casa Delfino|h||||||2g3|1nu|o
+Casa Latina Rooms|mh||||||2g4|1nu|o
+Casa Leone|h||||||2g9|1nz|o
+Casa Modiano Boutique Hotel|h|||Θεοτοκοπούλου 42|731 00||2g8|1nt|o
+Casa Ntore Luxury Apartments|h||||||2dy|1m3|o
+Casa dei Miracoli|mh||||||2ga|1p2|o
+Central|h|||Skalidi 27|||2f2|1o4|o
+Chania Rooms|mh|||Κονδυλάκη 29-31|||2fo|1oa|o
+Christina Beach|h||||||2eu|1kz|o
+Cocoon City Hostel|ah||||||2eq|1ne|o
+Contessa|h||||||2g4|1ny|o
+Doge|h||||||2ft|1oa|o
+Domus Renier|h||||||2g1|1nz|o
+Domus Secreto|h||||||2g0|1nz|o
+El Greco|h||||||2g9|1nr|o
+Elena Beach|h||||||2f0|1l8|o
+Eleven Sundays|mh||||||2el|1g0|o
+Elia Rooms|mh||||||2fm|1o1|o
+Ena|h||||||2fl|1o4|o
+Ermioni Beach Hotel|h||||||162|3x4|o
+Evans House|h||||||2fj|1r5|o
+Eλia Daliani|mh||||||2fk|1p5|o
+Falassarna Hotel Φαλάσαρνα|h|||Οδός Μονής ωνιάς|73100||2ep|1li|o
+Fivis Pension|h|||Ζαμπελίου Σπυρίδωνος 77|731 31||2fz|1nw|o
+Golden Beach|h||||||2e8|1fz|o
+Golden Sands|h||||||2e0|1gk|o
+Halepa Hotel|h|||Ελευθερίου Βενιζέλου 164|73133||2gb|1tm|o
+Hamam Suites Sifaka|mh|||Ιωσήφ Σήφακα 19|73100||2fv|1p0|o
+Hammam Suites|mh||||||2fr|1o2|o
+Hera|mh||||||2gc|1ns|o
+Hotel Amphora|h||||||2g6|1ny|o
+Hotel Frini|h||||||2f0|1la|o
+Hotel Off|h||||||2gb|1nw|o
+Hotel Palladion|h||||||15i|3wu|o
+Hotel Porto del Colombo|h|||Μόσχων 7|731 31||2g1|1ny|o
+Hotel Pyrgos|h||||||2l5|248|o
+Hotel Sissy Village|h||||||2jv|24e|o
+Hydramis Palace|h||||74100||166|3xw|o
+Hyperion|h|||Ελευθερίου Βενιζέλου 75-79|73132||2fj|1rp|o
+Iason|h||||||2gc|1nt|o
+Ifigenia Rooms and Studios|h||||||2g7|1nw|o
+Julies Studios|mh|||1ο πάροδος Αγίας Λαύρας 9-11|||2fl|1re|o
+Kanakis Apartaments|h||||||16m|4cs|o
+Katerina|mh||||||2f1|1lb|o
+Katrina Chania Studios & Apartments|h||||||2e8|1ma|o
+Klinakis Hotel|h||||||2ew|1ki|o
+Kon Mari Boutique Suites|mh||||||2fm|1o2|o
+Kumba Hostel|ah||||||2er|1s6|o
+Kydonia|mo||||||2fs|1of|o
+Kyriaki|h|||Πολυρρήνιας|||2ds|1gs|o
+La Maison Ottomane|h||||||2gb|1oy|o
+La Mer|h||||74100||165|3yd|o
+Lefka Ori|h||||||2e6|1om|o
+Madame Hortense|h|||Γαβαλάδων 37|||2fn|1p4|o
+Magia Apartments|h||||||2ex|1l5|o
+Mariviky Design Apartments|mh||||||2fq|1o2|o
+Maro|mh||||||2fn|1o2|o
+Marron lifestyle hotel|h|||Ιωνίας 8|||2en|1nv|o
+Melani Apartments|h|||Σελίνου Τέρμα(End)|||2eu|1kb|o
+Monte Vardia|h||||||2h4|1zp|o
+Morum|h||||||2ev|1nq|o
+Narkissos|h|||Kondilaki 15|73100||2fs|1ob|o
+Nikos apartment|mh||||||2fv|1nm|o
+Palazzo|h||||||2gb|1ns|o
+Panos Village|h||||||21d|20u|o
+Patroklos|mh||||||2eo|1g5|o
+Pension Nora|mh||||||2gd|1nr|o
+Pepper Sea Club Hotel|h||||||16a|3xp|o
+Pia Rooms|mh||||||2ft|1ok|o
+Posidonio Hotel|h||||||2ez|1l9|o
+Rodon|h||||||2f0|1wh|o
+Room Honeymoon|h|||Ζαμπελίου Σπυρίδωνος 85|||2fz|1nv|o
+Royal Sun Hotel|h||||||2eo|1ys|o
+Samaria Hotel|h||||||2er|1oc|o
+Santa Elena Boutique Rooms|mh||||||2fs|1ob|o
+SantriVani Rooms|mh||||||2fs|1ob|o
+Semiramis suite|h||||||2e6|1go|o
+Sette Venti Boutique Hotel|h||||||2fq|1o2|o
+Silde Studios & Apartments|h||||||2g7|1nv|o
+Stellina Village|h||||73100||2ea|1ga|o
+Talos Rooms|mh||||||2g5|1nu|o
+Tasos Seagull Apartments|mh|||Λαφονησίου 15|||2ei|1lk|o
+The Chania hotel|h||||||2f1|1oc|o
+The Tanneries Hotel & Spa|h|||Βυβιλάκη 19-25|73133||2gr|1tu|o
+Villa Fotini|mh||||||14o|3xh|o
+forum suites|h||||||2et|1g5|o
+Aequor|ap||||||2dj|1g7|mo
+Alkis Apartments|ap||||||2f0|1lv|mo
+Aneria Apartments|ap||||||15a|45n|mo
+Appartement touristique (nom non renseigné)|ap|||Σμυρνης 3a|73135||2ei|1oa|mo
+Artemis Seafront Apartements|ap||||||16u|4d4|mo
+Barbara's Apartments|ap|||Παλλάδος 7|||2dv|1fq|mo
+Casa Dei Sogni|ap|||Οδύσσεα Ανδρούτσου|731 33||2eq|1wz|mo
+Casa Scordili|ap||||||2eo|21m|mo
+Chalet (nom non renseigné)|ch||||||2dy|1f6|mo
+Divino Suites|ap|||Κανεβάρο 5|||2fy|1ol|mo
+Ethereal Villas|ap||||||2dm|1gu|mo
+Eva Rooms|ap||||||2g0|1nw|mo
+Fagotto rooms|ap||||||2gb|1nu|mo
+Heliades Residence|ap|||Αγίου Ονουφρίου 44|73100||2ll|244|mo
+Holidays Apartment|ap|||Αρτεμισία Λανδράκη|731 33||2es|1x1|mo
+Hôtel (nom non renseigné)|h||||||2mv|26c|mo
+Lagon Villa|ap||||||2fo|210|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2ek|1o2|mo
+Malou Apartments|ap|3|||||2en|1f7|mo
+Niki's Dream Comfy Apartments|ap|||Αλ. Μινωτή 24|73133||2gb|1zu|mo
+Niki's Dream Luxury Apartments|ap|||Βάμου 31|73100||2eu|1tj|mo
+Nuovo|ap||||||2e0|1fq|mo
+Odyssey rooms|ap||||||2fv|1p6|mo
+Olive tree farm|ap|||Episkopi beach Pelekanos|74055||14x|43k|mo
+Perla Dream|ap||||||2e9|1g0|mo
+Polyxeni's Home|ap||||||2eb|1g1|mo
+Summer Studio|ap|||Αρτεμισία Λανδράκη|731 33||2es|1x1|mo
+The Hill House|ap||||||2e3|1fv|mo
+Triton|ap||||||2e3|1gs|mo
+Xenon Apartments|ap|||Πόρτου Φραγκίσκου 16|||2fk|1oa|mo
+Βίλα Λιθέα|ap||||||2ea|1zr|mo
+Ελέα|ch||||||2dv|1f7|mo
+Σμαράγδι|ap||||||2g4|1nt|mo
+Χανια (hania)|cp|2|||731 00||||m|1

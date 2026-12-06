@@ -1,0 +1,4 @@
+@gr_kephalari|0|0|gr|Κεφαλάρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αρχοντικο Κεφαλαρι (archontiko Kefalari)|h|3|12|Κεφαλαρι|202 00|||||1
+Αρμονια (armonia)|h|4|4|Κεφαλαρι Στυμφαλιας|200 16|||||1

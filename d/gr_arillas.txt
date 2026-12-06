@@ -1,0 +1,49 @@
+@gr_arillas|39.3|19.5|gr|Arillas
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αριλλα Μπητς (arilla Beach)|h|3|48|Αριλλα|461 00|||||1
+Ακτη Αριλλα (arilla Beach)|h|2|35|Αριλλα Μαγουλαδων Κερκυρα|490 81|||||1
+Θετις (thetis)|h|2|30||490 81|||||1
+Σανι Μπιτς (sunny Beach)|h|3|20|Αριλλα Περδικας|46030|||||1
+Μαρινα (marina)|h|2|19|Καρουσαδες|490 81||vp|s9r||1
+Οριζοντας (orizontas)|h|2|17|Αριλλας Κερκυρας|490 81|||||1
+Εξαισιος Αριλλας (marvellous Arillas)|h|2|15|Αριλλας Κερκυρας|490 81|||||1
+Alexis Zorbas|h||||||3go|17a|o
+Bardis Hotel|h|||Arillas Agiou Georgiou|490 81||3ed|163|o
+Diamond Arillas Luxury Appartments|h|||Agiou Georgiou|490 81||3ed|15v|o
+Horizon Hotel|h||||||3ey|15i|o
+Hotel Marina|h||||||3f7|15b|o
+Marvel Hotel|h||||||3f7|16t|o
+Mythos Corfu|h||||49081||3g5|15t|o
+Tria Adelphia|h||||||3ew|18x|o
+Appartement touristique (nom non renseigné)|ap||||||3ef|16q|mo
+Appartement touristique (nom non renseigné)|ap||||||3f8|18i|mo
+Appartement touristique (nom non renseigné)|ap||||||3ev|18y|mo
+Appartement touristique (nom non renseigné)|ap||||||3ef|19l|mo
+Appartement touristique (nom non renseigné)|ap||||||3dz|19a|mo
+Appartement touristique (nom non renseigné)|ap||||||3ek|18e|mo
+Appartement touristique (nom non renseigné)|ap||||||3f6|19q|mo
+Appartement touristique (nom non renseigné)|ap||||||3em|17d|mo
+Appartement touristique (nom non renseigné)|ap||||||3eu|1at|mo
+Appartementhaus Dora|ap|||Agios Stefanos Haus Dora|||3gt|153|mo
+Arilla Inn Studios|ap||||||3fd|174|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||3fc|163|mo
+Bakery Apartments|ap||||||3f9|17b|mo
+Corfu Farmer|ap||||||3eu|1av|mo
+Corfu Palms|ap||||||3el|17f|mo
+Dimitra Studios|ap||||||3ej|17n|mo
+Elena Stella|ap||||||3f3|18c|mo
+Feakes|ap||||||3ee|16q|mo
+Galini|ap||||||3f9|18d|mo
+Giannis Apartments|ap||||||3em|16v|mo
+Giannis Apartments, Arillas, Griechenland|ap||||||3el|16u|mo
+Kapitan Apartments|ap||||||3fc|15g|mo
+Makris APARTMETNS|ap||||||3em|18d|mo
+Mon Amour Apartments|ap||||||3eh|16v|mo
+NIkos Apartments|ap||||||3f8|19q|mo
+Pansion Margarita|ap||||||3em|17m|mo
+Spiros' House|ap||||||3gn|16c|mo
+Sun Set Seaview Villa 6|ch||||||3d7|19t|mo
+Sunset|ap||||||3gp|17a|mo
+Thomas Bungallows|ap||||||3eo|16z|mo
+Villa Linakis|ap||||||3ef|19k|mo
+Villa Namasté|ch||||||3e6|18s|mo

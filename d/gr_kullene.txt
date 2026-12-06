@@ -1,0 +1,12 @@
+@gr_kullene|37.7|21.0|gr|Κυλλήνη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Robinson Club Kyllini Beach|h||307||||1ed|uq|o
+Γλαρεντζα (glarentza)|h|3|30|Κυλληνη Ηλειας|270 68|||||1
+Ιονιον (ionion)|h|2|22|Κυλληνη|270 68|||||1
+Παραλια Αναληψης (analipsi Beach)|h|3|13|Αναληψη|270 50|||||1
+Hotel Glarentza|h|3|||||1sx|14k|o
+Niko|h||||||1kc|12a|o
+Olympia Golden Beach|h||||27050||1d4|v1|o
+Orizontas|mh||||||1hi|108|o
+Paradise|h||||||1dr|vy|o
+Maison d'hôtes (nom non renseigné)|mh||||||1gs|11v|mo

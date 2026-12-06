@@ -1,0 +1,28 @@
+@gr_ixia|36.3|28.0|gr|Ιξιά
+Amus Hotel & Spa|h|||Ηρακλειδών|85101||xd|1gj|o
+Avra Beach|h||||||x0|1d6|o
+Belair Beach|h||||||y2|1hn|o
+Elite Suites by Rhodes Bay|h|||Ηρακλειδών|85101||xh|1ge|o
+Hippocampus Hotel|ap||||||wr|1cw|o
+Lito|h||||||xy|1hc|o
+Oceanis Beach Hotel|h|||Ηρακλειδών|85101||xl|1gp|o
+Oceanis Park Hotel|h|4||Σωτήρος 66|85101||wr|1ei|o
+Olympic Palace Resort Hotel & Convention Center|h|||Ηρακλειδών|||wz|1fs|o
+Orion Houses|h||||||wl|1fb|o
+Sheraton Rhodes Resort|h||||||xk|1hc|o
+Sunny Days Hotel & Resort|h|||Kandalou 16|85101||wx|1er|o
+Aeolia Seaview Apartment|ap|||Σωτήρος|||wo|1dw|mo
+Bella Foresta Villa 2|ap||||||wm|1ea|mo
+Berry Apartment|ap|||Σωτήρος 61|||wk|1dl|mo
+Blue Roses Studios|ap|||Χατζηαντωνίου.Γ 14|85101||wn|1cz|mo
+Fontana Luxury Suite Ixia Bay 2|ap|||Χρόνη Στεργιοπούλου 6|85101||wg|1cw|mo
+Hôtel (nom non renseigné)|h||||||x1|1dg|mo
+Hôtel (nom non renseigné)|h||||||xr|1h7|mo
+Les Cocotiers|ap|||Σωτήρος|||w6|1cv|mo
+Matthea's Home|ap||||||wt|1cv|mo
+Meraki Suite|ap||||||w7|1ct|mo
+Rhodes Hilltop Villa|ap||||||w9|1f3|mo
+Rhodes Sea Villas|ap||||||ww|1cr|mo
+Sea View Apartment|ap||||||wt|1cu|mo
+Vento Marino|ap||||||wm|1by|mo
+Villa Amelie Ixia Rhodes|ap||||||wl|1ec|mo

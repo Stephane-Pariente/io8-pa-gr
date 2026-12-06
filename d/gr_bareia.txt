@@ -1,0 +1,6 @@
+@gr_bareia|0|0|gr|Βαρειά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λωριετ (loriet)|h|4|39|Βαρεια Μυτιληνης Λεσβου|811 00|||||1
+Ηλιοτροπιο Ιι (heliotrope Ii)|h|4|35|Βιγλα Βαρειας Μυτιληνης|811 00|||||1
+Ηλιοτροπιο (heliotrope)|h|4|28|Βιγλα Μυτιληνης|811 00|||||1
+Ελλη (elli)|h|2|6|Βαρεια Τριχωνιδας Αιτωλ/νιας|300 10|||||1

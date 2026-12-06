@@ -1,0 +1,4 @@
+@gr_mesta|0|0|gr|Μεστά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μεσαιωνικο Καστρο (medieval Castle)|h|3|32||821 02|||||1
+Μεστα Μαστικ (mesta Mastic)|h|3|6||82102|||||1

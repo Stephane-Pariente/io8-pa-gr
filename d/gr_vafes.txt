@@ -1,0 +1,9 @@
+@gr_vafes|35.1|24.0|gr|Vafes
+Eternity|h||3||||1xg|1m9|o
+Lefkopetra 1|mh||||||23z|1hz|o
+Lefkopetra 2|mh||||||240|1hz|o
+Lefkoritis resort|h|||Ammoudarion|730 13||1f0|1do|o
+Του Γερώνυμου|mh||||||1hr|1d1|o
+Chrysallis Ecolodge|ap||||73007||20s|1cx|mo
+Vardis Villa|ch||||||1zy|1c8|mo
+Villa Skyphos|ap||||73011||1fr|1ej|mo

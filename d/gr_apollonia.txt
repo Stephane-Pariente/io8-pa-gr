@@ -1,0 +1,22 @@
+@gr_apollonia|36.8|24.6|gr|Απολλωνία
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γλαρονησια (glaronissia)|h|3|25||848 00|||||1
+Εδεμ (edem)|h|2|25||84003|||||1
+Μηλος Μπριζ (milos Breeze)|h|5|25||84800|||||1
+Στη Θαλασσα (delmar)|h|2|23||848 01|||||1
+Νος Ξενοδοχειο Και Βιλλες (nos Hotel & Villas)|h|5|18|Απολλωνια Σιφνου|840 03|||||1
+Νιβαλ (nival)|h|3|17||84003|||||1
+Μελιαν (melian)|h|4|15|Πολλωνια Μηλου|848 00|||||1
+Γεροφοινικας (gerofinikas)|h|3|14||840 03|||||1
+Σιφνος (sifnos)|h|2|9|Απολλωνια Σιφνου|840 03|||||1
+Πατριαρχα (patriarha)|h|3|7||840 03|||||1
+sifnos-seaview|mh||3||||1de|y7|o
+Andromeda Rooms|h||||||19a|zt|o
+Hotel Sofia|h||||||1ci|yc|o
+Nissos Suites|h||||84003||1c8|yp|o
+Petali Village|h||||||1d1|y8|o
+Sifnos Wildmils|h||||||1f4|z2|o
+Αρτεμών|h||||||1dx|z7|o
+Appartement touristique (nom non renseigné)|ap||||||1d1|ya|mo
+Kampos Home|ap||||||1d3|y3|mo
+Αρχοντού|ap||||||1bh|zg|mo

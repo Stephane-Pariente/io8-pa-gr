@@ -1,0 +1,3 @@
+@gr_asproulianoi|0|0|gr|Ασπρουλιάνοι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βαρδης (vardis)|h|2|62|Ασπρουλιανος Γεωργ.χανιων|730 07|||||1

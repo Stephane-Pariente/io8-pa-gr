@@ -1,0 +1,7 @@
+@gr_arkitsa|0|0|gr|Αρκίτσα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ελενα (helena)|h|2|34|Αρκιτσα Φθιωτιδος|352 00|||||1
+Ποσειδων (poseidon)|h|1|25||352 00|||||1
+Λιβριχιο (livrihio)|h|2|16|Λιβριχιο|352 00|||||1
+Ερατω (erato)|h|2|11|Αρκιτσα Φθιωτιδος|352 00|||||1
+Ιπποκαμπος (ippokambos)|h|2|4|Λιβριχιο|352 00|||||1

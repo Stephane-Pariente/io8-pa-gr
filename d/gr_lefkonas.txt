@@ -1,0 +1,4 @@
+@gr_lefkonas|41.0|23.2|gr|Lefkonas
+Siris Hotel|h|4|83|Agiou Georgiou|62100||vi|2b3|o
+Ακροπόλ|h|4|60||||t7|25b|o
+Olympic|h||||||1tc|1gd|o

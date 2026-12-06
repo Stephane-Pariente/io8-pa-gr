@@ -1,0 +1,3 @@
+@gr_kseropegado|0|0|gr|Ξηροπήγαδο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σαν Σετ (sunset)|h|3|11||220 01|||||1

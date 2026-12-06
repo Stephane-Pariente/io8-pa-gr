@@ -1,0 +1,29 @@
+@gr_sitia|34.9|25.8|gr|Sitia
+Hiona Holiday Hotel|h||33|Παλαίκαστρο|72300||2ap|3j9|o
+Sea Breeze|h||30||||29n|2l4|o
+Yiannis Retreat|ah||9|Παλαιός Δρόμος προς Ζάκρο 01|72300||1i2|3ik|o
+Anthia Apartment Seaview|mh|||kato zakros, Sitía, Grèce|||1ik|3ie|o
+Corina apartments hotel|h||||||2b4|2g1|o
+Ella Rocrita|h|||Mochlos|72057||256|xi|o
+Hotel Hellas|h||||||2as|3i9|o
+Hotel Zakros|h|||Eleytherias 1|||1n3|38d|o
+Petras Beach|h||||||2b6|2h3|o
+Thalia|h||||||2al|3ia|o
+Σοε|h||||||2ft|2zi|o
+Sitia Oceanides|ap||5||||2a1|2k7|mo
+Makis apartments|ap||4||||29m|2nn|mo
+Anna|ap||||||2as|2fd|mo
+Bellevue|ch||||||2b1|2g0|mo
+Blue Vista|ch||||||2aw|2i4|mo
+Chalet (nom non renseigné)|ch||||||2ar|2fc|mo
+Corina 2|ch||||||2b0|2fv|mo
+Ekavi|ch||||||2b7|2g4|mo
+Ferienhaus FEWO|ch||||||21w|1g3|mo
+Katerinas|ch||||||1ic|3ip|mo
+Minos|ch||||||2bf|2ga|mo
+Oikonomakis|ch||||||1i4|3ih|mo
+Ploimon|ch||||||2ar|2j2|mo
+Simon|ch||||||2be|2gc|mo
+Stella's|ch||||||1i4|3io|mo
+Villa Anastasia|ch|||Petras|72300||2a6|2ep|mo
+bay view|ch||||||2bb|2g7|mo

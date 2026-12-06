@@ -1,0 +1,4 @@
+@gr_poroi|0|0|gr|Πόροι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δρυαδες (dryades)|h|3|10|Παλαιοι Ποροι Πιεριας|600 63|||||1
+Ιππολυτη (ippoliti)|h|3|10|Ποροι Πιεριας|600 63|||||1

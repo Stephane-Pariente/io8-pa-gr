@@ -1,0 +1,11 @@
+@gr_lefkoyia|35.0|24.3|gr|Lefkoyia
+Ammoudi Hotel|h|2|||74060||1bj|yj|o
+Amoudi Hotel - Taverna|h||||||1bj|yj|o
+Costas Inn|mh||||||1ol|1te|o
+Green hotel|h|3|||||1p2|1sw|o
+Herucles|h||||||1p1|1sv|o
+Kionia Apartments|h||||||148|1ol|o
+ξενοδοχείο Πρέβελη|h||||||16q|1dq|o
+Konaki Apartments|ap||||||13z|1pb|mo
+Pegasus resort|ap|3|||||11z|1v2|mo
+Villa Afroditi|ch||||||1b5|16j|mo

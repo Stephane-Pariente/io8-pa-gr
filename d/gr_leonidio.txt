@@ -1,0 +1,20 @@
+@gr_leonidio|36.8|22.7|gr|Λεωνίδιο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καμαρια (kamaria)|h|2|23|Καμαρια|223 00|||||1
+Σαμπατικη Σουιτες (sabatiki Suites)|h|4|20||22029|||||1
+Διονυσος (dionyssos)|h|1|16|Πλακα Λεωνιδιου Αρκαδιας|223 00|||||1
+Αρχοντικο Χατζηπαναγιωτη (hatzipanagioti's Mansion House)|h|4|15|Ρολοι|223 00|||||1
+Αρχοντικο Χιωτη (archontiko Chioti)|h|4|14|Κεντρικη Πλατεια Λεωνιδιου|223 00|||||1
+Κοσταρινι (kostarini)|h|2|10|Λεωνιδιο Αρκαδιας|223 00|||||1
+Alkyoni Apartments|h||||||1df|28s|o
+Hotel Atalanti|h||||||1bz|28j|o
+Hotel Avra|h||||||1cq|28f|o
+Hotel Cavo Kortia|h||||||1fn|2b5|o
+Hotel Chelioti|h||||||1bh|29b|o
+Hotel Kyfanta|h||||||1bs|28o|o
+Hotel Myrtoo|h||||||1bl|295|o
+Smyros Resort|h|3|||22300||2ff|1kb|o
+Παραλιακό|h||||||1bf|29e|o
+Αρχοντικο 1894|ch||||||1zd|1gy|mo
+Σεμελη (semeli)|cp|2||Πλακα Λεωνιδιου|223 00||||m|1
+Τσερφος (tserfos)|cp|2||Τσερφος Λεωνιδιου|220 29||||m|1

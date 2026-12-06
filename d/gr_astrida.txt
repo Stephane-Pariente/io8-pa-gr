@@ -1,0 +1,6 @@
+@gr_astrida|0|0|gr|Αστρίδα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αερια (aeria)|h|3|60|Αστρις Θεολογου Θασου|640 02|||||1
+Αστρις-ηλιος (astris-sun)|h|2|52|Αστριδα Θεολογου Θασου|640 02|||||1
+Αιολις Θασος Παλλας (aeolis Thassos Palace)|h|4|45|Αστριδα Θασου|640 02|||||1
+Ευρο-παρκ (euro-park)|h|2|25|Αστριδα Θασου|640 02|||||1

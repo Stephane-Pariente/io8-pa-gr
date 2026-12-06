@@ -1,0 +1,3 @@
+@gr_daskaleio|0|0|gr|Δασκαλειό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δασκαλιο Μπιτς (daskalio Beach)|h|2|34||190 01|||||1

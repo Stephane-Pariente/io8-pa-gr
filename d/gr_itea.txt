@@ -1,0 +1,15 @@
+@gr_itea|38.3|22.2|gr|Ιτέα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ναυσικα Παλας (nafsika Palace)|h|4|85|Λεοφ.ηρωων 6|332 00|||||1
+Καλαφατη (kalafati)|h|3|37|Ιτεα|332 00|||||1
+Γαληνη (galini)|h|3|30|28ης Οκτωβριου 55|332 00|||||1
+Trokadero Hotel|h||29|Efthymiou 15|33200||11j|1p4|o
+Τροκαντερο (trokadero)|h|3|29|Αθανασιου Διακου 2|332 00|||||1
+Ναυσικα Μπητς Οτελ (nafsika Beach Hotel)|h|3|18|Ηρωων 6|332 00|||||1
+Galini|h|3|||||10h|1qe|o
+Hotel Amfisaeum|h||||||1r8|1dz|o
+Hotel Apollon|h||||||1r1|1dr|o
+Nafsika Beach|h|||Αγίου Ιωάννου 2|33200||zb|1t5|o
+Νafsika Palace|h|||Ηρώων 6|33200||10n|1qa|o
+Hôtel (nom non renseigné)|h||||||1gc|1ma|mo
+Maison d'hôtes (nom non renseigné)|mh||||||zp|1vn|mo

@@ -1,0 +1,34 @@
+@gr_andros|37.6|24.6|gr|Άνδρος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Παραδεισος (paradissos)|h|4|41|Χωρα|845 00|||||1
+Μικρα Αγγλια (micra Anglia)|h|5|17|Χωρα Ανδρου|845 00|||||1
+Μυρτω (myrto)|h|1|14|Νειμποριο Χωρα Ανδρου|845 00|||||1
+Αιγλη (aegli)|h|3|9|Χωρα Ανδρου|845 00|||||1
+Αρχοντικο Ελενη (archontiko Eleni)|h|4|9|Χωρα Ανδρου|845 00|||||1
+Νικη (niki)|h|4|6|Γ.εμπιρικου|845 00|||||1
+Andros Holiday Hotel|h||||||25s|11x|o
+Blue Enigma|h||||||1xk|2e3|o
+Casa Di Fiori|h||||||1s9|2hm|o
+Chryssa Bulgalows|ah||||||265|14b|o
+Cyclades Olive Museum's Guest House|mh||||||1o2|23o|o
+Filio Guesthouse|h||||||24u|19w|o
+Galaxy Hotel|h||||||274|121|o
+Korthion|h||||||1bp|2pl|o
+Mainades|h||||||1o9|2a2|o
+Micra Anglia|h||||||1ty|2lh|o
+Nicolas Hotel Apartments|h||||||18z|2p3|o
+Ostria|h|2|||||26g|12r|o
+Perasma studios|h||||||24s|1a8|o
+Perrakis|h||||||24r|195|o
+Pighi Sariza|h||||||1xe|2dq|o
+Stella|h||||||1vy|2l0|o
+Suite Home Villas Andros|h||||84500||1sx|2jg|o
+Ακρογιάλι|mh||||||19z|2qi|o
+Villa Mina|ap||4||||1d7|2q1|mo
+Cavo Levante|ap||||||1q4|2qg|mo
+Chalet (nom non renseigné)|ch||||||24v|192|mo
+Hôtel (nom non renseigné)|h||||||1to|2l6|mo
+Hôtel (nom non renseigné)|h||||||1bo|2pm|mo
+Irene Studios|ap||||84500||26n|15x|mo
+Myrto Studios|ap||||||1wj|2l6|mo
+Onar Andros|ch||||||28r|2o0|mo

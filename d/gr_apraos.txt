@@ -1,0 +1,4 @@
+@gr_apraos|0|0|gr|Απραός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κερκυραικο Θερετρο (corfu Resort)|h|4|39|Απραος Θιναλιου Κερκυρας|491 00|||||1
+Απραος Μπευ Οτελ (apraos Bay Hotel)|h|3|15|Απραοι Λουτσων Κερκυρας|491 00|||||1

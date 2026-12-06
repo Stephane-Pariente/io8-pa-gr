@@ -1,0 +1,3 @@
+@gr_khrusoupole|0|0|gr|Χρυσούπολη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ειρηνη (irene)|h|2|25|Βενιζελου 13|642 00|||||1

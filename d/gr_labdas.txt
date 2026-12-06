@@ -1,0 +1,4 @@
+@gr_labdas|0|0|gr|Λάβδας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Η Νεραϊδα Της Λαβδας (lavda's Nereid)|h|2|9||510 32|||||1
+Λαβδα (lavda)|h|1|8||510 32|||||1

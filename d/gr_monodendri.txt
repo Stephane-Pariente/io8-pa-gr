@@ -1,0 +1,12 @@
+@gr_monodendri|0|0|gr|Μονοδένδρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ζαγοριου Φιλοξενια (zagori Filoxenia)|h|3|18|Μονοδεντρι Ιωαννινων|440 07|||||1
+Μονοδενδρι (monodendri)|h|3|13||440 07|||||1
+Ξενοδοχειο Λαδια (hotel Ladia)|h|2|12||440 07|||||1
+Αρκτουρος (arktouros)|h|3|10||440 07|||||1
+Μαουντγκρεϊς Σουιτες (mountgrace Suites)|h|4|10||44007|||||1
+Αρχοντικο Ζαρκαδα (archontiko Zarkada)|h|2|7||44007|||||1
+Βικος (vikos)|h|3|7|Μονοδενδρι Ιωαννινων|440 07|||||1
+Ματζατο (matzato)|h|2|6||440 07|||||1
+Κωνσταντινου Και Ελενης (konstantinou & Elenis)|h|2|5|Μονοδεντρι Ιωαννινων|440 07|||||1
+Αρχοντισσα (archontissa)|h|2|4||440 07|||||1

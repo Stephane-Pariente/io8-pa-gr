@@ -1,0 +1,5 @@
+@gr_megalochori|36.2|25.3|gr|Megalochori
+Abelonas Village|h||||84700||1cc|zf|o
+Athermi Suites|h||||||1c9|ys|o
+Grand View|h||||||1cd|yq|o
+Majestic Sky Suites|ch||||||1ck|102|mo

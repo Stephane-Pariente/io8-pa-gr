@@ -1,0 +1,12 @@
+@gr_agiosgeorgiosarguradon|0|0|gr|Άγιος Γεώργιος Αργυράδων
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σαντυ Μπητς Ριζορτ (sandy Beach Resort)|h|5|665|Αγιος Γεωργιος Κερκυρας|490 80|||||1
+Χρυσες Αμμουδιες (golden Sands)|h|3|78|Αγ.γεωργιος Αργυρ.κερκυρας|490 80|||||1
+Ωραια Θεα (belle Vue)|h|3|48||490 80|||||1
+Γαλαζια Θαλασσα (galazia Thalassa)|h|2|40|Αγ.γεωργιος Αργυρ.κερκυρας|490 80|||||1
+Φρος Σπορτραϊζεν Αγιος Γεωργιος (frosch Sportreisen San Giorgio)|h|2|32||490 80|||||1
+Ακτη Αλεκος (alex Beach)|h|2|28|Αγ.γεωργιος Αργυραδων Κερκυρας|490 80|||||1
+Ληκυθος (likithos)|h|3|27||490 80|||||1
+Μπρουσκος (brouskos)|h|1|25||490 80|||||1
+Τζεβενος (tzevenos)|h|2|25||490 80|||||1
+Βιλλα Καλημερα (villa Kalimeera)|h|2|18||49080|||||1

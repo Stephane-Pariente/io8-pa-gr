@@ -1,0 +1,23 @@
+@gr_khorasphakion|35.1|24.0|gr|Χώρα Σφακίων
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βριτομαρτης (vritomartis)|h|3|85|Χωρα Σφακιων - Χανια|730 11|||||1
+Ξενια (xenia)|h|2|21|Χωρα Σφακιων Χανιων|730 11|||||1
+Λευκοριτης (lefkoritis)|h|2|16||730 13|||||1
+Garden House|h||||||sf|11l|o
+Hotel Alkyon|ap||||||s5|11l|o
+Hotel Xenia|h||||73011||s4|11e|o
+Ilingas|h||||||sl|yg|o
+Ombrosgialos|mh||||||sh|11i|o
+Panorama Hotel|h||||||rs|12f|o
+Samaria|mh||||||s5|11t|o
+Sfakion Horizon|h||||||sh|11r|o
+Stavris|h||||73011||s8|11k|o
+Taverna Giorgos|mh||||||tz|1al|o
+The Authéntic Village|h||||73011||sa|11q|o
+Tsapakis|h||||||16s|1bo|o
+Λευκα Ορη|h||||||s5|11j|o
+Μεσοχώρι|h||||||se|12p|o
+Ποροφάραγγο|mh||||||156|1al|o
+Anna's suites|ap||||||s9|11h|mo
+Archodiko Villa Imbros|ap||||73100||170|1bk|mo
+Nomas Home Imbros|ap||||73011||16h|1cp|mo

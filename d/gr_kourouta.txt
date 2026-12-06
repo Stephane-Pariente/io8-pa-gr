@@ -1,0 +1,7 @@
+@gr_kourouta|0|0|gr|Κουρούτα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δεξαμενες (dexamenes)|h|5|45||27200|||||1
+Αμαλιας (amalias)|h|3|41|Λειβαδακια-κουρουτας-αμαλιαδας|272 00|||||1
+Ακτη Κουρουτα (kourouta Beach)|h|2|25|Κουρουτα Αμαλιαδας|272 00|||||1
+Αρμονια (harmony)|h|3|25||272 00|||||1
+Κουρουτα (kourouta)|cp|3||Κουρουτα Αμαλιαδας|272 00||||m|1

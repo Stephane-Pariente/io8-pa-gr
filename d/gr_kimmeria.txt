@@ -1,0 +1,4 @@
+@gr_kimmeria|0|0|gr|Κιμμέρια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λα Σαλε-ξυλινο Σπιτι (le Chalet)|h|4|38||671 00|||||1
+Γιαννης – Τζωνυ (giannis)|h|1|18|Κιμμερεια Ξανθης|671 00|||||1

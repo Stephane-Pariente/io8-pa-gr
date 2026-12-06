@@ -1,0 +1,12 @@
+@gr_perissasantorini|36.2|25.3|gr|Perissa Santorini
+Atlantis Beach Villa|h||||||14u|19u|o
+Black Rose|h||||||14y|1a9|o
+Blue Diamond Bay|h||||||152|1ae|o
+Hotel Veggera|h||||84703||168|1bl|o
+Katerina & John Hotel|h||||||16o|1a6|o
+Meltemi Village|h||||||16v|1as|o
+Santa Irini|h||||||16h|19u|o
+Studio Zannes|mh||||||16a|1b1|o
+Villa Clio|mh||||||15p|19t|o
+Villa Limnes|mh||||||15i|1a3|o
+Youth Hostel Anna|ah||||||16p|1ag|o

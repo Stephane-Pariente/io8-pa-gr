@@ -1,0 +1,3 @@
+@gr_kalpakion|0|0|gr|Καλπάκιον
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ελαια (elea)|h|3|10||44044|||||1

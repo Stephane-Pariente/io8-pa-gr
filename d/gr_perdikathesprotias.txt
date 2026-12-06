@@ -1,0 +1,20 @@
+@gr_perdikathesprotias|39.0|20.0|gr|Perdika Thesprotias
+Karavostasi Beach Hotel|h|3|47|Karavostasi|46100||2lw|28p|o
+Agali Hotel Paxos|h||||||1h9|1in|o
+Herb Garden|mh||||||1kd|1a5|o
+Lily's Apartments|h||||49082||1ix|1fe|o
+MarBella Elix|h||||||2na|27h|o
+Margina Residence|h||||||1i5|1ha|o
+Olivista|h||||||2mf|295|o
+Ortensia apartments|h||||||1fw|1gq|o
+Paxos Club Hotel|h||||||1gg|1dr|o
+Purple Apricot|h||||||1jt|1an|o
+Scented Garden|mh||||||1kf|1a6|o
+Secret Garden|mh||||||1ke|1a6|o
+"Lemon Trees" Studios|ap||||||1i0|1gr|mo
+Alexia Apartments|ch||||||2mg|28u|mo
+Casa Rossa|ap||||||1ig|1g5|mo
+Dady's Cottage|ch||||||1ig|1g9|mo
+Villa Arania|ch||||||2mi|29t|mo
+Villa Hara|ch||||||2pu|28k|mo
+Villa Katerini|ch||||||1jj|1ao|mo

@@ -1,0 +1,6 @@
+@gr_kaiaphas|0|0|gr|Καϊάφας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καϊαφας Λεϊκ (kaiafas Lake)|h|3|43||270 54|||||1
+Ολυμπια (olympia)|h|1|18|Καιαφας|270 54|||||1
+Λαπιθα (lapitha)|h|1|8|Ζαχαρω Ηλειας|270 54|||||1
+Ανεμωνη (anemoni)|h|1|6|Ξηροχωρι|270 54|||||1

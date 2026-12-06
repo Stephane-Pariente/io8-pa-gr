@@ -1,0 +1,109 @@
+@gr_parga|39.1|20.2|gr|Πάργα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Παργας (parga Beach)|h|5|199|Παργα|480 60|||||1
+Ακτη Λυχνου (lichnos Beach)|h|5|110|Παργα|480 60|||||1
+Βαλτος Μπητς (valtos Beach)|h|4|76|Βαλτος Παργας|480 60|||||1
+Μπακολη (bacoli)|h|3|50|Παργα|480 60|||||1
+Ανταμς (adams)|h|4|49||48060|||||1
+Λιχνος Εντζοϋ Χοτελ Και Σουϊτς (lichnos Enjoy Hotel And Suites)|h|4|48||48060|||||1
+Μαγδα (magda's)|h|2|45|Σπ.λιβαδα 47|480 60|||||1
+Σαλβατορ (salvator)|h|4|45|Παργα|480 60|||||1
+Ρεζι (rezi)|h|3|44|Παργα|480 60|||||1
+Μαϊστραλι (maistrali)|h|2|38|Ρηγα Φεραιου 4|48060|||||1
+Αχιλλεας (achilleas)|h|3|33|Κρυονερι Παργας|480 60|||||1
+Αντζελα (antzela)|h|1|30|Αγιου Αθανασιου 12|480 60|||||1
+Γκολντεν Λεον (golden Lion)|h|3|30|Επαρχιακη Οδος Παργας - Περδικας|48060|||||1
+Ροζανεα (rosanea)|h|1|29|Αγιου Αθανασιου 4|480 60|||||1
+Δρακος (dracos)|h|3|28||48060|||||1
+Γαληνη (galini)|h|2|25|Παργα|480 60|||||1
+Eterrano Seaside Retreat|h||24|Χρυσογυάλι 0|48060||1fc|1g8|o
+Παργα Πρινσες (parga Princess)|h|3|24||48060|||||1
+Αλφα (alfa)|h|4|23|Παργα|480 60|||||1
+Ενετικο (enetiko)|h|4|23|Ρηγα Φερραιου|48060|||||1
+Καλυψω (kalypso)|h|1|23|Αγιου Αθανασιου 1|480 60|||||1
+Κεντρικο (central)|h|2|22|40 Μαρτυρων 20|480 60|||||1
+Παλατινο (palatino)|h|4|21||48060|||||1
+Αγιος Νεκταριος (agios Nektarios)|h|2|20|Αγ.μαρινας 2|480 60|||||1
+Ολυμπικ (olympic)|h|4|20|Παργα|480 60|||||1
+Golden Lion Hotel|h|3|18||48060||1h9|1gs|o
+Μαργαριτα (margarita)|h|2|18|Παργα Πρεβεζης|480 60|||||1
+Ντελλας (della's)|h|2|17|Κεντρικη Οδος Ανθουσα|480 60|||||1
+Παραδεισος (paradissos)|h|1|17|Πλ.αγιου Νικολαου|480 60|||||1
+Σαπφω (sappho)|h|4|16||48060|||||1
+Ωραια Θεα – Μπελλα Βιστα (bella Vista)|h|2|16|Παργα|480 60|||||1
+Τορυνη (torini)|h|2|15|Μανδηλαρα 1|480 60|||||1
+Μιλτος (miltos)|h|2|14|Παργα|480 60|||||1
+Ρακοντο (racconto)|h|3|14||48060|||||1
+Σολ (sol)|h|4|12|Ρηγα Φεραιου 2|480 60|||||1
+Ακροπολ (acropole)|h|2|10|Αγιων Αποστολων 4|480 60|||||1
+Alexander's House|h||8||||1ga|1ea|o
+Βιλλα Ροζα (villa Roza)|h|4|7|Κρυονερι Παργας|480 60|||||1
+Ξενωνας 1800 (xenonas 1800)|h|3|5|Παργα Παρεβεζης|480 60|||||1
+Τουριστ (tourist)|h|2|5|Τζαβελλα 6|480 60|||||1
+Acrothea Hotel|h||||||1f5|1k8|o
+Al Mare|h||||||1fj|1h5|o
+Anessis|h||||||1g4|132|o
+Antigoni Appartments|mh||||||1eu|1m1|o
+Aristidis Garden|h||||||1fe|1o6|o
+Athena's hotel|h||||||1gh|1ig|o
+Baccoli Hotel|h||||||1fv|1ka|o
+Bacoli Studios|h||||||1g8|1kf|o
+Dallas Valtos Studios|h||||||1g7|1dy|o
+Dracos Apartotel|h||||||1g3|1mz|o
+Elena Appartments|mh||||||1et|1m3|o
+Gina Appartments|mh||||||1eu|1m6|o
+Hotel Galini|h|||Αγίων Σαράντα Μαρτύρων 6|48060||1fp|1k0|o
+Hotel Lichnos Beach|h||||||1er|1t7|o
+Hotel Paradise|h||||||1fh|1jk|o
+Hotel Rezi|h||||||1ev|1lr|o
+House Domestic|mh||||||1fi|1k4|o
+ISAVORIA Eco Chic Resort|h||||||1ed|1fz|o
+Ionion|h||||||1fo|1ht|o
+Irini Studios|h||||||1fu|1nj|o
+Kanali Village|h|||Maurogianni|48060||1fw|1ha|o
+Kitsos|mh||||||1ew|1m4|o
+Lambrini Studios|h||||||1fy|1ng|o
+Magdas|h||||||1g0|1ir|o
+Mare Blue|h||||||1ev|1tl|o
+Margarita|h|||Μόρφι - Πάργα|||1fq|1m8|o
+Milos Studios|h||||||1ft|1jr|o
+Milto's Studios|h||||||1fs|1kb|o
+Nefeli studios|h||||||1fx|1or|o
+Oasis Hotel|h||||||1jl|1c5|o
+Olympic|h||||||1fs|1jp|o
+Paladino Hotel|h|||Patatoukou 40|48060||1fn|1ip|o
+Parga Beach|h||||48060||1fk|1ge|o
+River villas Parga|mh||||||1fx|1ek|o
+San Nectarios|h|||Αγίας Μαρίνα 2|48060||1fh|1k5|o
+Somnus Suites|h||||||1fo|1gz|o
+Spiros Studios|h||||||1f4|1t6|o
+Studio Margaritis|mh||||||1eu|1m4|o
+The Two Brothers|mh||||||1ft|1j1|o
+Tropical Studios|h||||||1fe|1nb|o
+Vassilis House|h||||||1ji|1bx|o
+Vekios Club|h||||||1fl|1hb|o
+Villa Alexa|mh||||||1es|1ly|o
+Villa Andreas|mh||||||1ez|1n2|o
+Villa Apollo|h||||||1fw|1fw|o
+Villa Bakas|mh||||||1ev|1m0|o
+Villa Coralli|h|||Αγίου Αθανασίου 7|48060||1ev|1l3|o
+Villa Houla|mh||||||1et|1ll|o
+Villa Jannis|mh|||Αγίου Αθανασίου 22|||1es|1m0|o
+Villa Letista|h||||||1f5|1lf|o
+Villa Perivoli|h||||||1fs|1k7|o
+Villa Silvia|mh||||||1g9|1ge|o
+Villa Stella|h||||||1gj|1ek|o
+Villa Vasso|h||||||1fn|1gl|o
+Mara Studios|ch||15||||1ey|1mr|mo
+Amaryllis House|ap||||||1fy|1wc|mo
+Appartement touristique (nom non renseigné)|ap||||||1fr|1nd|mo
+Dafni Apartman|ap|||Αγ. Αναργύρων 21|480 60||1g1|1iu|mo
+Hôtel (nom non renseigné)|h||||||1fu|1j0|mo
+Hôtel (nom non renseigné)|h||||||1fz|12z|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ez|1mv|mo
+Maria & Kyros House|ap||||||1es|1m1|mo
+Tousis|ap||||||1fv|1jb|mo
+Villa Sofia|ap||||||1eq|1tl|mo
+Βαλτος (valtos)|cp|2||Βαλτος Παργας Πρεβεζας|480 60||||m|1
+Πάργα|ap|||Asagia|480 60||1fx|1m9|mo
+Παργα (parga)|cp|2|||480 60||||m|1

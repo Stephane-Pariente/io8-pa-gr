@@ -1,0 +1,36 @@
+@gr_kalymnos|36.8|26.8|gr|Kalymnos
+Acropolis|h||||||1iq|11t|o
+Alkyonis Apartments|h||||||1br|11k|o
+Ambience|h||||||1j1|11t|o
+Avra Studios|mh||||||1ja|125|o
+Carian Hotel|h||||||1jn|12i|o
+Continental|h||||||1jl|12f|o
+Elena Village|h||||||1l7|139|o
+Harry's Paradise|h|||Emborios|85200||1wl|103|o
+Irene Studios|mh||||||1j9|122|o
+Kalydna Island hotel|h||||||1bd|126|o
+Kamari|h||||||1fp|11l|o
+Koralli Studios|mh||||||1in|11m|o
+Mary Popi|h||||||1cw|zr|o
+MasouriBlu Boutique Hotel|h|||Masouri|85200||1ip|11l|o
+Massouri Beach|h||||||1ip|11q|o
+Oasis|h||||||1ij|11o|o
+Pegasus|h||||||1ii|11t|o
+Philoxenia|h||||||1kn|136|o
+Plaza Hotel|h||||||1ib|11d|o
+Sevasti Studios|h||||||1ws|102|o
+Stefanos Gerakios Climbing House|h||||||1b9|12q|o
+Vouros Palace|mh||||||1j1|11y|o
+Amphitrite Studios & Apartments|ap||||||1fo|zs|mo
+Appartement touristique (nom non renseigné)|ap||||||1ir|11s|mo
+Artemis Studio|ap||||||1j6|11z|mo
+Fatolitis Studios|ap||||||1ja|122|mo
+Hôtel (nom non renseigné)|h||||||1bf|121|mo
+Kokkinidis Studios|ap||||||1jd|12c|mo
+Louis Studios|ap||||||1jr|12k|mo
+Maria's Studio|ap||||||1fl|zw|mo
+Rita Studios|ap||||||1i1|111|mo
+Sisois|ap||||||1j8|11z|mo
+Studios Afroditi|ap||||||1is|125|mo
+Tatsis studios|ap||||||1ih|11n|mo
+Vasilis Studios|ap||||||1fl|zu|mo

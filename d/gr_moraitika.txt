@@ -1,0 +1,42 @@
+@gr_moraitika|39.3|19.8|gr|Moraitika
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δελφινια (delfinia)|h|4|185|Μωραιτικα Κερκυρας|491 00|||||1
+Θολοι Μιραμαρε Κερκυρας (domes Miramare Corfu)|h|5|182|Μωραιτικα Κερκυρας|490 84|||||1
+Τρια Αστερια (three Stars)|h|2|103|Μωραιτικα Κερκυρας|490 84|||||1
+Αλμπατρος (albatros)|h|3|78|Μωραιτικα Κερκυρας|490 84|||||1
+Θαλασσοπουλι (sea Bird)|h|3|71|Μωραιτικα Κερκυρας|490 84|||||1
+Αλκυονις (alkyonis)|h|3|62|Μωραιτικα Κερκυρας|490 84|||||1
+Ωραια Ελλαδα-μπελλα Γκρετσια (bella Grecia)|h|2|55||490 84|||||1
+Νασος Ρισορτ (nasos Resort)|h|3|51|Μωραιτικα Κερκυρας|490 84|||||1
+Μαργαριτα (margarita)|h|3|45|Μωραιτικα Κερκυρας|490 84|||||1
+Πρασινο Νησι (prassino Nissi)|h|2|32|Μωραιτικα Κερκυρας|490 84|||||1
+Κορφου Πελαγος (corfu Pelagos)|h|4|24|Μωραιτικα Κερκυρας|490 84|||||1
+Σολωνακι (solonaki)|h|2|17|Μωραιτικα Κερκυρας|490 84|||||1
+Ολιβ Γκροουβ Σουιτς (olive Grove Suites)|h|4|13|Επαρ. Οδ. Ποντης Μεσογγης|49084|||||1
+Νασος (nassos)|h|1|11|Μωραιτικα Κερκυρας|490 84|||||1
+Alexandros|mh||||||1ec|z6|o
+Alkionis Hotel|h||||||1f8|yu|o
+Apollo Palace Hotel Village|h|4|||||1df|10q|o
+Aurora|h||||||1o3|yf|o
+Avra Sea View Paradise|h||||||1g6|yd|o
+Bella Grecia|mh||||||1fe|yn|o
+Corfu Pelagos|h||||||1fq|y4|o
+Corfu Senses Resort|h|3|||||1n1|y9|o
+Domes Miramare, a Luxury Collection Resort, Corfu|h|||Miramare Beach|49100||1gz|ze|o
+Filoxenia|mh||||||1g8|yn|o
+Makis Apartments|h||||||1df|yt|o
+Marbella Beach Corfu|h||||||1ln|y1|o
+Marini Studios|mh||||||1eb|zl|o
+Miramare Beach & Spa|h||||||1gz|z3|o
+Oniro Villas|h||||||1ny|yf|o
+Pantheon Hall|h|2|||||1dd|10z|o
+Serena|h||||||1e9|z2|o
+The Yard Corfu|h||||||1eg|z6|o
+Veroniki|mh||||||1je|yl|o
+Amaryllis Boutique Apartments|ap||||||1eu|z5|mo
+Ionian View Studios|ap||||||1jj|yh|mo
+Katerina's Sunset Apartment|ap||||||1hs|u0|mo
+Mayflower Apartment & Studios 1.|ap|||Κέρκυρα - Λευκίμμη|49084||1ek|z5|mo
+Mayflower Apartment & Studios 2.|ap|||Κέρκυρα - Λευκίμμη|49084||1ej|z8|mo
+Tramountana Private House|ch||||||1he|x9|mo
+Villa Tatiana|ap||||||1d8|wp|mo

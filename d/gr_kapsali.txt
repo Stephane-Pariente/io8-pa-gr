@@ -1,0 +1,8 @@
+@gr_kapsali|0|0|gr|Καψάλι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ελ Σολ (el Sol)|h|2|24|Καψαλι Κυθηρων|801 00|||||1
+Λιμανι Του Δελφινιου (porto Delfino)|h|3|22|Καψαλι Κυθηρων|801 00|||||1
+Αφροδιτη (afrodite)|h|1|12|Καψαλι Κυθηρων|801 00|||||1
+Καλοκαιρινες Κατοικιες (kalokerines Katikies)|h|2|11|Καψαλι Κυθηρων|801 00|||||1
+Καλοκαιρινες Κατοικιες Ιι (kalokerines Katikies Ii)|h|2|7||801 00|||||1
+Καμπινγκ Καψαλιου Κυθηρων (camping Kapsaliou Kythiron)|cp|1|||802 00||||m|1

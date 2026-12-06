@@ -1,0 +1,4 @@
+@gr_athamanio|0|0|gr|Αθαμάνιο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ελατοφιλητο (elatofilito)|h|2|12|Αθαμανιο Αρτας|471 00|||||1
+Αθαμας (athamas)|h|2|5|Αθαμανιο Αρτας|470 45|||||1

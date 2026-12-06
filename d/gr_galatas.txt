@@ -1,0 +1,79 @@
+@gr_galatas|35.3|23.3|gr|Galatas
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πανοραμα (panorama)|h|5|199|Τ.θ. 73|731 00|||||1
+Πορτο Καλαμακι (porto Kalamaki)|h|2|72|Κατω Γαλατας Χανιων|731 00|||||1
+Ηλεκτρα (electra)|h|3|55|Καλαμακι Χανιων|731 00|||||1
+Χαρουμενο Λιμανι (porto Alegre)|h|3|43||731 00|||||1
+Κοριννα Μαρε- Θαλασσα Κορινα (korinna Mare)|h|2|35|Κ. Γαλατας|731 00|||||1
+Σαντυ (santy)|h|2|34||731 00|||||1
+Παπασωτηριου (papassotiriou)|h|2|33|25ης Μαρτιου 41|180 20|||||1
+Ακαστη (akasti)|h|2|32|Καλαμακιου, Νεα Κυδωνια|73131|||||1
+Κορινα Σταρ (corina Star)|h|3|32||731 00|||||1
+Γιαννης-ελενη (giannis-eleni)|h|2|30|Αγιου Δημητριου 97|731 00|||||1
+Ηλεκτρα Σουιτες (elektra Suites)|h|3|28||73100|||||1
+Μπαλιτο (balito)|h|2|25|Γαλατας Κυδων. Χανιων|731 00|||||1
+Πορος Βιστα (poros Vista)|h|3|25||180 20|||||1
+Γκρεγκορι Κομφορτ (gregory Comfort)|h|3|24||73100|||||1
+Ζοτις (zotis)|h|2|20|Κατω Γαλατας Χανιων|731 00|||||1
+Κορινα (korinna)|h|2|18|Καλαμακι Γαλατα Χανιων|731 00|||||1
+Μαριανθη (marianthi)|h|2|18|Κατω Γαλατας Χανιων|731 00|||||1
+Βιγλα (vigla)|h|2|14|Κατω Γαλατας Χανιων|731 00|||||1
+Αλεξανδρα (alexandra)|h|2|12|Καλαμακι Ν.κυδωνιας Χανιων|731 00|||||1
+Βενους (venus)|h|2|10|Κ.γαλατας Κυδωνιας Χανιων|731 00|||||1
+Hotel Vigla Apartments|h||7||||1mr|558|o
+Achillion Villas|h||||||1n1|55h|o
+Aliki Beach Hotel|h||||||gup|1c4|o
+Aptera Paradise|h|||Μεγάλα Χωράφια - Νεροκούρος|73100||19n|6c4|o
+Bissias Guest House|h|||Epar.Od. Ermionis 205|18020||gxx|15y|o
+Brisot|h||||||guv|1b9|o
+Cretan Dream Royal|h||||||1mt|514|o
+Dimitra|h||||||gzo|17a|o
+Elektra Beach Hotel|h|||Kalamaki, Kalamaki, 73100, Greece|||1mu|54r|o
+Elios Villa|h||||||1l1|6pc|o
+Eliros Studios|h||||||1m4|51f|o
+Evilion Hotel|h||||||1mx|50c|o
+Galazio Kima|h|||Καλύβες|73003||18w|6ms|o
+Gregory Comfort Hotel|h|3|||||1lt|564|o
+Helen Hotel|h||||||gxv|18p|o
+Hotel Dionysos|h||||||gzt|176|o
+Hotel Papasotiriou|h||||||gy3|15a|o
+Hotel Pavlou|h||||||h2e|14e|o
+Hotel Saron|h||||||gyw|163|o
+Hotel Saronis|h||||||gy2|15f|o
+Icarus Hotel|h||||||1mh|560|o
+JW Marriott Crete Resort & Spa|h||||||1kx|6s9|o
+Karavolos|mh||||||gz4|16p|o
+Kiani Beach Resort|h||||||1a8|6ln|o
+Live-Bio|mh||||18020||gvl|193|o
+Manessi Hotel|h||||||gz0|162|o
+Marianthi|h||||||1mu|54l|o
+OleaPrime|h||||||1ih|6oi|o
+Oleavillas|h||||||1j5|6nc|o
+Panorama Hotel|h|4|||||1mv|544|o
+Paradise Aptera|h||||||19n|6c4|o
+Pegasus|h||||||1m9|50m|o
+Petros House|mh||||||19v|6b9|o
+Poros Image Hotel|h||||||h1d|14f|o
+Porto Alegre|h||||||1mr|54w|o
+Porto Kalamaki Hotel|h||||||1mw|54f|o
+Renieris Hotel|h||||||1mr|51w|o
+Rose Hotel|h||||||1n4|501|o
+Seven Brothers|h||||||gys|16e|o
+Villa Anastasia Kalamaki|h|||Falasernis 1|73100||1my|55o|o
+Villa Chloe|mh||||||1iy|6or|o
+Villa Georgia apts&suites|h||||||1ms|55b|o
+Κυανή Ακτή|h|||Κυανή Ακτή|||1a5|6lf|o
+Villa Asteri|ch||7||||1lo|55p|mo
+Villa Armonia Chania|ch||6||||1mc|55v|mo
+Villa Meliti|ch||4||||1lv|55g|mo
+Appartement touristique (nom non renseigné)|ap||||||1m4|561|mo
+Elysian Bayview|ap||||||1d7|671|mo
+Giannis|ap||||||1ic|53k|mo
+Hôtel (nom non renseigné)|h||||||1mz|55h|mo
+Hôtel (nom non renseigné)|h||||||1mt|551|mo
+Hôtel (nom non renseigné)|h||||||h2e|14e|mo
+Muses|ch||||||1az|6gp|mo
+Sirens|ch||||||1b0|6gm|mo
+Villa Aiolos|ap||||||1m0|55l|mo
+Villa Amalia|ch||||||1a1|6fg|mo
+Villa Jasmin|ch|||Nikis 8|||1lr|55f|mo

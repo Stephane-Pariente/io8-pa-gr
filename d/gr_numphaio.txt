@@ -1,0 +1,9 @@
+@gr_numphaio|40.5|21.3|gr|Νυμφαίο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μανης (manis)|h|3|16||530 78|||||1
+Καζα Μαρι (casa Mari)|h|3|10||530 78|||||1
+Νυμφες (nymfes)|h|3|7|Νυμφαιο Φλωρινας|530 78|||||1
+Αρχοντικό Αθηνά|h||5||||14d|1hc|o
+Casa Mare|h||||||14n|1hh|o
+Nives Ξενώνας|h||||53078||144|1hg|o
+Hôtel (nom non renseigné)|h||||||1gk|16w|mo

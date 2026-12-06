@@ -1,0 +1,5 @@
+@gr_agiosgermanos|0|0|gr|Άγιος Γερμανός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αγιος Γερμανος (aghios Germanos)|h|4|10|Αγ.γερμανος-πρεσπες Φλωρινας|530 77|||||1
+Βαρνους (varnous)|h|2|10||530 77|||||1
+Η Παραδοση (the Tradition)|h|3|4||530 77|||||1

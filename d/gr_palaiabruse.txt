@@ -1,0 +1,3 @@
+@gr_palaiabruse|0|0|gr|Παλαιά Βρύση
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ασουταινα (asoutena)|h|3|4|Παλια Βρυση Μεσσηνιας|245 00|||||1

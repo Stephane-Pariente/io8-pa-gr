@@ -1,0 +1,363 @@
+@gr_kos|36.5|26.8|gr|Κως
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χωριο Κυπριωτης (kyprioti's Village)|h|4|779|Ψαλιδι Κω|853 00|||||1
+Γαλαζια Λιμνη (blue Lagoon)|h|5|451||85300|||||1
+Ιπποκρατους Παλλας-μελαθρον (hippocrates Palace)|h|4|418|Ψαλιδι Κω|853 00|||||1
+Ατλαντις (atlantis)|h|4|415|Κως|853 00|||||1
+Κως Ιμπεριαλ (grecotel Kos Imperial)|h|5|384|Ψαλιδι Κως|853 00|||||1
+Ωκεανις (oceanis)|h|5|356|Ταχ.θυριδα 63|853 00|||||1
+Ακτη Ραμιρα (ramira Beach)|h|5|338|Ψαλιδι Κω|853 00|||||1
+Δημητρα Μπητς (dimitra Beach)|h|5|296|Παλαιοσκαλα Αγιου Φωκα|853 00|||||1
+Κυπριωτης-πανοραμα (kypriotis-panorama)|h|5|263|Ψαλιδι Κως|853 00|||||1
+Μικελαντζελο (michelangelo)|h|5|254|Αγ.φωκας Κως|853 00|||||1
+Ακτη Τιγκακι (tingaki Beach)|h|4|250|Κως|853 00|||||1
+Ακτη Αιολος (aeolos Beach)|h|4|228|Λαμπη Κω|853 00|||||1
+Πλατανιστα (platanista)|h|4|221|Ψαλιδι Κως|853 00|||||1
+Ηπειρωτικον Μελαθρον (continental Palace)|h|4|210|Λεωφ.γ.παπανδρεου Ψαλιδι|853 00|||||1
+Ιντεαλ (ideal)|h|5|208||85300|||||1
+Πελαγος (pelagos)|h|5|206|Λαμπη Κως|853 00|||||1
+Γαλαζια Λιμνη Ωκεανος (blue Lagoon Ocean)|h|4|201|Ψαλιδι Κω|853 00|||||1
+Κοραλι (corali)|h|4|176|Τιγκακι|853 00|||||1
+Κοστα Παλας (kosta Palace)|h|4|172|Ακτη Κουντουριωτου|85300|||||1
+Σαν Παλλας – Ηλιου Μελαθρον (sun Palace)|h|4|161|Ψαλιδι Κως|853 00|||||1
+Απολλων (apollon)|h|4|160|Νεα Αλικαρνασος|853 00|||||1
+Κυπριωτης Μαρις Ξενοδοχειο Και Σουϊτες (kypriotis Maris Hotel And Suites)|h|5|143|Ψαλιδι Κω|853 00|||||1
+Περιδης Οικογενειακο (peridis Family)|h|5|143||85300|||||1
+Θεα Αιγαιου (aegean View)|h|3|138|Παραδεισι Κως|853 00|||||1
+Θαλασσα (thalassa)|h|4|135|Λαμπη Κως|853 00|||||1
+Γαλαζια Λιμνη Πολη Ξενοδοχειο (blue Lagoon City Hotel)|h|4|133|Ελ.βενιζελου 73|853 00|||||1
+Ακτη Αλεξανδρα (alexandra Beach)|h|3|111|Αγ.γαβριηλ|853 00|||||1
+Νατουρα Παρκ Βιλλατζ (natura Park Village)|h|5|111|Ψαλιδι Κως|853 00|||||1
+Διαμαντι (diamont)|h|5|110|Λαμπη Κως|853 00|||||1
+Αγιος Κωνσταντινος (aghios Constantinos)|h|3|104|Καναρη 45|853 00|||||1
+Ακτη Σοφια (sofia Beach)|h|4|100|Ολυμπιας 1|853 00|||||1
+Κεντρο Αγια Μαρινα (kentro Aghia Marina)|h|2|95|Μακρυγιαννη 29|853 00|||||1
+Αρτεμις (artemis)|h|3|92|Πολεμιστων 93|853 00|||||1
+Κοσμοπολιταν (cosmopolitan)|h|4|92|Εθελοντων Παλαιων Πολεμις|853 00|||||1
+Ατλαντις 2 (atlantis 2)|h|2|91|Λαμπη Κως|853 00|||||1
+Ακτη Νηρηιδες (niriides Beach)|h|3|84|Αγ.φωκας - Κως|853 00|||||1
+Αστρον (astron)|h|3|82|Ακτη Κουντουριωτη|853 00|||||1
+Θερετρο Κρεστ Αρμονιας (harmony Crest Resort)|h|4|82|Ψαλιδι Κως|853 00|||||1
+Κως (kos)|h|4|82|Χαρμυλου 2|853 00|||||1
+Μαριτινα (maritina)|h|3|81|Ελ.βενιζελου  &  Λ.βυρωνος|853 00|||||1
+Ακτη Φοινικων (palm Beach)|h|2|78|Ψαλιδι|853 00|||||1
+Μισελ (michel)|h|3|75|Νεομαρτυρος Χρηστου 1|85300|||||1
+Ιμπεριαλ (imperial)|h|2|73|Αμερικης 37|853 00|||||1
+Απολλων Ανεμομυλος (apollon Windmill)|h|4|70||853 00|||||1
+Φροσυνη (frossyni)|h|4|70|Λαμπη Κως|853 00|||||1
+Αναστασια (anastasia)|h|4|66|Εθνικης Αντιστασης 52|853 00|||||1
+Λαμπη Ρηζορτ (lambi Resort)|h|4|66||85300|||||1
+Σπιτια Αιγαιου (aegean Houses)|h|4|66|Λαμπη Κω|853 00|||||1
+Ιντερνασιοναλ-διεθνες (international)|h|2|65|Γ.παπανδρεου 4|853 00|||||1
+Γκαγια (gaia)|h|2|64|Λαμπη Κω|853 00|||||1
+Εντμαρκ (entmark)|h|2|63||853 00|||||1
+Παυλος (pavlos)|h|2|63|Κως|853 00|||||1
+Αλεξανδρα (alexandra)|h|4|62|25ης Μαρτιου 16|853 00|||||1
+Αργω (argo)|h|2|59|Λαμπη Κω|853 00|||||1
+Θαλασσα Μαριτινα-μαριτινα Μαρε (maritina Mare)|h|2|59|Ψαλιδι Κως|853 00|||||1
+Παριτσα (paritsa)|h|2|58|Σπετσων  &  Καναρη 29|853 00|||||1
+Κως Μπευ (kos Bay)|h|2|56|Αρτεμησιας Τερμα|853 00|||||1
+Κως Πολη Ηλιοπετρα (kos City Sunstone)|h|3|54|Βασ.γεωργιου 6|853 00|||||1
+Λανκο (lango)|h|5|54|Λαμπη Κως|853 00|||||1
+Ακουα Μπλου (aqua Blu)|h|5|53|Εθελοντων Παλαιων Πολεμιστων|85300|||||1
+Ακτη Κοντια (kondia Beach)|h|2|53|Ελ.βενιζελου 2|853 00|||||1
+Παραδεισος (paradissos)|h|3|52|Μπουμπουλινας 22|853 00|||||1
+Κωια Ξενοδοχειο Ευεξιας Με Σουιτες (koia All Suite Wellbeing Resort)|h|5|51||85300|||||1
+Παντελης (pantelis)|h|2|51|Ξενιας 7|853 00|||||1
+Ζεφυρος (zephyros)|h|3|50|Βασιλεως Γεωργιου 34|853 00|||||1
+Ελμα (elma)|h|2|49|Ακτη Κουντουριωτου 11|853 00|||||1
+Αγγελα (angela)|h|3|48|Χαρμυλου 4|853 00|||||1
+Θεονια (theonia)|h|2|48|Αμερικης 43|853 00|||||1
+Κωστα Αντζελα (costa-antzela)|h|3|48||853 00|||||1
+Ολγα Παρανταϊς (olga's Paradise)|h|3|48|Παραδεισι|853 00|||||1
+Αρατο (arato)|h|5|47|Λαμπη Κως|853 00|||||1
+Θερος Ξενοδοχειο Σουιτων (theros All Suite Hotel)|h|5|47||85300|||||1
+Ιρις (iris)|h|3|47|Αγ.γαβριηλ-κως|853 00|||||1
+Μπριστολ (bristol)|h|2|47|Ανεζουλας Πατακου 5|853 00|||||1
+Τριτων (triton)|h|4|47|Βασ.γεωργιου 4|853 00|||||1
+Κοαλα (koala)|h|2|46|Χαρμυλου 21|853 00|||||1
+Αστρον  Σουιτες & Διαμερισματα (astron Suites & Apartments)|h|3|45|Αλικαρνασσου 10|853 00|||||1
+Αιγαιον (aegeon)|h|3|44|Μεγ.αλεξανδρου 30|853 00|||||1
+Δημητρης-παριτσα (dimitris Paritsa)|h|2|44|Σπετσων  &  Αμερικης|853 00|||||1
+Μπριστολ Θαλασσια Θεα (bristol Sea View)|h|2|43|Βασ.γεωργιου 10|853 00|||||1
+Κως Ακτις (cos-aktis)|h|4|42|Βασ.γεωργιου 7|853 00|||||1
+Λενακι (lenaki)|h|2|42|Προεκταση Παμφυλων Κως|853 00|||||1
+Ζεν Ζοι (zen Zoi)|h|4|41|Λαμπη Κως|853 00|||||1
+Θερος Κοσμος (theros World)|h|5|41||85300|||||1
+Καπτεν Παυλος (captain Pavlos)|h|3|41||853 00|||||1
+Δημητριος (dimitrios)|h|2|40|Λαμπη Κως|853 00|||||1
+Κορωνις (koronis)|h|3|40||85300|||||1
+Μαγιολουλουδο (may Flower)|h|3|40||853 00|||||1
+Βιλλα Κου (villa Coo)|h|4|39|Σπετσων 69|85300|||||1
+Κωστελ (costel)|h|2|39|Κοραη 11|853 00|||||1
+Θεοδωρου Μπητς (theodorou Beach)|h|3|38|Ψαλιδι Κως|853 00|||||1
+Ντενιζ (denise)|h|2|38||85300|||||1
+Ορφευς (orpheus)|h|2|38|Βασιλεως Γεωργιου 8|85300|||||1
+Σμαραγδι (smaragdi)|h|3|38|Λαμπη Κω|853 00|||||1
+Κριστα (christa)|h|2|37|Αρτεμησιας 52|853 00|||||1
+Λαουρα (laura)|h|2|37|Λαμπη Κως|853 00|||||1
+Γιωργος (george)|h|2|35|Χαρμυλου 9|853 00|||||1
+Μοζαϊ Κως Ολ Σουιτ Χοτελ (mosay Kos All Suite Hotel)|h|5|35|Αντιγονης 2|85300|||||1
+Ποσειδων (possidon)|h|3|35|Χαρμυλου 143|853 00|||||1
+Μεσογειος (messoghios)|h|2|34||853 00|||||1
+Β Μοζαϊ Κως Ολ Σουιτ Χοτελ (b Mosay Kos All Suite Hotel)|h|5|33|Αντιγονης  2|85300|||||1
+Γ Μοζαϊ Κως Ολ Σουιτ Χοτελ (γ Mosay Kos All Suite Hotel)|h|5|33|Αντιγονης 2|85300|||||1
+Καρις (karis)|h|2|31|Μπουμπουλινας 36|853 00|||||1
+Φαεθων (phaethon)|h|2|31|Ελ.βενιζελου 75|853 00|||||1
+Απολλωνια (apollonia)|h|2|30|Αγ.μαρινα Κω|853 00|||||1
+Λεωνιδας (leonidas)|h|2|30|Λαμπη Κω|853 00|||||1
+Μπαχαμες (bahames)|h|2|30|Αμερικης Παροδος|853 00|||||1
+Ακταιον (aktaeon Apartments)|h|2|29|Μανουση|853 00|||||1
+Καπταιν’ς (captain's)|h|2|29|Κως|853 00|||||1
+ΑΙΚΑΤΕΡΙΝΗ (EKATERINI (Catherine)|h|2|28|Τσαλδαρη 6|853 00|||||1
+Κονι-ντορις (koni-doris)|h|2|27|Ηρακλης|853 00|||||1
+Κωια Ξενοδοχειο Με Σουιτες Ευεξιας 2 (koia Hotel All Suites Wellbeing Resort 2)|h|5|27||85300|||||1
+Α Μοζαϊ Κως Ολ Σουιτ Χοτελ (a Mosay Kos All Suite Hotel)|h|5|26|Αντιγονης 2|85300|||||1
+Εσπεριδες (esperides)|h|2|26|Σπυρου Οικονομου 13|853 00|||||1
+Ηλιοχαμογελο Κω (cos Sunsmile)|h|2|25|Πλατεια 3ης Σεπτεμβριου|853 00|||||1
+Αχιλλεας (achilleas)|h|2|24|Γ.αβερωφ 4|853 00|||||1
+Γαλαξιας (galaxias)|h|2|24|Γ.νικολαου 2|853 00|||||1
+Θωμας (thomas)|h|2|24|Αρτεμησιας & Ν.μανουση|853 00|||||1
+Ανασσα Απο Πελοπας (anassa By Pelopas)|h|4|23|Φιλινου 9|85300|||||1
+Ολυμπια (olympia)|h|2|23|Ιερου Λοχου 11|853 00|||||1
+Σαγκρεντο (sagredo)|h|4|23||85300|||||1
+Σονια (sonia)|h|2|23|Ηροδοτου 9|853 00|||||1
+Καμελια (kamelia)|h|1|22|Αρτεμισιας 3|853 00|||||1
+Βερονικη (veroniki)|h|2|21|Π.τσαλδαρη 2|853 00|||||1
+Αφεντουλης (afentoulis)|h|2|20|Ευριπιδου|853 00|||||1
+Διακοπες Ασπα (aspa Holidays)|h|2|20|Ναυαρινου  &  Μανδηλαρα 11|853 00|||||1
+Γιασεμι (giassemi)|h|2|19|Π.τσαλδαρη 11|853 00|||||1
+Σεμιραμις (semiramis)|h|2|19|Μαρμυλου|853 00|||||1
+Αλκυων (alcyon)|h|2|18|Ασκληπιου 17|853 00|||||1
+Φαντασια (phantasia)|h|2|17|Ελ. Βενιζελου 1|853 00|||||1
+Φαληρον (faliron)|h|2|14|Αβερωφ 26|853 00|||||1
+Ευτυχια (eftihia)|h|2|13||853 00|||||1
+ΙΒΙΣΚΟΣ (IBISCUS (Iviskos)|h|3|13|Ακτη Κουντουριωτη 31|853 00|||||1
+Ηλιαχτιδα (sunbeam)|h|2|12|28ης Οκτωβρίου|853 02|||||1
+Κοσι Μπουτικ Χοτελ (kosea Boutique Hotel)|h|4|10||85300|||||1
+Αλμπεργκο Τζελσομινο (albergo Gelsomino)|h|5|8|Βασιλεως Γεωργιου 1|85300|||||1
+Καραβελ (caravel)|h|2|8|Γ.αβερωφ 24|853 00|||||1
+Μπλακ Αμπερ (black Amber)|h|3|8||85300|||||1
+Seaside Serenity Kefalos|h||2||||1tq|1ba|o
+Achileas Hotel&apartmens|h|||G. Averof 4|||32k|3rd|o
+Aegean Blue   Hotel|h|||Antigonhs|||34s|3q4|o
+Aegean Village (lagas)|h||||||23d|2jg|o
+Aegeon Hotel|h|3||Μεγάλου Αλεξανδρου 32|||312|3qg|o
+Afendoulis|h|||Ευριπιλου 1|583 00||30q|3ty|o
+Afentoulis Studios|h||||||1x9|1as|o
+Agela|h|||Harmilou 4|||30l|3uq|o
+Agrotika Apartments|h||||||2wo|2wv|o
+Albatross Studios|h||||||1to|1bc|o
+Albergo Gelsomino Hotel|h||||||31e|3sy|o
+Alexandra|h||||||31d|3r2|o
+Americana|h|||Karaiskakh 14|||30c|3u0|o
+Ampavris Family Hotel,|h||||||2yl|3qm|o
+Anastasia  Hotel|h|||Ethnikis Antistasis|||32d|3ps|o
+Andreas|h||||||1tu|1b1|o
+Anemones Studios & Apartments|h||||||1wn|1b5|o
+Angela|h|||Veriopoulou 48|||31u|3pq|o
+Angelos Studios|h||||||2z8|3vv|o
+Anthoula Hotel|h||||||1vt|19p|o
+Anthoulis Studios|h||||||1wu|1c3|o
+Antonis Hotel|h||||||1w8|1ba|o
+Apollon Hotel|h|4|||||36a|3ot|o
+Aqua Blu Boutique Hotel|h|||ethelonton paleon polemistonKOS|85300||371|3ol|o
+Archangels Nest|mh||||||2pl|36e|o
+Archodia Studios|h||||||1w2|1ak|o
+Artemis Hotel|h|||Εθελοντών Παλαιών Πολεμιστών Κω 93|85300||34d|3pu|o
+Aspro Spiti apartments|h||||||2xz|2zk|o
+Astir Odysseus Kos Resort & Spa|h||||||30p|3dg|o
+Astron Hotel|h|||Akti Kountourioti 31|||327|3r5|o
+Astron Suites|h|||Θεμιστοκλέους 12|||32l|3r1|o
+Athinoula|h|2|||||1xr|1d1|o
+Atlantica Beach Resort|h|4|||853 02||20s|2et|o
+Atlantica Belvedere|h|5|||85302||206|2dk|o
+Atlantica Porto Bello Beach|h||||||21f|2g0|o
+Atlantica Porto Bello Royal|h||||||21k|2fq|o
+Atlantica Thalassa Hotel|h|3|||||33t|3jp|o
+Atlantis|h||||||36k|3p6|o
+Bahamas hotel|h||||||32g|3p3|o
+Bill % Mike|h||||||1y6|1cv|o
+Billy's Studios|h||||||1wz|19v|o
+Blue Lagoon|h||||||315|3qd|o
+Blue Lagoon Resort|h||||||34q|3l8|o
+Blue Lagoon Village|h|5|||||237|1yp|o
+Bristol Sea View|h||||||30z|3th|o
+Captain Pavlos Hotel|h||||||331|3hh|o
+Captain's Hotel|h|2||Amerikis 44|85300||32r|3qa|o
+Catherine|h||||||31j|3r2|o
+Chatzistergou Apartments|h|||Μικρασιατων Προσφυγων|||2x7|30f|o
+Chrysoula Hotel & Apartments|h||||||1ys|1ez|o
+Cloud House|mh||||||st|2wu|o
+Cosmopolitan Hotel|h||||||36k|3os|o
+Costa Angela Beach|h||||||32r|3gk|o
+Denise Apartments|h||||||1ul|19z|o
+Diamond Deluxe Hotel|h||||||33r|3ik|o
+Dimis Asomatos Homes|mh||||||2ph|36o|o
+Dimitris Paritsa|h|||Amerikis 38|||32h|3qg|o
+Dionysia Apartments|mh||||||1uk|1ae|o
+Efi Studio|h||||||1w1|1b0|o
+Eftichia Apartments|h||||||1tl|1az|o
+Eleni Hotel|h||||||1xk|1cq|o
+Floral Studios|h||||||1wf|1b8|o
+Fragoseco|mh||||||sr|2wr|o
+Frosini Hotel|h|||Antigonhs|||34v|3q0|o
+Gaia Garden Hotel|h||||||34l|3oc|o
+Galaxy|h|||Γεωργιου Νικολαου 2|||302|3us|o
+Galini|h||||||2zz|3ur|o
+Garden City|h|||Κωνσταντίνου Κιαπόκα|||2ye|2zl|o
+Gelli Apartments|h||||||2yg|3qr|o
+Golden Star|h|3|||||2y1|2y8|o
+Grand Anny's Home|mh||||||2xs|3p1|o
+Haritos|h||||||vc|2mt|o
+Hermes Hotel|h||||||1w8|19q|o
+Hotel Dimitris|h||||||33y|3o3|o
+Hotel Romantzo|h||||||vd|2m8|o
+Hotel Sonia|h|||Ηροδότου 9|||31s|3qr|o
+Ikos Aria|h||||||1yw|1ge|o
+Ilios|h||||||2xl|2yh|o
+Imperial  Hotel|h|||Αμερικής 37|||332|3pz|o
+International|h||||||30n|3v1|o
+Ionikos Hotel|h||||||1y8|1f8|o
+Irene Studios|h||||||1xr|1e0|o
+Jacks Apartments|h||||||1y3|1cq|o
+Jasmine|h||||||31m|3r8|o
+Kafka Stone House|mh||||||sf|2x6|o
+Kallys Apartments|h|||Μεγάλου Αλεξανδρου 36|||30x|3qe|o
+Kamari Bay Hotel|h||||||1w4|1bf|o
+Kamelia|h|||Αρτεμισίας 3|||30x|3t0|o
+Karis|h|2||Mpoumpoulinas 38|853 00||31z|3pr|o
+Kefalos Bay Residence|h||||||1v7|1ah|o
+Kefalos Studios|h||||||1wm|1aj|o
+Koala|h|||Harmilou 21|||30b|3up|o
+Kokalakis Hotel|h||||||1w6|1bo|o
+Kontessa Apartments|h||||||1v7|1b4|o
+Kordistos|h||||||1xw|1e8|o
+Kos Aktis Art Hotel|h|||Βασιλέως Γεωργίου|||317|3t7|o
+Kos Hotel|h||||||30q|3uq|o
+Kos Island Studios|h||||||1wl|1ao|o
+Kosea Hotel|h||||||30z|3tn|o
+Kosta Palace Hotel|h|||Akti Kountourioti|||32e|3rd|o
+La casa d' Irene|mh||||||ui|2k8|o
+Lambi Resort|h||||||35r|3n7|o
+Lango Design Hotel & Spa|h|||Lambi Beach|85300||36x|3ob|o
+Lawrence Apartments (Anna Studios)|h|||Riminiton|||354|3nh|o
+Leonidas Hotel & Studios|h|||Συντάγματος Δωδεκανησίων|||341|3oe|o
+Level houses|h|||Kamari 0|85301||1x9|1bl|o
+Manolis Studios|h||||||1z0|1fd|o
+Marietta|mh|||Αναστασίου Καραναστάση|||2z7|3tt|o
+Maritina|h|||Lordou Bironos 19|||30u|3s9|o
+Maritsa Studios|h||||||1z6|1fh|o
+Mayflower|h||||||2x8|2ze|o
+Mayflower Studios|h||||||1x5|1av|o
+Michel|h|||Neomartyros Christou 1|||32x|3q8|o
+Mimis Studios|h||||||1tz|1am|o
+My Neighbor Totoro|mh||||||2pn|36f|o
+Nefeli Apartments|h||||||1x0|1bh|o
+Nikos Studios|mh||||||1zv|1id|o
+Olga|h||||||302|3uw|o
+Olympia Hotel|h|||Ιερου Λοχου 11|||31r|3qa|o
+Olympia Mare|h||||||227|2i5|o
+Panorama Studios|h||||||1zh|1i7|o
+Pantelis Hotel|h||||||35z|3o1|o
+Pantheon|mh||||||1zy|1go|o
+Papazoglou Apartments|h|||Κωνσταντίνου Κιαπόκα|||2x4|309|o
+Paradise Hotel|h||||||320|3qe|o
+Pavlos|h|||Mandilara 10|||32q|3qb|o
+Peridis Family Resort|h|||Chantzivasilioy|||304|3ub|o
+Peros Studios|h||||||1wz|1ar|o
+Phaethon Hotel|h|2|||||319|3q9|o
+Polina|h|||Καραισκακη 11|||30d|3ue|o
+Polyvotis|h||||||ve|2mj|o
+Porfyris Hotel|h||||||uv|2kt|o
+Poseidon Hotel|h|||Μακρυγιάννη 54|||303|3uj|o
+Pyrgos Stone House|mh||||||sx|2wd|o
+Robinson Club Daidalos|h||||||203|2b7|o
+Royal Bay|h||||||1xj|1dn|o
+Sacallis-Inn Hotel|h||||||1xt|1e3|o
+Saint Costantine Hotel|h|||Κανάρη 45|85300||32w|3qb|o
+Santa Marina|h|||Μακρυγιάννη 29|||30c|3tn|o
+Savvas Studios|h||||||1y9|1f4|o
+Sea Side|h|||Βασιλέως Γεωργίου 44|||30t|3un|o
+Semiramis|h||||||300|3ur|o
+Sentido Carda Beach|h||||||240|2kh|o
+Sevi Apartments|h||||||1yi|1en|o
+Sevi Sun|h|||Nikolaou Plasthra 147|||302|3td|o
+Sevi Sun Pool|h|||Nikolaou Plasthra|||303|3th|o
+Sevoula|h||||||1ws|1cb|o
+Smaragdi Hotel|h|||Olymbias|85300||34p|3nu|o
+Spring Studios|h||||||1tf|1bc|o
+Stam & John|mh|||Μακρυγιάννη 49|||307|3ui|o
+Stella Maris Village|mh||||||2pk|36q|o
+Stenna Apartments|h||||||1vt|1b5|o
+Sunny Days|h|||Main Street|||2y4|2zh|o
+Sunrise Apartments|h||||||307|3ux|o
+Sunrise Hotel|h||||||30y|3tr|o
+Sunrise Kos|h||||||309|3ux|o
+Sydney Hotel|h||||||1v0|1bc|o
+Tasos  Studios|h|||Σπετσών|||328|3qb|o
+Thalia Apartments|h|||Μικρασιατων Προσφυγων|||2wv|306|o
+The Aeolos Beach Hotel|h||||||32i|3g2|o
+Theatraki Apartments|h|||Grhgoriou E 51|||308|3qc|o
+Theonia|h|||Amerikis 43|||339|3pv|o
+Thimanaki Apartments|h|||Κωνσταντίνου Κιαπόκα|||2x3|30e|o
+Thomas Hotel|h|||Nikolaoy Manoush 10|||30g|3v0|o
+Three Craces|mh||||||20p|28i|o
+Tria Aderfia|h||||||ve|2mb|o
+Triton|h||||||311|3ta|o
+Vassaki|h||||||1xc|1aa|o
+Veroniki|h|||Τσαλδαρη Παναγη 2|||31m|3r5|o
+Villa Bel Passo|h||||||1wi|1aq|o
+Villa Fotaki|mh||||||2xs|3e0|o
+Villa Giorgos|h||||||1vg|1b5|o
+Villa Popi Studios|h||||||1u5|1ap|o
+Villa Santa Cristina|h|||Κωνσταντίνου Κιαπόκα|||2x7|305|o
+Villa Xenos|h|||Μικρασιατων Προσφυγων|||2xo|31a|o
+White beach|h||||||wn|2tx|o
+Yiannis Apartments|h||||||1x3|1ad|o
+Yiorgos|h|||Harmilou 9|||30k|3ut|o
+Zenzoi Hotel|h||||||35e|3na|o
+Zephyros|h|||Βασιλεως Γεωργιου 34|||30r|3ux|o
+Zeus Hotel|h||||||1yg|1ef|o
+continental hotel|h|4||Georgiaou Papandreou Leoforos|||2zm|3vv|o
+fourtounis|h||||||1x5|1c9|o
+kos bay hotel|h|||Artemisias|85300||309|3vf|o
+manolis Paritsa|h|||Spetson 50|||32i|3qk|o
+pelagos suites hotel|h||||||35q|3mr|o
+Διαμερισματα Αρβανιτακη|mh||||||2zv|3ni|o
+Διαμερισματα Βακαλατι|mh|||Agiou Basiliou|||2xl|3hm|o
+Ελενη|h||||||1xi|1cs|o
+Καπταιν Γιάννης|h|||Koutsouradi 1|85300||315|3q9|o
+Κόντια|h||||||30a|3vc|o
+Μαριαννα|h|||Κωνσταντίνου Κιαπόκα|||2yb|2ze|o
+Ξενοδοχείο Άσπα Διακοπές|h||||||32o|3qe|o
+ASPA Holiday Apartments|ap|||Mandilara 11|||32o|3qe|mo
+Anthoula Studios|ap||||||1v4|1bc|mo
+Appartement touristique (nom non renseigné)|ap|||Αλεξάνδρου Παπαναστασίου 8|85300||301|3sq|mo
+Asklipion Valley Guesthouse|ap||||||2xm|3hm|mo
+Athina Apartments|ap||||||32g|3om|mo
+Diamante del Mar Aegean Signature Suites|ap|||Σοφοκλή Βενιζέλου 54|85300||342|3q1|mo
+Diamond Apartments|ap||||||32i|3o7|mo
+Esperides|ap||||||300|3tn|mo
+Hôtel (nom non renseigné)|h||||||30t|3u2|mo
+Hôtel (nom non renseigné)|h||||||342|3o9|mo
+Hôtel (nom non renseigné)|h||||||wx|2ux|mo
+Hôtel (nom non renseigné)|h||||||31h|3qd|mo
+Hôtel (nom non renseigné)|h||||||1ue|1b8|mo
+Hôtel (nom non renseigné)|h||||||34w|3q0|mo
+Hôtel (nom non renseigné)|h||||||312|3ta|mo
+Lambi Sea Apartments|ap||||||36a|3no|mo
+Lenaki  Apartments|ap||||||32e|3o9|mo
+Lydia|ap|||Σπυρου Οικονομου 4|||303|3tl|mo
+Mare Blue Apartments|ap|||Ksenias street|85300||365|3nu|mo
+Melia Villa|ap||||||2x1|3on|mo
+Memphis suites|ap||||||30q|3sw|mo
+Nitsa Rooms|ap||||||334|3qm|mo
+Olympia Apartments|ap|||Xenias|||36a|3nr|mo
+Pine Tree Garden|ch||||||2qi|34j|mo
+Popi Studios|ap||||||332|3qo|mo
+Sagittarius|ap|||Κωνσταντίνου Κιαπόκα|85300||2y9|2ze|mo
+Studio Eleni|ap||||||1uo|1b9|mo
+Villa Ira in Zia|ap||||||2on|33v|mo
+Zafira Studios|ap||||||1yd|1ew|mo
+Μελανόπετρα|ap||||||t0|2wl|mo

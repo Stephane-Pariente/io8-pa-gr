@@ -1,0 +1,3 @@
+@gr_apoikia|0|0|gr|Αποίκια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πηγη (pigi Sariza)|h|3|42|Αποικια Σαριζας Ανδρου|845 00|||||1

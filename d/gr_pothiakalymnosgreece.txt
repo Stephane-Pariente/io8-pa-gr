@@ -1,0 +1,5 @@
+@gr_pothiakalymnosgreece|36.8|26.8|gr|Pothia, Kalymnos, Greece
+Apxontiko Hotel|h|||On the Harbour|85200||14s|1ew|o
+Olympic Hotel|h||||||151|1ev|o
+Villa Melina|h||||||16o|1f7|o
+Appartement touristique (nom non renseigné)|ap||||||15k|1ee|mo

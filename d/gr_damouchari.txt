@@ -1,0 +1,10 @@
+@gr_damouchari|39.3|23.0|gr|Damouchari
+Damouchari|h||||||t2|1dy|o
+Guest House Victoria|mh||||||t2|1dy|o
+Hotel Ghermaniko|mh||||||t8|1dq|o
+Argyroula Studios|ap||||||t1|1e0|mo
+Kastro Studios|ap||||||t3|1e0|mo
+Katerina Fotopoulos|ap||||||tt|1c5|mo
+Maria Vainopoulou|ap||||||t1|1e1|mo
+Mple Feggari|ap||||||s1|1aw|mo
+Prasino Galazio|ap||||||s4|1bz|mo

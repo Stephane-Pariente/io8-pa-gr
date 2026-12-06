@@ -1,0 +1,10 @@
+@gr_chalkidiki|39.9|23.3|gr|Chalkidiki
+Aegean Melathron Thalasso Spa Hotel|h|5|255|Περιμετρική Οδός Κασσάνδρας|63077||17u|18l|o
+Aegean Melathron Thalasso Spa Hotel|h|5|255|Περιμετρική Οδός Κασσάνδρας|63077||17q|19h|o
+Aegean Residence|h||||||17b|19v|o
+Athos Palace|h|4|||||18t|189|o
+Macedonian Sun ***|h||||||18i|17c|o
+Macedonian Sun ***|h||||||18i|17u|o
+Pallini Beach|h|4|||||18e|192|o
+Theophano Imperial Palace|h|5|||||18z|18y|o
+Hôtel (nom non renseigné)|h||||||189|17h|mo

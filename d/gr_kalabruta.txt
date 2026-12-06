@@ -1,0 +1,45 @@
+@gr_kalabruta|37.7|21.8|gr|Καλάβρυτα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καλαβρυτα Κανυον (kalavrita Canyon)|h|4|38|Εθνικης Αντιστασεως & Σκαλτσα|250 01|||||1
+Χελμος (chelmos)|h|4|33|Πλατ.ελευθεριας 1|250 01|||||1
+Φιλοξενια (filoxenia)|h|3|28|Καλαβρυτα Αχαιας|250 01|||||1
+Styga Mountain Resort|h||22||||289|3mh|o
+Αχιλλειον (achillion)|h|3|20|Καλαβρυτα|250 01|||||1
+Καστρο Θερετρο (castle Resort)|h|4|20|Αγια Παρασκευη|250 01|||||1
+Ανεραδα (anerada)|h|3|19|Παληοπηγαδο|250 01|||||1
+Ληδα (leda)|h|2|15||250 01|||||1
+Ανεσις (anessis)|h|3|14|Καλαβρυτα|250 01|||||1
+Φινταυ (finday)|h|3|14|Καλαβρυτα Αχαϊας|250 01|||||1
+Καλαβρυτα Μποτανικα (kalavrita Botanica)|h|3|13||250 01|||||1
+Κυναιθα (kynaitha)|h|3|12|Εθν.αντιστασεως 11|250 01|||||1
+Εσπεριδες (esperides)|h|3|11|6χλμ Καλαβρυτων-πουντας|250 01|||||1
+Ρεβι Μαουντεν Ριζορτ (revi Mountain Resort)|h|4|11|Χονδρογιαννέων|20501|||||1
+Φαναρας (fanaras)|h|2|11||250 01|||||1
+Βιλλα Καλαβρυτα (villa Kalavrita)|h|3|10|Καλαβρυτα Αχαιας|250 01|||||1
+Το Ξυλινο Σαλε (the Wooden Chalet)|h|2|8||250 01|||||1
+Chalet Azanias Kalavrita|mh||7|Καλάβρυτα - Κλειτορία 1|25001||2jy|2gk|o
+Alpine aria|h||||||2l9|2ec|o
+Aroanides|h||||||1sx|2tj|o
+Filoxenia|h||||||2ka|2e3|o
+Finday eco Boutique Hotel Kalavrita|h||||25001||2jh|2e2|o
+Georgios V chalet|h||||||2ip|2j2|o
+Hotel Achaia|h||||||1ur|2tq|o
+Hotel Anesis|h||||||2k4|2el|o
+Kalavrita Canyon Hotel & Spa|h||||25001||2jv|2eg|o
+Mont Helmos|h||||||1j3|2gz|o
+Nymfes Mountain Resort|h||||||2a6|3o1|o
+Pyrgos Zarouchlas|h||||||28e|3mm|o
+Timberland Cabins|h||||||27y|3n4|o
+Αλέξανδρος|h||||||2kc|2e7|o
+Ανεράδα|h||||25001||2kd|2gg|o
+Αροάνια|h||||||274|3nx|o
+Ζαρούχλα Inn|h||||||27d|3nl|o
+Μαρία|h||||||2kf|2e7|o
+Μικρή Αρχόντισσα|h||||25001||2c4|uy|o
+Ονειροπαγίδα Suites|h|||Επαρχιακή οδός Πούντας|25001||2m9|2qn|o
+Παραδοσιακός Ξενώνας Σοποτό|h||||||1fv|1ny|o
+Ρομαντζο|h||||||31d|2tc|o
+Στης Έλενας|h||||||27s|3ni|o
+Το Αγνάντι του Χελμού|h||||||2ga|3cx|o
+Auberge de jeunesse (nom non renseigné)|ah||||||2zp|2ts|mo
+Kotrona Apartments|ap||||||2j1|2eq|mo

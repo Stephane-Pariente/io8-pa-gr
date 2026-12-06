@@ -1,0 +1,3 @@
+@gr_thermopules|0|0|gr|Θερμοπύλες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ασκληπιος (asclepios)|h|1|44||350 09|||||1

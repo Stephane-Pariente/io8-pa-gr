@@ -1,0 +1,14 @@
+@gr_antikura|38.2|22.5|gr|Αντίκυρα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Αντικυρας (antikyra Beach)|h|2|24|25 Μαρτιου 2|320 12|||||1
+Αυρα (avra)|h|1|18|Αντικυρα Βοιωτιας|320 03|||||1
+Ηριδανος (iridanos)|h|3|18|25ης Μαρτιου 82|320 12|||||1
+Antikyra Beach|h|||25ης Μαρτίου 2|||1dz|121|o
+Hotel Levadia|h||||||1u9|2xl|o
+Iridanos|h|3||25ης Μαρτίου 82|32012||1d6|10a|o
+Αθηνά|h||||||x2|349|o
+Αύρα|h||||||1dg|10j|o
+Διάνθος|ah||||||17b|280|o
+Ελικώνιο|h||||||wn|34f|o
+Ξενώνας Περίδρομος|h||||||1ub|2x6|o
+Flygonion|ap|||Κυριάκι|320 06||18h|27w|mo

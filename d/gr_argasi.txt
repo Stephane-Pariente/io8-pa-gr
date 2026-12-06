@@ -1,0 +1,66 @@
+@gr_argasi|37.6|20.8|gr|Αργάσι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Ζακανθα (zakantha Beach)|h|4|118|Αργασι Ζακυνθου|291 00|||||1
+Κυβερνητης (commodore)|h|3|117|Αργασι Ζακυνθου|291 00|||||1
+Καπετανιος – Καπταιν (captain's)|h|4|105|Αργασι Ζακυνθου|291 00|||||1
+Ξενος Καμαρα Μπητς (xenos Kamara Beach)|h|2|99||291 00|||||1
+Αντμιραλ Ντε Λουξ (admiral De Luxe)|h|4|96|Αργασι Ζακυνθου|291 00|||||1
+Κοντεσσα (contessa)|h|3|92|Αργασι Ζακυνθου|291 00|||||1
+Καστελλο (castello)|h|2|88|Αργασι Ζακυνθου|291 00|||||1
+Ανεμομυλος (anemomylos)|h|2|84|Αργασι Ζακυνθου|291 00|||||1
+Χρυση Ακτη (chryssi Akti)|h|3|84|Αργασι Ζακυνθου|291 00|||||1
+Ανεμομυλος Μπευ (windmill Bay)|h|4|80|Αργασι Ζακυνθου|291 00|||||1
+Διανα Παλλας (diana Palace)|h|4|79|Πλατ.αγιου Μαρκου|291 00|||||1
+Κατερινα Παλλας (katerina Palace)|h|4|78|Αργασι Ζακυνθου|291 00|||||1
+Μιμοζα Μπητς (mimoza Beach)|h|4|77|Αργασι Ζακυνθου|291 00|||||1
+Μεριντιεν Μπητς (meridien Beach)|h|3|75|Αργασι Ζακυνθου|291 00|||||1
+Παλμυρα (palmyra)|h|3|71|Αργασι Ζακυνθου|291 00|||||1
+Υλιεσσα (yliessa)|h|4|70|Τερτσετη 69|291 00|||||1
+Λοκαντα (lokanda)|h|3|68|Δ.ρωμα 60|291 00|||||1
+Ηνιοχος (iniohos)|h|3|62||29100|||||1
+Λεβαντε Κλασικ Μπιτς Χοτελ (levante Classic Beach Hotel)|h|3|59|Αργασι Ζακυνθου|291 00|||||1
+Ακτη Παραδεισου (paradise Beach)|h|3|49|Αργασι Ζακυνθου|291 00|||||1
+Μπολετσος Μπητς (boletsos Beach)|h|2|48||291 00|||||1
+Αγουλος Ιν (agoulos Inn)|h|2|47|Αναδαλη|291 00|||||1
+Αμπελα Φαμιλυ (abela Family)|h|3|47|Αργασι Ζακυνθου|291 00|||||1
+Ελεανα (eleana)|h|3|47|Αργασι Ζακυνθου|291 00|||||1
+Πορτο Υλιεσσα (porto Yliessa)|h|4|46|Αργασι Ζακυνθου|291 00|||||1
+Παπιλλον Ι (papillon I)|h|2|42|Αργασι Ζακυνθου|291 00|||||1
+Πηγασος (pighassos)|h|2|42||291 00|||||1
+Εντελβαϊς (edelweiss)|h|3|38|Αργασι Ζακυνθου|291 00|||||1
+Ακτη Αργασιου (argassi Beach)|h|3|37|Αργασι Ζακυνθου|291 00|||||1
+Νεφελη Μπητς (nefeli Beach)|h|4|35||29100|||||1
+Σεμες (semes)|h|3|32||29100|||||1
+Μπελα Δημητρα (bella Dimitra)|h|3|31||29100|||||1
+Ιονιαν Χιλλ (ionion Hill)|h|4|28|Αργασι Ζακυνθου|291 00|||||1
+Κατερινα (katerina)|h|2|27|Αργασι Ζακυνθου|291 00|||||1
+Μιραμπελλε (mirabelle)|h|3|27|Αργασι Ζακυνθου|291 00|||||1
+Η Σειρηνα (i Sirina)|h|3|25|Αργασι Ζακυνθου|291 00|||||1
+Μαρια Μαρε (maria Mare)|h|3|25|Αργασι Ζακυνθου|291 00|||||1
+Ακτη Ανεμωνα (anemona Beach)|h|3|24|Αργασι Ζακυνθου|291 00|||||1
+Παπιλλον (papillon)|h|3|22|Αργασι Ζακυνθου|29100|||||1
+Σερενιτι Χοτελ Ζακυνθος (serenity Hotel Zakynthos)|h|3|16||29100|||||1
+Πορτο Νταβια (porto Davia)|h|2|14|Αργασι Ζακυνθου|291 00|||||1
+Capriccio Studios|h||13|Ζάκυνθος - Βασιλικός|29100||190|zv|o
+Agoulos inn|h||||||18n|11j|o
+Anemona beach hotel|h||||||18t|10y|o
+Argasi Beach Hotel|h||||||194|zy|o
+Argassi Beach|h||||||194|zt|o
+Chryssi Akti|h||||||192|105|o
+Contessa Hotel|h||||||18y|yj|o
+Eleana hotel|h||||||197|y9|o
+Hotel Admiral|h|3|||||18t|yk|o
+Hotel Captains|h|3|||||18j|yh|o
+Hotel Commodore|h|3|||||18k|yl|o
+Hotel Levante|h||||||196|zt|o
+Iliessa Beach Hotel|h||||||19l|yu|o
+Krinas villas|h||||||192|yc|o
+Maria Mare Apart Hotel|h||||||19a|ze|o
+Meridien Beach|h||||||19o|yo|o
+Mimoza Hotel|h||||||19e|yz|o
+Paradise Beach Hotel|h||||||18z|10c|o
+Porto davia|h||||||18r|113|o
+Windmill Bay Aparthotel|h||||||18w|10q|o
+Windmill Studios|h||||||18w|ze|o
+Ηνιοχος|h||||||19e|yw|o
+Hôtel (nom non renseigné)|h||||||18u|zf|mo

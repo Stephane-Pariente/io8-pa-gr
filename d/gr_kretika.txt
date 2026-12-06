@@ -1,0 +1,5 @@
+@gr_kretika|36.3|28.1|gr|Κρητικά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Σειρηνων (sirene Beach)|h|4|114|Κρητικα Ροδου|851 00|||||1
+Sirene Beach|h|4|||||10i|sb|o
+Kritika Memet House|ap|||Ρόδος - Κρητικά|||11c|sq|mo

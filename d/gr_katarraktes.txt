@@ -1,0 +1,5 @@
+@gr_katarraktes|0|0|gr|Καταρράκτης
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ο Καταρρακτης (o Kataraktis)|h|2|15|Καταρρακτης Αρτας|470 43|||||1
+Χιος (hios Hotel)|h|2|13|Καταρρακτης Χιου|82102|||||1
+Αιθερες Τζουμερκων (etheres Tzoumerkon)|h|3|12|Καταρακτης Αρτας|470 43|||||1

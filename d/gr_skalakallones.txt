@@ -1,0 +1,30 @@
+@gr_skalakallones|38.9|25.8|gr|Σκάλα Καλλονής
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αιολικη Γη (aeolian Gaea)|h|4|19||811 07|||||1
+Arisvi All Seasons Hotel|h|1|10|Σκάλα Καλλονής|81107||2d8|352|o
+Marita|h||6||||1rh|37j|o
+Aeolian Gaea|h||||||2ef|350|o
+Aeolian Village|h||||||1uv|xw|o
+Alkithea|mh||||||2d1|366|o
+Despoina's Studios|ah||||||2da|365|o
+Elefteria Studios|h||||||1tm|zz|o
+Friends of Green Lesvos|ah||||||1ks|2un|o
+Imerti|h||||||2e8|35l|o
+Kalloni Bay Hotel|h||||81107||2df|344|o
+Nancy Rooms|mh||||||2d7|35n|o
+Nifida Beach Hotel|h||||||1gb|2iy|o
+Ohana|ah||||||1sx|110|o
+Valias Residence|h||||||1tf|12a|o
+Vicky Studios|ah||||||2ef|35l|o
+makropoulos rooms|mh||||||1kv|2un|o
+Αιγαιον|h||||||2di|331|o
+Μάλεμή|h||||||2dz|340|o
+Ξενώνας Χαλάντρα|mh||||||1vn|11b|o
+Πασιφάη|h||||||2e0|34u|o
+Πελα|h||||||2dr|340|o
+Σαπφώ η Ερέσια|h||||||1ta|106|o
+Chalet (nom non renseigné)|ch||||||1v9|2j9|mo
+KOUKMOS BEACH Cottages|ch||||||1v8|2jb|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ro|38j|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1rh|37k|mo
+Venia's|ap||||||1u3|11h|mo

@@ -1,0 +1,5 @@
+@gr_pertouli|0|0|gr|Περτούλι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αρχοντικο Χατζηγακη (archontiko Hatzigaki)|h|5|36|Περτουλι Τρικαλων|420 32|||||1
+Αρχοντικο Διβανη (archontiko Divani)|h|3|10|Περτουλι Τρικαλων|420 32|||||1
+Αρχοντικο Λουκα (archontiko Louka)|h|2|10||420 32|||||1

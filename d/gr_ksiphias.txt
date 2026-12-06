@@ -1,0 +1,4 @@
+@gr_ksiphias|0|0|gr|Ξιφίας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ξιφιουπολης (xifoupolis)|h|2|18||230 70|||||1
+Ακτη Ιρις (iris Beach)|h|2|14|Ξιφιας Μονεμβασιας Λακωνιας|230 70|||||1

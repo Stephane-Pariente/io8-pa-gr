@@ -1,0 +1,32 @@
+@gr_demotikeenotetakassandra|39.8|23.2|gr|Δημοτική Ενότητα Κασσάνδρας
+Mendi Hotel|h|4|163||63077||1ac|1ql|o
+Alexandrina|h||||||1a9|27o|o
+Anastasia Resort|h||||||18y|2a0|o
+Dias Apartments|h||||||1bt|1yu|o
+Hotel Kangaroo|h||||63077||19x|27g|o
+Hotel Makedon ***|h||||||195|2ae|o
+Kyparisis Rooms|h||||||19e|1eo|o
+Panselinos Apartments|h||||||1bi|1yx|o
+Paradise hotel|h||||||19c|1dx|o
+Paralio|h|3|||||19e|1e8|o
+Petradaki apartments|h||||||1br|1xe|o
+Pharos Apartments|mh||||||19m|1dm|o
+Possidi Hiliadou|h||||||1cn|1dg|o
+Possidi Holidays Resort and Suite Hotel *****|h||||||1dm|1cd|o
+Possidi Studios|h||||||19s|1ed|o
+Skion Palace|h||||||18t|2bg|o
+Stella Meri Studios|h||||||17w|2ch|o
+Sunset Villas|mh||||||1br|1b7|o
+Thea Hotel|h|3|||63077||19b|1g2|o
+Villa Bianca Studios|h||||||1be|1h1|o
+Villa Maria|h|2|||63077||1bi|1y5|o
+Villa Olga|h||||||1a6|277|o
+Villa Panorama Studios|h||||||19i|1fz|o
+Xenios Dolphin Beach|h|3|||63077||19b|1dg|o
+Το σπιτι του παπα|mh||||||19c|1es|o
+Amaryllis Maisonettes|ap||||63077||1cb|1bq|mo
+Apartments Mola Kaliva|ap||||||1bl|1ya|mo
+Hôtel (nom non renseigné)|h||||||1a4|25w|mo
+Hôtel (nom non renseigné)|h||||||1a0|26f|mo
+Leonidas studio apartments|ap||||||1bn|1y9|mo
+Pampa Grass House|ch||||||1c3|1bj|mo

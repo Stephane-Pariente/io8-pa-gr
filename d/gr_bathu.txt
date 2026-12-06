@@ -1,0 +1,30 @@
+@gr_bathu|35.0|22.3|gr|Βαθύ
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δαϊος Κοουβ Λαξουρι Ρηζορτ (daios Cove Luxury Resort)|h|5|331|Βαθυ Κριτσας|721 00|||||1
+Ακτη Σειρηνες (sirines Beach)|h|4|68|Αλυκη|831 00|||||1
+Κολπος Σαμου (samos Bay)|h|3|52|Γαγγου- Βαθεως Σαμου|831 00|||||1
+Ελιες Ρεζορτς (elies Resort)|h|5|50|Βαθυ Σιφνου|840 03|||||1
+Ακτη Ζεφυρος (zefiros Beach)|h|3|45|Βαθυ|831 00|||||1
+Ξανθιππη (xanthippi)|h|2|26|Σουβαλα Αιγινας|180 10|||||1
+Βαθυ (vathy)|h|4|25|Βαθυ Νεοχωριου Λακωνιας|232 00|||||1
+Παπι (papi)|h|4|24|Σουβαλα Αιγινας|180 10|||||1
+Γαλαξιας (galaxy)|h|2|20|Σουβαλα Αιγινας|180 10|||||1
+Εμιλυ (emily)|h|2|18|Βαθυ Σαμου|831 00|||||1
+Κεδρος (kedros)|h|2|18|Κεδρο|831 00|||||1
+Μπονη (boni)|h|2|17|Βαθυ Σαμου|831 00|||||1
+Σαρωνικος (saronikos)|h|1|17||180 10|||||1
+Μικρο Χωριο (mikro Horio)|h|3|16|Βαθυ Νεοχωριου Λακωνιας|232 00|||||1
+Χρυση Ακτη (chryssi Akti)|h|2|11|Μπητρου 61|180 10|||||1
+Athina Villas|h||||||zm|qdx|o
+Belle Helene|h||||23200||d4l|1pg|o
+Daios Cove|h||||72100||14p|qej|o
+Elpida Village|h|4|||||xh|qho|o
+Hotel Istron Bay|h||||||yt|qn8|o
+Ktima Petalea|mh||||||dad|1sz|o
+MISTRAL MARE Hotel|h||||||yj|qku|o
+Μικρό Χωριό|h||||||d8b|1rj|o
+Hôtel (nom non renseigné)|h||||||dec|1i0|mo
+Nefeli Studios|ap|||Grigoraki Road, Vathi, Gythio|||d8k|1lc|mo
+Ακτη Διας (dias Beach)|cp|3|||232 00||||m|1
+Κρονος (kronos)|cp|2|||232 00||||m|1
+Πορτο Αγερανος (porto Ageranos)|cp|2||Βαθυ Λακωνιας|232 00||||m|1

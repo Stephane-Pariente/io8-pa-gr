@@ -1,0 +1,26 @@
+@gr_konitsa|39.9|20.6|gr|Konitsa
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πανοραμα (panorama)|h|3|31|Κονιτσα Ιωαννινων|441 00|||||1
+Ξενοδοχειο Στο Βουνο Της Κονιτσας (konitsa Mountain Hotel)|h|4|25|Ανω Κονιτσα Πλατανακια|441 00|||||1
+Γκραντ Οτελ Δενδρο (grand Hotel Dentro)|h|3|22|Ν.ζερβα 30|441 00|||||1
+Το Μπουραζανι (bourazani)|h|3|22|Μπουραζανι Κονιτσας Ιωαν.|441 00|||||1
+Γεφυρι (gefyri)|h|3|11|Κονιτσα Ιωαννινων|441 00|||||1
+Ροδοβολι (rodovoli)|h|3|11|Ναπ. Ζερβα 32|441 00|||||1
+Βιλλα Ρουστικα (villa Rustica)|h|3|10||44100|||||1
+Αωος (aoos)|h|2|9|Κονιτσα Ιωαννινων|441 00|||||1
+Χαμκω (hamko)|h|3|6|Αγ.νικολαου 15|455 00|||||1
+Grand Hotel Δέντρο|h||||||147|15p|o
+Hotel Aoos|h||||||146|131|o
+Hotel Rodovoli|h|||Παλαιά Εθνική Οδός 32|441 00||147|15m|o
+Konitsa|h||||||125|140|o
+Konitsa Mountain Hotel|h||||||159|18g|o
+Lotos Mountain Resort|h||||||16o|w4|o
+Αρμολόι|h||||||2et|1mc|o
+Βικτώρια|h||||||251|zx|o
+Ξενοδοχείο Κούγιας|h||||||158|163|o
+Ξενώνας Mundi Smolikas|mh||||||12w|2e2|o
+Ο Ξενωνας Γερακοφωλια|mh||||||14a|16q|o
+Το Αγριολούλουδο του Γράμμου|mh||||||34p|1bk|o
+Το Κάστρο|mh||||||13f|136|o
+Auberge de jeunesse (nom non renseigné)|ah||||||27u|1u8|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||34o|1bw|mo

@@ -1,0 +1,3 @@
+@gr_sideronero|0|0|gr|Σιδηρόνερο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ελατια (elatia)|h|3|10|Σιδηρονερο Δραμας|641 00|||||1

@@ -1,0 +1,19 @@
+@gr_mutikas|38.5|20.8|gr|Μύτικας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ντομς Γουαϊτ Κοαστ Μηλος (domes White Coast Milos)|h|5|50||84800|||||1
+Αδωνις (adonis)|h|3|33|Μυτικας Πρεβεζας|481 00|||||1
+Καβο Μυτικας (cavo Mitikas)|h|2|29|Μυτικας Αιτωλ/νιας|300 19|||||1
+Σιμος (simos)|h|2|28||300 19|||||1
+Μυτικας (mytikas)|h|2|26|Αγιου Ιωαννη 7|48100|||||1
+Κοστα Ιονικα (costa Ionica)|h|4|21||30019|||||1
+Ηρακλης (iraklis)|h|2|18||481 00|||||1
+Διονυσος (dionyssos)|h|2|15|Μυτικας Πρεβεζας|481 00|||||1
+Ηλιοβασιλεμα (iliovasilema)|h|2|15|Μυτικας Πρεβεζης|481 00|||||1
+Φωτεινη (fotini)|h|2|9|Μυτικας Πρεβεζης|481 00|||||1
+Ακρογιαλι (akroyali)|h|1|7|Μυτικας Αιτωλ/νιας|300 19|||||1
+hotel Cavo|h||||||1c1|14u|o
+Ακρογιαλι|h||||||1aq|13x|o
+Anemos Villas|ap||||30019||1b7|14a|mo
+Hôtel (nom non renseigné)|h||||||1bh|13m|mo
+Kalamos Guest House|ap||||||xv|zq|mo
+Ιονιον (ionion)|cp|2|||300 19||||m|1

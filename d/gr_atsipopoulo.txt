@@ -1,0 +1,5 @@
+@gr_atsipopoulo|0|0|gr|Ατσιπόπουλο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πανθεον (pantheon)|h|3|52|Τ.θ. 112|741 00|||||1
+Κανακης Διαμερισματα (kanakis Apartments)|h|2|13||741 00|||||1
+Σπιτι Της Αριστεας (casa Dell' Aristea)|h|4|8|Ταχ.θυριδα:4-440|741 00|||||1

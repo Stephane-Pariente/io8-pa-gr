@@ -1,0 +1,11 @@
+@gr_marathonas|38.0|23.9|gr|Μαραθώνας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χρυση Ακτη (golden Coast)|h|4|526|Παραλια Μαραθωνα|190 07|||||1
+Μαραθων (marathon)|h|2|24|Τυμβος|190 07|||||1
+Τομας Μπιτς Ρεζιντενς (thomas Beach Residence)|h|3|13|Κουφολουκα 4|19005|||||1
+Filion Eco Hotel|h||||||1qd|2d5|o
+LeonAnti|h|3||Λ. Ποσειδώνος 200|19007||119|vl|o
+Ξ1|h||||||1h9|18t|o
+Ξ2|h||||||1hc|191|o
+Ξ3|h||||||1hq|195|o
+Μαραθων (marathon)|cp|3||Φειδιππιδου 94|190 07||||m|1

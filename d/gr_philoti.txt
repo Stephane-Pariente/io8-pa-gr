@@ -1,0 +1,3 @@
+@gr_philoti|0|0|gr|Φιλότι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βασιλικη (vassiliki)|h|4|4|Φιλωτι Ναξου|845 00|||||1

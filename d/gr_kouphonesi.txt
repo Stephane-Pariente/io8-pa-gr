@@ -1,0 +1,25 @@
+@gr_kouphonesi|36.8|25.4|gr|Κουφονήσι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ολβος Κουφονησια (olvos Koufonisia)|h|4|56|Κουφονησια|843 00|||||1
+Παραδεισος (paradise)|h|3|26||843 00|||||1
+Αιολος (aeolos)|h|4|25|Κουφονησι Κυκλαδων|843 00|||||1
+Ατλαντιδα (atlantida)|h|3|25|Κουφονησι Κυκλαδων|843 00|||||1
+Κερος (keros)|h|3|22|Κουφονησι Ναξου|843 00|||||1
+Πανγαια (pangaia)|h|4|21||84300|||||1
+Ποσειδωνιο (posidonio)|h|2|21||843 00|||||1
+Κοστα Γκραντε (costa Grande)|h|3|14||84300|||||1
+Μυρτω (myrto)|h|3|14|Κουφονησια|843 00|||||1
+Ουτοπια (utopia)|h|3|13|Κουφονησι Κυκλαδων|843 00|||||1
+Ρουσσετος (roussetos)|h|2|11|Κουφονησια Κυκλαδων|843 00|||||1
+Αρχιπελαγος (archipelagos)|h|2|10|Κουφονησι Κυκλαδων|843 00|||||1
+Παμπελος (pambelos)|h|1|7||84300|||||1
+Καβο Λα Πορτα (cavo La Porta)|h|2|3||84300|||||1
+Althea studios|h||||||2cf|32e|o
+Makares Apartments|h||||||2ar|32b|o
+Portes|h||||||110|1lp|o
+Sigalas|mh||||||2av|32c|o
+Studios Fanos|mh||||||11v|1nv|o
+Chalet (nom non renseigné)|ch||||||1p2|1bf|mo
+Sophilia Suites|ap||||||13m|1mu|mo
+Ανεμόμυλος|ap||||||10p|1ma|mo
+Χοντρός Κάβος|ap||||||10x|1ms|mo

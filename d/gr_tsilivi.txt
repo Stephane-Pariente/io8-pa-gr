@@ -1,0 +1,28 @@
+@gr_tsilivi|37.7|20.7|gr|Tsilivi
+Strofades|h|4|120||||vy|1dg|o
+Afrodite studios|h||||||vn|1c9|o
+Alexis|h||||||vu|1c5|o
+Balcony|h||||||wf|1e4|o
+Daisy hotel|h||||||ve|1dr|o
+Filoxenia|h||||||sk|1c4|o
+La Mirage|h||||||v1|1d4|o
+Lesante Luxry Hotel & Spa|h||||||vm|1dm|o
+Lesante Luxury Hotel & Spa|h||||29100||vq|1dq|o
+Manousis apartments|h||||||v5|1di|o
+Mavrikos|h||||||up|1bi|o
+Olea All Suite Hotel|h||||||tu|1bw|o
+Park Hotel|h||||||tg|1cz|o
+Plaza Palace|h||||||ve|1c4|o
+Princess|h||||||ul|1bz|o
+Reggina|h||||||v3|1bv|o
+Sunny garden|h||||||ve|1dk|o
+Zante Palace|h||||||vl|1e5|o
+Zante Star|h||||||ut|1e5|o
+sofos|h||||||w2|1ef|o
+Amaryilis Apartment Studios|ch||||||uw|1bn|mo
+Cristys Beach Villas|ch||||||w0|1c1|mo
+Hôtel (nom non renseigné)|h||||||tc|1cs|mo
+Princess Villas|ch||||||uo|1b9|mo
+Razis Apartments|ap|||Ζάκυνθος - Τσιβιλή 139|29100||ud|1bq|mo
+St John Resort Villas|ap||||||tt|1ba|mo
+Venus Resort|ap|||Tsilivi Admiral|291 00||w4|1c9|mo

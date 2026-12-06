@@ -1,0 +1,3 @@
+@gr_athani|0|0|gr|Αθάνι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Φορεστ Χιλ (forest Hill)|h|3|6||31082|||||1

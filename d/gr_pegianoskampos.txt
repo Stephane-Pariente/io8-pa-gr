@@ -1,0 +1,9 @@
+@gr_pegianoskampos|0|0|gr|Πηγιανός Κάμπος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αμνισσος (amnissos)|h|4|88|Πηγιανος Καμπος Ρεθυμνης|741 00|||||1
+Ιμπιριαλ Παλλας (imperial Palace)|h|4|74||74100|||||1
+Αλκυων (alcyon)|h|3|64|Καμπος Πηγης Ρεθυμνου|741 00|||||1
+Εμεραλντ Μπαϊ Αζουλ (emerald By Azul)|h|4|59||741 00|||||1
+Αλκυων Πλαζα (alkion Plaza)|h|2|28||741 00|||||1
+Βασιανυ (vassiani)|h|2|21|Πηγιανος Καμπος Ρεθυμνου|741 00|||||1
+Λιμας (limas)|h|1|19|Πηγιανος Καμπος Ρεθυμνου|741 00|||||1

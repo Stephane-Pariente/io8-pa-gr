@@ -1,0 +1,71 @@
+@gr_nikete|40.1|23.5|gr|Νικήτη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ανθημος Θαλασσα (anthemus Sea)|h|5|197|Νικητη Χαλκιδικης|630 88|||||1
+Αμμοα Λουξουρυ Ρεσορτ (ammoa Luxury Resort)|h|5|179||63088|||||1
+Αθηνα Παλλας Βιλατζ (athena Pallas Village)|h|5|151|Ελια Νικητης|630 88|||||1
+Λαγομανδρα (lagomandra Club)|h|4|120|Λαγομανδρα Νικητα Χαλκιδ/κης|630 88|||||1
+Ακτη Λαγομανδρα (lagomandra Beach)|h|4|110|Νικητη Χαλκιδικης|630 88|||||1
+Γερανιον (geranion)|h|5|92|Νικητη Χαλκιδικης|630 88|||||1
+Πορφυ (porfi)|h|3|80|Νικητη Χαλκιδικης|630 88|||||1
+Ελαια Βιλλατζ (elea-elea Village)|h|4|76|Ελια|630 88|||||1
+Τορωναιος (toroneos)|h|2|59|Αγ. Βαρβαρα|630 88|||||1
+Δαναη Μπητς (danai Beach)|h|5|54|Νικητη Χαλκιδικης|630 88|||||1
+Χωριο Λιλυ Ανν (lily Ann Village)|h|3|45|Νικητας Χαλκ/κης|630 88|||||1
+Κοβιου Χωριο Διακοπων (kovioy Holiday Village)|h|3|44|Νικητη Χαλκιδικης|630 88|||||1
+Μακεδνος (makednos)|h|3|42||630 88|||||1
+Λιλυ Ανν Μπουτικ Χοτελ (lily Ann Boutique Hotel)|h|3|33|Σπαθιες Νικητης Χαλ/κης|630 88|||||1
+Σιθωνια Λοτζ (sithonia Lodge)|h|1|28||63088|||||1
+Χοτελ Μαριας Χαους (hotel Maria's House)|h|3|26|Νικητη Χαλκιδικης|630 88|||||1
+Σπαθιες (spathies)|h|2|24|Σπαθιες Νικητης Χαλκ/κης|630 88|||||1
+Καγκουρω (kagouro)|h|1|16|Λαγομαντρα Νικητης Χαλκ.|630 88|||||1
+Κυνθια (kynthia)|h|1|16|Νικητη Χαλκιδικης|630 88|||||1
+Ξενιος Ζευς (xenios Zeus)|h|2|15|Νικητη Χαλκιδικης|630 88|||||1
+Ακτη Καλογρια (akti Kalogria)|h|2|14|Καλογρηα Νικητη Χαλκ/κης|630 88|||||1
+Ολντ Νικητης Χοτελ (old Nikitis Hotel)|h|2|13|Νικητη  Τθ 21|63088|||||1
+Aggelina house|h|||Nikiti Halkidiki, Greece 63088|63088||v5|1bs|o
+Alexanika Apartments|h||||63088||vn|1bu|o
+Andreas Maisonettes and Apartments|mh||||63088||vx|1b1|o
+Angelos Studios|mh||||||y3|185|o
+Arsenis|mh||||63088||vr|1b2|o
+Dandelion Suites|mh||||63088||wd|1cj|o
+Dimitra|mh||||63088||wb|1bi|o
+Epinio apartments|h||||63088||wr|1a1|o
+Filippos Apartmans and studios|mh||||||tn|1dd|o
+Georgoudi Apartments|mh||||63088||wb|1ai|o
+Geranion Village|h||||||vl|1f9|o
+Hatzis House|h||||63088||wu|19p|o
+Kalipso Studios|mh||||||xq|1am|o
+Kassandrinos|mh||||||vf|1bi|o
+Lily Ann Village|h||||63088||wu|1bh|o
+Nikos Hotel|h||||63088||vu|1b6|o
+Royal suites|h||||||xc|18h|o
+Sky Rays Luxury Apartments|h||||63088||wl|1ab|o
+Toroneos Hotel|h|||Egialou|63088||xy|18l|o
+Villa Ioanna|mh||||||zc|16s|o
+Villa Marina|mh||||63088||ww|198|o
+Xenios|h||||63088||vg|1bb|o
+AR Apartments|ap||||||z1|1ac|mo
+Alegria Suites|ap||||63088||vz|1ce|mo
+Anthonos House|ap||||63088||vp|1bn|mo
+Antoniou-Family|ap||||||xm|1a8|mo
+Blue Green|ap||||63088||vy|1be|mo
+Costa Condo Blue|ap||||||wm|19x|mo
+Erosaria Suites|ap||||63088||wi|1bk|mo
+Etheres 1|ch||||||108|1cx|mo
+Etheres 2|ch||||||zk|1cq|mo
+Hôtel (nom non renseigné)|h|||Γαληψους|||y7|1cb|mo
+Ilis Villas|ap||||63088||vm|1c5|mo
+Imagine Luxury Suites|ap|||Paralia Nikitis|63088||xm|1ah|mo
+Lena's apartments|ap||||||wg|1bg|mo
+Nikiti Comfort|ap||||63088||w6|1bb|mo
+Paramithi Luxury Apartments|ap||||63088||x0|1bi|mo
+San Giorgio|ap||||||xm|19e|mo
+Sera-Nata Apartments|ap||||||xp|1a9|mo
+Sera-Nata Superior Suites|ap||||||xl|1ab|mo
+Sonias House|ap||||63088||ut|1c7|mo
+Twins Yard|ap||||63088||yn|1bu|mo
+Villa Armonia|ap||||||vi|1c3|mo
+Villa Evangelia|ap||||63088||xs|1ab|mo
+Villa Kalliopi|ap||||63088||v1|1bw|mo
+Εργκον Μπιτς Χαουζ (ergon Beach House)|cp|5|||63088||||m|1
+Μιταρι (mitari)|cp|2||Νικητας Χαλκιδικης|630 88||||m|1

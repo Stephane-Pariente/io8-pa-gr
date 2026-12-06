@@ -1,0 +1,3 @@
+@gr_peratia|0|0|gr|Περατιά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κλεοπατρα (kleopatra)|h|3|9||300 12|||||1

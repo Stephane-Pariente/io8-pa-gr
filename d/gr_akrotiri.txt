@@ -1,0 +1,31 @@
+@gr_akrotiri|36.2|25.2|gr|Akrotiri
+Acroterra Rosa|mh||||84700||18k|1j1|o
+Acrothea Suites and Villas|h||||||18j|1jb|o
+Adamastos|h||||||17r|1jm|o
+Akrotiri Hotel|h||||||15j|1jy|o
+Akroview|mh||||||18c|1i6|o
+Alisaxni Resort|h|||Akrotiri|84700||17k|19t|o
+Apanemo|h||||||18r|1hd|o
+Aura Marina Apartements|h||||||18d|1hf|o
+Avant Garde Hotel|h||||||18e|1k4|o
+Best Western|h||||||17r|1ja|o
+Black Diamond Suites|h||||||18a|1hs|o
+Blu Rooms|mh||||||18u|1i3|o
+Carlos|mh||||||17z|1j3|o
+Fanis - AirBnB|mh||||||17r|1iz|o
+Goulielmos Hotel & Spa|h||||||18i|1l0|o
+Hemera Holiday Home villa on Santorini|h||||||18j|1nb|o
+Hotel Mathios Village|h|3|||84700||187|1jz|o
+Ili Vasilema|mh||||||18e|1n6|o
+Kalestesia Suites|h||||||186|1gv|o
+Kalimera|h||||||188|1k5|o
+Kokkinos Villas|h|||Off Akrotiriou - Megalochoriou Road|84700||18g|1k9|o
+Neptune Luxury Spa Suites|h||||||18d|1jz|o
+Paradise Resort|h||||||17t|1j7|o
+Rodakas|h||||||187|1k3|o
+Santorini Princess|h||||||18o|1nq|o
+Santorini view|h||||||18d|1le|o
+The Fisherman's House|h||||||18b|1ki|o
+Villa Galinia|h||||||18m|1hu|o
+Villa Maria|mh||||||196|1hm|o
+William's Houses|h||||||18q|1hy|o

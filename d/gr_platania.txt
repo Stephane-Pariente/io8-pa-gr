@@ -1,0 +1,3 @@
+@gr_platania|0|0|gr|Πλατάνια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πλατανια (platania)|h|3|2||740 61|||||1

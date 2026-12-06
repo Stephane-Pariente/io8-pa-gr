@@ -1,0 +1,35 @@
+@gr_finikountamessinias|36.6|21.6|gr|Finikounta Messinias
+Abelia Luxurious Villas|h||||||1p9|1c0|o
+Colonides Beach Hotel|h|||Vounaria 240 04|||1te|2js|o
+De La Plage|h||||||1fw|2nb|o
+Golden Sun|h||||||1lk|1nr|o
+Hotel Diana|h|2|||||1is|2r3|o
+Hotel Estia|h||||||1m5|1ma|o
+Hotel Zaga Beach|h||||||1hx|2rl|o
+Korakakis|h||||||1lq|1mi|o
+Koutsoukos|mh||||||1f1|2ly|o
+Niki's House - Matoula's|mh||||||1jj|2m0|o
+Panorama Resort|h||||24006||1mu|1l2|o
+Paradise Resort|h|||Κορώνη - Μεθώνη|24006||1kg|1eg|o
+Sarantakis Apartments|h||||||21q|2h6|o
+Selitsa house|h||||||115|24r|o
+Sipsas Villas|h||||||1hz|2rc|o
+Sofotel|h||||||1io|2qj|o
+Thea studios|ah||||||1lw|1nj|o
+Tsokas|h||||||1m6|1k8|o
+Tsonis|mh||||||1l5|1ji|o
+Villa Sofia|mh||||||1j5|2pm|o
+Zaga Appartements|h||||||1i0|2rk|o
+Παλιό ξενοδοχείο|h||||||1e1|2j7|o
+Apartments Tomaras|ch||||||1l1|1ix|mo
+Assimakis|ap||||||1m2|1l7|mo
+Blue Houses|ch||||||1l4|1it|mo
+Giorgio Zaga|ap||||||1ht|2rs|mo
+Haus SuJ|ch||||||1kh|2e9|mo
+Kassimiotis|ap||||||232|2hh|mo
+Kotroni Villas|ap||||||1m1|1ed|mo
+Lithos Suites|ap||||||1ln|1ic|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1l6|1jr|mo
+Motel (nom non renseigné)|mo||||||1il|2s3|mo
+Sea & Salt|ap||||||1ln|1lg|mo
+Tsimiklis Apartments|ap||||||1lt|1ky|mo

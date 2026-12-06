@@ -1,0 +1,4 @@
+@gr_plepi|0|0|gr|Πλέπι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Υδρας Ριζορτ (hydra Beach Resort)|h|5|343|Πλεπι Ερμιονιδος|210 51|||||1
+Εκατον Ογδοντα  (180) Σαουθ Σισαιντ Χοτελ (180 South Seaside Hotel)|h|3|11||21051|||||1

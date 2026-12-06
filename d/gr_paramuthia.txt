@@ -1,0 +1,9 @@
+@gr_paramuthia|39.3|20.3|gr|Παραμυθιά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Θεασις Παραμυθια (theasis Paramythia)|h|4|20|Καραμανλη 169|462 00|||||1
+Θεασις Παραμυθια (theasis Paramythia)|h|4|20|Καραμανλη 169|462 00|||||1
+Αρχοντικο Ριγγα 1872 (archontiko Riga 1872)|h|4|9|Μητροπολιτου Νεοφυτου 11|462 00|||||1
+Σουλι -το- (souli)|h|1|8||462 00|||||1
+Neochori Hotel|h|||Neochori 462 00|||1me|124|o
+Theasis|h||||||19q|1n4|o
+Erietta Rooms|ap||||46200||z3|1th|mo

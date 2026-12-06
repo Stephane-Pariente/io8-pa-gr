@@ -1,0 +1,4 @@
+@gr_ntamoukhare|0|0|gr|Νταμούχαρη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Νταμουχαρη (damouhari)|h|2|16|Νταμουχαρη Πηλιου|370 12|||||1
+Το Γερμανικο (to Germaniko)|h|3|6||370 12|||||1

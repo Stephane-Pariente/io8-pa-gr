@@ -1,0 +1,6 @@
+@gr_aroniadika|0|0|gr|Αρωνιάδικα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καμαρες (kamares)|h|3|10|Αρωνιαδικα Κυθηρων|802 00|||||1
+Πιτσιναδες (pitsinades)|h|3|8|Αρωνιαδικα Κυθηρων|802 00|||||1
+Ρουγα (rouga)|h|2|4||802 00|||||1
+Αλεξια (alexia)|h|3|2||802 00|||||1

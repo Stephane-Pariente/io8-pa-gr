@@ -1,0 +1,33 @@
+@gr_galaxidi|38.2|22.2|gr|Γαλαξίδι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ευρωπη Μπητς (europa Beach)|h|4|38|Γαλαξιδι Φωκιδας|330 52|||||1
+Πορτο Λουρμπα (porto Lourba)|h|3|30|Γαλαξειδι|330 52|||||1
+Ανεμοκαμπι Μπητς (anemokambi Beach)|h|3|29||330 52|||||1
+Γαλαξιδι (galaxidi)|h|2|22|Γαλαξιδι|330 52|||||1
+Αργω (argo)|h|2|16|Γαλαξειδι|330 52|||||1
+Βιλλα Ολυμπια (villa Olympia)|h|3|14|Γαλαξειδι|330 52|||||1
+Κουκονας (koukonas)|h|2|11|Γαλαξειδι Φωκιδας|330 52|||||1
+Γαλαξα (galaxa)|h|4|9|Χηρολακας Γαλαξειδιου|330 52|||||1
+Αρχοντικο (archontiko)|h|3|8|Γαλαξειδι Φωκιδας|330 52|||||1
+Γανυμηδης (ganymede)|h|3|7|Νικολαου Γουργουρη 20|330 52|||||1
+Μιραμαρε (miramare)|h|2|7|Πλατωνη 3|330 52|||||1
+Νοστος (nostos)|h|3|6|Πλατεια Ηρωων  &  Παπαπετρου|330 52|||||1
+Αργω Α (argo A)|h|3|5|Στρατηγού Καμμένου 17-19|330 52|||||1
+Archontiko|h||||||1ed|1f0|o
+Argo|h||||||1dj|1f3|o
+Europa Beach Hotel|h||||||1ke|1eo|o
+Galaxa mansion|h||||||1dz|1ez|o
+Galaxidi|h||||||1ce|1f6|o
+Ganimede|h|||Νικολάου Γουργουρή 20|33052||1cw|1et|o
+Liknon|mh||||||1ch|1f9|o
+Nostos|h||||||1d3|1ew|o
+Pavlos|h||||||1cj|1ev|o
+Pension Hirolakas|h||||||1dj|1f8|o
+Porto Lourdas|h||||||1k8|1ej|o
+Poseidon|h||||||1cq|1fc|o
+Το σπιτάκι|mh|||Νικολάου Μάμα 35|||1cs|1f9|o
+ο Κούκονας|h||||||1cg|1f2|o
+Galaxidi Sea View|ap||||||1dx|1ey|mo
+Louïza|ap||||||1cj|1fb|mo
+Villa in the olive trees|ap||||||1dn|1aq|mo
+Ναύτιλος|ap||||||1ea|1f2|mo

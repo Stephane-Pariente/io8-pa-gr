@@ -1,0 +1,13 @@
+@gr_sarkhos|35.0|24.7|gr|Σάρχος
+Aris|h||||||295|1f0|o
+Aristea|h||||||293|1f5|o
+Delina resort hotel|h||||||25r|1h6|o
+Marina|h||||||28y|1fo|o
+Pervola|mh||||||1qj|2ai|o
+Vergis Epavlis|h||||||1t0|2ka|o
+Villa Daskalogianni|mh||||||1gt|2fe|o
+Ξενώνας Αροδαμός|mh||||||1vn|1vk|o
+Aora Asites|ap||4||||1kn|2bc|mo
+Hôtel (nom non renseigné)|h||||||1wo|2it|mo
+Hôtel (nom non renseigné)|h||||||1x3|2jm|mo
+The House In The Country|ch|||Ηρακλείου - Αγίας Βαρβάρας|70013||1qd|2aw|mo

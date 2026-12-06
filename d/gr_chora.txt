@@ -1,0 +1,30 @@
+@gr_chora|36.5|24.7|gr|Chora
+Aegeo|h||||||yz|1og|o
+Agia Marina Rooms|h||||||10i|1hi|o
+Amoudaki Apartments|h||||||10n|1i1|o
+Ampelos resort|h||||||yj|1ou|o
+Anemomilos Apartments|h||||||zu|1pi|o
+Anemousa|h||||||z7|1o5|o
+Anima apartements|h||||||z5|1nd|o
+Aspalathras White|h||||||yn|1p2|o
+Belvedere|h||||||yw|1na|o
+Blue Sand Hotel & Suites|h||||||10j|1hs|o
+Fata Morgana studio|h||||||z4|1o8|o
+Folegandros Apartments|h||||||zr|1pp|o
+Horizon|h||||||yu|1o7|o
+Hotel Castro|h||||||zs|1p7|o
+Kymanemi|h||||||10h|1hy|o
+Lemon Tree Houses|h||||||14z|1bc|o
+Lithia Villas & Pool|h||||||105|1kw|o
+Mar Inn|h||||||yt|1o2|o
+Miramare|h||||||yv|1nc|o
+Notos|h||||||165|17w|o
+Pasithea|h||||||10j|1hl|o
+Perigiali Cafe & rooms|h||||||10m|1hz|o
+Provlama studios|h||||||137|1gp|o
+Solaris|h||||||yh|1p0|o
+Vardia Bay Studios|h||||||w5|1xg|o
+Aegean Balcony|ap||||||13h|1gm|mo
+Evgenia|ap||||||zo|1pi|mo
+Hôtel (nom non renseigné)|h||||||zm|1ph|mo
+Maistrali Folegandros|ap||||||wj|1x0|mo

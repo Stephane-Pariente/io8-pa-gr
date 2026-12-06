@@ -1,0 +1,14 @@
+@gr_kokkinekhani|35.2|25.1|gr|Κοκκίνη Χάνι
+Anemos Inn|h||||||zw|15w|o
+Arina Beach Resort|h||||||10j|13q|o
+Cosman hotel 3*|h||||||zg|17d|o
+Dimitra Hotel & Apartments|h|3|||||10a|15s|o
+Haris Apartments|h|||Kokkíni Khánion|715 00||10m|176|o
+Knossos Beach|h||||||10k|14e|o
+Knossos Beach Bungalows Suites Resort & Spa Crete|h||||||10l|14n|o
+Knossos Boutique|h||||||10g|14k|o
+Marilisa Apartments|h||||||10c|16p|o
+Mira|h||||||108|164|o
+Pelamare Apts|h||||||10m|17b|o
+Shotels Almare Beach|h|3|||||10h|16g|o
+Shotels Sunset Beach|h|3|||||10g|166|o

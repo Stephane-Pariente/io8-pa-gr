@@ -1,0 +1,4 @@
+@gr_plintri|0|0|gr|Πλιντρί
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μυκονος Φλοου (mykonos Flow)|h|5|21||84600|||||1
+Χαρισμα Μυκονος (charisma Mykonos)|h|4|12||84600|||||1

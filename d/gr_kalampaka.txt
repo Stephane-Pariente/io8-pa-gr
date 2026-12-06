@@ -1,0 +1,66 @@
+@gr_kalampaka|39.5|21.5|gr|Καλαμπάκα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αμαλια (amalia)|h|4|173|Καλαμπακα Θεσσαλιας|422 00|||||1
+Διβανι (divani)|h|4|165|Τρικαλων-καλαμπακας|422 00|||||1
+Ορφεας (orfeas)|h|3|104|Πινδου 58|422 00|||||1
+Αντωνιαδης (antoniades)|h|4|98|Τρικαλων 144|422 00|||||1
+Κωστα Φαμιση (kosta Famissi)|h|4|78|Τρικαλων 144|422 00|||||1
+Φαμιση Εδεμ (famissi Edem)|h|4|73|Καλαμπακα Τρικαλων|422 00|||||1
+Εντελβαις (edelweiss)|h|3|57|Καλαμπακα Τρικαλων|422 00|||||1
+Φαμιση (famissi)|h|3|46|Τρικαλων 103|422 00|||||1
+Λικνον (liknon)|h|4|45|Τερμα Οδ.καλαμπ.-τρικαλων|422 00|||||1
+Ρεξ (rex)|h|3|34|Πατρ. Δημητριου 11|422 00|||||1
+Αντωνιος (antonios)|h|4|27|Τρικαλων 148|422 00|||||1
+Γαλαξιας (galaxias)|h|2|25|Χατζηπετρου 23|422 00|||||1
+Αλεξιου (alexiou)|h|3|24|Τρικαλων 144 Β|422 00|||||1
+Αιολικος Αστηρ (aeolikos Astir)|h|2|22|Λιακατα 1|422 00|||||1
+Βασιλιας (king)|h|2|22|Τρικαλων 97|422 00|||||1
+Καικης (kaikis)|h|3|18|Τρικαλων 146|422 00|||||1
+Οδυσσειον (odysseon)|h|4|17|Πατρ.δημητριου 54|422 00|||||1
+Πυργος Αδραχτι (pyrgos Adrachti)|h|3|14|Καλαμπακα|422 00|||||1
+Φιλοξενια (filoxenia)|h|3|12|Ε.Ο ΤΡΙΚΑΛΩΝ - ΚΑΛΑΜΠΑΚΑΣ 3ο χλμ|42200|||||1
+Κεφος (kefos)|h|2|11|Κουπη 1|422 00|||||1
+Μετεωρα (meteora)|h|3|10|Πλουταρχου 14|422 00|||||1
+Μιραμπιλις (mirabilis)|h|3|9|Αθανασιου Διακου 12|42200|||||1
+Oikia Guesthouse|mh||7|Patriarchou Dimitriou 45|42200||1lp|ws|o
+Επαυλις (epavlis)|h|3|7||422 00|||||1
+Χολι Ροκ (holy Rock)|h||6|Πατριαρχου Δημητριου 30|42200|||||1
+Μετεωρα Σεντραλ Χοστελ (meteora Central Hostel)|h||5|Τρικαλων  86|42200|||||1
+Alsos House|h||||||1mf|104|o
+Central Little Home|mh|||Μάη Αν.|||1l6|zj|o
+Chrysorama Rooms-Golden Vision|h||||42200||1lc|w0|o
+Dellas Boutique Hotel|h|3|||||1m5|wf|o
+Elena guesthouse|h||||||1md|104|o
+Epavlis|h||||42200||1kt|11w|o
+Famissi Eden|h||||||1kc|11x|o
+Galaxy|h|||Chatzipetrou 23|||1l0|yr|o
+Holy Rock Hostel|ah|||Πατριάρχου Δημητρίου 24|42200||1lp|xk|o
+Hostel Greco|ah|||Sidirodromon 5-7|||1kx|yp|o
+Hotel 'Edelweiss'|h|||Venizelou Eleftheriou 3|||1kx|zp|o
+Hotel Antoniadis|h||||||1k7|10i|o
+Hotel Farnissi|h||||||1kd|10l|o
+Hotel King|h|2||Τρικάλων 97|||1kn|zx|o
+Hotel King|h||||||1kh|10d|o
+Hotel Theatro Odysseon|h||||||1lv|wz|o
+Koka Roka Rooms & Taverna|mh||||||1mo|104|o
+La Casa de Profesor Luxury Rooms|mh||||||1l3|yh|o
+Liknon Hotel|h|4|||||1jd|12g|o
+Meteora Central Hostel|ah|||Τρικάλων 86|||1kv|zf|o
+Meteora Harmony|mh|||Ευαγγέλου 9|42200||1kz|107|o
+Mirabilis Boutique Hotel Meteora|h||||||1ir|xn|o
+Mythos|mh||||||1ls|yp|o
+Orfeas Hotel|h||||||1k0|10t|o
+Philoxenia Meteora Hotel|h||||||1es|16u|o
+Polemarchos|mh||||||1km|z2|o
+Rex|h|3||πατριάρχου δημητριου|||1ll|xz|o
+Αμαλια|h||||||1ap|1b0|o
+Αρσένης|h|||Ανατολικός δρόμος Μετεώρων|42200||1lw|170|o
+Ξενοδοχείο 'Edelweiss'|h|||Βενιζέλου Ελευθέριου 3|42200||1kx|zp|o
+Amazing View Apartment|ap|||Epirou 11|||1le|xy|mo
+Maison d'hôtes (nom non renseigné)|mh||||||26g|3pk|mo
+Meteora Grande|ap||||||1jg|13h|mo
+Meteora Sunshine Studio|ap||||||1k5|zs|mo
+Meteora View Apartments|ap||||||1kq|yr|mo
+SaltHouse|ap||||||1kq|yw|mo
+Spiri's House-Deluxe Apartment|ap||||||1kg|yx|mo
+Totis|ap|||Ράμμου 28|42200||1ln|z9|mo

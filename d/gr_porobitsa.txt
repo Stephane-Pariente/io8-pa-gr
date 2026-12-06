@@ -1,0 +1,3 @@
+@gr_porobitsa|0|0|gr|Ποροβίτσα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Ακρατα (akrata Beach)|cp|2||Παραλια Ποροβιτσα|25006||||m|1

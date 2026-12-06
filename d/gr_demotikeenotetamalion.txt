@@ -1,0 +1,7 @@
+@gr_demotikeenotetamalion|35.1|25.3|gr|Δημοτική Ενότητα Μαλίων
+Hotel Blue Sea Beach|h|5||Ελευθερίου Βενιζέλου|70007||1i1|ys|o
+Hotel Marlena|h||||||1hu|yg|o
+Katrin|h||||||1hk|z6|o
+Villa Anna|h|2|||||1hz|yd|o
+Villa Nicolas|h||||||1hq|yw|o
+Villa Ritsa|h||||||1ho|yo|o

@@ -1,0 +1,3 @@
+@gr_khaideuto|40.7|24.5|gr|Χαϊδευτό
+Haven Luxury Living|h||||64200||1d4|1m9|o
+σπίτι|mo||||||1x7|11v|o

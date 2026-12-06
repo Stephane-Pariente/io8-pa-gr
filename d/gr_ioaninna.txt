@@ -1,0 +1,10 @@
+@gr_ioaninna|39.5|20.7|gr|Ιωάνιννα
+Backpackers and Τravelers|ah|||Γιοσέφ Ελιγιά 15|||1b1|17s|o
+Essence Hotel|h|||Εγνατίας 40|45500||1gc|yo|o
+Kamares Hotel|h||||||1al|17v|o
+Siarava|h|||Ριτσιώτη Γαριβάλδη 20|45221||1ad|181|o
+The Lake|h||||||1e4|12r|o
+Tzes City Suites|h|||Φιλελλήνων 4|45221||19v|14k|o
+Z Hotel|h||||||1a0|17v|o
+Αρχονταρίκι|h|4|||||1ae|17x|o
+Φρόντζου Πολιτεία|h||||||19k|137|o

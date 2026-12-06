@@ -1,0 +1,6 @@
+@gr_profitisilias|36.1|27.7|gr|Profitis Ilias
+Elafos Hotel|h||22|60|||1d6|1vp|o
+Liros|mh||10||||1c0|10c|o
+Attaviros|h||||||yk|175|o
+Kalopetri|h||||||1at|vp|o
+Chalet (nom non renseigné)|ch||||||1c2|1wg|mo

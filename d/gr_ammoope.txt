@@ -1,0 +1,35 @@
+@gr_ammoope|35.3|27.0|gr|Αμμοοπή
+Amoopi Bay Hotel|h|3|82||857 00||1cp|1hv|o
+Coliseum|mh||8||||zt|16y|o
+Anemoessa|h||||||1co|1h3|o
+Annita Studios|h||||||1e3|xp|o
+Apolis|h||||||1c7|1hq|o
+Arkasa Palace|h||||||1cc|wx|o
+Arkesia|h||||||1cj|x5|o
+Barbarossa Appartements|mh||||||123|15q|o
+Blue Lagoon Studios|mh||||||zw|174|o
+Blue Sea Hotel|h||||||1db|1i1|o
+Cavo Marelia|h||||||1cr|1ia|o
+Club Anemos|mh||||||105|172|o
+Dilina Studios|h||||||1e4|xb|o
+Eolos Studios|mh||||||11f|16r|o
+Glaros Studios|h||||||1ce|v8|o
+Helios|h||||||1d1|1i7|o
+Hotel Laki Beach|h||||||1bx|1hd|o
+Irini|h||||||10v|16y|o
+Mihalis Studios|mh||||||1d0|1fr|o
+Popi's Studios|h||||||1d5|wy|o
+Sofia|h||||||zz|16x|o
+Sophia Hotel|h||||||1de|1hv|o
+Ta Kymata|mh||||||127|168|o
+Thallasso Suites|mh||||||10c|16u|o
+Yiannis Hotel|h||||||1e1|xn|o
+Αρχοντικο|h||||||1hf|wq|o
+Askelinos Villas|ap|||Παραλία Αμμοοπή|85700||1d5|1ht|mo
+Cato Agro Villas|ch||||||11l|177|mo
+Hôtel (nom non renseigné)|h||||||1eo|x7|mo
+Hôtel (nom non renseigné)|h||||||1cv|wg|mo
+Kalimera Karpathos|ch||||||122|16o|mo
+Montemar Studios and Appartments|ap||||||1by|w3|mo
+Seaside Studios|ap||||||1c3|vq|mo
+Summer Breeze|ap||||||1bw|w7|mo

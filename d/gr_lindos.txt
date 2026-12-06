@@ -1,0 +1,50 @@
+@gr_lindos|35.9|27.9|gr|Lindos
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λινδος Ρουαγιαλ (lindos Royal)|h|5|387||85107|||||1
+Λινδος Μπαιυ (lindos Bay)|h|5|207|Ροδος(βλυχα Λινδου)|851 07|||||1
+Λινδος Βιλλατζ (lindos Village)|h|5|193|Βλυχα Λινδου Ροδου|851 07|||||1
+Θαλασσα Της Λινδου (lindos Mare)|h|5|146|Βλυχα-λινδου -ροδος|851 07|||||1
+Λευκο Λινδου (lindos White)|h|4|139|Βληχα Ροδου|851 07|||||1
+Ακουα Γκραντ (aqua Grand)|h|5|138|Ψαλτος|851 07|||||1
+Κηποι Της Λινδου (lindos Gardens)|h|3|93|Λινδος Ροδου (κρανα)|851 07|||||1
+Λινδου Θεα (lindos View)|h|4|89|Κρανα|851 07|||||1
+Γαλαζιο Της Λινδου (lindos Blue Hotel)|h|5|86|Βληχα Λινδιων Ροδου|851 07|||||1
+Λινδος Σαν -ηλιος Της Λινδου (lindos Sun)|h|4|75|Ψαρτος|851 07|||||1
+Λινδιακο Ονειρο (lindian Dream)|h|5|70||851 07|||||1
+Βιλλες Λινδου (ville's Lindos)|h|3|40|Ψαρτος|851 07|||||1
+Λινδιο Στολιδι (lindian Jewel)|h|2|37|Βληχα|851 07|||||1
+Λινδος Ακουα Τερα (lindos Aqua Terra)|h|4|37|Βλυχα Λινδου Ροδου|851 07|||||1
+Αυρα Της Λινδου (avra Tis Lindou)|h|2|29|Λινδος Ροδου|851 07|||||1
+Λινδια Αθηνα (lindia Athena)|h|3|27|Κρανα|851 07|||||1
+Ραφαηλ Λινδος (rafael Lindos)|h|2|19|Κρανα Λινδου|851 07|||||1
+Aphrodite White Studios|h||14||85107||1hm|1f6|o
+Μελενος (melenos)|h|3|12||851 07|||||1
+Αμφιθεατρο (amphitheatro)|h|3|9|Λινδος Ροδου|851 07|||||1
+Caesar's Gardens|h||||||1g6|1cz|o
+Chrysanthi Studios Lindos|h||||||1hm|1g1|o
+Domna Studios|mh||||||1h0|1fc|o
+Golden View Studios|h||||||1ke|19o|o
+Lindian Jewel Hotel|h|3|||||1ks|1b0|o
+Lindos Heart Apartment|mh||||||1h5|1fp|o
+Lindos Mare|h||||||1ka|1bj|o
+Lindos View Hotel|h|||Lindos - Rhodes - Greece|851 07||1gq|1eo|o
+LindosBlu|h||||||1k8|1bt|o
+Little Lindos|mh||||||1gm|1ey|o
+Meandros Villa & Suites|h||||85107||1gs|1f0|o
+Melenos Lindos|h|3||85107|||1hp|1g8|o
+Thea Villas & Suite|h||||85107||1hi|1fl|o
+Villa Evangelia|h||||85107||1gs|1fj|o
+Villa Ioanna|h||||85107||1eg|1b9|o
+Villa Manolis|mh|||Lindos - Rhodes - Greece|851 07||1hl|1g8|o
+Villa Nouna|h||||85107||1hm|1g6|o
+Villa Ophelia|h||||85107||1eh|1bc|o
+Villa Sokaki Lindos|h||||85107||1gy|1fp|o
+Ville di Lindos|h||||||1ds|1aj|o
+Villa Euphrosyne|ap||3||||1hf|1fq|mo
+Blue Line Villas|ch||||||1ea|1c0|mo
+Eleftheria Lindian Studios|ap||||||1hh|1fi|mo
+F Charm All Suites|ap||||||1gh|1fm|mo
+Lindos Beauty|ap||||||1gz|1fb|mo
+Lindos Portes Suites|ap|||Ρόδου - Λίνδου|||1ha|1e5|mo
+Villa Aqua Maris|ap||||||1ea|1d8|mo
+Villa Clive|ap||||||1eg|1dk|mo

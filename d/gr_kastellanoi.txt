@@ -1,0 +1,3 @@
+@gr_kastellanoi|0|0|gr|Καστελλάνοι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μυθος Πανοραμα 1 (mythos Panorama 1)|h|5|106||49080|||||1

@@ -1,0 +1,9 @@
+@gr_chaniapelion|39.2|22.9|gr|Chania, Pelion
+Chania Palace|h||||||1hq|15v|o
+Hotel Chania|h||||||1hn|15s|o
+Hotel Dryades|h||||||18j|189|o
+Manthos Mountain Resort & Spa|h|||Βόλου - Τσαγκαράδας|370 11||1id|17u|o
+Sarafis Rooms|ah||||||19e|18h|o
+Hôtel (nom non renseigné)|h||||||1fv|1eq|mo
+Αγριόλευκες|ch||||||1fu|1eq|mo
+Κλαουδάτου|ch||||||1g4|1eb|mo

@@ -1,0 +1,26 @@
+@gr_purgoi|39.0|26.3|gr|Πύργοι
+9 Μούσες|ah||||||1mz|1cu|o
+Daphnis & Chloe|h||||||1dv|1iz|o
+Erodios Hotel|h||||||1sf|160|o
+George Paradice|mh||||||1v1|10o|o
+Nitelli's Houses|ah||||||1s7|17f|o
+Pavlimari Studios|h|||Μυτιλήνη - Θερμή|||1c0|1l6|o
+Petrino|mh||||||17e|1pa|o
+studio Elena|ah||||||151|1rk|o
+Αίγηρος|h||||||1mo|1d5|o
+Αναστασία|h||||||1sr|16w|o
+Βοτσαλα|h|||Μυτιλήνη - Θερμή|||1dq|1js|o
+Γαλαζιο Αστερι 1|mo||||||1cn|1k7|o
+Γαλαζιο Αστερι 2|mo||||||1e5|1j6|o
+Οιωνός|h||||||1g1|1hw|o
+Παλατάκι|ah||||||1e9|1iy|o
+Πεταλίδι|ah||||||1kv|1fc|o
+Σκαραβαιος Ενοικ|mo||||||1c9|1kj|o
+Appartement touristique (nom non renseigné)|ap||||||1ec|1eu|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1nx|1ca|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1e8|1j6|mo
+Hôtel (nom non renseigné)|h||||||14d|1ru|mo
+Hôtel (nom non renseigné)|h||||||1cm|1le|mo
+Kanoni|ap||||||1cn|1km|mo
+Motel (nom non renseigné)|mo||||||1o5|1cf|mo
+Sonia studio|ap||||||1w3|zd|mo

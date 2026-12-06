@@ -1,0 +1,4 @@
+@gr_emporio|0|0|gr|Εμπόριο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αψης (apsis)|h|3|17|Εμποριο Κοζανης|500 05|||||1
+Βιλα Καστανοδασος (villa Kastanodassos)|h|2|12||500 05|||||1

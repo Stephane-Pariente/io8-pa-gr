@@ -1,0 +1,9 @@
+@gr_panorama|40.4|22.9|gr|Panorama
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Νεφελη (nepheli)|h|4|70|Κομνηνων 1|552 36|||||1
+Καζα Λα Μοντι (casa La Mondi)|h|2|53|Πανοραμα Γρεβενων|510 32|||||1
+Πανοραμα (panorama)|h|4|50|Αναληψεως 26|552 36|||||1
+Pefka Hotel|h||||||1gs|10v|o
+Πανόραμα|h|||Αναλήψεως 26|55236||1gi|103|o
+Σπίτι|mh||||||1f4|w3|o
+Chalet (nom non renseigné)|ch||||||1jo|1k0|mo

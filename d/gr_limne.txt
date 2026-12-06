@@ -1,0 +1,8 @@
+@gr_limne|0|0|gr|Λίμνη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καμινος Θερετρο (kaminos Resort)|h|4|32|Βορια Ρεμμα Λιμνης|340 05|||||1
+Λιμνη Εμπειρια (limni Experience)|h|4|29||340 05|||||1
+Εναλια Γη (enalia Gi)|h|3|20|Σηπιαδα Λιμνης|340 05|||||1
+Αμαλθεια (amalthia)|h|2|14||340 05|||||1
+Πλαζα (plaza)|h|2|6|Λιμνη Ευβοιας|340 05|||||1
+Διονυσος (dionyssos)|cp|2||Τ.θ. 185|490 83||||m|1

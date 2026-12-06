@@ -1,0 +1,8 @@
+@gr_elatokhori|0|0|gr|Ελατοχώρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πιεριων Μουσες (pierion's Muses)|h|2|29||601 00|||||1
+Μυθος (mythos)|h|3|21|Ελατοχωρι Πιεριας|601 00|||||1
+Νικελλη (nikeli)|h|3|19|Ελατοχωρι Πιεριας|601 00|||||1
+Ατριον Χαϊλαντ (atrion Highland)|h|3|16||601 00|||||1
+Βαελα Ινν (vaela Inn)|h|3|15|Ελατοχωρι Πιεριας|601 00|||||1
+Αλσηϊδες (alseides)|h|3|10||601 00|||||1

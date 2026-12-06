@@ -1,0 +1,13 @@
+@gr_magnesie|39.2|23.0|gr|Magnésie
+Villa Ton Rodon|h||10||||1gl|1cd|o
+12 Months Luxury Resort|h||||||1fr|1bj|o
+Aggelika Guesthouse|mh||||||1di|1iy|o
+Ellis|mh||||||1ea|1do|o
+Kleopatra's Guesthouse|mh||||||1ec|1ds|o
+Lost Unicorn|h||||||1ft|1cl|o
+Αρχοντικό Iris|mh||||||1el|1eb|o
+Αρχοντικό Νίκη|mh||||||1gr|1bt|o
+Ξενώνας Αγγελική|mh||||||1gn|1ac|o
+Damma Mia - Beach House|ap||||||1kr|1eb|mo
+Palia damouchari|ap|||Damouchari Mouresi Pélion|37012||1ko|1e2|mo
+Αγλαίδα|ap||||||1ie|1f0|mo

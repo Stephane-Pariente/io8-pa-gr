@@ -1,0 +1,4 @@
+@gr_khronia|0|0|gr|Χρόνια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αστρολαβος (astrolavos)|h|3|17|Χρονια Δ. Ελυμνιων Ευβοιας|340 05|||||1
+Ελυμνιον Ρηζορτ (elimnion Resort)|h|4|10||340 05|||||1

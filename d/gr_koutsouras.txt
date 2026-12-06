@@ -1,0 +1,4 @@
+@gr_koutsouras|0|0|gr|Κουτσουράς
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Νοτια Ακτη (south Coast)|h|3|82|Κουτσουρας Σητειας Λασηθιου Κρητης|720 55|||||1
+Παραλια Φοινικοδεδρο (palm Beach)|h|2|32|Κουτσουρας Σητ. Λασηθιου|720 55|||||1

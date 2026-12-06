@@ -1,0 +1,4 @@
+@gr_pisoderi|0|0|gr|Πισοδέρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μοδεστιος (modestios)|h|2|15|Πισοδερι Φλωρινας|530 76|||||1
+Δημητρης (dimitris)|h|1|12||530 76|||||1

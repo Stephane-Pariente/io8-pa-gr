@@ -1,0 +1,4 @@
+@gr_argassi|37.6|20.8|gr|Argassi
+Family inn|h||||||1a3|ws|o
+La sirena hotel|h||||||1a0|wt|o
+Locanda Hotel|h||||29100||1ac|x0|o

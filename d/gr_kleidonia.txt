@@ -1,0 +1,5 @@
+@gr_kleidonia|0|0|gr|Κλειδωνιά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+ΦΑΡΑΓΓΙ (TO FARAGHI (Voidomatis)|h|2|19|Κλειδωνια Κονιτσ.ιωαννιν.|441 00|||||1
+Το Χανι (to Hani)|h|3|16||450 00|||||1
+Σπυριδουλα (spyridoula)|h|2|8||441 00|||||1

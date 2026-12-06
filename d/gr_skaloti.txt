@@ -1,0 +1,38 @@
+@gr_skaloti|35.0|24.1|gr|Skaloti
+Blue Sky|h||||||1fu|zt|o
+Captain Tom|h||||||1h1|169|o
+Castello-Apartements|h||||||1fd|102|o
+Korakas Beach|h||||||1g7|1nk|o
+Liviko Apartments|h||||||1ff|zw|o
+Milos Apartements|h||||||1e9|10k|o
+Nikos & Anna|mh||||||1fh|1ki|o
+Ouzeri Corali|mh||||||1eg|109|o
+Panorama Katerina|h||||||1fo|1kv|o
+Polyrizos|h||||||1fr|1kh|o
+Saint George|h||||||1jd|1nz|o
+Stavris|h||||||1gr|x4|o
+Sunrise|h||||||1em|13d|o
+Taverna Galini Apartments|h||||||1e4|1ab|o
+Vatalos|mh||||||1ho|w5|o
+Virgin Mary|h||||||1fn|1ko|o
+Vrachos|h||||||1gj|xw|o
+Φλοίσβος|mh||||||1ec|10c|o
+Zorbas Rooms|ap||5||||1e5|1by|mo
+Aktaia|ap||||||1fr|1l2|mo
+Artemis Apartments|ap||||||1em|10x|mo
+Dolphin Apartments|ap||||||1fj|zx|mo
+Fata Morgana|ap||||||1f9|149|mo
+Flisvos Apartments|ap||||||1gq|xz|mo
+Golden Sun|ap||||||1fx|1kx|mo
+Kallicrates Village|ap||||||1hj|x9|mo
+Kleanthis Apartments|ap||||||1ge|1nt|mo
+Kritamos Beach Apartments|ap|3|||||1hl|vj|mo
+Livikon|ap||||||1fu|1l1|mo
+Monachus Monachus Apartments|ap||||||1fm|11p|mo
+Oasis|ap||||||1fr|1l9|mo
+Panórama|ap||||||1fq|1l4|mo
+Rodakino Βay|ap||||||1go|1nk|mo
+Rykinthos studios|ap||||||1gv|1nt|mo
+Santa Marina|ap||||||1fq|1le|mo
+Thalassines Villas|ap|4|||||1i3|wh|mo
+Παράδεισός|ap||||||1f4|13r|mo

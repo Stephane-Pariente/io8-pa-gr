@@ -1,0 +1,3 @@
+@gr_roustika|0|0|gr|Ρούστικα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αμπελος (abelos)|h|3|4||740 58|||||1

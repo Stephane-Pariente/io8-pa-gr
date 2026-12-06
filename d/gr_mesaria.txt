@@ -1,0 +1,13 @@
+@gr_mesaria|0|0|gr|Μεσαριά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Νους Σαντορινη (nous Santorini)|h|5|119|Μεσσαρια Θηρας|847 00|||||1
+Βολκανο Βιου (volcano View)|h|5|63|Μεσσαρια Θηρας|847 00|||||1
+Ντε Σολ Μπαι Καλντερα Κολεξιον (de Sol By Caldera Collection)|h|5|52||84700|||||1
+Λιλιουμ (lilium)|h|4|41||84700|||||1
+Καλμα (kalma)|h|3|38|Μεσαρια Θηρας|847 00|||||1
+Απειρον Μπλε Σαντορινη (apeiron Blue Santorini)|h|5|33|Μεσαρια|84700|||||1
+Αρτεμιδωρος (artemidoros)|h|2|29|Μεσσαρια Σαντορινης|847 00|||||1
+Καλλος Ιμαρ Μπουτικ Ξενοδοχειο (kallos Imar Boutique Hotel)|h|4|21||84700|||||1
+Ετζιαν Τζεμ (aegean Gem)|h|4|13||84700|||||1
+Ευκαλυπτος (eucalyptus)|h|2|12|Μεσσαρια Θηρας|847 00|||||1
+Μαρκεζινης Σουϊτες (markezinis Suites)|h|4|6|Μεσσαρια Θηρας|847 00|||||1

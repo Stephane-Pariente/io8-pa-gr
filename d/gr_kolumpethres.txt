@@ -1,0 +1,3 @@
+@gr_kolumpethres|0|0|gr|Κολυμπήθρες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πορτο Παρος (porto Paros)|h|4|131|Κολυμπηθρες Παρου|844 01|||||1

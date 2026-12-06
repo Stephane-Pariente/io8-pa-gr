@@ -1,0 +1,26 @@
+@gr_alinda|37.0|26.6|gr|Alinda
+Anni|h||||||15p|1s5|o
+Apalonia|h||||||29r|1aq|o
+Crithoni's Paradise Hotel|h||||||175|1vt|o
+Elpiniki|h|2||Alinda|85400||1bj|1u9|o
+Emerald Hotel|h||||||17l|1ut|o
+Filoxenia Studios|mh||||||13z|1zw|o
+Hotel Apartments Elena|h|2|||||18l|1t1|o
+Hotel Aphrodite|h||||||2am|19m|o
+Hotel Marilen, Alinda|h||||||18j|1sd|o
+Maleas Beach|h||||||1a9|1to|o
+Mira Mare Studios|h||||||29y|1bb|o
+Nikis Studios|h||||||16g|209|o
+Panorama Hotel|h||||||2ab|19h|o
+Panteli Beach Hotel|h||||85400||15q|20o|o
+Papafotis|mh||||||1a8|1ti|o
+Paradisso Studios|h|||ΒΡΟΜΟΛΙΘΟΣ Βρομολιθος, 854 00, Grecia|||14h|1zz|o
+Rena's Rooms|mh||||||2ag|19k|o
+Studio Poseidon|mh||||||2ae|19t|o
+Tonys beach Hotel|h||||||146|1zx|o
+Utopia Hôtel Appartments|h||||||17i|1uw|o
+Vromilithos apartments|mh||||||14u|205|o
+Αγρόκτημα Φλέα|mh|||'Αλινδα - Παρθένι|85400||19q|1t5|o
+Kori|ap||||||2aa|1at|mo
+Nefeli-Apartments|ap||||||17e|1v5|mo
+Sweet Breeze|ap|||Em. Valsami 15|85400||17p|1x4|mo

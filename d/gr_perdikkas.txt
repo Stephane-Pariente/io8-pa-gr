@@ -1,0 +1,3 @@
+@gr_perdikkas|0|0|gr|Περδίκκας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ιωαννου Ριζορτ (ioannou Resort Hotel)|h|3|28|3 Χλμ.π.ε.ο.πτολ.-φλωριν.|502 00|||||1

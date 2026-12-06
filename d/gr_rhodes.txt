@@ -1,0 +1,52 @@
+@gr_rhodes|36.2|28.1|gr|Rhodes
+Manousos City Hotel|h|5|416|Γεωργίου Λέοντος|85100||1xy|wo|o
+Arte Hotel|h||142|Απολλωνίου Αμερικής 35|85131||1x0|w2|o
+Aria di Rodi|h||5|Τιμοκρέοντος 22|85131||1vn|y9|o
+Hotel Ellique|h|4|4|Ανδρόνικου 12|85100||1v9|yu|o
+4 brothers|h||||||1xw|we|o
+Adonis (closed)|h||||||1y5|y5|o
+Africa|h|||Αλεξάνδρου Διάκου|85100||1xb|wg|o
+Allegory|h||||||1va|yg|o
+Artemis Studios|h||||85100||1h3|xq|o
+Astron Hotel|h||||||1y3|y0|o
+Atlantis City Hotel|h|||Ίωνος Δραγούμη 29|85100||1xm|xb|o
+Best Western Hotel Plaza|h|||Ιερού Λόχου 7|85100||1xm|y1|o
+Blue Sky City Beach|h|4|||||1xb|wa|o
+Butterfly|h|||Ammochostou|85100||1x7|x9|o
+El Greco|h||||||1xw|y2|o
+Elakati Luxury Boutique Hotel|h||||||1x2|xh|o
+Esperia City|h|||Γεωργίου Γρίβα 7|85100||1y2|x8|o
+Europa|h||||||1xj|wf|o
+Four Season|h||||||1xz|wg|o
+Hotel Ambassador|h|||Νικηφορου Μανδηλαρα|85100||1y0|ww|o
+Hotel Athineon|h|||Βύρωνος|85100||1uo|10z|o
+Hotel Helena|h|2||Γεωργίου Γρίβα 78|85100||1xw|wv|o
+Hotel SIlvia|h||||||1ui|10n|o
+Klimt guest house|h||||||1vh|yy|o
+Krinis Apartments|h|||Griva 9|85100||1y2|x5|o
+Lefka|h|||Canada in kokidi Str. 4|||1u0|11b|o
+Marco Polo Manison|h|||Ag. Fanuriu 42|85100||1vg|yy|o
+Mercure Rhodes Alexia Hotel & Spa|h|||Οδός Ορφανίδου 54|85100||1y2|wo|o
+Midgard Suites|h|4||Αλεξανδρίδου 34|85131||1vm|y5|o
+Mimosa suites|h||||||1xw|y0|o
+Mitsis Grand|h||||||1y9|wx|o
+Mitsis Petit Palais|h|||Griva|85100||1ya|xe|o
+Nafsika|h|||Παροδιακού Συλλόγου Αμερικής 8|85100||1x7|w5|o
+October hotel|h|||28ης Οκτωβριου|85100||1xg|x3|o
+Olympos|h||||||1vd|yx|o
+Parthenon|h||||||1x7|wf|o
+Pearl|h||||||1y0|x5|o
+Phaedra|h||||||1wr|w5|o
+Rhodos Horizon City|h|||Αμερικης|85100||1xz|y5|o
+S. Nikolis' Hotel Apartments and Honeymoon Suites|h|||Hippodamou Street 61|85100||1v2|yi|o
+STAY Hostel Rhodes|ah|||Lochagou Fanouraki 19-21|||1xa|xi|o
+Semiramis City Hotel|h|||I.Metaxa|85100||1wu|w8|o
+Svea|h||||||1xz|wz|o
+Vassilia|h||||||1y1|wu|o
+Venus - Afroditi Hotel|h|||Νικηφορου Μανδηλαρα 50|85100||1y3|wx|o
+Antifanous Apartments|ap|||Αντιφάνους 5|85100||1v9|yf|mo
+Flat to Let|ap|||Ίππαρχου 3|||1w2|yt|mo
+George&Alexandra's Apartment|ap|||Ιπποδάμου|||1vg|yk|mo
+Georgia Old Town Apartments|ap|||Alexandridou 8|85100||1vg|y3|mo
+Hôtel (nom non renseigné)|h||||||1v3|yn|mo
+Hôtel (nom non renseigné)|h||||||1xi|xj|mo

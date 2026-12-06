@@ -1,0 +1,62 @@
+@gr_kardamena|36.6|27.0|gr|kardamena
+Agrellis Apartments|h||||||1fz|14e|o
+Akti Beach Hotel|h||||||1mf|1bf|o
+Akti Club Hotel|h|||Καρδαμαινα|85302||1mn|1bj|o
+Amfis|h||||||1f3|13w|o
+Andavis|h||||||1fx|14h|o
+Argiri Hotel|h||||||1dp|12y|o
+Asteras Resort|h||||||1i9|160|o
+Captain Sun|h||||||1g5|14v|o
+Cleopatra Kris Mari Hotel|h||||||1fw|14z|o
+Cleopatra Superior Hotel|h||||||1g4|150|o
+Daphne Apartments Blue Pool|h||||||1f8|144|o
+Elga|h|||Sokratous|||1f4|137|o
+Evripides Village Beach Hotel|h||||||1lm|19e|o
+Fania 2|mh||||||1dg|12r|o
+Grand Blue Beach Hotel|h||||||1cz|110|o
+Kalimera Mare|h||||||1lw|1ao|o
+Kallisti Apartments|h||||||1f4|13z|o
+Kaloxenia|h||||||1f0|137|o
+Karmelina|h||||||1f2|134|o
+Kyma Rooms & Suites|h||||||1fu|158|o
+Lydia Apartments|h|||I. Kanari|||1f3|146|o
+Mamouzelos Hotel Apartments|ap||||||1g0|14m|o
+Mikri Poli|h|4|||||1cf|115|o
+Mitsis Blue Domes|h|5|||||1nl|1dk|o
+Mitsis Family Village|h|4|||||1nf|1ex|o
+Mitsis Norida Beach|h|4|||||1n6|1e2|o
+Mitsis Summer Palace|h|4|||||1n1|1ff|o
+Nissia & Kamares|h||||||1ej|132|o
+Origin|h||||||1en|13c|o
+Paraschos Studios|h||||||1ev|12q|o
+Seva|h||||||1en|133|o
+Sovereign Beach Hotel|h||||85302||1j2|173|o
+Stefanos Apartments|h|||Δωδεκανήσου|||1fe|13y|o
+Sweet Kalimera|h||||||1li|1aq|o
+Valynakis Beach Hotel|h||||||1dx|13b|o
+Vergina|h||||||1f6|140|o
+Villa Maria|h|||Πυλί - Καρδάμαινα|||1gb|14g|o
+ladikos beach|h||||||1g1|15e|o
+nikos 2|h||||||1h2|14q|o
+valynakis beach island hotel|h||||||1dx|13b|o
+Ζouboulia|h|||Δωδεκανήσου|||1en|13i|o
+Ινω|h||||||1g5|14l|o
+Μina Studios|h|||I. Kanari|||1f2|145|o
+Μαρθα Και Μαρια|h|||Δημοσθενους|||1gq|14v|o
+Angelikh Studio|ap||||||1er|134|mo
+Anna Maria Apartments|ap||||||1g4|14t|mo
+Annoula Studios|ap||||||1fp|150|mo
+Appartement touristique (nom non renseigné)|ap||||||1m8|1ce|mo
+George's Studios Apartments|ap||||||1f6|13v|mo
+Hariklia Studios Apartments|ap||||||1fb|13r|mo
+Hôtel (nom non renseigné)|h||||||1ei|132|mo
+Hôtel (nom non renseigné)|h||||||1g1|14l|mo
+Ilias Studios|ap||||||1g6|14f|mo
+Iris Studios|ap||||||1f3|13x|mo
+Kardamena Holidays Apartments|ap||||||1fw|14l|mo
+Kodessa Studios|ap||||||1ex|130|mo
+Kool Pool Apartments|ap||||||1ff|13e|mo
+Philipos Studios And Apartments|ap||||||1g5|15d|mo
+Pillbox Seafront Studios & Apartments|ap||||||1g0|15c|mo
+Αμαlthia Apartments|ap||||||1g1|14r|mo
+Νικος Studios|ap||||||1g2|14o|mo

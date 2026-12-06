@@ -1,0 +1,4 @@
+@gr_koutsoupia|39.7|22.7|gr|Κουτσουπιά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μπεμπης (bebis)|h|3|11||40003|||||1
+Bebis Hotel|h||||||wz|uf|o

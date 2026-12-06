@@ -1,0 +1,7 @@
+@gr_anaxosskoutarou|0|0|gr|Άναξος Σκουτάρου
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χριστινας Γκαρντεν (christina's Garden)|h|2|34||81109|||||1
+Αναξος (anaxos)|h|3|33|Αναξος Σκουταρος Λεσβου|811 09|||||1
+Χαρις (harris)|h|3|14||811 09|||||1
+Πλαζα (plaza)|h|3|12||811 09|||||1
+Χαλκιωτης Ξενοδοχειο & Διαμερισματα (halkiotis Hotel& Apartments)|h|3|12||81109|||||1

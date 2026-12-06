@@ -1,0 +1,19 @@
+@gr_ormospanagias|40.1|23.6|gr|Όρμος Παναγίας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αγγελος (angelos)|h|2|40|Ορμος Παναγιας Σιθωνιας Χαλκιδικης|630 78|||||1
+Πορτο Μπραβα (porto Brava)|h|3|30||63078|||||1
+Αυρα (avra)|h|3|19|Ορμος Παναγ.αγ.νικ.χαλκιδ|630 78|||||1
+Αλεξανδρος (alexandros)|h|2|13|Ορμος Παναγ.αγ.νικ.χαλ/κη|630 78|||||1
+Γιαννελης (yannelis)|h|1|13||630 78|||||1
+Ammouda Villas|h||||||149|y2|o
+Antigoni Beach|h||||63078||12w|yu|o
+Barbagianis|mh||||63078||11t|10i|o
+House Maria|h||||63078||12f|yz|o
+Meltemi|h||||63078||12t|yx|o
+Βίλλα Μαίρη|mh||||||13l|x6|o
+Acrotel Porto Brava Luxury Villas|ap||||||117|10f|mo
+Hôtel (nom non renseigné)|h||||63078||11l|107|mo
+Hôtel (nom non renseigné)|h||||63078||149|y2|mo
+Hôtel (nom non renseigné)|h||||63078||130|yw|mo
+Hôtel (nom non renseigné)|h||||63078||116|10k|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||11o|108|mo

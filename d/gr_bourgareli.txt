@@ -1,0 +1,4 @@
+@gr_bourgareli|0|0|gr|Βουργαρέλι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ρουιστα Τζουμερκα (rouista Tzoumerka)|h|3|19||47045|||||1
+Γαληνη (galini)|h|2|17||470 45|||||1

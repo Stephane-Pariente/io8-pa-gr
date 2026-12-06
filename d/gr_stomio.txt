@@ -1,0 +1,7 @@
+@gr_stomio|0|0|gr|Στόμιο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βλασσης (vlassis)|h|3|39|Στομιο Λαρισας|400 07|||||1
+Μελαθρο Μαγναυρας (melathron Magnavras)|h|2|27|Στομιο Λαρισης|400 07|||||1
+Δερβενι Γεωργιαδης (derveni-georgiades)|h|2|12||200 09|||||1
+Πανοραμα (panorama)|h|3|12|Στομιο Λαρισας|400 07|||||1
+Καμπινγκ Στομιο (camping Stomio)|cp|1|||40007||||m|1

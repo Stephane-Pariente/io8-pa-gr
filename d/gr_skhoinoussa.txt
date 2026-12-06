@@ -1,0 +1,23 @@
+@gr_skhoinoussa|36.7|25.3|gr|Σχοινούσσα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ηλιοβασιλεμα (iliovassilema)|h|2|29|Σχοινουσα Κυκλαδων|843 00|||||1
+Alexandras Rooms|mh||||||182|1b6|o
+Anatoli studios|h||||||18u|1st|o
+Archipelagos|h||||||1ab|1om|o
+Dimitris|h||||||18a|1bb|o
+Grispos Villas|h||||||1aa|1nx|o
+Iliovasilema|h||||||1be|1oe|o
+Isavella's Apartment|mh||||||18b|1sm|o
+Lioliou Beach Hotel|h||||||17t|1tp|o
+Marias Studios|mh||||||181|1b5|o
+Martin's Rooms|mh||||||161|1bs|o
+Mersini|mh||||||1bl|1mw|o
+Notos studios|h||||||198|1qk|o
+Shinoussa guesthouse|h||||||18z|1ql|o
+Tholari studios|h||||||196|1pk|o
+Άιλουρος Hotel|ap||||84300||1bi|1of|o
+Χαραμα|h||||||1e8|1on|o
+Hôtel (nom non renseigné)|h||||||17u|1tp|mo
+Meltemi|ap||||||1b4|1p4|mo
+Provaloma|ap||||||1c9|1p8|mo
+Άνεση|ap||||||1b2|1oy|mo

@@ -1,0 +1,21 @@
+@gr_limenas|40.6|24.5|gr|Limenas
+Iliomagic Luxury Suites|h||14||||1cp|1i7|o
+Akrokeramon Accommodation|h||||||1d2|1ht|o
+Chrisa Hotel|h||||64004||1co|1io|o
+Makryammos|h|5|||||1bc|1qi|o
+Mermaid|h||||||1ci|1ke|o
+Studios Anais|h||||||1cn|1kg|o
+Studios Evridiki|h||||||1cr|1jp|o
+Studios Paradise|h||||||1cm|1ki|o
+Thassian Villas|h|3|||||1c4|1gz|o
+Villa Pipini|h||||||1ct|1kk|o
+Ioli Apartments|ap||13||||1cl|1kk|mo
+ANTHOS Apartments|ap||||64002||1ch|1lo|mo
+Maryan|ch||||||1ci|1i7|mo
+Motel (nom non renseigné)|mo||||||1ci|1m9|mo
+Sirens Fresh|ap||||||1cl|1ic|mo
+Villa Dafni Studios & Apartment|ap||||||1cf|1ik|mo
+Villa Morfeas|ap||||||1e0|1ey|mo
+Villa Moschoula|ap||||||1cr|1jf|mo
+Villa Nisteri|ap||||||1ea|1ey|mo
+Villa roxani|ap||||||1cx|1hr|mo

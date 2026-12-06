@@ -1,0 +1,38 @@
+@gr_demetsana|37.4|21.4|gr|Δημητσάνα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Manna|h|5|32||||26p|5hg|o
+Κουστενης Χωριο (koustenis Village)|h|3|32||220 07|||||1
+Νεριδα (nerida)|h|3|20||22007|||||1
+Μπαρουτομυλος (barutomilos)|h|3|17||22007|||||1
+Τευθις (tefthis)|h|2|15||220 07|||||1
+Καζας (kazas)|h|3|12||220 07|||||1
+Μικρη Αρκτος (mikri Arktos)|h|3|12||22007||g7a|12v||1
+Αρχοντικο Δεληγιαννη (archontiko Deligianni)|h|4|9|Δημητσανα Αρκαδιας|220 07|||||1
+Μεθεξις (methexis)|h|3|7|Καλλιθεα|220 07|||||1
+Πέτρινος Πύργος|mh||7||||2cy|5dm|o
+Δεσποτικον (despotikon)|h|3|5|Δημητσανα Αρκαδιας|220 07|||||1
+Ξενωνας Καζακου (xenonas Kazakou)|h|4|5|Δημητσανα Αρκαδιας|220 07|||||1
+Προσεληνος (proselinos)|h|2|5|Δημητσανα|220 07|||||1
+Λουσιου Νυμφες (loussiou Nymfes)|h|3|4|Δημητσανα|220 07|||||1
+Ξενωνας Θεονυμφη (theonimfi)|h|4|4|Δημητσανα Αρκαδιας|220 07|||||1
+Amanites Guesthouse|h||||||1ib|4y5|o
+Andreas sofis Guesthouse|mh||||||1mm|4y8|o
+Casagli luxury suites|h||||||1i6|4xp|o
+Enastron|h||||||1ia|4xr|o
+Guesthouse ΧΡΥΣΑ|mh||||||1ie|4y5|o
+Koustenis|h||||||1fq|4z6|o
+Koustenis Village|h||||||1fp|4z9|o
+Lagadia 4 Seasons Hotel|h||||||269|4uv|o
+Nema|h||||||1if|4xl|o
+Nerida|h||||||1ic|4wp|o
+Orizontes|mh||||||1ie|4x3|o
+Proselinos Guesthouse|h||||||1ij|4xf|o
+Έλοβα|mh||||||1h7|4v7|o
+Δήμητρα|h||||||1jc|4c2|o
+Δημητσάνας Τόπος,|mh||||||1ig|4yf|o
+Εν Δημητσάνη|h||||22007||1j5|4y0|o
+Θέα Βαλτεσινίκου|mh||||||2df|5db|o
+Θεισόα|h||||22007||1tj|5ao|o
+Ορεάδες|h||||||g78|12t|o
+Filoxenia Studios|ap||||||1xl|5jr|mo
+Kazas Luxury Apartment|ap||||||1ib|4xm|mo

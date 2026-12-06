@@ -1,0 +1,6 @@
+@gr_karabostases|0|0|gr|Καραβοστάσης
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ανεμη (anemi)|h|5|44|Καραβοστασι Φολεγανδρου|840 11|||||1
+Βραχος (vrachos)|h|3|28||840 11|||||1
+Βαρδια Μπει (vardia Bay)|h|3|20|Καραβοστασι-φολεγανδρος|840 11|||||1
+Το Αστερι Του Αιγαιου (to Asteri Tou Egeou)|h|3|15||840 11|||||1

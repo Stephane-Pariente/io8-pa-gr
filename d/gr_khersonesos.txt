@@ -1,0 +1,25 @@
+@gr_khersonesos|35.2|25.2|gr|Χερσόνησος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λυττος (lyttos)|h|5|1050|Ανισσαρας|700 14|||||1
+Κρετα Μαρις (creta Maris)|h|5|547|Χερσονησος Ηρακλειου|700 14|||||1
+Δε Βιλλατζ Χαιτς Γκολφ Ριζορτ (the Village Heights Golf Resorts)|h|5|416|Ανω Χερσονησος Κρητης|700 14|||||1
+Λαγκουνα Ρεσορτ (laguna Resort)|h|5|351|Παναγια Ανισσαρα|700 14|||||1
+Χωριο Σεμιραμις (semiramis Village)|h|4|189|Δραπανο Χερσονησου Ηρακλ.|700 14|||||1
+Πριγκιπισσα Νανα (nana Princess)|h|5|116|Δραπανος Τθ 20|70014|||||1
+Αγιος Κωνσταντινος Iv (st. Constantin Iv)|h|4|67||70014|||||1
+Παραλια Αιολος (aeolos Beach)|h|3|63|Χερσονησος|70007|||||1
+Ανεσις Μπλου Χοτελ (anesis Blue Hotel)|h|2|50|Κασσαβετη Χερσονησου|700 14|||||1
+Βιλατζιο (villaggio)|h|4|40||70014|||||1
+Ωραια Θεα-μπελα Βιστα (bella Vista)|h|4|38|Ταχ.θυριδα 2235|700 14|||||1
+Κρητικη Γαλαζια Ακτη (cretan Blue Beach)|h|4|31||70014|||||1
+Σωσω-αναστασια Σταρ (soso-anastasia Star)|h|4|30|Μπουμπουλινας 5|70014|||||1
+Αγιος Αντωνιος (san Antonio)|h|4|29|Ελευθεριου Βενιζελου 137|70014|||||1
+Λουναρ (lunar)|h|4|11||70014|||||1
+Σπιτι Του Ενετου (casa Di Veneto)|h|4|6|Ανω Χερσονησος|700 14|||||1
+Chrysalis Apartments|h||||||10i|1f3|o
+Evalia Apartments|h|4|||70014||105|1c5|o
+Heraklion Diving Center|mh||||||101|1ft|o
+Hersonissos Maris|h|4|||||zo|1fq|o
+Hersonissos Village|h|||Solomou 12|700 14||zo|1es|o
+Dream View Villa Hersonissos|ap|||Ionias|70014||yf|1ej|mo
+Marilena Hersonissos Apartments|ap||||||y9|1ei|mo

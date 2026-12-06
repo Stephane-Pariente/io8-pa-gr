@@ -1,0 +1,3 @@
+@gr_kharamida|0|0|gr|Χαραμίδα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γαλαζιος Κολπος (blue Bay)|h|2|18|Χαραμιδα Λουτρων Λεσβου|811 00|||||1

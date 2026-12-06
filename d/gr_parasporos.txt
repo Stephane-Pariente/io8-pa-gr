@@ -1,0 +1,4 @@
+@gr_parasporos|0|0|gr|Παράσπορος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Υρια (yria)|h|5|60|Παρασπορος Παρου|844 00|||||1
+Μινοις Βιλλατζ (minois Village)|h|5|57||844 00|||||1

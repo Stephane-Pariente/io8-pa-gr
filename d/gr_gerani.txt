@@ -1,0 +1,34 @@
+@gr_gerani|35.4|23.7|gr|Γεράνι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καλντερα Ακτη Κρητικος Παραδεισος (caldera Creta Paradise Beach)|h|4|346|Γερανι Κυδωνιας Χανιων|731 00|||||1
+Ακτη Καλντερα (caldera Beach)|h|4|277|Γερανι Χανιων|731 00|||||1
+Μιριον Μπιτς Ριζορτ (myrion Beach Resort)|h|5|112||73014|||||1
+Καμαρι Γκαρντεν (camari Garden)|h|3|106|Νεβελο Γερανιου Ρεθυμνου|741 00|||||1
+Ακτη Λητω (lito Beach)|h|3|84|Γερανι Χανιων|731 00|||||1
+Ασημενια Ακτη (silver Beach)|h|4|84|Γερανι Κυδ. Χανιων|731 00|||||1
+Οιανθεια (ianthia)|h|3|71|Γερανι Χανιων|731 00|||||1
+Ακτη Κωστακης (kostakis Beach)|h|2|52||731 00|||||1
+Αλφα (alfa)|h|2|50|Κατω Γερανι Κυδων.χανιων|730 14|||||1
+Βαγια Μαρε (vagia Mare)|h|2|44|Γερανι Κυδωνιας Χανιων|731 00|||||1
+Βενους (venus)|h|3|39||731 00|||||1
+Ακτη Καρεττα (caretta Beach)|h|2|31|Γερανι Κυδων.χανιων|731 00|||||1
+Πρωιμος Αρτς Γερανι (proimos Apts. Gerani)|h|2|22||731 00|||||1
+Μα-τζι (ma-gi)|h|2|16||730 14|||||1
+Atlantica|h||||||xd|1fc|o
+Atlantica|h||||||wu|1f8|o
+Atlantika|h|||Γεράνι - Μανολιόπουλο|73014||x7|1fd|o
+Caldera|h||||||wu|1fi|o
+Caldera|h||||||xc|1fr|o
+Caretta Beach|h||||||xs|1bt|o
+Chrisselen|h||||||wr|1hi|o
+Creta Sun Hotel|h||||||x0|1ga|o
+Hippokratis Apartments|h||||||xo|1bm|o
+Kostakis Beach Hotel|h||||||xt|1bz|o
+Lito|h||||||xg|1en|o
+Lito Beach|h||||||x9|1ek|o
+Vagia Mare|h||||||x0|1f0|o
+Baladinos|ap||||||wx|1gi|mo
+Baladinos Apartments|ap||||||xe|1gl|mo
+Proimos apartments|ap||||||xc|1cn|mo
+Tassos Cottages|ch||||||xc|1do|mo
+Viaros Apts|ap||||||xv|1cn|mo

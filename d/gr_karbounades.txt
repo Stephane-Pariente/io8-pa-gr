@@ -1,0 +1,3 @@
+@gr_karbounades|0|0|gr|Καρβουνάδες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σελεστια (celestia)|h|4|12|Κεραμωτο|801 00|||||1

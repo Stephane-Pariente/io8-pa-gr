@@ -1,0 +1,58 @@
+@gr_methumna|39.2|26.0|gr|Μήθυμνα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ηλιοχαραμα Θερετρο (sunrise Resort)|h|5|120|Μηθυμνα Λεσβου|811 08|||||1
+Δελφινια 1 (delfinia I)|h|5|115|Μηθυμνα Λεσβου|811 08|||||1
+Πανσεληνος (panselinos)|h|3|94|Μηθυμνα Λεσβου (εφταλου)|811 00|||||1
+Βιβα Μαρε (viva Mare)|h|4|76|Μηθυμνα Λεσβου|811 08|||||1
+Αιολις (aeolis)|h|3|71|Μηθυμνα Λεσβου (εφταλου)|811 08|||||1
+Αφροδιτη (aphrodite)|h|4|53|Μηθυμνα Λεσβου|811 08|||||1
+Ελαιοτριβειο (olive Press)|h|3|49|Μηθυμνα Λεσβου|811 08|||||1
+Μαριλενα (marilena)|h|3|49|Μηθυμνα Λεσβου|811 08|||||1
+Μαριανθη Παρανταϊζ Μολυβος (marianthi Paradise Molivos)|h|2|46||81108|||||1
+Μερακι (meraki)|h|3|44||811 08|||||1
+Εφταλου (eftalou)|h|2|43|Μηθυμνα Λεσβου|811 08|||||1
+Τσιπουρι (tsipouri)|h|3|42||81108|||||1
+Αμφιτριτη (amfitriti)|h|3|33|Μηθυμνα Λεσβου|811 08|||||1
+Ακτη (akti)|h|3|30|Φαρος Μολυβου Λεσβου|811 08|||||1
+Μολυβος 1 (molyvos I)|h|3|30|Μηθυμνα Λεσβου|811 08|||||1
+Ιρις (iris)|h|1|22||811 08|||||1
+Αγγελοι (angels)|h|4|20||81100|||||1
+Αδωνις (adonis)|h|2|20|Μηθυμνα Λεσβου|811 08|||||1
+Ελαιοτριβειο Ιι (olive Press Ii)|h|3|17|Μηθυμνα Λεσβου|811 08|||||1
+Πετρινο Ξενοδοχειο Μολυβος (petrino Hotel Molyvos)|h|2|16|Μηθυμνα Λεσβου|811 08|||||1
+Θαλασσιο Αλογο (sea Horse)|h|2|13|Μηθυμνα Λεσβου|811 08|||||1
+Ερμης (hermes)|h|2|10|Μηθυμνα Λεσβου|811 08|||||1
+Ποσειδων (poseidon)|h|2|8||811 08|||||1
+Akti Hotel|h||||||1ch|1fa|o
+Angels|h||||||1cu|1h1|o
+Aphrodite|h||||||1cr|1f0|o
+Arion|h||||||18k|1cy|o
+Belvedere Lesvos|h||||||1c1|1h5|o
+Delfinia Hotel & Bungalows|h||||81108||17x|1d4|o
+Diamanti|mh||||||1ak|1fm|o
+Eryphilli Apartments|h||||||1at|1gp|o
+Gorgona Hotel|h||||||1c5|1gy|o
+Hotel Eftalou|h||||||1db|1n1|o
+Hotel Eftalou (CLOSED)|h||||||1c0|1ig|o
+Marianthi Paradise|h||||||17c|1fe|o
+Marilena|h||||||16q|1gs|o
+Mileja Inselgarten|h||||||176|1ec|o
+Molivos Castle Apartments|mh||||||155|1d2|o
+Molivos View Studios|h||||||17p|1f3|o
+Moongarden Village|h||||||17l|1dk|o
+Panselinos|h||||||1ch|1jo|o
+Sappho House|ah||||||1cu|1fd|o
+Sunrise Resort Hotel|h||||||1bo|1hw|o
+Viva Mare|h||||||1c5|1i4|o
+1 / 10|ap||||||15t|1ci|mo
+2 / 20|ap||||||15u|1cg|mo
+3 / 30|ap||||||15v|1ch|mo
+4 / 40|ap||||||15u|1cj|mo
+5 / 50|ap||||||15s|1cn|mo
+6 / 60|ap||||||15r|1co|mo
+7 / 70|ap||||||15s|1cq|mo
+8 / 80|ap||||||15t|1co|mo
+Appartement touristique (nom non renseigné)|ap||||||15p|1cz|mo
+Molyvos Castle Apartments|ap||||81108||15a|1cx|mo
+Molyvos Castle Villas|ap||||81108||15t|1cl|mo
+Orfeas|ap||||81108||1bq|1g1|mo

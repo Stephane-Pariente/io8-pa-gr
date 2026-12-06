@@ -1,0 +1,12 @@
+@gr_sphakaki|0|0|gr|Σφακάκι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λευκη Ελια Ελιτ Ρεθυμνο (white Olive Elite Rethymno)|h|5|70||741 00|||||1
+Εκαβη Μπητς (ekavi Beach)|h|4|59|Σφακακι Παγκαλοχ.ρεθυμνου|741 00|||||1
+Ακτη Δαιδαλος (dedalos Beach)|h|3|58|Σφακακι Ρεθυμνου|741 00|||||1
+Ακτη Κρινη (krini Beach)|h|2|54||741 00|||||1
+Αλκυονις (alkionis)|h|2|43||741 00|||||1
+Ραδαμανθυς (radamanthys)|h|2|37|Σφακακι Παγκαλοχωριου Ρεθυμνου|741 00|||||1
+Χρησαννα (chrisanna)|h|2|30||741 00|||||1
+Ακτη Δαναος (danaos Beach)|h|3|19|Ταχ.θυριδα: 5028|741 00|||||1
+Ακτη Σοφια (sofia Beach)|h|2|18||741 00|||||1
+Γκρεης (grace)|h|1|17||741 00|||||1

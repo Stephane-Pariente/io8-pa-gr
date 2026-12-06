@@ -1,0 +1,3 @@
+@gr_aegina|37.6|23.3|gr|Aegina
+Hotel Miranta|h||||||13a|10l|o
+The Pink House|h|||Agias Irinis 0|180 10||100|13b|o

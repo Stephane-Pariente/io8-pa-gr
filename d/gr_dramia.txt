@@ -1,0 +1,6 @@
+@gr_dramia|0|0|gr|Δράμια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Υδραμις Παλατι (hydramis Palace)|h|5|213||730 07|||||1
+Πεπερ Σε Κλαμπ Χοτελ (pepper Sea Club Hotel)|h|5|95|Δραμια Αποκορωνου Χανιων|730 07|||||1
+Μαρι (mari)|h|4|78|Δραμια Αποκορωνου Χανια|730 07|||||1
+Κιμπτον Λα Μερ Ριζορτ- Κρητης (kimpton La Mer Resort- Crete)|h|5|76|Δραμια Αποκωρονου Χανιων|730 07|||||1

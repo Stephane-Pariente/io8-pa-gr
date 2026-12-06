@@ -1,0 +1,16 @@
+@gr_kouphonesia|36.8|25.4|gr|Κουφονήσια
+Keros Art Hotel|h||23||||10r|1jt|o
+Aeolos Hotel|h||||||10u|1l5|o
+Alkyonides|mh||||||118|1i9|o
+Koufonissia Hotel|h|4|||||11a|1kn|o
+Niriides|mh||||||11d|1kg|o
+Onap|mo||||||10r|1i8|o
+Rossetos|h||||||10q|1jy|o
+Villa Maria Vekri|mh||||||11e|1k5|o
+Αιγαίον|h||||||10m|1k0|o
+Ανατολη|mh||||||10m|1kq|o
+Iliovasilema Studios|ap||||||12m|1id|mo
+Margarita's studios|ap||||||10t|1jz|mo
+Veggera|ap||||||10t|1jc|mo
+Βίλα Όστρια|ap||||84300||10s|1kv|mo
+Σελήνη Rooms|ap||||||10y|1jv|mo

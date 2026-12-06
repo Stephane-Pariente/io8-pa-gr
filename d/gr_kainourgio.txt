@@ -1,0 +1,3 @@
+@gr_kainourgio|0|0|gr|Καινούργιο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κτημα Καρασσου (ktima Karassou)|h|3|6|Παραλια|350 09|||||1

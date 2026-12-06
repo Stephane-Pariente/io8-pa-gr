@@ -1,0 +1,4 @@
+@gr_kranidi|0|0|gr|Κρανίδι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ερμιονιδα (hermionida)|h|2|27|Κρανιδι Ερμιονιδος|213 00|||||1
+Αμανζοε Μπητς Κλαμπ (amanzoe Beach Club)|h|4|4||213 00|||||1

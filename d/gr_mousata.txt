@@ -1,0 +1,4 @@
+@gr_mousata|0|0|gr|Μουσάτα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Τραπεζακι (trapezaki Bay)|h|2|33|Μουσατα Κεφαλληνιας|280 83|||||1
+Λυγιες (lygies)|h|2|11||28100|||||1

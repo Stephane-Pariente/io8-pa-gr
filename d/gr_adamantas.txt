@@ -1,0 +1,83 @@
+@gr_adamantas|36.5|24.3|gr|Αδάμαντας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Λαγκαδα (lagada Beach)|h|2|90|Αδαμας Μηλου|848 01|||||1
+Σαντα Μαρια (santa Maria)|h|4|47|Αδαμας Μηλου|848 01|||||1
+Μηλος (milos)|h|2|31|Αδαμας Μηλου|848 01|||||1
+Ελιας Μολος (olea Bay)|h|4|27||848 00|||||1
+Δελφινι (delfini)|h|1|24|Αδαμας Μηλου|848 01|||||1
+Καπεταν Γεωργαντας (captain Georgantas)|h|2|24|Αδαμας Μηλου|848 01|||||1
+Αφροδιτη Της Μηλου (aphrodite Of Milos)|h|2|23|Αδαμας Μηλου|848 01|||||1
+Γιαννης (giannis)|h|1|23||848 00|||||1
+Αγναντι (agnadi)|h|2|20||848 00|||||1
+Ανεζινα (anezina)|h|2|17||848 01|||||1
+Κοραλι (corali)|h|2|15|Αδαμας Μηλου|848 01|||||1
+Σεμιραμις (semiramis)|h|1|15|Αδαμας Μηλου|848 00|||||1
+Ελενη (eleni)|h|2|14|Αδαμας Μηλου|848 01|||||1
+Οστρια (ostria)|h|3|14||848 00|||||1
+Φιλοξενια (filoxenia)|h|2|14|Αδαμας Μηλου|848 01|||||1
+Μελτεμι (meltemi)|h|2|13|Αδαμας Μηλου|848 01|||||1
+Αιολις (aeolis)|h|2|12|Αδαμας Μηλου|848 01|||||1
+Ηλιας (ilias)|h|3|12|Αδαμας Μηλου|848 00|||||1
+Αδαμας (adamas)|h|2|10||848 00|||||1
+Αρκοσολιουμ Σουιτες (arcosolium Suites)|h|3|10||84800|||||1
+Ιπποκαμπος (hippocambus)|h|1|10||848 01|||||1
+Γεωργαντας (georgantas)|h|1|9|Αδαμας Μηλου|848 01|||||1
+Ρηγας (rigas)|h|2|9|Νεοχωρι-αδαμας Μηλου|848 01|||||1
+Θαλασσιτρα (thalassitra)|h|3|8|Χωραϊτικα|848 01|||||1
+Διονυσης (dionyssis)|h|1|7|Αδαμας Μηλου|848 01|||||1
+Afrodite Studios & Apartments|mh||||||1rq|16e|o
+Alexandros Village|mh||||84801||1t8|13b|o
+Aqualis|h||||||1rd|14u|o
+Astera studio|mh|||Adamantas,Milos,Kyklados|84801||1ra|14e|o
+Casa del Tramonto|mh||||||1qc|1et|o
+Christina Rooms|mh||||||1qp|17g|o
+Christos Makrinos Rooms|h||||||1qq|13z|o
+Chronis|h||||||1qz|14w|o
+Fantasy Rooms|mh||||||1sb|14s|o
+Filoxenia|h||||||1rb|14a|o
+Giannoulis Apartments Hotel|h||||||1re|14t|o
+Kapetan Yannis rooms|mh||||||1si|14r|o
+Katerina's Studios|mh||||||1ry|1df|o
+Konstantinos Bed & Breakfast|mh||||||1pw|19a|o
+Lagada Beach Hotel|h||||||1qn|13k|o
+Manousos|mh||||||1qw|14o|o
+Maravites Cottage|mh||||||1n0|1dq|o
+Moschoula|mh||||||1rb|14n|o
+Niki|mh||||||1r6|147|o
+Orizontes Studios|h||||||1sp|17d|o
+Ostria Hotel|h||||||1qw|167|o
+Ostria Studios|h||||||1qq|16q|o
+Parasporos Village|mh||||||1qr|1a5|o
+Portiani|h||||||1qn|14x|o
+Prevena Studios|mh||||||1qi|17n|o
+Psilandis Studios|mh||||||1sv|14l|o
+Santa Maria Luxury Suites|h||||||1ra|16y|o
+Santa Maria Village|h||||||1ra|179|o
+Seagull|mh||||||1qj|144|o
+Semiramis|h||||||1r0|14n|o
+Skartsinis|mh||||||1r4|14r|o
+The White Hotel Milos|h||||||1qr|147|o
+The White Suites|h||||84801||1qs|147|o
+Veletas|mh||||||1re|14l|o
+Vigles Rooms|h||||||1ij|19w|o
+Αλισάχνη|mh||||||1r4|148|o
+Αφροδίτη της Μήλου Hotel Apartments|h||||||1qr|13r|o
+Βυθός|mh||||||1r2|15a|o
+Γιάννης Hotel Apartments|h||||||1rd|14n|o
+Δελφίνι|h||||||1qr|13q|o
+Διονύσης|h||||||1qv|14u|o
+Ελένη|h||||||1qt|13l|o
+Λιόγερμα|h||||||1qv|13i|o
+Μελτέμι|h||||||1qq|14v|o
+Ξενοδοχείο Αγνάντι|h||||84801||1te|13c|o
+Ρήγας|h||||||1qs|16s|o
+Anita Rooms & Apartments|ap||||||1r4|17d|mo
+Appartement touristique (nom non renseigné)|ap||||||1jq|1gs|mo
+Appartement touristique (nom non renseigné)|ap||||||1kd|1e6|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1qs|13z|mo
+Hôtel (nom non renseigné)|h||||||1ko|1gj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1qq|16r|mo
+Mikeli Maria|ap||||||1qj|14p|mo
+Milos Apartments|ap||||||1re|14p|mo
+Milos del Sol|ap||||||1r3|17g|mo
+S. Stamatopoulou|ap||||||1qi|14n|mo

@@ -1,0 +1,3 @@
+@gr_kostetsi|0|0|gr|Κωστήτσι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πριγκιπισσα Λανασσα (princess Lanassa)|h|5|16|Κωστητσι Ιωαννινων|440 13|||||1

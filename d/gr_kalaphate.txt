@@ -1,0 +1,7 @@
+@gr_kalaphate|0|0|gr|Καλαφάτη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καλι Μυκονος (cali Mykonos)|h|5|40||84600|||||1
+Δε Γουαϊλντ Μπαϊ Ιντερνι (the Wild By Interni)|h|5|33||84600|||||1
+Αναστασια (anastasia)|h|3|25|Αγ.αννα Μυκονου|846 00|||||1
+Μιλεο (mileo)|h|5|20||84600|||||1
+Μιλλιον Σταρς Ιν Μυκονος (million Stars In Mykonos)|h|5|16||84600|||||1

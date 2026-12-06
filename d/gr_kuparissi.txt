@@ -1,0 +1,6 @@
+@gr_kuparissi|0|0|gr|Κυπαρίσσι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καβο Κορτια (cavo Kortia)|h|3|18|Αγ.νικολαος|230 68|||||1
+Κυφαντα (kyfanta)|h|2|17|Κυπαρισσι Ζαρακα Λακωνιας|230 68|||||1
+Αυρα (avra)|h|3|12|Μητροπολη-κυπαρισσι Ζαρακα|230 68|||||1
+Παραλιακο (paraliako)|h|3|10|Κυπαρισσι Μολαων Λακωνιας|230 68|||||1

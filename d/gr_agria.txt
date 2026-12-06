@@ -1,0 +1,9 @@
+@gr_agria|39.2|22.9|gr|Αγριά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βαλις Δυο (valis Two)|h|5|61|Αγρια Μαγνησιας|373 00|||||1
+Βαλις (valis)|h|4|49|Αγρια Βολου|373 00|||||1
+Μπαλλας (ballas)|h|1|12|Αγρια Βολου|373 00|||||1
+Βαρβαρα (barbara)|h|2|10|Λαμπη 22|373 00|||||1
+Ballas|h||||||11n|vx|o
+Hotel Barbara|h||||||121|wm|o
+Valis|h||||||12b|vh|o

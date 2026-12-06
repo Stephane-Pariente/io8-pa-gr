@@ -1,0 +1,7 @@
+@gr_vivari|37.4|22.8|gr|Vivari
+Stork Apartments|h||10|Δρέπανο - Τραχειά|21060||127|w9|o
+Κτήμα Κλημεντίνη|h||||||124|vu|o
+Chalet (nom non renseigné)|ch||||||11f|10r|mo
+Lefka's Villas|ch||||||11g|10t|mo
+Vila Vivari|ap||||21060||12l|vm|mo
+Villa Rodon|ch|||Kondyli|210 60||10i|139|mo

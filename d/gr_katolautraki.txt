@@ -1,0 +1,28 @@
+@gr_katolautraki|40.7|21.8|gr|Като-Лаутраки
+4 Εποχές|h||||||22t|11n|o
+Agapi Luxury Hotel|h|4|||||22m|10q|o
+Chateau Rond|h||||||23m|13u|o
+Drosia Hotel|h|2|||||22l|10n|o
+Emmanouilidis|mh||||||22k|za|o
+Guesthouse Liogerma|h||||||22r|12t|o
+Guesthouse Yades|h||||58400||23m|16m|o
+Hotel Armonia|h|3|||||22n|10l|o
+Hotel Athina|h|3|||||22p|107|o
+Hotel Lydra|h||||||24e|20n|o
+Kosta|mh||||||1ec|183|o
+Melies Boutique Hotel|h||||||237|12u|o
+Nymfes Hotel Spa|h||||||22o|zr|o
+Pozar Palace|h||||||232|15e|o
+Pozar Salt Cave Hotel spa|h||||||235|15h|o
+Santa Marina Guest House|h|4|||||22p|10f|o
+Πανσιόν Αναστασία|mh||||||23r|14v|o
+Ροδαυγή|mh||||||235|15n|o
+Το Παραδοσιακό|h||||||23g|147|o
+Auberge de jeunesse (nom non renseigné)|ah||||||22i|126|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||232|137|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||22w|152|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||231|15t|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||22i|118|mo
+Hôtel (nom non renseigné)|h||||||231|134|mo
+Hôtel (nom non renseigné)|h||||||22e|zt|mo
+Hôtel (nom non renseigné)|h||||||238|wh|mo

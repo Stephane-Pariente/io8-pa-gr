@@ -1,0 +1,10 @@
+@gr_galessas|0|0|gr|Γαλησσάς
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Δελφινιου (akti Delfiniou)|h|4|171|Γαλησσας Συρου|841 00|||||1
+Φρανσουαζ (francoise)|h|2|34|Γαλησσας Συρου|841 00|||||1
+Βενοις (benois)|h|4|32|Γαλησσας Συρου|841 00|||||1
+Μαιστραλι (maistrali)|h|3|31|Γαλησσας Συρου|841 00|||||1
+Ευοι Ευαν 2 (evievan 2)|h|1|12||841 00|||||1
+Ευοι Ευαν (evievan)|h|2|10|Γαλησσα Συρου|841 00|||||1
+Μπλε Θαλασσα (blue Sea)|h|2|10|Γαλησσας Συρου|841 00|||||1
+Ανασα Κυκλαδικο Χωριο (anassa Cycladic Village)|cp|2|||841 00||||m|1

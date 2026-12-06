@@ -1,0 +1,31 @@
+@gr_selianitika|38.1|21.8|gr|Σελιανίτικα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κανελλη (kanelli)|h|3|36|Σελιανιτικα Αιγιου|251 00|||||1
+Πλαζ (plage)|h|2|25|Σελιανιτικα Αιγιου|251 00|||||1
+Κυανη Ακτη (kiani Akti)|h|1|24|Σελιανιτικα Αιγιου|251 00|||||1
+Παναγιωτης (panayiotis)|h|2|10|Σελιανιτικα Αιγιου|251 00|||||1
+Apollo Beach|h||||||291|1k5|o
+Gerofotis Guesthouse|mh||||||130|1fd|o
+Green & Blue|h||||||2ad|1ly|o
+Hellenikon Idyllion|h||||||1g4|1qo|o
+Kanelli Beach Hotel|h||||||1fu|1qq|o
+Long Beach Resort Hotel|h||||||1k9|1pz|o
+Melimar|h||||||28n|1lo|o
+Plaz Hotel|h||||25100||1fc|1qz|o
+Spa Villa Skaloma|mh||||||2b9|1i4|o
+Appartement touristique (nom non renseigné)|ap||||||291|1nb|mo
+Chalet (nom non renseigné)|ch||||||2aa|1jr|mo
+Hôtel (nom non renseigné)|h||||||232|25r|mo
+Hôtel (nom non renseigné)|h||||||28n|1lo|mo
+Hôtel (nom non renseigné)|h||||||2ac|1lx|mo
+Hôtel (nom non renseigné)|h||||||291|1k4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2b9|1hm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2b9|1i4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2a7|1j4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2ad|1jr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||294|1jn|mo
+Maison d'hôtes (nom non renseigné)|mh||||||29h|1jk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||29y|1jm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2c8|1gd|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2bx|1gp|mo
+Melistas Rooms|ap||||||291|1nb|mo

@@ -1,0 +1,3 @@
+@gr_pakhaina|0|0|gr|Πάχαινα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αστεριας (asterias)|h|3|9|Παχαινα Μηλου|848 00|||||1

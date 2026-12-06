@@ -1,0 +1,4 @@
+@gr_kastelli|0|0|gr|Καστέλλι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αριτι (ariti)|h|2|57||721 00|||||1
+Καλλιοπη (kalliopi)|h|2|15|Καστελι Πεδιαδος Ηρακλ.|700 06|||||1

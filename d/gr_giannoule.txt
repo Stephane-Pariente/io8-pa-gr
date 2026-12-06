@@ -1,0 +1,5 @@
+@gr_giannoule|39.5|22.2|gr|Γιάννουλη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γη Του Ολυμπου (olympus Terra)|h|4|29|Παπαγου  36|41500|||||1
+Hôtel (nom non renseigné)|h|||Παπάγου 36|41500||1b1|1i3|mo
+Olive Boutique Villas|ap|||Στρυμώνος|||19g|1fn|mo

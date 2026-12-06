@@ -1,0 +1,5 @@
+@gr_batheianoskampos|0|0|gr|Βαθειανός Κάμπος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γαλατεια (galatia)|h|1|42|Βαθειανος Καμπος Ηρακλειου|715 00|||||1
+Μαριλιζα (mariliza)|h|3|26||715 00|||||1
+Δημητρα (dimitra)|h|3|23||715 00|||||1

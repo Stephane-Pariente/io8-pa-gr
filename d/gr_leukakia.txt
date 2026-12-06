@@ -1,0 +1,3 @@
+@gr_leukakia|0|0|gr|Λευκάκια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ασπασια (aspasia)|h|2|23|Λευκακια Ναυπλιου|211 00|||||1

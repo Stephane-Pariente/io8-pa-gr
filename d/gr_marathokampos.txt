@@ -1,0 +1,36 @@
+@gr_marathokampos|37.5|26.5|gr|Μαραθόκαμπος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Αγριλιωνας (agrilionas Beach)|h|3|58|Μαραθοκαμπος Σαμου|831 02|||||1
+Κολπος Λιμνιωνας (limnionas Bay)|h|2|55|Μαραθοκαμπος Σαμου|851 02|||||1
+Κερκης Μπει (kerkis Bay)|h|3|29|Μαραθοκαμπος Σαμου|831 02|||||1
+Σιρενα Ρεζιντενς (sirena Residence)|h|4|29|Καστρι Καμπου Μαραθοκαμπου|831 02|||||1
+Ληδρα Σαμος (ledra Samos)|h|2|25|Μαραθοκαμπος Σαμου|831 02|||||1
+Στελλα (stella)|h|1|24||831 02|||||1
+Ωκεανις (oceanis)|h|2|18|Μαραθοκαμπος Σαμου|831 02|||||1
+Αμφιλισσος (amfilissos)|h|2|15|Κουμεϊκα|831 02|||||1
+Βοτσαλακια Πλαζ (votsalakia Plage)|h|1|15|Μαραθοκαμπος Σαμου|831 02|||||1
+Κυμα (kyma)|h|3|15||831 02|||||1
+Σμαραγδα (smaragda)|h|2|15|Μαραθοκαμπος Σαμου|831 02|||||1
+Χωριο Λιμνιωνα (limniona Village)|h|2|14|Μαραθοκαμπος Σαμου|831 00|||||1
+Μαντω (manto)|h|1|13||831 02|||||1
+Apartement Kyma|h||||||1lg|18c|o
+Blue horizon|mh||||||1kt|14q|o
+Eleonas Village|h||||||1mg|18a|o
+Golden Sand A|mh||||||1kr|14k|o
+Golden Sand B|mh||||||1kn|141|o
+Hotel Aspres|h||||||1le|193|o
+Hotel Votsalakia|h||||||1lq|1ba|o
+Kampos Village|h||||||1lu|1an|o
+Katina Studios|h||||||1h1|zw|o
+Ledra|h||||||1ln|196|o
+Limnionas Bay Village|h||||||1i1|108|o
+Veronica|h||||||1lm|1ap|o
+Villa Flora apartments|ap||4||83102||1ld|199|mo
+Loukoulos maisonettes|ap||3||||1la|19b|mo
+Appartement touristique (nom non renseigné)|ap||||||1in|10e|mo
+Edem bungalows|ap||||||1ll|1a6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1lc|17h|mo
+Naiada Beachfront|ap||||||1lj|1au|mo
+Pleiades Appartments|ap|||Όρμος Μαραθοκάμπου - Καλλιθέα|83102||1ll|17r|mo
+Studio Phyllis|ap||||||1lp|1b0|mo
+Tiki Rooms|ap||||||1li|19l|mo

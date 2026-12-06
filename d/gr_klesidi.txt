@@ -1,0 +1,3 @@
+@gr_klesidi|0|0|gr|Κλησίδι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χωριο Απολλων (apollon Village)|h|3|12|Κλεισιδι|840 09|||||1

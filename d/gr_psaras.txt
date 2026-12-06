@@ -1,0 +1,4 @@
+@gr_psaras|0|0|gr|Ψαράς
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λουλας Βιλατζ (loulas Village)|h|3|59|Ψαρας Χλωμου Κερκυρας|490 82|||||1
+Νησος Κερκυρα (corfu Island)|h|3|12||490 80|||||1

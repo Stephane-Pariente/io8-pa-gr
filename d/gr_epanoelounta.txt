@@ -1,0 +1,3 @@
+@gr_epanoelounta|0|0|gr|Επάνω Ελούντα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χωρα (chora)|h|5|57||72053|||||1

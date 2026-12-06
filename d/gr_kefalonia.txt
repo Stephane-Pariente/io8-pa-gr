@@ -1,0 +1,10 @@
+@gr_kefalonia|37.9|20.4|gr|Kefalonia
+Kefallonia Bay Resort|h||||||1kf|1bu|o
+Melissaratos|mh||||||1oy|19b|o
+Mihaila Bungallows|h||||||1kg|1c8|o
+Panas Bungalows|h||||||1kn|1ch|o
+La Casa Di Costa|ap||3||||1pa|1b4|mo
+Amari Villa Kefalonia|ch|||Spartia|28100||1lq|1b4|mo
+Gem Luxury Villas|ap||||||1rq|1da|mo
+Joleni Cottage|ch|||Kato Plaka Keramies|28100||1of|186|mo
+Liakas Village|ap||||||1ie|19a|mo

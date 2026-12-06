@@ -1,0 +1,3 @@
+@gr_korakokhori|0|0|gr|Κορακοχώρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Οδυσσεας (odysseas)|h|2|49|Κορακοχωρι-πυργου Ηλειας|270 67|||||1

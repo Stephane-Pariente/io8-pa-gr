@@ -1,0 +1,3 @@
+@gr_atsitsa|0|0|gr|Ατσίτσα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σκυρος Χολιντεϊς (skyros Holidays)|h|2|8||340 07|||||1

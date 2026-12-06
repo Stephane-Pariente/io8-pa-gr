@@ -1,0 +1,17 @@
+@gr_agistriisland|37.6|23.2|gr|Agistri Island
+Hotel Poulakis|h||10||||uc|19d|o
+Agistri Beach|h||||||uk|18u|o
+Agistri Club Hotel|h||||18010||sx|1bn|o
+Akrogiali Guesthouse|h||||||um|19l|o
+Akti|h||||||v2|14p|o
+Amaryllis|h||||||us|161|o
+Aquarius Village|h||||||uc|18g|o
+Europa Studios|h||||||u5|18t|o
+Galaxias rooms|h||||||ub|19j|o
+Hotel Saronis|h||||||uf|19z|o
+Koukounari|h||||||u7|18u|o
+La Vie|h||||||v0|157|o
+Nautilus Nontas|h||||||uz|15c|o
+Panorama Apartments|h||||||u8|18d|o
+Appartement touristique (nom non renseigné)|ap||||||u9|18g|mo
+Hôtel (nom non renseigné)|h||||||v2|14p|mo

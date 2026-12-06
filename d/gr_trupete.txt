@@ -1,0 +1,8 @@
+@gr_trupete|36.6|24.3|gr|Τρυπητή
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ναυσικα (nafsika)|h|3|4||848 00|||||1
+Anemolia|ch||||848 00||121|10k|mo
+Geo Houses|ch||||848 00||124|10h|mo
+Karatarakis|ch||||848 00||123|10g|mo
+Stone House|ch||||848 00||129|10j|mo
+Windmill Karamitsos|ap||||||12f|zv|mo

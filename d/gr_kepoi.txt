@@ -1,0 +1,7 @@
+@gr_kepoi|0|0|gr|Κήποι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μπαγια (bagia)|h|4|15|Κηποι Ζαγοριου Ιωαννινων|440 10|||||1
+Ο Μαχαλας (o Machalas)|h|3|10||440 07|||||1
+Κηποι Σουιτες (kipi Suites)|h|4|8|Κηποι Ζαγοριου Ιωαννινων|440 10|||||1
+Μελινα (melina)|h|2|8|Κηποι Ζαγοριου Ιωαννινων|440 10|||||1
+Αρχοντικο Των Κηπων (archontiko Ton Kipon)|h|3|5|Κηποι Ζαγοριου Ιωαννινων|440 10|||||1

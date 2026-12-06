@@ -1,0 +1,41 @@
+@gr_murtos|34.9|25.4|gr|Μύρτος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Εσπεριδες (esperides)|h|2|58|Μυρτος Ιεραπετρας Κρητης|720 56|||||1
+Μερτιζα (mertiza)|h|2|30|Μυρτος Ιεραπετρας Κρητης|720 56|||||1
+Μυρτος (myrtos)|h|2|16||720 56|||||1
+Μυρτια (myrthe)|h|2|6||720 56|||||1
+Villa Aliki|h||3|Mirtos|72056||t7|1et|o
+Big Blue|h||||||sx|1et|o
+Cretan House|h||||||sw|1f0|o
+Esperides|h||||||tc|1fr|o
+Kastro Studios Apartments|h||||72056||tb|1fb|o
+Mirtopolis Appartments|h||||||t5|1e6|o
+Mirtos|h||||||sv|1fa|o
+Mirtos 4 seasons|h||||||sz|1ew|o
+Sarikampos Beach|h||||||tr|1kt|o
+Susanna's Pension|mh||||||tb|1ev|o
+Villa Mala|h||||||1e1|1f8|o
+Villa Mare|h||||||t0|1ez|o
+Villa Mertiza|mh||||||td|1f2|o
+Villanostos|mh||||||ss|1fu|o
+Μυρτινη|ap||5||||t1|1f8|mo
+Mirtos Inn|ap||4||72056||sv|1eu|mo
+Mirtos Mare Suites|ap||4||||ss|1ex|mo
+Christina studio's|ap||2||||st|1f2|mo
+Cosy apartments|ap||2||||ss|1ew|mo
+Mirtilo luxury apartments|ap||1||||st|1ew|mo
+Anesis With Yard|ap||||||sy|1fk|mo
+Angelos|ap||||||sv|1f3|mo
+Chara's Studios|ap||||||sw|1fe|mo
+Fota's Home|ap||||||t0|1f5|mo
+Goddess Of Myrtos|ap||||||st|1fh|mo
+Irene luxury apartments|ap||||||t9|1f3|mo
+Is mini Apartments|ap||||||t3|1f6|mo
+Myrthe Apartments|ap|||Μιχαήλ Ανδρεοπούλη|72056||t4|1f6|mo
+Nikos House Studio Apartments|ap||||||sx|1f3|mo
+OMythos|ch|||Επαρχιακός δρόμος Μύρτος Ορνιας|72056||101|1ha|mo
+Panorama apartments|ap||||||sz|1eu|mo
+Paradise|ap||||||sr|1f6|mo
+casa myrtessa (mario)|ap||||||sw|1fg|mo
+casa myrtessa (rinio)|ap||||||sw|1ff|mo
+Βότσαλο|ap||||||tc|1ex|mo

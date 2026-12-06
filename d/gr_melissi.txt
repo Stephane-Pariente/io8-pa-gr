@@ -1,0 +1,4 @@
+@gr_melissi|0|0|gr|Μελίσσι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μπλακ Εντ Γουαϊτ Μποχο Ριζορτ (black And White Boho Resort)|h|3|90|Μελισσι Κορινθιας|20400|||||1
+Λιντο (lido)|h|3|28|Μελισσι Κορινθιας|20400|||||1

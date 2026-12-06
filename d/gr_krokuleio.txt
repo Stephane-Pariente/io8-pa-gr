@@ -1,0 +1,3 @@
+@gr_krokuleio|0|0|gr|Κροκύλειο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Παραδεισος (paradise)|h|2|13||33056|||||1

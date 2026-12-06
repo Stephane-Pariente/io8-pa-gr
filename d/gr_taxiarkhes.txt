@@ -1,0 +1,3 @@
+@gr_taxiarkhes|0|0|gr|Ταξιάρχης
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Απολυμενη Πετρα (apolymeni Petra)|h|3|20|Ταξιαρχης Ν.χαλκιδικης|631 00|||||1

@@ -1,0 +1,9 @@
+@gr_paroslivadi|36.9|25.0|gr|Paros Livadi
+Archipelagos Apartments|h||||||1j6|17i|o
+Hotel Parian Village|h||||||1i7|169|o
+Maggina's Studio|mh||||||1gy|17p|o
+Paros Agnanti|h||||||1jc|13q|o
+Paros Paradise Αpartments|h||||||1ik|16e|o
+Paros Bay Villa|ch||3|5|||1jo|132|mo
+Diplos Studios|ap|||Γλαύκου 4|84400||1gt|17p|mo
+Josephs Apartments|ap|||Glafkou|84400||1gt|17t|mo

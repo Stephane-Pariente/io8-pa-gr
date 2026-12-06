@@ -1,0 +1,33 @@
+@gr_paliomikrokhorio|38.5|21.5|gr|Παλιό Μικρό Χωριό
+Το Τζάκι|mh||9||||2n1|1tf|o
+7 Ουρανοί|mh||||||2ea|2kw|o
+Arhontopetra Suites & Spa|mh||||||2jt|1ve|o
+Emotions|h||||||2xb|1vp|o
+Fantino|h||||||1zb|2ob|o
+Forest Suites|h||||||2ki|1v4|o
+Hellas Country Club|h||||||2n8|1s3|o
+Hotel Dryas|h||||||2mo|1tk|o
+Hotel Δρυμώνας|h||||||14h|184|o
+Ninemia Stay & Play|h||||||2uj|1y3|o
+Studio Merses|h||||||2j6|1ql|o
+Villa Virginia|h||||||2xh|1w1|o
+Αγαθίδης|h||||||1vs|16m|o
+Αγράμπελη|h||||||2jy|1u9|o
+Αγρόκτημα Αρμονία|h||||||2u9|1xz|o
+Αρχοντικό|mh||||||2ir|1vv|o
+Η Γωνιά|mh||||||2ng|1s4|o
+Η Φωλίτσα|mh||||||2k0|1ve|o
+Λεβάντα|h||||||2kg|1va|o
+Μαγεμένο Βουνό|mh||||||2t6|21z|o
+Νatura Chalets|h||||||2ru|1w3|o
+Ναϊάδες|h||||||2tq|1xw|o
+Οιχαλία|mh||||||2vs|1a2|o
+Σοκάκι|mh||||||2jx|1vf|o
+Το Κάλλιον|mh||||||2tj|218|o
+Το Πέτρινο|mh||||||2j8|1vn|o
+Το Ρίζωμα|mh||||||2mx|1th|o
+Υλήεσσα|ah||||||1ym|2pd|o
+Χελιδόνα|h||||36100||2jb|1q2|o
+Evora Luxury Suites|ap||||||2jr|1u7|mo
+Footpath House|ch||||||2iv|1ux|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2n1|1ti|mo

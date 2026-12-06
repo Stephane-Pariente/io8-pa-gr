@@ -1,0 +1,7 @@
+@gr_agiosgeorgiospagon|0|0|gr|Άγιος Γεώργιος Πάγων
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σαιντ Τζορτζ Παλλας (saint George Palace)|h|4|105||49083|||||1
+Ακτη Αλκυων (alcyon Beach)|h|3|91||490 83|||||1
+Θειος (theos)|h|2|32|Αγ.γεωργ. Παγων Κερκυρας|490 83|||||1
+Αθηνα Ακτη Αγιου Γεωργιου (athina St George Bay)|h|2|26||49083|||||1
+Αγιος Γεωργιος (saint Georgio)|h|1|18||490 83|||||1

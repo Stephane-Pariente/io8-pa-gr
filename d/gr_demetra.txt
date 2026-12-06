@@ -1,0 +1,3 @@
+@gr_demetra|0|0|gr|Δήμητρα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Το Σπιτι Της Θεωνης (theoni's House)|h|3|6|Δημητρα Γορτυν.αρκαδιας|220 15|||||1

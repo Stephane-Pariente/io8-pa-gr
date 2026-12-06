@@ -1,0 +1,10 @@
+@gr_mulopotas|0|0|gr|Μυλοπότας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Παραπερα (far Out)|h|3|42|Μυλοποτας Ιου|840 01|||||1
+Χωριο Παρα Περα 2 (far Out Village Ii)|h|3|40||840 01|||||1
+Λεβαντες (levantes)|h|4|24||840 01|||||1
+Ιος Γκραντ Σουιτς (ios Grand Suites)|h|4|21||84001|||||1
+Λεσχη Παρα Περα (far Out Club)|h|3|21||84001|||||1
+Σι Σταρ Ιος (sea Star Ios)|h|1|21||84001|||||1
+Κατερινα (katerina)|h|3|18||84001|||||1
+Ιος Μπλισς (ios Bliss)|h|4|8||84001|||||1

@@ -1,0 +1,15 @@
+@gr_kissos|39.3|23.0|gr|Κισσός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ατραπος (atrapos)|h|2|11||370 12|||||1
+Εν Κισσω 1753 (en Kisso 1753)|h|4|8|Κισσος Μαγνησιας|370 12|||||1
+Ηλιοδωρα (heliodora)|h|4|6|Εο Κισσου|370 12|||||1
+Atrapos|h||||||tf|10o|o
+Ivy House Pelion|mh||||||tg|10k|o
+KissosInn|h||||37012||tm|10m|o
+Malamo's House|mh||||||so|10d|o
+Βίλα Πίτσος|mh||||||t3|10n|o
+Λευκή Καμέλια|h||||||wj|10k|o
+Hôtel (nom non renseigné)|h||||||tv|10j|mo
+Maison d'hôtes (nom non renseigné)|mh||||||u8|11t|mo
+Mirtillo Apartments|ap||||||u4|10o|mo
+Ria Rooms|ap||||||tn|10j|mo

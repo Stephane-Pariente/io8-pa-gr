@@ -1,0 +1,5 @@
+@gr_stulida|0|0|gr|Στυλίδα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Φοινιξ (phoenix)|h|2|11|Στυλιδα|353 00|||||1
+Ιντερστεισον (interstation)|cp|2||230 Χλμ. Εο Αθηνων Θεσσαλονικης|353 00||||m|1
+Παρρας Καμπινγκ (parras)|cp|3||229χλμ Αθηνων-θεσσαλονικη|353 00||||m|1

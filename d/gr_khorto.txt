@@ -1,0 +1,4 @@
+@gr_khorto|0|0|gr|Χόρτο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ληδα (leda)|h|4|78|Χορτο Αργαλαστης Μαγνης.|370 06|||||1
+Διακοπες Διπλωματων (diplomats' Holidays)|h|2|27|Χορτο Μαγνησιας|370 06|||||1

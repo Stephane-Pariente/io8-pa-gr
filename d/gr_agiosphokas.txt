@@ -1,0 +1,5 @@
+@gr_agiosphokas|0|0|gr|Άγιος Φωκάς
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ανθεια (anthia)|h|3|31||842 00|||||1
+Σμαραγδι Του Αιγαιου (aegean Emerald)|h|4|23||84200|||||1
+Βιλα Δαφνη (villa Dafni)|h|3|5||84200|||||1

@@ -1,0 +1,19 @@
+@gr_agioskonstantinos|37.6|26.7|gr|Άγιος Κωνσταντίνος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σινταρς (cedars)|h|4|98|17χιλ. Ε.ο. Αθηνων-λαμιας|350 06|||||1
+Αστηρ Ανετη Ζωη (astir Cosy Living)|h|2|31|Ευβοικου 6|350 06|||||1
+Αμφιτρυων (amphitryon)|h|2|26|Ευβοικου 10|350 06|||||1
+Απολλωνια Μπεη (apollonia Bay)|h|2|25|Αγ.κων/νος Σαμου|832 00|||||1
+Αγιος Κωνσταντινος (agios Konstantinos)|h|2|23|Αγ.κων/νος Σαμου|832 00|||||1
+Ελπιδα (elpida)|h|3|15||350 06|||||1
+Πουλια (poulia)|h|1|13|Θερμοπυλων 4|350 06|||||1
+Ηρω (iro)|h|3|11|Αγ.κων/νος Σαμου|832 00|||||1
+Ατλαντις (atlantis)|h|1|9|Αγ. Κων/νος Σαμου|832 00|||||1
+Agnanti|h||||||1kq|12t|o
+Amfithea|h||||||1j7|12x|o
+Daphne Hotel|h||||||1js|yy|o
+Hotel Atlantis, Samos|h||||||1la|wq|o
+Appartement touristique (nom non renseigné)|ap||||||1kh|yu|mo
+Hôtel (nom non renseigné)|h||||||1l6|z1|mo
+Λεωνιδας (leonidas)|cp|3||161χλμ Αθηνων-λαμιας|350 06||||m|1
+Μπλου Μπευ (blue Bay)|cp|3||Αγιος Κωνσταντινος Φθιωτιδας|350 06||||m|1

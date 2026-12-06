@@ -1,0 +1,22 @@
+@gr_eraion|37.5|26.7|gr|Ηραιον
+Νικος & Karin|mh||5||83103||19w|1eu|o
+Appartement Paris Beach|h||||||1a0|1ei|o
+Faros|h||||||198|1eb|o
+Friendly Studios|mh||||||19q|1eq|o
+Hotel Adamantia|mh||||||19z|1en|o
+Hotel Angeliki|h||||||19i|1eb|o
+Hotel Cohyli|h||||||18o|1ei|o
+Hotel Matina|h||||||1a2|1ed|o
+Hotel Niki|h||||||1a1|1er|o
+Hotel Nondas|h||||||1a4|1eb|o
+Hotel Sunrise|h||||||18u|1ej|o
+Karin & Nikos|mh||||||19v|1et|o
+Paris Beach Hotel|h||||||19v|1et|o
+Pension Ermioni|mh||||||18o|1ed|o
+Pension Galini|mh||||||18h|1eh|o
+Pension Pigi|mh||||||18x|1eg|o
+Rania Beach|h||||||19i|1ee|o
+Spiti|h||||||19j|1eh|o
+Venetia|h||||||19h|1ek|o
+Zeus|h||||||19h|1ei|o
+Hôtel (nom non renseigné)|h||||||1an|1cr|mo

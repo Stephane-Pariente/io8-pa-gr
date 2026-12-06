@@ -1,0 +1,21 @@
+@gr_kserokampos|34.9|26.0|gr|Ξερόκαμπος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Artichoke Apartments|mh||||||13d|1sn|o
+Lithos Traditional Guest Houses|mh||||72300||13z|1qn|o
+Villa Paris|mh||||||13e|1sf|o
+Ziros apartments|mh||||||13b|1sm|o
+Villa Alminra|ch||3||||120|1o0|mo
+Zeus|ap||3||||15p|1sx|mo
+Akti|ap||||||126|1pl|mo
+Alikionodes Villas|ch||||||167|1tu|mo
+Ammonthines Villas|ch||||||129|1o2|mo
+Anatoli|ap||||||15f|1sr|mo
+Chalet (nom non renseigné)|ch||||||12d|1qm|mo
+Faros appartments|ch||||||15g|1sw|mo
+Hôtel (nom non renseigné)|h||||||13o|1sx|mo
+LivikoView apartments|ap||||||143|1rt|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1cd|12w|mo
+Ostria apartments|ch||||||15a|1sq|mo
+Villa Petrino|ch||||||14g|1sh|mo
+Βίλλα Άμπελος|ap||||||143|1qn|mo
+Λερος (leros)|cp|2||Ξηροκαμπος Λερου|854 00||||m|1

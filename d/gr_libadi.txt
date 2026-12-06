@@ -1,0 +1,37 @@
+@gr_libadi|37.0|22.0|gr|Λιβάδι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Serifos Beach hotel|h||35||84005||13z|je4|o
+Μυτικας (mytikas)|h|1|24||400 02|||||1
+Αποσπεριδες (aposperides)|h|2|17|Λειβαδι Κυθηρων|801 00|||||1
+Γεα Περλα (gea Perla)|h|3|17||84005|||||1
+Αρετη (areti)|h|2|13||840 05|||||1
+Abati|h||||84005||134|je5|o
+Aliktypo Studios|ah||||||14c|jec|o
+Chill & Co. Serifos|h||||||13g|jel|o
+Cyclades Hotel Serifos|h||||||14a|jek|o
+Helios Serifos|mh|||Livadakion|84005||135|jec|o
+Hotel Nikoleta|h||||||p5u|142|o
+Indigo Studios|ah||||||13w|je3|o
+Kalami Suites|ah||||84005||145|je4|o
+Maroussa's Apartments|h||||||11b|jdf|o
+Melastron|h||||||mcg|1f6|o
+Mytikas|h||||||o3m|17v|o
+Nostos Serifos|h|||Λιβάδι 840 05|||134|je6|o
+Pergola|ah||||||148|jee|o
+River Side Rooms|h||||||me2|1fh|o
+Salty Edge Holiday Home|mh||||84005||16f|jc3|o
+Serifos Palace|h||||84005||12d|je9|o
+Studios Eliza|ah||||||144|je7|o
+Αλισαχνη|ah||||||14g|je9|o
+Λανάρι|ah||||||o4u|17v|o
+Aigaion Aetherium Apartments|ap||||||12v|jdh|mo
+Chalet (nom non renseigné)|ch||||||plj|1m6|mo
+Coralli Apartments|ap||||||12t|je6|mo
+Dorkas|ap||||||12o|je2|mo
+Gaia|ap||||||117|jct|mo
+The Windmill Serifos|ap|||Chora of Serifos|84005||17k|jbt|mo
+Α'Σαλέ Ελατοχωρίου|ch||||||plb|1lf|mo
+Α΄Σαλέ Ελατοχωρίου|ch||||||plc|1le|mo
+Β'Σαλέ Ελατοχωρίου|ch||||||plj|1m7|mo
+Γ'Σαλ'ε Ελατοχωρίου|ch||||||pio|1m6|mo
+Γ΄Σαλέ Ελατοχωρίου|ch||||||pin|1m6|mo

@@ -1,0 +1,4 @@
+@gr_serbia|0|0|gr|Σέρβια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ναϊαδες (naiades)|h|3|16||505 00|||||1
+Καστρο (kastro)|h|2|13|Δημοτικη Οδος|50500|||||1

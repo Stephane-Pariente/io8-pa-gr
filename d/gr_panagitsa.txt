@@ -1,0 +1,5 @@
+@gr_panagitsa|0|0|gr|Παναγίτσα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Θερετρον Του Βορα (voras Resort)|h|3|20||580 02|||||1
+Μηλιδα (milida)|h|2|12||580 02|||||1
+Μεταξας Δημητριος (metaxas Dimitrios)|h|2|6||580 02|||||1

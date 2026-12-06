@@ -1,0 +1,9 @@
+@gr_potokaki|0|0|gr|Ποτοκάκι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γαλαζιο Σαμιωτικο Χωριο (samian Blue Village)|h|3|69|Ποτοκακι Σαμου|831 03|||||1
+Καζα Κουκ Σαμος (casa Cook Samos)|h|5|65||83103|||||1
+Καζα Κουκ Σαμος 1 (casa Cook Samos 1)|h|5|63|Ποτοκακι|83103|||||1
+Υδριλη (hydrele Beach Village)|h|4|60|Ποτοκακι Σαμου|831 03|||||1
+Ελ Κοραλ-κοραλι (el Coral)|h|2|19|Ποτοκακι Σαμου|831 00|||||1
+Κατερινα (katerina)|h|2|14|Ποτοκακι Σαμου|831 03|||||1
+Μπονζαι (bonzai)|h|2|4|Ποτοκακι Σαμου|831 00|||||1

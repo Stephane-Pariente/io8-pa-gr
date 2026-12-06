@@ -1,0 +1,46 @@
+@gr_afantou|36.1|28.0|gr|Afantou
+Afandou Blu|h||||||1e4|1b9|o
+Argiro Village|h||||||1jb|1cj|o
+Despina Hotel|h||||||1ka|1df|o
+Dessole Lippia Golf Resort|h||||||1hm|1cz|o
+Golf View|h|3|||||1jz|1cv|o
+Karmik Concept Pension|h|||Rhodes-Lindos Avenue 181|||1g5|199|o
+Kyriakos Studios Apartments|h||||||1du|1al|o
+Levante Beach Resort|h|||Unaamed|85103||1ab|198|o
+Mythos Beach Resort|h||||||19s|19h|o
+Oasis Hotel-Bungalows|h||||||1if|1c3|o
+Olivia Blue Sea Hotel|h||||||1ib|1cp|o
+Sentido Asterias Beach Resort|h||||||1a1|197|o
+Sokrates Studios|h||||||1dw|1aj|o
+Afantou Village View|ap||||||1k6|1bm|mo
+Al Mare Apartments|ap||||||1d6|1bj|mo
+Appartement touristique (nom non renseigné)|ap||||||1id|1bp|mo
+Appartement touristique (nom non renseigné)|ap||||||1g6|199|mo
+Belvedere Beachfront Villa|ap||||||1d1|1b8|mo
+Casa Via Mare|ap||||||1dl|1au|mo
+Eleftherias Garden House|ap||||||1fk|19n|mo
+Fountain Villa|ap||||||1cl|186|mo
+Hôtel (nom non renseigné)|h||||||1hj|1cz|mo
+Hôtel (nom non renseigné)|h||||||1a0|19k|mo
+Lianas Garden House|ap||||||1fi|19y|mo
+Manias Relaxation Center|ap||||||1m3|1ck|mo
+Olive Sense Villa|ap||||||1g2|191|mo
+Olive Tree Studio|ap||||||1kv|1c5|mo
+Olive Tree Villas Complex|ap||||||1fk|17x|mo
+Rene's Paradise Sea Homes|ap||||||1bg|1a7|mo
+S-eva Resort|ap||||||1bl|1ab|mo
+Sea Spirit House Afantou Beach|ap||||||1d9|1b8|mo
+Summer Breeze Villa|ap||||||1da|1b3|mo
+Teo Villa-1|ap||||||1i3|1di|mo
+Triantafillas apartments|ap||||85103||1dz|1a7|mo
+Villa Afandou Deluxe|ap||||||1f1|19n|mo
+Villa Chelidonia Afantou|ap||||||1e6|1a8|mo
+Villa House of Paradise|ap||||||1hy|1di|mo
+Villa Mangano|ap||||||1bj|1aa|mo
+Villa Maroula|ap||||||1fa|18l|mo
+Villa Olive Grove|ap||||||1ep|198|mo
+Villa Paradise|ap||||||1fr|19y|mo
+Villa Rose Apartments|ap||||||1jo|1cj|mo
+Villa Rose on the Beach|ap||||||1ei|1bo|mo
+Villa Solweig|ap||||||1e0|1be|mo
+Villa White Ladies|ap||||||1mm|1by|mo

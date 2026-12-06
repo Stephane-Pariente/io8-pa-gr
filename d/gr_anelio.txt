@@ -1,0 +1,4 @@
+@gr_anelio|0|0|gr|Ανήλιο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Εδεμ (edem)|h|2|31||370 01|||||1
+Το Βουνο Ορεινο Θερετρο (la Munte Mountain Resort)|h|4|20|Ανηλιο Μετσοβου|442 00|||||1

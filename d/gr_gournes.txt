@@ -1,0 +1,20 @@
+@gr_gournes|35.2|25.1|gr|Gournes
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βασια Ρογιαλ (vasia Royal)|h|4|88|Γουρνες Ηρακλειου|715 00|||||1
+Κρετεκοχοτελ Και Σουιτες (cretecohotel And Suites)|h|4|65|Γουρνες Πεδιαδος Ηρακλειου Κρητης|715 00|||||1
+Σεντ Τζορτζ Γουρνες Μπεϊ (saint George Gournes Bay)|h|4|43|Γουρνες Πεδ.ηρακλειου|715 00|||||1
+Ακτη Νιρος (niros Beach)|h|3|42||715 00|||||1
+Χρυσος Κολπος (golden Bay)|h|4|42|Γουρνες Πεδιαδος Ηρακλειου|715 00|||||1
+Κρι-κρι Χωριο (kri-kri Village)|h|2|36|Γουρνες Πεδιαδ.ηρακλειου|715 00|||||1
+Ερατω (erato)|h|3|31|Γουρνες Ηρακλειου Κρητης|715 00|||||1
+Υρια Μπιτζ (yria Beach)|h|4|20|Γουρνες Πεδιαδ.ηρακλειου Κρητης|715 00|||||1
+Blue Sky Appartments|h||||||10r|1au|o
+Erato Hotel|h||||||z0|1d5|o
+Kritzas Apart|h||||||11e|1dw|o
+Kritzas Beach|h||||71500||11c|1dv|o
+Niriides Palace|h|||Ελευθερίου Βενιζέλου|71500||11a|1dp|o
+PALAN Apartments|h||||||y1|1g2|o
+Your Memories|h||||||zj|1hg|o
+Casa Evriali|ap||||715 00||10f|1bu|mo
+Kri-Kri Village Holiday Apartments|ap||||||118|1cz|mo
+Wild Sea Suites Airbnb|ap||||||111|1bw|mo

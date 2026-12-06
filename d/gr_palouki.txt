@@ -1,0 +1,5 @@
+@gr_palouki|0|0|gr|Παλούκι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σαλτ Χοτελ (salt Hotel)|h|3|12||27200|||||1
+Παλουκι (palouki)|cp|2|||272 00||||m|1
+Παραδεισος Καρ Καμπινγκ (paradise Car Camping)|cp|2|||272 00||||m|1

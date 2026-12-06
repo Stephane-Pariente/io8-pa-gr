@@ -1,0 +1,9 @@
+@gr_kalamaria|40.4|22.8|gr|Καλαμαριά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αθλος (athlos)|h|4|30||55132|||||1
+Ωκεανις (oceanis)|h|2|24|Σκρα 22|551 32|||||1
+Athlos Hotel|h||||55132||19w|1aj|o
+Melon Suites|h|||Κωνσταντίνου Καραμανλή 31|55133||1cg|1as|o
+Oceanis|h|||Νικολάου Πλαστήρα 49|55132||1cr|155|o
+Ι.Ν Αγ. Παύλου (Ν. Κρήνη)|mh||||||1a3|199|o
+Φοιτητική Εστία Καλαμαριάς|ah||||||1a9|18n|o

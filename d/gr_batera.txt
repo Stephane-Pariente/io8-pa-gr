@@ -1,0 +1,6 @@
+@gr_batera|0|0|gr|Βατερά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ειρηνη (irini)|h|3|62|Βατερα Λεσβου|813 00|||||1
+Ακτη Αφροδιτη (aphrodite Beach)|h|3|33|Βρισας|81300|||||1
+Βατερα Μπητς (vatera Beach)|h|2|24|Βατερα Λεσβου|813 00|||||1
+Μορφουλα (morfoula)|h|1|15||811 00|||||1

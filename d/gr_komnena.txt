@@ -1,0 +1,4 @@
+@gr_komnena|41.0|24.6|gr|Κομνηνά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Νεμεσις (nemessis)|h|3|33||670 62|||||1
+Hotel Nemesis|h||||67062||1cd|yl|o

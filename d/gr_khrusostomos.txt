@@ -1,0 +1,3 @@
+@gr_khrusostomos|0|0|gr|Χρυσόστομος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αγροκτηματα Σφηνια (sfinias Farm)|h|3|16||70400|||||1

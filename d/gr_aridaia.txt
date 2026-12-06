@@ -1,0 +1,4 @@
+@gr_aridaia|0|0|gr|Αριδαία
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακταιον (aktaeon)|h|1|19|Αριδαια Πελλης|584 00|||||1
+Νεον (neon)|h|2|15||584 00|||||1

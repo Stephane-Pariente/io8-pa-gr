@@ -1,0 +1,7 @@
+@gr_brakhati|37.8|22.6|gr|Βραχάτι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλκυων (alcyon)|h|4|130|Βραχατι Κορινθιας|200 06|||||1
+Alkyon Hotel|h|5|||||19f|1jg|o
+Costa Vasia Suites & Apartments|ap|||Τσελώνη 49|20006||17b|1po|mo
+Hôtel (nom non renseigné)|h||||||1c5|1gq|mo
+Hôtel (nom non renseigné)|h||||||19n|1jc|mo

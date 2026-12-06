@@ -1,0 +1,7 @@
+@gr_agiospaulos|0|0|gr|Άγιος Παύλος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αχιλλειον (achillion)|h|3|38||592 00|||||1
+Ναουσα (naoussa)|h|3|34|Αγ.παυλος Ναουσας|592 00|||||1
+Αμοργινα (amorgina)|h|4|16||84008|||||1
+Αγιος Παυλος (agios Pavlos)|h|1|15|Αγ.παυλος Σακτουριων Ρεθυμνης Κρητη|740 53|||||1
+Σφενδαμος Ξυλινο Χωριο (sfendamos Wood Village)|h|3|15|Παλαιοχωρι Αγιου Παυλου Ημαθιας|592 00|||||1

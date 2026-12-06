@@ -1,0 +1,10 @@
+@gr_blakhata|0|0|gr|Βλαχάτα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μαρια-αννα (maria-anna)|h|2|20|Βλαχατα Κεφαλληνιας|280 83|||||1
+Μπλε Σπιτι (casa De Blue)|h|2|16||280 83|||||1
+Ελενη Ιιι (eleni Iii)|h|2|14||280 83|||||1
+Σειρηνες (sirines)|h|2|11||280 83|||||1
+Ελενη (eleni)|h|2|10|Βλαχατα Κεφαλληνιας|280 83|||||1
+Ονειρο Καλοκαιρινο 2 (summer Dream 2)|h|2|8|Βλαχατα Κεφαλληνιας|281 00|||||1
+Αναστασης (anastassis)|h|2|6||280 83|||||1
+Ονειρο Καλοκαιρινο (summer Dream)|h|2|6||281 00|||||1

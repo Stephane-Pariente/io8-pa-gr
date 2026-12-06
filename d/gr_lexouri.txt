@@ -1,0 +1,42 @@
+@gr_lexouri|38.0|20.2|gr|Ληξούρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αργιλος Θερετρο (argile Resort)|h|4|197|Ξι Ληξουριου|282 00|||||1
+Απολλωνιον Ρηζορτ (apollonion Resort)|h|5|128|Ληξουρι Κεφ/νιας|282 00|||||1
+Θαλασσα Ιονιου – Ιονιαν Σι (ionian Sea)|h|4|101|Κουνοπετρα Ματζαβινατων Κεφαλληνιας|282 00|||||1
+Καλοκαιρινο (summery)|h|3|73|Γρ. Λαμπρακη 35|282 00|||||1
+Γη-θαλασσα (terra-mare)|h|2|64|Ληξουρι Κεφαλληνιας|282 00|||||1
+Παλατινο (palatino)|h|3|52|Ληξουρι Κεφαλληνιας|282 00|||||1
+Ρεμετζο (remetzo)|h|4|50||28200|||||1
+Ακτη Κεφαλληνιας (cefalonian Beach)|h|2|43|Μεγ.λακκος Σουλ.ληξουριου|282 00|||||1
+Ποσειδων (poseidon)|h|2|35|Γρηγοριου Λαμπρακη 41|282 00|||||1
+Αμμουσα (ammoussa)|h|2|27|21ης Μαιου 1864 32|282 00|||||1
+Λα Σιτε – Η Πολη (la Cite)|h|3|27|Ληξουρι Κεφαλληνιας|282 00|||||1
+Λαζαρατος (lazaratos)|h|2|19|Βαρικο Ληξουριου Κεφαλληνιας|282 00|||||1
+Ναυτιλος (naftilos)|h|2|17|Σουλαροι|282 00|||||1
+Πετανοι Κολπος (petani Bay)|h|4|16|Παραλια Πετανων-παλικη|282 00|||||1
+Σοφι (sofi)|h|2|10|Ληξουρι Κεφαλλονιας|282 00|||||1
+Βιλλες Σαντ Αγκατα (sant' Agata Villas)|h|3|8||28200|||||1
+Apollonion Resort and Spa|h||||||19t|1oh|o
+Asterias|h||||||1a2|1ot|o
+Cephalonia Palace|h||||||197|1np|o
+Costa Rossa|h|3|||28200||18u|1nz|o
+Ionian Balcony|h||||||1i5|1e8|o
+Ionian Sea Hotel|h||||||178|1fm|o
+Kefalonia Garden Village|h||||||1ak|1u4|o
+Village Xi|h||||||18w|1n5|o
+Building 1|ap||501||||19q|1ov|mo
+Afrodite|ap||||||19v|1oe|mo
+Appartement touristique (nom non renseigné)|ap||||||1a9|1ot|mo
+Appartement touristique (nom non renseigné)|ap||||||19v|1os|mo
+Appartement touristique (nom non renseigné)|ap||||||19x|1cs|mo
+Artemis|ap||||||19z|1oe|mo
+Athena|ap||||||19s|1od|mo
+Building 2|ap||||||19r|1ou|mo
+Building 3|ap||||||19t|1ou|mo
+Chalet (nom non renseigné)|ch||||||1a1|1cv|mo
+Estia|ap||||||1a0|1oh|mo
+Kalypso|ap||||||19q|1op|mo
+Lato|ap||||||19o|1or|mo
+Mezzao|ch||||||16q|1ef|mo
+Motel (nom non renseigné)|mo||||||17z|1fu|mo
+Skinos Ilivatos|ch||||||1be|19p|mo

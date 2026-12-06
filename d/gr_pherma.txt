@@ -1,0 +1,6 @@
+@gr_pherma|0|0|gr|Φέρμα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κακκος Μπει (kakkos Bay)|h|5|84|Φερμα Ιερ.λασηθιου|722 00|||||1
+Λιμανι Μπελισαριο (porto Belissario)|h|4|45|Φερμα Ιεραπετρας|722 00|||||1
+Κοριβα Μπητς (coriva Beach)|h|3|44||722 00|||||1
+Αρωμα Κρητης (aroma Creta)|h|3|33|Φερμα Αγιου Ιωανν Ιεραπετρας Κρητης|722 00|||||1

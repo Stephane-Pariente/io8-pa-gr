@@ -1,0 +1,15 @@
+@gr_olympia|37.5|21.5|gr|Olympia
+Hotel Amalia Olympia|h||147||27065||18a|ya|o
+Hotel Pelops|h|2|18||27065||14p|yr|o
+Anesi Rooms To Rent|ah|||Avgerinou Str. 13|27065||14d|ym|o
+Antonios|h||||||14r|xw|o
+Central guest room|mh|||Πραξιτέλη Κονδύλη 55|||14f|yx|o
+Hotel Hercules|h||||||14j|yn|o
+Hotel Kronio|h||||||14h|yy|o
+Inomaos|h||||||14o|yw|o
+Mellia|mh|||Gouva 2|27065||14r|ze|o
+Πρυτανείο|h||||||14t|yv|o
+Ξενώνες Δ.Ο.Α.|ap||||||14c|125|mo
+Ξενώνες Διεθνούς Ολυμπιακής Ακαδημίας|ap||||||13z|12a|mo
+Ξενώνες Διεθνούς Ολυμπιακής Ακαδημίας|ap||||||13o|11w|mo
+Ξενώνες Διεθνούς Ολυμπιακής Ακαδημίας|ap||||||14b|120|mo

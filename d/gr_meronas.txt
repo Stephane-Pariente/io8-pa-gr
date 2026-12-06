@@ -1,0 +1,3 @@
+@gr_meronas|0|0|gr|Μέρωνας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αγρια Φυση (wild Nature)|cp|3|||740 61||||m|1

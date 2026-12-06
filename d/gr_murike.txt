@@ -1,0 +1,3 @@
+@gr_murike|0|0|gr|Μυρίκη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χωριο Κεδρος (kedros Village)|h|3|9|Μυρικι Καρπενησιου|361 00|||||1

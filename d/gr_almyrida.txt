@@ -1,0 +1,23 @@
+@gr_almyrida|35.3|24.0|gr|Almyrida
+Almyrida Beach|h||||||15a|1jr|o
+Almyrida Resort|h|||Almyrida|73008||15c|1jw|o
+Almyrida Studios|h|||Αλμυρού-Ξηροστερνίου|73008||15k|1j2|o
+Almyrida Village|h||||||14j|1iw|o
+Aloe Boutique & Suites|h||||||15b|1kb|o
+Douliana|h||||||105|1h2|o
+Gianna Apartments|h||||||15a|1jc|o
+Hotel Dimitra (Frosch-Sportreisen)|h||||||150|1k6|o
+Irene's House - Villa Irini|h||||||15y|1kw|o
+Kastro Kera|mh||||||159|1ge|o
+Kera|mh||||||15e|1fw|o
+Kera Apartements|mh||||||15j|1fa|o
+Luxury Villa in Kera|h||||||14l|1f8|o
+Nirides|h||||73008||156|1jf|o
+Pegasos Maisonettes|mh||||||15r|1kw|o
+Phoenix Villas|mh||||||154|1iq|o
+Tsivaras Villas|h||||||11n|1dp|o
+Villa Olivier|mh||||||15o|1mw|o
+Zeus Bay Villa|mh||||||180|1om|o
+bicorna rooms|h||||73007||16j|1mj|o
+Maison d'hôtes (nom non renseigné)|mh||||||115|1e5|mo
+Maison d'hôtes (nom non renseigné)|mh|||Tsivaras|||12r|1g1|mo

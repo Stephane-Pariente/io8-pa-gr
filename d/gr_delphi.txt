@@ -1,0 +1,7 @@
+@gr_delphi|38.3|22.3|gr|Delphi
+Castri|h|||Συγγρού 23|||1e4|1hk|o
+Hotel Amalia|h|||Απόλλωνος 1|||1ed|1gt|o
+Hotel King Iniohos|h||||||1ee|1h5|o
+Hotel Orfeas|h|2||Συγγρού 35|||1e7|1hb|o
+Hotel Skamnos|h||||||1xk|1r0|o
+Φαεθων|h|||Ιφιγένειας Συγγρού 15|33054||1e2|1hq|o

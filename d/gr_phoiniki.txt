@@ -1,0 +1,4 @@
+@gr_phoiniki|0|0|gr|Φοινίκι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλκυονη (alkioni)|h|3|10|Φοινικη Καρπαθου|857 00|||||1
+Αρχοντικο (archontiko)|h|2|9|Φοινικη Αρκασας Καρπαθου|857 00|||||1

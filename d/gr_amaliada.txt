@@ -1,0 +1,7 @@
+@gr_amaliada|37.6|21.1|gr|Αμαλιάδα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ολυμπικ Ινν-ολυμπιακο Πανδοχειο (olympic Inn)|h|2|41|Φιλελληνων 10|272 00|||||1
+Ελληνις (hellinis)|h|2|17|Οθωνος  &  Αμαλιας 9|272 00|||||1
+Amalias|h||||27200||1dt|1nx|o
+Grand Elis|h||||27200||1hm|1ag|o
+Olympic Inn|h||||||1ib|1xt|o

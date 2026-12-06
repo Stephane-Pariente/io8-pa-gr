@@ -1,0 +1,7 @@
+@gr_demotikeenotetaoias|36.3|25.2|gr|Δημοτική Ενότητα Οίας
+Maria's place|h||||||197|1gn|o
+Niko's Villas|h||||||18z|1g2|o
+Perivolas Hotel|h||||84702||18s|1gb|o
+Santorini Ikies|h|4|||||18p|1ge|o
+Sole d'oro Luxury Suites|ap||||||18z|1ge|mo
+White House Villa|ap||||84702||18q|1gd|mo

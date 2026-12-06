@@ -1,0 +1,4 @@
+@gr_asklepieio|0|0|gr|Ασκληπιείο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ροδος Μαρις-θαλασσα Της Ροδου (rodos Maris)|h|5|432|Ασκληπιειο Ροδου|851 09|||||1
+Μιραλουνα Χωριο (miraluna Village)|h|5|131|Ασκληπειο Ροδου|851 09|||||1

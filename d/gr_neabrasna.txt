@@ -1,0 +1,5 @@
+@gr_neabrasna|0|0|gr|Νέα Βρασνά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Φιλοξενια Ευγενια (philoxenia Evgenia)|h|1|49||570 21|||||1
+Φιλοξενια Ηρια (philoxenia Earia)|h|1|46||570 21|||||1
+Ιονισο Μπουτικ Χοτελ (ioniso Boutique Hotel)|h|3|12|Αγιου Γεωργιου 5|57021|||||1

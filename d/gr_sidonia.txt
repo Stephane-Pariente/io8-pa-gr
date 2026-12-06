@@ -1,0 +1,30 @@
+@gr_sidonia|34.8|25.1|gr|Sidonia
+Akros Oreon|h||||||1vz|30x|o
+Edelweiss|mh||||||1f8|1ed|o
+Hotel Appollon|h||||||1fc|1eu|o
+Kastri|mh||||||1j2|23e|o
+Niovi Hotel|h||||||1fq|1hv|o
+Philoxenia apartments|mh||||||1ja|24x|o
+Άριαδνη|h||||||1ha|2q5|o
+το λιμανι|mh||||||1j2|23e|o
+Almyriki|ap||||||1fi|31h|mo
+Anassa villas|ap||||||1ja|245|mo
+Armenopetra|ch||||||1il|2ab|mo
+Beach House Arvi|ap||||||1go|2jb|mo
+Chouzourakis Studios|ap||||||1je|259|mo
+Despoina|ap||||||1jq|249|mo
+Eirini|ap||||||1fa|32s|mo
+HARA'S apartments|ap||||||1jr|24g|mo
+Komis studios|ap||||||1ja|25h|mo
+MK-Thea|ap||||||1jj|245|mo
+Mouzourakis Apartments|ap|||Ψαρή Φοράδα|700 04||1ff|32f|mo
+Panorama Apartments|ap||||||1jo|24h|mo
+Portela|ap||||||1ji|242|mo
+Porto Kastri Studios|ap||||||1j0|22w|mo
+Sindonia beach|ap||||||1fb|32r|mo
+Skouros studios|ap||||||1hs|1zn|mo
+Studio Eftihia|ap||||||1ju|24w|mo
+Vigla|ch||||||1im|2ac|mo
+Xenos|ap||||||1jl|254|mo
+Zea Waves|ap||||||1ja|24s|mo
+Κολύμποι|ap||||||1gy|2m9|mo

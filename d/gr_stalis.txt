@@ -1,0 +1,37 @@
+@gr_stalis|35.1|25.3|gr|Stalis
+Aggello|h||||||1h0|136|o
+Alexander Beach|h|4|||||1h5|14h|o
+Anastasia|h||||||1g5|14q|o
+Ariadne Hotel|h||||||1h4|13i|o
+Cactus Beach|h|4|||||1gy|12m|o
+Cactus Mare|h||||||1h2|13c|o
+Cactus Village|h||||||1gh|12c|o
+Cactus bay|h||||||1hf|129|o
+Camelot|h||||||1gp|14s|o
+Hotel Elvira|h||||||1h1|10z|o
+Iraklis|h||||||1gk|11w|o
+Iresort Hotel|h|||Αγίου Ιωάννου 44|||1hf|11t|o
+Irilena Apartments|h||||||1h0|120|o
+Knossos Hotel|h||||||1h0|11g|o
+Koula Apartments|h|||Eleftheriou Venizelou 9|70007||1gz|11p|o
+Kyknos Beach|h||||||1gt|14o|o
+Malliotakis Beach|h||||||1gz|14s|o
+Mary|h||||||198|yz|o
+Moonlight|h||||||1gx|13i|o
+Neon Hotel|h||||||1h3|13s|o
+Niko Elen|h||||||1gu|13p|o
+Pela Sofia Apartments|h|||Νικ. Γραμματικάκη|||1h3|13v|o
+Sergiani Garden Hotel & Apts|h||||||1gr|13u|o
+Sunshine Studios and Apartments|h||||||1h2|128|o
+2A Villa|ch||||||194|xp|mo
+Anassa Suites|ap||||||1gz|13l|mo
+Cosmos|ch||||||1gm|152|mo
+F.A.N. Apartements|ap|||Ούλωφ Πάλμε 14|||1gz|11b|mo
+FAN Village|ap||||||1h2|11b|mo
+Filia|ap||||||1gg|12w|mo
+Hôtel (nom non renseigné)|h||||||1gd|13t|mo
+Melina Apartments|ap||||||1h4|11b|mo
+Seven Flowers Apartments|ch||||||1gj|13o|mo
+Sinero|ap||||||1gi|150|mo
+Villa Stella|ap||||||1gw|13n|mo
+W Suites by Estia|ap||||||1gp|14u|mo

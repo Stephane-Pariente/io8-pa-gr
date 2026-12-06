@@ -1,0 +1,9 @@
+@gr_limnikeri|37.5|20.7|gr|Limni Keri
+Karavaki apartments|h||5||29092||1f2|zx|o
+Christina villa|h||||||1et|zl|o
+Katerinas inn|h||||||1eu|zx|o
+Kyprianos|h||||||1f7|zo|o
+Loukas inn|h||||||1ev|zx|o
+Villa Phoenix Apartments & Studios|h||||||1ef|11i|o
+Kookis Village|ch||||||1ev|10b|mo
+Villa Dionysios Studios|ch||||||1eu|10c|mo

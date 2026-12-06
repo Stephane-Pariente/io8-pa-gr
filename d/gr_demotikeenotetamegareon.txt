@@ -1,0 +1,10 @@
+@gr_demotikeenotetamegareon|37.9|22.8|gr|Δημοτική Ενότητα Μεγαρέων
+Agrilia|h||||||298|29a|o
+Kabanelis|mh||||||29r|1y7|o
+Melolia farm|mh||||||2ar|1zu|o
+Saltsea|mh||||||2ae|1xu|o
+Seaside Apartments|h||||||2a0|1y0|o
+Villa Giallo|mh||||||2a8|1yd|o
+Villa Verde|mh||||||2a8|1yd|o
+Elia's Guest House|ap||6||||2q6|1en|mo
+Aigeirousai Apartments|ap|||Αιγειρούσες - Αλεποχώρι|19100||1bj|2rm|mo

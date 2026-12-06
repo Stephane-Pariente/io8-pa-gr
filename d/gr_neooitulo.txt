@@ -1,0 +1,3 @@
+@gr_neooitulo|0|0|gr|Νέο Οίτυλο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Οναρ (onar)|h|2|8|Νεο Οιτυλο|230 62|||||1

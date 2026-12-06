@@ -1,0 +1,24 @@
+@gr_nikiti|40.1|23.5|gr|Nikiti
+Villa Askamnia And Suites|h|4|13|Akti Askamnias 0|63088||107|uv|o
+4-you|h||||||101|t7|o
+Cortessa family studios|mh||||||105|ww|o
+Danai beach hotel|h||||||zp|zv|o
+Danilas seafront apartments|mh||||||zt|xq|o
+Eleni Studios|mh||||||x1|1ak|o
+High aestetics villa|mh||||||zw|xc|o
+Hotel Maria's house|h||||||106|vp|o
+House Petridis apartments|mh||||||zm|tc|o
+Karali Studios|h|||Egialou 43|603 88||vm|1b3|o
+Pine Seafront villa|mh||||||zn|yj|o
+Porfi Beach|h|3|||||zg|10y|o
+Porto Matina hotel|h||||||zm|tl|o
+Simeon hotel|h||||||zt|ta|o
+Sithonia lodge|h||||||105|ut|o
+Studios Anagnastou|mh||||||10e|v0|o
+Villa Akroyali|mh||||||zq|yf|o
+Villa Bella Maria|mh||||||zv|ts|o
+Villa Birgitta|mh||||||10g|v5|o
+Villa Squirel|mh||||||zr|ue|o
+Maison d'hôtes (nom non renseigné)|mh||||||zs|10b|mo
+Maison d'hôtes (nom non renseigné)|mh||||||zq|10t|mo
+Nikiti Apartments|ap||||63088||wy|1b2|mo

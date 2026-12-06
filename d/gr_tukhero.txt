@@ -1,0 +1,4 @@
+@gr_tukhero|0|0|gr|Τυχερό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λογγα (loga)|h|2|19|Ι.προδρομου 61|680 03|||||1
+Θρασσα (thrassa)|h|2|16|Τυχερο Εβρου|680 03|||||1

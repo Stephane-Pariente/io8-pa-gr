@@ -1,0 +1,6 @@
+@gr_kimolos|0|0|gr|Κίμωλος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ανεμοληθη (anemolethe)|h|3|23||84004|||||1
+Εσπερα Σουιτες (espera Suites)|h|5|22||84004|||||1
+Οναρ Κιμωλος (onar Kimolos)|h|3|11||84004|||||1
+Μυλος Του Γιατρου (doctor's Windmill)|h|3|6||840 04|||||1

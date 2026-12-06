@@ -1,0 +1,16 @@
+@gr_pallinimunicipalunit|39.8|23.4|gr|Pallini Municipal Unit
+Apartments Eleni 4 Seasons|h||||||1ji|1cl|o
+Bohemia Luxury Living|h||||63085||1jp|1cm|o
+Hanioti|h|2|||||1jy|1ce|o
+Hanioti Palace|h|4|||||1jx|1bv|o
+Hilltop|h|3|||||1hz|1ck|o
+Hotel Anastasia|h|1|||||1jr|1cl|o
+Lena Studios|h||||||1jc|1cc|o
+Naias|h|3|||||1kg|1bm|o
+Nereides|h|2|||||1ja|1c2|o
+Panorama Rooms / PROTEAS|h||||630 85||1jb|1c4|o
+Renaissance Hanioti Resort|h|4|||||1jw|1bf|o
+Sarantis Hotel|h|2|||||1j6|1c2|o
+Sousouras|h||||||1jy|1c6|o
+Hôtel (nom non renseigné)|h||||||1jz|1c6|mo
+Villa Maria Lux|ap||||||1jn|1c6|mo

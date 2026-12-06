@@ -1,0 +1,4 @@
+@gr_aliartos|0|0|gr|Αλίαρτος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Τσαπαρα (tsapara)|h|2|21|Αλιαρτος Βοιωτιας|320 01|||||1
+Μουσες Του Ελικωνα Ορεινος Φιλικος Ξενωνας B&b (helicon Muses Friendly Mountain   B&b Guesthouse)|h|3|8|Ευαγγελιστρια|320 01|||||1

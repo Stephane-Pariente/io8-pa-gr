@@ -1,0 +1,4 @@
+@gr_elaiokhori|0|0|gr|Ελαιοχώρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ανασα Θερετρο Πολυτελειας (anasa Luxury Resort)|h|4|18||64007|||||1
+Μυρα Χοτελ Καβαλα (myra Hotel Kavala)|h|2|17||64007|||||1

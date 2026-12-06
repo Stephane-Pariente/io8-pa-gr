@@ -1,0 +1,4 @@
+@gr_exomutes|36.2|25.3|gr|Εξωμύτης
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Sea Breeze Santorini Beach Resort, Curio Collection by Hilton|h|5|37|Exomitis|847 03||11c|13l|o
+Σι Μπριζ Λαξαρι Ριζορτ (sea Breeze Luxury Resort)|h|5|33||84703|||||1

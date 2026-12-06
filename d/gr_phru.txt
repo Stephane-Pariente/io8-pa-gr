@@ -1,0 +1,13 @@
+@gr_phru|35.3|26.8|gr|Φρυ
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αερικο (aeriko)|h|3|12|Αρβανιτοχωρι|858 00|||||1
+Αναγεννησις (anagenissis)|h|2|10|Φρυ|858 00|||||1
+Αγγελικα (angelika)|h|2|5||858 00|||||1
+Angelica's Hotel|ap||4||85800||wb|xm|o
+Anagennissis|h||||||wi|y9|o
+Galini|h||||||w2|121|o
+Kasos Palace|h||||85800||w9|y6|o
+Blue Sky|ap||||||vw|y0|mo
+Eltemi Kasos|ap||||||wg|11k|mo
+Fotini & Dimitrios|ap||||||wh|y4|mo
+Mporgianoula Apartments|ap||||||wj|106|mo

@@ -1,0 +1,22 @@
+@gr_melos|36.5|24.3|gr|Μήλος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αρτεμης Σισαϊντ Ριζορτ (artemis Seaside Resort)|h|4|42|Paliochori|84800|||||1
+Ονερο (onero)|h|5|40||84800|||||1
+Χρυση Μηλιακη Παραλια (golden Milos Beach)|h|5|29|Προβατας Μηλου|848 00|||||1
+Ερεμα (erema)|h|5|23||84800|||||1
+Μηλος Σι Ριζορτ (milos Sea Resort)|h|4|20|Αχιβαδολιμνη|84800|||||1
+Ξενοδοχειο Αγκαλι Μηλος (agali Hotel Milos)|h|4|17||84800|||||1
+Γαληνη (galini)|h|2|13|Αγια Ειρηνη Μηλου|848 00|||||1
+Σερενια Μηλος (serenya Milos)|h|3|11||84800|||||1
+Πανοραμα (panorama)|h|2|9||848 00|||||1
+Κιβιτας (civitas)|h|3|6||84800|||||1
+Litsa Malli|mh||4||||214|1qr|o
+Aloni Suites Pollonia|h|||Bergwerkroute|84800||1zl|1rx|o
+Armenaki's houses|h||||||217|1qp|o
+Del Mar|h||||||214|1qp|o
+En Milo|h||||84800||21r|1q9|o
+Melian Hotel and Spa|h||||||21u|1pp|o
+Milos Breeze|h||||||20v|1ps|o
+Γιούργας|mh|||Προβατάς|84801||1b8|13a|o
+Hôtel (nom non renseigné)|h||||||21v|1pq|mo
+Πέργκολα|ap||||84800||20u|1qk|mo

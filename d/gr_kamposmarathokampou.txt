@@ -1,0 +1,56 @@
+@gr_kamposmarathokampou|37.5|26.5|gr|Kampos Marathokampou
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καμπος Βιλλατζ Ρεζορτ (kampos Village Resort)|h|3|156||831 02|||||1
+Αλεξανδρα (alexandra)|h|1|35|Καμπος Μαραθοκαμπος|831 02|||||1
+Πελαγος (pelagos)|h|3|33|Καμπος Μαραθοκ. Σαμου|831 02|||||1
+Σοφια (sofia)|h|2|32|καμπος μαραθοκαμπου|831 02|||||1
+Μαιρη (mary)|h|2|22|Καμπος Μαραθοκαμπου Σαμου|831 02|||||1
+Θαλινα (thalina)|h|3|14||831 02|||||1
+Σοου Ναϊς (so Nice)|h|3|10|Καμπος Μαραθοκαμπος Σαμου|831 02|||||1
+Apartement Chris|h||||||1ma|1bz|o
+Apartement Evangelistria|h||||||1mt|1ei|o
+Apartement Katerina|h||||||1m7|1c5|o
+Apartement Panorama|h||||||1ml|1hp|o
+Apartement Sonia|h||||||1ms|1e2|o
+Apartement St. Nicolas|h||||||1mv|1dx|o
+Apartements Calvinos|h||||||1me|1dt|o
+Enalion Studios|mh||||||1jb|1w1|o
+Hotel Alexander|h||||||1ly|1bu|o
+Hotel Amfilissos|h||||||1jb|1vv|o
+Hotel Mary|h||||||1m4|1br|o
+Hotel Sophia|h||||||1me|1dk|o
+Kerkis Bay Hotel|h||||||1mi|1jk|o
+Kerkis Bay Restaurant|h||||83102||1mf|1jk|o
+Livanina|h||||||1m8|1es|o
+Niki rena|mh||||||1m7|1gu|o
+Pelagia|mh||||||1m8|1gw|o
+Princess Tia|mh||||||1j4|1xi|o
+Sirena Residence & SPA|mh||||83102||1my|1d8|o
+Sirena Village|mh||||||1mt|1d3|o
+Sofia apartments|mh||||||1jd|1vr|o
+Studio Theo|h||||||1m8|1bt|o
+Villa katina|mh||||||1j1|1y4|o
+Οικία Σταύρου Τούλας|mh||||||1tk|1ve|o
+Albatross Studios|ap||||||1mc|1ex|mo
+Apartement Agrilionas|ap||||||1lz|1bj|mo
+Apartement Aphrodite|ap||||||1mm|1f0|mo
+Apartement Katerina|ap||||||1mk|1ct|mo
+Apartement Mando|ap||||||1ly|1c0|mo
+Apartement Villa Jota|ap||||||1mr|1b9|mo
+Hôtel (nom non renseigné)|h||||||1l0|1ta|mo
+KLEOPATRA Studios|ap||||||1mh|1ji|mo
+Kallisto Apartments|ap||||||1mq|1jb|mo
+Odysseas Apartments|ap|||Βελανιδιά Μαραθοκάμπου|||1mv|1l9|mo
+Pantheon Apartments|ap||||||1mu|1jq|mo
+Pavlis Studios|ap||||||1mg|1ix|mo
+Pavlis Studios|ap||||||1m8|1dp|mo
+Pelagos Studios Apartments|ap||||||1ma|1fg|mo
+Studio Elli|ap||||||1m4|1df|mo
+Studio Maria|ap||||||1m3|1cm|mo
+Studio Smaragda|ap||||||1m3|1cn|mo
+Studio Stella|ap||||||1me|1f8|mo
+Studios Makis|ap||||||1mf|1je|mo
+Studios Oceanis|ap||||||1mh|1j4|mo
+Thalina|ch||||||1mk|1hk|mo
+Vanessa apartments|ap||||||1mi|1kq|mo
+Vigla Apartments|ap||||||1mz|1jr|mo

@@ -1,0 +1,4 @@
+@gr_euthalou|0|0|gr|Ευθαλού
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Νερο Και Θαλασσα Μολυβος (aquamare Molyvos)|h|3|61|Ευθαλου Μηθυμνας Λεσβου|811 08|||||1
+Ομορφη Θεα (bella Vista)|h|3|37|Ευθαλου Μηθυμνας Λεσβου|811 08|||||1

@@ -1,0 +1,7 @@
+@gr_mastihari|36.7|27.0|gr|Mastihari
+Gaïa Palace Hotel|h|5|104||85302||17u|wh|o
+Gaïa Royal Hotel|h||||||18p|wn|o
+Horizon Beach Resort|h||||||16n|sh|o
+Marmari Palace Magic Life|h||||||16p|t5|o
+Neptune|h||||||179|v8|o
+Smy Kos Beach & Splash|h|5|||853 02||17x|vx|o

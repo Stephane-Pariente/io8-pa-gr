@@ -1,0 +1,3 @@
+@gr_kouremenos|0|0|gr|Κουρεμένος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χωριο Καστρι (castri Village)|h|3|47|Κουρεμενος Παλαιοκ.σητεια|723 00|||||1

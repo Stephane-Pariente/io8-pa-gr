@@ -1,0 +1,53 @@
+@gr_naxoschora|36.9|25.2|gr|Naxos Chora
+Nufaro Studios|h||5|Απειράνθου|||1jk|1cs|o
+Aeolis Hotel, Chora|h||||||1jr|1db|o
+Antonia Studios|h||||843 00||1jk|1d1|o
+Antony Suites|h||||||1jq|1ci|o
+Asteria|h||||||1jg|1co|o
+Blue Sky Summer|h||||||1j9|1da|o
+Diogenis Studio|h||||||1jn|1ch|o
+Galaxy Hotel|h|3|||||1iz|1d6|o
+Galini Sofia.L|h||||||1jt|1c7|o
+Glaros Boutique Hotel|h|3||Ag. Georgiou|843 00||1jp|1cb|o
+Hotel Barbouni|h||||||1jo|1d9|o
+Hotel Palatia|h||||||1jp|1cd|o
+Hotel Poseiden|h||||||1jp|1co|o
+Hotel SPHINX|h|||Plateia Protodikiou|84300||1jv|1cy|o
+Hotel Saint George|h||||||1jm|1ch|o
+Hotel Soula|h||||||1jm|1cl|o
+Hotel Vakhos|h||||||1jn|1d4|o
+Hotel Zeus|h||||||1jk|1d5|o
+Ippokampos beachfront|h|||Πρωτοπαπαδάκη|||1j7|1cs|o
+Juliano|mh||||||1km|1cy|o
+Korali Palace|h||||||1jm|1d9|o
+Nastasia Village|h||||||1jj|1dp|o
+Naxos City Hostel|ah||||||1jb|1dh|o
+Naxos Dream Studios|h||||||1jn|1ch|o
+Naxos Resort Beach Hotel|h||||||1j8|1d2|o
+Nissaki Beach Hotel|h||||||1jr|1c8|o
+Nostalgia Retrosuites|h||||||1jp|1d6|o
+Panormos|h||||||1jr|1cf|o
+Pasas Castle|h||||||1jb|1dq|o
+Princess Mare|h||||||1jq|1ch|o
+Sigma Studios|h||||||1jo|1cg|o
+Spiros Hotel|h|3|||||1j6|1da|o
+Azur Mare|ap||||||1jj|1cw|mo
+Celeste Naxos|ap||||||1ji|1cv|mo
+Depis Place|ap||||||1je|1dp|mo
+Galazia Apartments|ap||||||1jk|1cx|mo
+George Studios|ap||||||1jm|1cj|mo
+Heavenly Suites & Studios|ap||||||1jd|1d5|mo
+Irene Pension II|ap||||84300||1ja|1dv|mo
+Kalergis Studios|ap||||||1jl|1cj|mo
+Kallisti Studios|ap||||||1jj|1d0|mo
+Majestique of Naxos|ap||||||1ju|1cq|mo
+Naxos Diamond|ap||||||1ja|1dp|mo
+Pension Stella|ap||||||1ji|1d9|mo
+Rodia|ap||||||1jk|1cp|mo
+Santa Katerina|ap||||||1j8|1dd|mo
+Simos|ap||||||1j8|1dp|mo
+Studios Maria|ap||||||1jf|1dm|mo
+Studios Panos|ap||||||1jg|1cr|mo
+Summer Times Studios|ap||||||1jf|1cq|mo
+Thomais Studios|ap||||||1jk|1cl|mo
+Vaya Naxos|ap||||||1jd|1d8|mo

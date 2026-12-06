@@ -1,0 +1,11 @@
+@gr_mytilene|38.9|26.4|gr|Mytilene
+"λιμανακι"|mh||||||1d9|1du|o
+Loriet|h|||Varia|81100||1eh|1cy|o
+Ελιά & Θάλασσα (ΖΑΪ́ΡΑ)|mo||||||14r|104|o
+Ηλιοτροπιο|h|4||Varia|81100||1d2|1e9|o
+Νουφαρο|mh||||||1dx|1cs|o
+Παυσιλυπο Ενοικ|mh||||||1b8|1cf|o
+Πολυχνιατη|mh||||||1bm|1gg|o
+Σαπφω|mh||||||1e3|1co|o
+Φιλοξενια|mh||||||1df|1cs|o
+Hôtel (nom non renseigné)|h||||||xr|107|mo

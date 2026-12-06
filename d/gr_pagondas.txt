@@ -1,0 +1,3 @@
+@gr_pagondas|0|0|gr|Παγώνδας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ανατολη (anatoli)|h|2|25||831 03|||||1

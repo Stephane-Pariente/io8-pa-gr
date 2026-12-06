@@ -1,0 +1,7 @@
+@gr_gialoba|0|0|gr|Γιάλοβα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μανταριν Οριενταλ, Κοστα Ναβαρινο (mandarin Oriental, Costa Navarino)|h|5|113|Γιαλοβα|24001|||||1
+Ημαθοεσσα (imathoessa)|h|3|32||24001|||||1
+Ζωη (villa Zoe)|h|4|20|Γιαλοβα Πυλου|240 01|||||1
+Ερωδιος (erodios)|cp|3||Γουβα Γιαλοβα Μεσσηνιας|240 01||||m|1
+Ναυαρινο Ιι (navarino Ii)|cp|2||Ασπροχωμα|240 01||||m|1

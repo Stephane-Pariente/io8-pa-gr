@@ -1,0 +1,16 @@
+@gr_topolia|35.2|23.4|gr|Τοπόλια
+Casa D'armaros|mh||1|Livadia 730 12|||19p|11z|o
+Panorama|mh||||||1lp|263|o
+PefkoPetro|mh||||||1bj|17f|o
+The Revery|h|5|||||1bg|11u|o
+Αντωνης|h||||||1ow|1au|o
+Αρχόντας|mh||||||1l4|26m|o
+Casa Emily|ap||3||734 00||1rh|27g|mo
+Casa Daria|ap||1||73400||1rg|27g|mo
+Villa Maria|ap||1||734 00||1rf|27g|mo
+Appartement touristique (nom non renseigné)|ap||||||19p|1im|mo
+Chalet (nom non renseigné)|ch||||||1eg|145|mo
+Chalet (nom non renseigné)|ch||||||1ff|149|mo
+Chalet (nom non renseigné)|ch||||||1gu|14w|mo
+Chalet (nom non renseigné)|ch||||||1ho|15b|mo
+Velanos villas|ap||||||19r|1in|mo

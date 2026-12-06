@@ -1,0 +1,7 @@
+@gr_stemnitsa|0|0|gr|Στεμνίτσα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Τρικολωνιον Καντρυ Κλαμπ (trikolonion Country Club)|h|3|18||220 24|||||1
+Μιγλαρη (miglari)|h|3|7||220 07|||||1
+Αρχοντικο Κολοκοτρωνης (archontiko Kolokotronis)|h|3|6|Τρικολωμων|22024|||||1
+Μπαρουτσας Νεκταριος (baroutsas Nektarios)|h|3|6||220 07|||||1
+Ξενωνας Τσαρμπου (xenonas Tsarbou)|h|4|6|Στεμνιτσα Αρκαδιας|220 24|||||1

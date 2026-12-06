@@ -1,0 +1,73 @@
+@gr_tigkaki|36.7|27.0|gr|Τιγκάκι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αστηρ Οδυσσεας (astir Odysseus)|h|5|347|Παμιαλικι Κω|853 00|||||1
+Λευκη Ελια Θαλασσιο Υδατινο Παρκο (white Olive Marine Aquapark)|h|4|298||853 00|||||1
+Ακτη Ζορμπας (zorbas Beach)|h|4|170|Τιγκακι Κως|853 00|||||1
+Παλατι Της Κω (cos Palace)|h|4|117|Τιγκακι Ασφενδιου Κω|853 00|||||1
+Τροπικος Ηλιος (tropical Sol)|h|3|112|Τιγκακι Κω|853 00|||||1
+Κωνσταντινος Ηλιος (constantinos Ilios)|h|3|84|Παροδος Καναρη 10|853 00|||||1
+Ουτοπια Μπλου (β) (utopia Blu (b)|h|4|84||85300|||||1
+Χωριο Γκαγια Ιιι (gaia Village Iii)|h|3|82|Τιγκακι Κω|853 00|||||1
+Λιακαδα (sunshine)|h|3|77|Τιγκακι Κως|853 00|||||1
+Μορ Μενι Ρεσιντενς (more Meni Residence)|h|4|74||853 00|||||1
+Αστρο Τιγκακιου (tingaki's Star)|h|3|73|Τιγκακι|853 00|||||1
+Ακτη Μενη (meni Beach)|h|4|72||853 00|||||1
+Καλουδης (kaloudis)|h|2|68|Τιγκακι Κω|853 00|||||1
+Μαριαννα (marianna)|h|2|59|Τιγκακι Κω|853 00|||||1
+Gaia in Style Hotel|h|3|56||85300||1fz|1ef|o
+Παρκ Λειν (park Lane)|h|3|56|Τιγκακι Κω|853 00|||||1
+Ηλιολουστες Μερες (ilioloustes Meres)|h|2|51|Τιγκακι Κω|853 00|||||1
+Μυθος (mythos)|h|3|49|Τιγκακι Κως|853 00|||||1
+Ονειρο (oneiro)|h|4|49||85300|||||1
+Αντζελα Χοτελ & Σουιτες (angela Hotel & Suites)|h|3|48||85300|||||1
+Ουτοπια Μπλου (α) (utopia Blu (a)|h|4|47|Τιγκακι Κως|853 00|||||1
+Ουτοπια Μπλου (ε) (utopia Blu (e)|h|4|47||85300|||||1
+Ακτη Ηριννα (irinna Beach)|h|3|46|Ταχ.θυριδα 6165|853 00|||||1
+Πελοπας Ριζορτ (pelopas Resort)|h|4|43|Τιγκακι Κω|853 00|||||1
+Χρυσο Αστερι (golden Star)|h|4|43|Τιγκακι Κω|853 00|||||1
+Κωνσταντινος Ηλιος Ιι (constantinos Ilios Ii)|h|3|42||853 00|||||1
+Χωριο Γκαγια Ι (gaia Village I)|h|3|41||853 00|||||1
+Μπλου Νεστ (blue Nest)|h|3|37||853 00|||||1
+Ακτη Ντιμης (dimis Beach)|h|2|36|Τιγκακι Κω|853 00|||||1
+Βιλλα Ανδρεας (villa Andreas)|h|2|36|Τιγκακι Κω|853 00|||||1
+Οασις (oasis)|h|3|34|Τιγκακι Κως|853 00|||||1
+Μυρος (myros)|h|2|32|Τιγκακι Κω|853 00|||||1
+Ασπρο Σπιτι (aspro Spiti)|h|2|26|Τιγκακι Κως|853 00|||||1
+Αριαδνη (ariadni)|h|2|22|Τιγκακι Κω|853 00|||||1
+Χρυσος Ηλιος (golden Sun)|h|2|19|Ταχ.θυριδα: 6483|853 00|||||1
+Ιπανεμα (ipanema)|h|2|11|Τιγκακι Κως|853 00|||||1
+Αραμνοι (aramnoi)|h|2|10|Τιγκακι|853 00|||||1
+Akti Dimis Hotel|h||||||1gi|1gs|o
+Angela|h||||||1f5|1fr|o
+Aramni Apartments|h||||||1gh|1h8|o
+Athina Apartments|h||||||1g2|1i6|o
+Blue Nest|h||||||1gc|1mc|o
+Byron Apartments|h||||||1gr|1lx|o
+Cook's Club|h|||Κωνσταντίνου Κιαπόκα|85300||1gh|1f4|o
+Corali|h||||||1fj|1jf|o
+Fili|ah||||||1g6|1m7|o
+Filitsa Studios|h|||Κωνσταντίνου Κιαπόκα|85300||1fh|1ff|o
+Gaia Village|h|3|||||1g4|1ep|o
+Golden Sun Apartments|h||||||1ff|1el|o
+Ipanema|h|||Κωνσταντίνου Κιαπόκα|||1g4|1f1|o
+Irina Beach Hotel|h||||||1gq|1m6|o
+Jonathan Studio Apartments|h||||||1gg|1i5|o
+Kaloudis|h|||Κωνσταντίνου Κιαπόκα|85300||1f9|1fe|o
+Kos Palace|h||||||1gq|1kr|o
+Meni More Residence|h|||Κωνσταντίνου Κιαπόκα|||1g2|1f5|o
+Miros Apartments|h||||||1ge|1hw|o
+Mythos Suites Hotel|h|||Κωνσταντίνου Κιαπόκα|85300||1gc|1f3|o
+Oasis|h||||||1f6|1e6|o
+Pelopas|h|||Κωνσταντίνου Κιαπόκα|85300||1fy|1f6|o
+Socrates Studios|h|||Κωνσταντίνου Κιαπόκα|85300||1f2|1fs|o
+Sunshine|h||||||1fd|1ez|o
+Taf Boutique Villas|mh||||||1gr|1ne|o
+Tigaki Beach|h|4|||||1g5|1g6|o
+Tigaki's Star|h||||||1fs|1ea|o
+Tropical Sol|h|3||Κωνσταντίνου Κιαπόκα|85300||1fv|1ff|o
+Victoria Apartments|h||||||1gj|1ib|o
+Villa Andrews|h||||||1f1|1f8|o
+Villa Hestia|mh||||||1gk|1o4|o
+Zorbas Beach|h||||||1gj|1k1|o
+Καλουδης|h|||Κωνσταντίνου Κιαπόκα|||1fa|1fi|o
+Sea Side|ap||||||1gl|1dq|mo

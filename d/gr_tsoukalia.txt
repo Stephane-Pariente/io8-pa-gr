@@ -1,0 +1,3 @@
+@gr_tsoukalia|0|0|gr|Τσουκαλιά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σαννι Μπεϊ (sunny Bay)|h|2|9||84400|||||1

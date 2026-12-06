@@ -1,0 +1,3 @@
+@gr_derbeni|0|0|gr|Δερβένι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλισαχνη Σισαϊντ Χοτελ (alissachni Seaside Hotel)|h|4|13||20009|||||1

@@ -1,0 +1,5 @@
+@gr_psarrou|0|0|gr|Ψαρρού
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ναμμος Χοτελ Μυκονος (nammos Hotel Mykonos)|h|5|29||84600|||||1
+Ψαρρου Μπητς (psarrou Beach)|h|1|29|Ψαρρου Μυκονου|846 00|||||1
+Σησαϊντ Κοτατζ (seaside Cottage)|h|2|7||846 00|||||1

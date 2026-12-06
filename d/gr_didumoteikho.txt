@@ -1,0 +1,4 @@
+@gr_didumoteikho|0|0|gr|Διδυμότειχο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πλωτινη (plotini)|h|4|59|Διδυμοτειχο Εβρου|683 00|||||1
+Ερμης (hermes)|h|3|46|Γ.χατζηαντωνιου 4|683 00|||||1

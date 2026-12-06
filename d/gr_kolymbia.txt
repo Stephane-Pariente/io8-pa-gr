@@ -1,0 +1,3 @@
+@gr_kolymbia|36.1|28.0|gr|Kolymbia
+Hotel Tina Flora|h|||Moschas 3 3|85103||17f|16l|o
+Hôtel (nom non renseigné)|h||||||16v|17m|mo

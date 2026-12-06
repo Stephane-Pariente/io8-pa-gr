@@ -1,0 +1,4 @@
+@gr_paranesti|0|0|gr|Παρανέστι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Φιλοξενια (filoxenia)|h|3|19|Παρανεστι Δραμας|660 35|||||1
+Νεσσος (nessos)|h|3|10|Παρανεστι Δραμας|660 35|||||1

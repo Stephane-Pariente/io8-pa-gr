@@ -1,0 +1,7 @@
+@gr_elleniko|37.7|23.6|gr|Ελληνικό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ikaros|h||24|Λεωφόρος Ποσειδώνος 17|||1ee|106|o
+Ικαρος (ikaros)|h|2|23|Ποσειδωνος 17|167 77|||||1
+Ροκαμπελλα Ελληνικον Καντρι (rocabella Hellinikon Country)|h|3|12||220 22|||||1
+Ελαφος (elafos)|h|3|7||22022|||||1
+Ελαιων (eleon)|h|3|5||220 22|||||1

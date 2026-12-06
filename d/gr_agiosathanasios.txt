@@ -1,0 +1,29 @@
+@gr_agiosathanasios|40.7|21.6|gr|Άγιος Αθανάσιος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χιονι Θερετρο Βουνου (neve Mountain Resort)|h|4|40|Παλιος Αγ.αθανασιος Πελλας|580 02|||||1
+Εξοχικο (exohiko)|h|1|39|Παλιος Αγιος Αθανασιος|580 02|||||1
+Μιραμοντε Σαλε (miramonte Chalet)|h|4|37|Παλαιος Αγιος Αθανασιος|580 02|||||1
+Λιθος (lithos)|h|3|34|Παλαιος Αγ.αθανασιος Πελλας|580 02|||||1
+Τιταγιον (titagion)|h|3|17|Αγ.αθανασιος Λαμπερου Καρδιτσας|430 67|||||1
+Σαλε Ελατος (chalet Sapin)|h|3|14||580 02|||||1
+Βορας Καιμακτσαλαν (voras Kaimaktsalan)|h|2|12||580 02|||||1
+Μετοχι Ινν (metohi Inn)|h|1|11||580 02|||||1
+Αιγλη (aegli)|h|2|10||580 02|||||1
+Αρχοντικο (archontiko)|h|1|10||580 02|||||1
+Εναστρον (enastron)|h|3|10||580 02|||||1
+Πατρικο (patriko)|h|2|10|Αγ.αθανασιος Εδεσσας Πελλας|580 02|||||1
+Νοστος (nostos)|h|3|8|Παλαιος Αγιος Αθανασιος Πελλας|580 02|||||1
+Τσεγανη (tsegani)|h|1|7|Αγιος Αθανασιος Πελλας|580 02|||||1
+Οικια Μπαμπατζιμοπουλου-αρωμα Απο Χθες (ikia Babatzimopoulou-aroma Apo Xthes)|h|3|6||580 02|||||1
+Elati - Pella Guesthouse|mh||5|Παλαιός Άγιος Αθανάσιος 0|58002||12x|1ao|o
+Chalet Sapin|h|3|||||130|1bh|o
+Domotel Neve Mountain Resort & Spa|h||||||138|19y|o
+Leventis Art Suites|h||||||15f|1wb|o
+Miramonte Chalet Hotel Spa|h||||||12f|1al|o
+Rouga|h||||||13n|1au|o
+Γιώρας|h||||||13d|1aw|o
+Νεφέλη|h||||||137|1ar|o
+Νόστος|mh||||||131|1ax|o
+Hôtel (nom non renseigné)|h||||||13h|1q9|mo
+Hôtel (nom non renseigné)|h||||||12v|1ax|mo
+Παραδοσιακός Ξενώνας Σιάντσης|ap||||||130|1av|mo

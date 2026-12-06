@@ -1,0 +1,20 @@
+@gr_kuthnos|37.2|24.2|gr|Κύθνος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μεσσαρια (messaria)|h|3|22|Χωρα|840 06|||||1
+Delfini Rooms|h||||||1v4|1qg|o
+En Lefko Kythnos|mh||||||1hs|1jb|o
+Eneos beach villas|mh||||||20y|1t1|o
+Episkopi beach apartements|mh||||||1j9|1ir|o
+Hotel Porto Klaras|h||||||1vn|1qk|o
+Kithnos Bay Hotel|h||||||1vh|1qf|o
+Messaria|h||||84006||1n4|1rj|o
+Sea Garden Suite|h||||||1v0|1r9|o
+Villa Ellena Kythnos|mh||||||1hw|1j0|o
+Καλυψω Studios|h||||||1wa|1ri|o
+Κυθναϊκή Εστία|mh||||||1hu|1ja|o
+Νηρηίδες|h||||||1wf|1s0|o
+Ξενώνας Αφροδίτη|h||||||1v2|1qf|o
+Chora Kythnos Suites|ap||||84006||1mq|1qz|mo
+Hôtel (nom non renseigné)|h||||||1uu|1qe|mo
+Kythea Souites|ap||||84006||1em|1xh|mo
+Nefeli Suites Kythnos|ap|||Αγίας Ειρήνης - Λουτρών|||1uu|1ra|mo

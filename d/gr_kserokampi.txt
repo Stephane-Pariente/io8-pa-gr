@@ -1,0 +1,4 @@
+@gr_kserokampi|0|0|gr|Ξηροκάμπι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ταλετον (taleton)|h|4|10||230 54|||||1
+Ευορας (evoras)|h|4|9||23054|||||1

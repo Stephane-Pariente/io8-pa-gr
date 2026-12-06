@@ -1,0 +1,6 @@
+@gr_megalokhorio|0|0|gr|Μεγάλο Χωριό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Εριστος (eristos Beach)|h|3|34|Εριστος|850 02|||||1
+Δρυας (dryas)|h|4|20|Πλατανια Μεγ.χωριου Ευρυτ.|361 00|||||1
+Δασος (forest)|h|3|14||361 00|||||1
+Αρχοντοπετρα (archodopetra)|h|3|8||361 00|||||1

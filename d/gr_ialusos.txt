@@ -1,0 +1,191 @@
+@gr_ialusos|36.2|28.0|gr|Ιαλυσός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ροδος Παλλας (rodos Palace)|h|5|788|Λεωφ.τριαντων -τ.θ.121|851 01|||||1
+Ακτη Ιμπεριαλ Μπιτς Ρεσορτ (akti Imperial Beach Resort)|h|5|710|Λ.τριαντων|851 01|||||1
+Σερατον Ροδος Θερετρον (sheraton Rhodes Resort)|h|5|401|Ιξια|851 01|||||1
+Κλαμπ Ηλιολουστων Διακοπων (sunshine Vacation Club)|h|4|395|Πλατεια Ι.ραπτη 1|851 01|||||1
+Κοσμοπολιταν (cosmopolitan)|h|4|371|Ιξια Ροδου|851 01|||||1
+Μπλου Μπαιη (blue Bay)|h|4|365|Ξενοφωντος-λεοφ.ιαλυσου|851 01|||||1
+Κολπος Ροδου (rhodes Bay)|h|5|357|Ηρακλειδων 100|851 01|||||1
+Η Μεγαλη Ιξια (the Ixian Grand)|h|5|348|Ιξια Ροδου|851 01|||||1
+Ολυμπικ Παλλας (olympic Palace)|h|5|334|Λεωφορος Ηρακλειδων|851 01|||||1
+Ηλεκτρα Παλλας (electra Palace)|h|5|306|Παραλια Ιαλυσου|851 01|||||1
+Ακτη Αυρα (avra Beach)|h|4|305|Λεωφ.ηρακλειδων Τ.θ 375|851 01|||||1
+Πλατινιον (platinum)|h|5|299|Ιλιαδος 10|851 01|||||1
+Διονυσος (dionyssos)|h|4|281|Φανερωμενης-ιξια Ιπποτων|851 01|||||1
+Ωκεανις (oceanis)|h|4|270|Ιξια Ροδου|851 01|||||1
+Κολπος Ιαλυσου (ialyssos Bay)|h|4|238|Παραλια Ιαλυσου|851 01|||||1
+Μπελ Αιρ (bel Air)|h|4|237|Λεωφ.τριαντων|851 00|||||1
+Μπλου Οριζων (blue Horizon)|h|4|222|Φερενικης-παραλια Ιαλυσου|851 01|||||1
+Πριγκιπισσα Ατλαντικα (princess Atlantika)|h|4|191|Ιξια Ροδου|851 01|||||1
+Σαν Μπητς (sun Beach)|h|4|187|Φερενικης,παραλια Ιαλυσου|851 01|||||1
+Ακτη Φορουμ (forum Beach)|h|5|177|Ιαλυσος Ροδου|851 01|||||1
+Μιραμαρε Παρκ (miramare Park)|h|5|175|Λεωφ.ιαλυσσου 56|851 01|||||1
+Σαν Μπητς 2 (sun Beach Ii)|h|4|168|Φερενικης,παραλια Ιαλυσου|851 01|||||1
+Η Θαλασσα Του Ανδρεα (d'andrea Mare)|h|4|162|Τερμα Τιμοκρεοντος|851 01|||||1
+Θαλασσινη Μελωδια (sea Melody)|h|4|157|Πρωτογενους|851 01|||||1
+Ποσειδωνια 2 (possidonia Ii)|h|4|103|Λ.ηρακλειδων 95|851 01|||||1
+Ηλιος & Θαλασσα (solemar)|h|3|102|Σωτηρος 6|851 01|||||1
+Λητω (leto)|h|3|102|Τ.θ.255 Λεωφ.ηρακλειδων|851 01|||||1
+Κουκς Κλαμπ Ιαλυσος Ροδος (cook's Club Ialysos Rhodes)|h|4|91|Λεωφ.κρεμαστης|851 01|||||1
+Φορουμ (forum)|h|4|91|Ιαλυσος Ροδου|851 01|||||1
+Ακτη Ματουλα (matoula Beach)|h|4|68|Ποσειδωνος|851 01|||||1
+Κασσανδρα (kassandra)|h|3|68|Ριμινι 1|851 01|||||1
+Καλοκαιρινη Γη (summer Land)|h|3|65|Περδικακη 6|851 01|||||1
+Αλιζο Μπουτικ Χοτελ (alizo Boutique Hotel)|h|4|62|Λεωφ.ηρακλειδων|851 01|||||1
+Φορουμ 2 (forum 2)|h|3|62|Φερενικης|851 01|||||1
+Ναταλια (natalia)|h|3|61|Σωτηρος 65|851 01|||||1
+Ηλυσιον Διακοπες (ilyssion Holidays)|h|2|59|Μυκηνων 15|851 01|||||1
+Κατια (katia)|h|2|55|Λεωφ.ηρακλειδων 40|851 01|||||1
+Ραφαελ (rafael)|h|2|55|Ιαλυσος Ροδου|851 01|||||1
+Ιξια Ντριμ (ixia Dream)|h|4|54|Πρωτογεννους 1|851 01|||||1
+Ελαιωνας (eleonas)|h|4|50|Ιαλυσος Ροδου|851 01|||||1
+Φιλμαρ (filmar(ex.vellois)|h|3|48|Λεωφ.ηρακλειδων|851 01|||||1
+Οσιρις (osiris)|h|3|46|Ιαλυσος Ροδου|851 01|||||1
+Οι Κοκοφοινικες (kokofinikes)|h|3|45|Σωτηρος 66-68|851 01|||||1
+Σαντει (sunday)|h|3|39|Διγενη 3|851 01|||||1
+Βιλλα Της Θαλασσας (villa Di Mare)|h|5|38|Λεωφ.ηρακλειδων|851 01|||||1
+Κλαμπ Ηλιολουστων Διακοπων Ιι (sunshine Vacation Club Ii)|h|4|38|Πλατεια Ι.ραπτη 1|851 01|||||1
+Κυκνος (swan (kyknos)|h|1|36|Ηρακλειδων 18|851 01|||||1
+Αρλεκινο (arlekino)|h|2|34|Τ.θ 4101|851 01|||||1
+Βιλλα Δουκας (villas Duc)|h|3|34|Ιαλυσος Ροδου|851 01|||||1
+Μπαρμπι 2 (barbie Ii)|h|2|34|Μυκηνων|851 01|||||1
+Ποσειδωνια (possidonia)|h|4|34|Λeωφ.hrakleidvn 95|851 01|||||1
+Ελενη (eleni)|h|2|33|Ιερου Λοχου 37|851 01|||||1
+Γαλαζια Ματια (blue Eyes)|h|2|30|Ιξια Ροδου|851 01|||||1
+Διαμερισματα Ροντινας (rodina's Apartments)|h|1|30|Λεωφ.ιαλυσου|851 01|||||1
+Καραβελ (caravel)|h|3|29|Λεωφ.ηρακλειδων 101|851 01|||||1
+Τερινικος (terinikos)|h|2|29|Αγ.παρασκευης 7|851 01|||||1
+Τριαντα (trianta)|h|2|29|Παροδος Τριαντων|851 01|||||1
+Παλαιος (paleos)|h|3|28|Λεωφ.ιαλυσου Κρεμαστης|851 01|||||1
+Αλεξανδρα (alexandra)|h|1|26|Ελευθεριου Βενιζελου 45|851 01|||||1
+Αργω Θαλασσα – Αργω Σι (argo Sea)|h|3|26|Λεωφορος Ηρακλειδων & Τελχινων 1|851 01|||||1
+Αλεα (alea)|h|2|24|Ιερου Λοχου 25|851 01|||||1
+Ιπποκαμπος (ippokambos)|h|3|23|Λεωφορος Ηρακλειδων 82|851 01|||||1
+Πολη Της Ιαλυσσου (ialyssos City)|h|3|23|Λεωφ.ιαλυσσου 94|851 01|||||1
+Αγια Ελενη (santa Elena)|h|3|22|Φιλερημου 52|851 01|||||1
+Ανοιξη (anixis)|h|2|22|Ιαλυσος Ροδου|851 01|||||1
+Ηλιολουστες Μερες (sunny Days)|h|4|22|Ιξια Ροδου|851 01|||||1
+Παρασαν (parasun)|h|1|21|Διογενη 10|851 01|||||1
+Μαριμπελ (maribel)|h|4|20|Λεωφ.ιαλυσσου 28|851 01|||||1
+Παλμασολ (palmasol)|h|2|20|Ελ.βενιζελου 4|851 01|||||1
+Φτερουγα (wing)|h|2|20|Ιξια Ροδου|851 01|||||1
+Καστελλο Μπαρμπι (castello Barbie)|h|3|19||85101|||||1
+Κοσμος (kosmos)|h|3|19|Ιαλυσος Ροδου|851 01|||||1
+Ντεμπι (debby Apartments)|h|2|19|Ακουσιλαου 1|851 01|||||1
+Αλια (alia)|h|3|18|Ιξια Ροδου|851 01|||||1
+Νικη (niki)|h|3|18|Πυρρας 7|851 01|||||1
+Πευκα (pefka)|h|2|18|Τριων Ταξιαρχων 7|851 01|||||1
+Βεργινα (vergina)|h|2|16|Διαγορα 1|851 01|||||1
+Καζα Μανος (kaza Manos)|h|1|14|Γεωργιου Παπανδρεου|851 01|||||1
+Βιβιαν (vivian)|h|1|13|Ακροπολεως 10|851 01|||||1
+Τασιμαρι (tasi-mari)|h|2|13|Αθανασιου Διακου 30|851 01|||||1
+Ισκας (iskas)|h|2|11|Αγ.παρασκευης 6|851 01|||||1
+Τακης (takis)|h|1|10|Θεμ.σοφουλη 8|851 01|||||1
+Alea Hotel Apartments|h|3||Ιερού Λόχου 25|||1oi|17l|o
+Atlantica Princess Hotel|h||||||1p3|1ac|o
+Barbie Hotel|h||||||1oz|173|o
+Blue Bay Hotel|h||||||1p2|114|o
+D'Andrea Mare|h||||||1ph|13x|o
+Emerald|h||||||1of|10h|o
+Goji|h|||Μυκηνών|85101||1or|172|o
+Heleni Beach|h||||||1pm|180|o
+Ixia Dream|h|||Πρωτογένους|||1p8|1a3|o
+Ixian Grand|h||||||1oy|1bk|o
+Labranda Blue Bay Resort|h||||851 01||1p1|10y|o
+Labranda Blue Bay Resort|h||||851 01||1og|10u|o
+Lisa Hotel|ap||||||1m5|1ae|o
+Matoula Beach|h||||||1ow|11a|o
+Niki Hotel Apts|ap||||||1mj|1at|o
+Paleos Hotel|h|||Ηρακλειδών|||1o9|14f|o
+Pine Trees Hotel|h|||Απολλωνίου Ροδίου|||1mx|1cl|o
+Rafael Hotel|h|||Φερενίκης|||1pl|178|o
+Sea Melody Hotel|h||||||1pi|18q|o
+Sentido Ixian Grand|h|5|||||1oz|1bh|o
+Summerland|h||||||1n0|1aa|o
+Sunny Rooftop Apartement|h|||Ιαλυσού 66|||1nu|17e|o
+Sunshine vacation club|h||||||1q1|181|o
+Sunshine vacation club|h||||||1pw|17c|o
+Tasi Mare Hotel|ap|||Καραβόλια Στ.|||1nx|171|o
+Terinikos Hotel Apartments Pool  Garden|h||||||1oy|18c|o
+Trianta Apartments|h||||||1nx|17p|o
+Villas Duc|h|||Αγίας Παρασκευής|||1p7|18n|o
+Ηοtel Pylea Beach|h||||||1p2|10o|o
+Alis Residence|ap|||Περδικάκη|||1mt|1aa|mo
+Anastasia's Cozy Retreat|ap|||Μακρή|||1o0|17b|mo
+Antico Rosso Villa Rhodes|ap||||||1lk|16b|mo
+Antomar Appartments|ap||||||1o4|156|mo
+Apartment Dream Holidays|ap|||Ιερού Λόχου|||1o5|17l|mo
+Beach House 30|ap||||||1p5|18c|mo
+Bella Foresta Villa|ap||||||1hh|1ak|mo
+Brillante Villa|ap||||||1ng|14t|mo
+Carpe Diem Studios|ap||||||1pd|195|mo
+Casa Elia Filerimos|ap||||||1hz|181|mo
+Chambre Orange|ap||||||1po|18y|mo
+Charming Apartment Ialysos|ap|||Όρφέα|||1ms|1by|mo
+Dasylio Earthy Living|ap||||||1lc|1eq|mo
+Don Mansion|ap||||||1it|1cn|mo
+Eden Garden Apartments|ap||||||1m5|1dw|mo
+EvMar Villa|ap||||||1j9|1c1|mo
+Filerimos Garden Village|ap||||||1kh|16x|mo
+Filerimos House|ap||||||1mj|15o|mo
+Fiore Di Rodi|ap|||Δευκαλίωνος|||1iw|18o|mo
+Fontana Luxury Suite Ixia Bay|ap|||Πάροδος Ελ. Βενιζέλου|85101||1p5|1at|mo
+Holiday Nest & parking|ap||||||1ok|16e|mo
+Hriska Luxury Villa|ap||||||1me|1br|mo
+Hôtel (nom non renseigné)|h||||||1oc|10h|mo
+Hôtel (nom non renseigné)|h||||||1q0|176|mo
+Ilyssion Holidays Apartments|ap||||||1p3|172|mo
+Iskas Apartments|ap||||||1p3|18g|mo
+Ixia Beach|ap||||||1p4|1au|mo
+Ixia Breeze 1|ap||||||1p2|1ax|mo
+Ixia Breeze 2|ap||||||1p2|1aw|mo
+Ixia Breeze 3|ap||||||1p6|1at|mo
+Ixia Lisa Rhodos|ap||||||1kk|1c8|mo
+Ixian Memory|ap|||Αργοναυτών|||1ku|1cz|mo
+Johnhara Studios @ Apartments|ap||||||1pc|16z|mo
+Jos House|ap||||||1op|1an|mo
+Lefteris Apartments|ap||||||1on|16w|mo
+Lilies Villa|ap||||||1ld|1ft|mo
+Luxury Mansion Rhodes|ap||||||1mv|18y|mo
+M&b House|ap||||||1m9|199|mo
+Mediterranean Luxury Villa|ap||||||1of|171|mo
+Megat Sofita Seaside|ap||||||1pb|19f|mo
+Momentum Villas Rhodes|ap||||||1om|1bs|mo
+Musu Viesbutis|ap||||||1oj|16m|mo
+Mythica Tower Mill Beach House Rhodes|ap||||||1pv|18m|mo
+Nastazia Luxury Beach House|ap||||||1pd|19q|mo
+Natura House|ap||||||1ja|1bs|mo
+Nisi Living Concept|ap||||||1p5|19h|mo
+Olivelia|ap|||Όρφέα|||1mr|1c0|mo
+Paleos Villas Filerimos|ap||||||1kj|15z|mo
+Panthea Luxury Villa|ap||||||1kw|1d1|mo
+Pyrgos Luxury Country Home|ap||||||1mk|19g|mo
+Rhodes Sea Villas 2|ap||||||1ou|1co|mo
+Rhodes View|ap||||||1o3|15e|mo
+Rhotheon Suites|ap|||Ηρακλειδών|||1o8|19u|mo
+Scaraveo Villa Mary|ap||||||1l6|19m|mo
+SeaRene Delux Seafront Maisonette|ap||||||1p7|1ay|mo
+Sevis Apartment|ap||||||1oh|16q|mo
+Soula Apartment Ialysos|ap||||||1ph|196|mo
+Tasoula Mountain Villas|ap||||||1l9|1f1|mo
+The Surf House|ap|||Πρωτογένους|||1ps|18q|mo
+Time To Smile Osiris|ap|4|||||1po|16u|mo
+Una Villa|ap||||||1lg|1fj|mo
+Vasiliki Villa|ap||||||1p3|1ao|mo
+Vaso Beach Front Villa|ap||||||1oy|1cm|mo
+Vicki's House 2|ap|||Βουναρά|||1mg|15p|mo
+Villa Ariadne|ap||||||1pd|19b|mo
+Villa Chrissiida|ap||||||1ll|15l|mo
+Villa Elena|ap||||||1ma|1ax|mo
+Villa Elpiniki Ixia|ap||||||1ol|1bv|mo
+Villa Marina|ap||||||1p0|188|mo
+Villa Michaela|ap||||||1m4|162|mo
+Villa Mylos|ap||||||1pd|199|mo
+Villa Myrto Filerimos|ap|||Αρχιμήδη|||1kh|166|mo
+Villa Odysseas|ap|||Αρχιμήδη|||1kj|166|mo
+Villa Oliva|ap||||||1oz|185|mo
+Villa Small Paradise|ch||||||1ku|1dk|mo
+Villa Sofia|ap||||||1mc|15k|mo
+White and Blue Luxury Villas|ap||||||1p4|1ao|mo
+Ελεώνας Διαμερίσματα|ap|||Πύρρας 6|85101||1ml|1ah|mo

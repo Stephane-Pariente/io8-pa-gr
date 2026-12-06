@@ -1,0 +1,4 @@
+@gr_agiosmuronas|0|0|gr|Άγιος Μύρωνας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ορεινα Καταφυγια (oreina Katafigia)|h|3|11|Ιωαννη Μακράκη 47, Αγιος Μύρωνας|700 13|||||1
+Ελαιοτροπιον (elaiotropion)|h|3|6||700 13|||||1

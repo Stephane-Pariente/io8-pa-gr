@@ -1,0 +1,5 @@
+@gr_dodone|0|0|gr|Δωδώνη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ααρ (aar)|h|4|27|14χλμ ΕΘΝΙΚΗΣ ΟΔΟΥ ΙΩΑΝΝΙΝΩΝ-ΑΘΗΝΩΝ|455 00|||||1
+Πρυτανειο (pritanio)|h|3|12||455 00|||||1
+Μυρταλη Εικαστικο Ξενοδοχειο (mirtali Art Hotel)|h|3|10|Δωδωνη Ιωαννινων|455 00|||||1

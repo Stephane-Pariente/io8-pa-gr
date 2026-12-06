@@ -1,0 +1,16 @@
+@gr_psakoudia|40.1|23.3|gr|Ψακούδια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Φιλοξενια (philoxenia Bungalows)|h|4|155|Ψακουδια Ορμυλιας Χαλκιδικης|630 71|||||1
+Cronwell Resort Sermilia|h|5|102||||18e|1ip|o
+Μελισσα Γκολντ Κοουστ (melissa Gold Coast)|h|2|28|Ψαλουδια Ορμυλ.χαλκιδικης|630 71|||||1
+Μελισσα Απαρτχοτελ (melissa Aparthotel)|h|1|27|Ψακουδια Ορμυλιας Χαλκιδικης|630 71|||||1
+Κοντεσσα (kontessa)|h|2|24|Ψακουδια Χαλκιδικης|630 71|||||1
+Λουμινα (lumina)|h|1|18|Ψακουδια Ορμυλιας Χαλκιδ.|630 71|||||1
+Ειρηνη (irini)|h|2|14|Ψακουδια Ορμυλιας Χαλκιδικης|63071|||||1
+Πεφταστερι (peftasteri)|h|1|8||630 71|||||1
+Hotel Irini|h||||||18b|1gu|o
+Hotel Melissa Gold Coast|h||||||18p|1id|o
+Hotel Philoxenia|h||||63071||18p|1hl|o
+Kukunari|h|||Ανώνυμος|63071||185|1kr|o
+Apartments Karpetis a green paradise|ap||4|Γερακινή - Νικήτη|63071||18w|1l7|mo
+OliveBlue|ap||||||18q|1i2|mo

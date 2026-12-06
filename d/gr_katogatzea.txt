@@ -1,0 +1,11 @@
+@gr_katogatzea|39.2|23.0|gr|Κάτω Γατζέα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Η Συκια (sykia)|h|3|49|Κατω Γατζεα Βολου|385 00|||||1
+Σερανιδες (seranides)|h|2|15||385 00|||||1
+Kala Nera Panorama|h||14|Βόλου - Νεοχωρίου|37300||u7|uq|o
+Πρωτοκτιστο – 1813 (protoktisto - 1813)|h|3|5||37300|||||1
+Αρχοντικό Μοντάνα|h|4|||||118|10i|o
+Σαμπούκο|mh||||||11f|100|o
+Hôtel (nom non renseigné)|h||||||v3|rs|mo
+Ελλας (hellas)|cp|3|||385 00||||m|1
+Συκια (sykia)|cp|2||Κατω Γατζεα Πηλιου|370 10||||m|1

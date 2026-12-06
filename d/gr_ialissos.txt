@@ -1,0 +1,8 @@
+@gr_ialissos|36.3|28.0|gr|ialissos
+Takis Hotel|h|1||Θεμ. Σοφούλη|||uz|175|o
+Vivian Studios|h|1||Ακροπόλεως 10|||v5|16l|o
+Appartment a Rhodes|ap||||||vb|16e|mo
+Grace Apartment Ialysos|ap||||||ue|16r|mo
+Kartalis Apartments|ap||||||v9|163|mo
+Montefille Villa|ap|||Δημοκρίτου|||to|17l|mo
+Steve's Dream|ap||||||ud|16x|mo

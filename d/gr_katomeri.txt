@@ -1,0 +1,3 @@
+@gr_katomeri|0|0|gr|Κατωμέρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μεγανησι (meganissi)|h|3|29|Κατωμερι Μεγαν.λευκαδος|310 83|||||1

@@ -1,0 +1,4 @@
+@gr_katoalissos|0|0|gr|Κάτω Αλισσός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ταραντελλα (tarantella)|h|2|32||250 02|||||1
+Κατω Αλισσος (kato Alissos)|cp|2||Κατω Αλισσος Αχαϊας|250 02||||m|1

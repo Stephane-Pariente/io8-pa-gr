@@ -1,0 +1,62 @@
+@gr_rethymno|35.2|24.2|gr|Rethymno
+Seafront Old Town|h||10|Αρκαδίου 159|74131||1ar|24v|o
+Aloe Apartments & Studios|h|||Machis Potamon 26|74100||1a7|28j|o
+Archipelagos|h|||Stamathioudaki 68, & Od. Elliti 2|||19m|20z|o
+Atlantis Beach Hotel|h||||||1ae|2am|o
+Beach Hotel Biri Ribo|h||||||19l|202|o
+Casa Maistra Residence|h||||||1aq|24w|o
+Casa Moazzo|h||||||1ah|24m|o
+Civitas|h||||||1ah|25b|o
+Dimitra Villa|mh||||||zf|2eg|o
+Elia Guesthouse|mh||||||zh|2e9|o
+Family Homes Zaharias|h|||Ειρήνης 15a|74133||1ad|29z|o
+Gaia|mh||||||15m|1ji|o
+Grecotel Creta Palace|h|5|||||1at|2go|o
+Hotel Atrium|h||||||19v|28n|o
+Hotel Belvedere|h||||||1a3|21x|o
+Ibiscus garden|h||||||19r|29j|o
+Kleoniki Mare|h|3|||||1a8|28q|o
+Knossos 3 Privat Villa|mh|||Gerani Cave Village|||17u|1ln|o
+Lefkoniko Beach Hotel|h||||||1a7|28y|o
+Litsa's|h|3|||||1a4|292|o
+Macaris Suites and SPA|h||||||19m|217|o
+Mantenia Hotel|h||||||1ap|2ij|o
+Marianthi Appartments|h|||Πρώτη Πάροδος Κυδωνιών 1|74100||1ag|2iz|o
+Melrose by Mage Hotels|h||||||1a5|28p|o
+Minos Ambassador|h|5|||||19z|29j|o
+Minos Aparthotel|h||||||19r|29d|o
+Minos Hotel|h|||Machiton Scholis Chorofylakis 5|74100||1a0|29c|o
+Mitos|h||||||1aq|24w|o
+Ouranos|mh||||||15m|1jf|o
+Palm Beach Apartments|h|||Σοφοκλή Βενιζέλου 66|||1ab|28e|o
+Petradi Beach Lounge Hotel|h|||Stamathioudaki 79|||19j|1zd|o
+Rethymno Hills Hotel|h||||||195|1zx|o
+Sokaki Villas|mh||||||zb|2dt|o
+Steris Elegant Hotel|h||||||1a8|287|o
+Swell Boutique Hotel|h|||Sofokli Venizelou 69|74100||1ab|28n|o
+Thalassa|mh||||||15m|1jh|o
+The Artemis Palace|h|4|||||1a3|28r|o
+Tholos Home|mh||||||zc|2dn|o
+Venetico Palazzo|mh||||||z7|2e4|o
+Villa Irini|mh||||||z9|2dv|o
+Youth Hostel Rethymno|ah|||Tobazi 41|||1ah|24h|o
+Zantina|mh||||||1ae|29n|o
+disCrete Villa|mh||||||za|2dv|o
+hôtel theartemis palace|h||||||1ab|28v|o
+Θεομήτωρ|mh||||||19f|22b|o
+Lucky Suites|ap||6|Machis Potamon 15|74100||1a4|28i|mo
+Alkyonides|ap||||||163|2fr|mo
+Appartement touristique (nom non renseigné)|ap||||||162|1t9|mo
+Aris-Marie Apartments|ap|||Μαχητών Σχολής Χωροφυλακής 25|||1a1|29u|mo
+Athina|ap|||Μάχης Κρήτης 82|74100||1a8|2fv|mo
+Chalet (nom non renseigné)|ch|||Gerani Cave Village|||17x|1m8|mo
+Chalet (nom non renseigné)|ch||||||so|1sd|mo
+Hôtel (nom non renseigné)|h||||||19z|29o|mo
+Hôtel (nom non renseigné)|h||||||1ac|29g|mo
+Kallixeni Villas|ap|||Πσύλου Βαρδινογιάννη|741 00||16r|1ik|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16a|1jl|mo
+Mikra Anogia Villas|ch||||||12z|27i|mo
+Pervolia Seaside Home|ap|||Kileler 15|74100||1ae|2a9|mo
+Rethymnon-Haus|ch||||||11a|2bk|mo
+Smaragda and Tasos'|ap||||||15m|2er|mo
+Villa PanSara|ch||||||11n|1nr|mo

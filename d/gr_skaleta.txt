@@ -1,0 +1,23 @@
+@gr_skaleta|35.2|24.4|gr|Skaleta
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Creta Star|h|4|324||||1gm|1le|o
+Ρεθυμνο Μαρε (rethymno Mare)|h|5|186|Σκαλετα Πρινου Μυλοποταμο|741 00|||||1
+Creta Royal|h|5|122||||1gr|1lr|o
+Αζουλ Εκο Χοτελ (azul Eco Hotel)|h|4|121|Σκαλετα Ρεθυμνου|741 00|||||1
+Κρετα Ρουαγιαλ (creta Royal)|h|5|120|Τθ 21|741 00|||||1
+Οασις (oassis)|h|2|24|Σκαλετα Πρινου|741 00|||||1
+Μπαμπης (babis)|h|2|17|Σκαλετα Πρινου Ρεθυμνου|741 00|||||1
+Akti|h||||||1f6|1h0|o
+Begeti Bay Hotel|h||||74100||1hz|1o2|o
+Gortyna|h||||||1g9|1lo|o
+Lofos Apartments|h||||||1gc|1pb|o
+Oasis Hotel|h||||||1g1|1lr|o
+Pinosvilles|mh||||740 52||1fj|1p1|o
+Prinos resort|h||||||1g3|1ns|o
+Rethymno Beach|h||||||1f8|1gu|o
+Retimno Mare hotel|h||||||1gx|1my|o
+Scaleta Beach Hotel|h||||||1h6|1n9|o
+Villa Joanna|h||||||1fh|1p0|o
+Chalet (nom non renseigné)|ch||||||1f6|1p8|mo
+Hôtel (nom non renseigné)|h||||||1g8|1lr|mo
+Nautica|ap|3|||||1fa|1h4|mo

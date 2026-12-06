@@ -1,0 +1,7 @@
+@gr_zaroukhla|0|0|gr|Ζαρούχλα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Στυγα Θερετρο Βουνου (styga Mountain Resort)|h|3|22|Ζαρουχλα Ακρατας|250 06|||||1
+Αροανια (aroania)|h|3|20||250 06|||||1
+Ζαρουχλα Ινν (zarouchla Inn)|h|3|11|Ζαρουχλα Ακρατας 0|25006|||||1
+Στης Ελενας (helena's)|h|2|10||250 06|||||1
+Ο Πυργος Της Ζαρουχλας (o Pyrgos Tis Zarouhlas)|h|4|4|Ζαρουχλα Καλαβρυτων|250 06|||||1

@@ -1,0 +1,23 @@
+@gr_loutra|39.8|23.4|gr|Λουτρά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ζeyς Ελεβα Ατζουλ (zeus Eleva Ajul)|h|5|166||63077|||||1
+Κολπος Κυθνου (kythnos Bay)|h|3|50|Λουτρα Κυθνου|840 06|||||1
+Μελτεμι (meltemi)|h|2|27|Λουτρα Κυθνου|840 06|||||1
+Ακτη Λουτρα (loutra Beach)|h|3|22||630 85|||||1
+Σαλβια (salvia)|h|2|12|Λουτρα Αμαραντου|441 00|||||1
+AJUL Luxury Resort and Spa|h||||||yv|1kr|o
+Aris|h||||||zt|1is|o
+Arsinoi|h||||||zi|1fj|o
+Artem's Plaza|h||||||z9|1gh|o
+Loutra Beach Hotel|h|3|||||zn|1fi|o
+Maison Ciel|h||||||z6|1gh|o
+Rodon lutra|h||||||yw|1gr|o
+Studios Kaintas|h||||||10x|1d9|o
+Alexiadis Apartments|ap||||63085||zf|1fo|mo
+Appartement touristique (nom non renseigné)|ap||||||z0|1g9|mo
+Chalet (nom non renseigné)|ch||||||z3|1gf|mo
+Coralli Holidays Apartments|ap||||||zn|1fe|mo
+Florinis House|ap||||||yz|1gh|mo
+Studios Elissabet|ap||||||yx|1gj|mo
+Studios Rosa|ap||||||z5|1g6|mo
+Villa Solena|ap||||||z1|1gg|mo

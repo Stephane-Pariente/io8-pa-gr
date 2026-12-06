@@ -1,0 +1,3 @@
+@gr_metokhiprodromou|0|0|gr|Μετόχι Προδρόμου
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κτημα Καλαϊτζη (ktima Kalaitzi)|h|3|11|Μετοχι Προδρομου Βεργινα Ημαθιας|590 31|||||1

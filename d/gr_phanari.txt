@@ -1,0 +1,6 @@
+@gr_phanari|0|0|gr|Φανάρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Φαναρι (fanari)|h|3|32|Φαναρι Ροδοπης|670 63|||||1
+Βοσπορος (vosporos)|h|3|24|Αρωγη|670 63|||||1
+Καζα Τσουκα (casa Tsouka)|h|3|24||67063|||||1
+Λιμνη (limni)|h|3|17|Φαναρι Ροδοπης|670 63|||||1

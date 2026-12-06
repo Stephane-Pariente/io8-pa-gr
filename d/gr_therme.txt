@@ -1,0 +1,8 @@
+@gr_therme|40.4|22.8|gr|Θέρμη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χαγιατ Ριντζενσυ (hyatt Regency)|h|5|196|Θερμη Θες/νικης|570 01|||||1
+Αβαλον (avalon)|h|4|49|Αγροκτημα 903- Τ.θ 60191|570 01|||||1
+Ιρις (iris)|h|2|29|Θερμη Θεσσαλονικης|570 01|||||1
+Σιτι Γκεϊτ (city Gate)|h|3|24|Οικισμος Αγ.ζωνη|570 01|||||1
+Avalon Hotel Thessaloniki|h|4||Airport Area|57001||10y|1mb|o
+Kempinski Hotel Nikopolis|h||||||15d|1gv|o

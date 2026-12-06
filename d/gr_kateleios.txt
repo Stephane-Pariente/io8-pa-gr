@@ -1,0 +1,7 @@
+@gr_kateleios|0|0|gr|Κατελειός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ουτοπια Θερετρο (utopia Resort)|h|4|60|Κατελειος Κεφαλλονιας|280 86|||||1
+Μανολια (magnolia)|h|4|50|Κατω Κατελειος|280 82|||||1
+Πασηφαη (pacifae)|h|3|35||28082|||||1
+Φιλοξενος (filoxenos)|h|2|21||280 82|||||1
+Αλκυωνη (alkyoni)|h|2|20|Κατελειος Κεφαλληνιας|280 82|||||1

@@ -1,0 +1,14 @@
+@gr_megalokhori|36.2|25.3|gr|Μεγαλοχώρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βεντεμα (vedema)|h|5|70|Μεγαλοχωρι Θηρας|847 00|||||1
+Σουιτες Των Θεων (suites Of The Gods Cave)|h|5|33||84701|||||1
+Σαντορινης Σταρ-αστερι Σαντορινης (santorini Star)|h|3|24|Μεγαλοχωρι Θηρας|847 00|||||1
+Σουπερ Σταρ (super Star)|h|3|24||847 00|||||1
+Εναρμα Σουιτς (enarma Suites)|h|5|18||84700|||||1
+Σαντορινη Πρινσες Πρεσιντεντιαλ Σουιτς (santorini Princess Presidential Suites)|h|5|4||84700|||||1
+Aegagros Caldera Houses|mh||||||1ee|102|o
+Ducato wine hotel apartments|ap||||||1de|10g|o
+Santa Rinoula Suites|mh||||||1e1|zv|o
+Vedema|h||||84700||1cs|10r|o
+Villa Bordeaux|h||||||1es|111|o
+Hôtel (nom non renseigné)|h||||||1f0|120|mo

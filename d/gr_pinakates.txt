@@ -1,0 +1,5 @@
+@gr_pinakates|0|0|gr|Πινακάτες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αρχοντικο Σακαλη (archontiko Sakali)|h|5|13|Πινακατες Βολου|370 10|||||1
+Τα Χελιδονακια (the Little Swallows)|h|3|9|Πινακατες Μαγνησιας|370 10|||||1
+Πινακωτη Ρηγα (riga's Pinakoti)|h|3|5|Πινακατες Μαγνησιας|370 10|||||1

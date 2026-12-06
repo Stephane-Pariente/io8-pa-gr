@@ -1,0 +1,4 @@
+@gr_purgiotika|0|0|gr|Πυργιώτικα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Περιβολι (perivoli)|h|4|14|Πυργιωτικα Ναυπλιου|211 00|||||1
+Ναρδος (nardos)|h|3|10||21100|||||1

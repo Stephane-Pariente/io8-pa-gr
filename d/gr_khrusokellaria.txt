@@ -1,0 +1,3 @@
+@gr_khrusokellaria|0|0|gr|Χρυσοκελλαριά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Τσαπι (tsapi)|cp|2||Κάμπινγκ Τσαπί, Koroni 240 04|240 04||||m|1

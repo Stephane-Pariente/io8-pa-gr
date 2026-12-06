@@ -1,0 +1,85 @@
+@gr_pitsidia|34.9|24.6|gr|Pitsidia
+Villa Nepenthe|mh||2||||zs|1fu|o
+Olympias Studio|mh||1||70200||w8|1e5|o
+ACROPOL Rooms & Apartment|mh||||||w5|1ds|o
+Andreas & Jolanda|mh||||||w2|1e1|o
+Ariadni|mh||||||wc|1dv|o
+Babis|mh||||||wb|1du|o
+Irene|mh||||||ur|1at|o
+Isabella|mh||||||vo|1e4|o
+Joakim's Villa|mh||||||vr|1e0|o
+Jodi's rent rooms|mh||||||wk|1ez|o
+Kaloperasi|mh||||||w7|1dx|o
+Lakoudia|mh||||||w1|1fi|o
+Panorama|mh||||70200||vn|1cs|o
+Patelo|mh||||||vp|1ej|o
+Pension Aretoussa|mh||||||w4|1dw|o
+Sifogiannis|h||||||119|1gn|o
+Sofia|mh||||||vy|1eg|o
+Villa Jodi|mh||||||xn|1e0|o
+Villa Panorama|mh||||70200||vj|1f5|o
+Αλεχισ Σορμπασ|mh||||||wg|1e1|o
+Εvανthiα|mh||||||vy|1ee|o
+Λεωνίδας|mh||||||w9|1dl|o
+Νικοσ|mh||||||vy|1ep|o
+Aloni|ap||||||10z|1g1|mo
+Appartement touristique (nom non renseigné)|ap||||||114|1g4|mo
+Artemis Appartments|ap||||||w4|1de|mo
+Asvos|ch||||||ya|1bi|mo
+Beachfront Villa Komos|ch||||||xs|1al|mo
+Chalet (nom non renseigné)|ch||||||y2|1b6|mo
+Cozy Houses 1|ap||||||10x|1gt|mo
+Cozy houses 2|ap||||||10w|1gu|mo
+Dyonisos|ch||||||104|1g4|mo
+Evridiki's House|ap||||||vx|1eo|mo
+Filia|ap||||||wg|1et|mo
+Hill Top|ap||||||v0|1en|mo
+Horsefarm Melanouri|ap||||||wi|1d9|mo
+House of Clive|ap||||||wr|1fk|mo
+Irini apartments|ap||||||10r|1gn|mo
+Korfes Apartments|ap||||||10k|1gb|mo
+Kritikes|ap||||70200||w5|1ea|mo
+Landhaus Manuela|ap||||||wb|1ew|mo
+Maragos Apartment|ap||||||w4|1ei|mo
+Milonas Home|ap||||||118|1gz|mo
+Ovgora|ap||||||11h|1gl|mo
+Pitsidia Villas|ch||||||w3|1f3|mo
+Rodia|ch||||||y9|1bh|mo
+Salingari|ap||||||w2|1eq|mo
+Scala Kamilari apartments|ap||||||10w|1g8|mo
+Studio Zahner|ap||||||wq|1dz|mo
+Verikoko|ch||||||10y|1fx|mo
+Villa Aeonios|ch|||Αθανσίου Σκορδαλου|70200||xm|1d3|mo
+Villa Agapi|ap||||||wl|1fb|mo
+Villa Armonia|ch||||||xe|1b2|mo
+Villa Asfedilias|ch||||||y1|1c1|mo
+Villa Diana|ch||||||xo|1cq|mo
+Villa Efrosini|ap||||||wa|1d2|mo
+Villa Efthalia|ch||||||x3|1dk|mo
+Villa Eleni|ch||||||wq|1di|mo
+Villa Emmanouela|ch||||||wo|1dh|mo
+Villa Georgia|ch||||||xn|1ci|mo
+Villa Hellas|ap||||||wf|1cz|mo
+Villa Hera|ch||||||x6|1df|mo
+Villa Kokkino Skufitza|ap||||||wm|1f7|mo
+Villa Marita|ch||||70200||wl|1dg|mo
+Villa Muse|ch||||||wr|1e7|mo
+Villa Olimpia|ch||||||xt|1be|mo
+Villa Pachakis|ap||||||wf|1el|mo
+Villa Paradise|ch||||||xe|1d0|mo
+Villa Paradiso 2|ap||||||wm|1fb|mo
+Villa Royal Nest|ch||||||xt|1ce|mo
+Villa Sofia|ch||||||wz|1dk|mo
+Villa Warka|ap||||||wk|1fa|mo
+Villa Xenophon|ch||||||x1|1di|mo
+Villa fabrica|ap||||||w3|1eo|mo
+Vintage House|ap||||||w7|1ej|mo
+Vrisi Apartments & Villa|ap||||70200||vl|1dt|mo
+Ανεμώνη|ch||||||11d|1gd|mo
+Βίλα Bodikos|ap||||||wa|1do|mo
+Βίλα Λόφος|ap||||||11g|1gc|mo
+Βίλα Χαρούλα|ap||||||wb|1dp|mo
+Γαλατία|ap||||||11c|1gg|mo
+Ξενώνας|ap||||||11a|1gl|mo
+Παπάς|ap||||||11e|1gl|mo
+Χαλκίδιο|ap||||||vz|1ec|mo

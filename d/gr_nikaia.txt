@@ -1,0 +1,4 @@
+@gr_nikaia|0|0|gr|Νίκαια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλφα (alfa)|h|2|20|Γρ.λαμπρακη 11|184 54|||||1
+Κορυδαλος (korydallos)|h|1|15|Ανδρουτσου 2|184 53|||||1

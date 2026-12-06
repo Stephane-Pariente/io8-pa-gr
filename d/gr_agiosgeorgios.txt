@@ -1,0 +1,13 @@
+@gr_agiosgeorgios|0|0|gr|Άγιος Γεώργιος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ναξος Ριζορτ (naxos Resort)|h|4|87|Αγ.γεωργιος Ναξου|843 00|||||1
+Ανεμος Μπιτς (anemos Beach)|h|4|28|Αγ.γεωργ.-εμπορ.- Θηρα|847 00|||||1
+Αλεξανδρος (alexandros)|h|2|27||343 00|||||1
+Κυναιον (kyneon)|h|1|26||343 00|||||1
+Λασινθος (lasinthos)|h|4|25||713 00|||||1
+Ιφιμεντια (iphimedeia)|h|3|22|Δρομος Αεροδρομιου|84300|||||1
+Σπυρος (spyros)|h|2|21||843 00|||||1
+Ακτη Αγιου Γεωργιου Χοτελ Ναξος (saint George Beach Hotel Naxos)|h|1|11||843 00|||||1
+Ιλιον (ilion)|h|2|11||843 00|||||1
+Παλαιο Τελωνειο Πλακας (palaio Teloneio Plakas)|h|3|10||440 13|||||1
+Αρχοντικο Γαλλιακη (archontiko Galliaki)|h|3|3||741 00|||||1

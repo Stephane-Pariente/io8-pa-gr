@@ -1,0 +1,3 @@
+@gr_moires|0|0|gr|Μοίρες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ολυμπιακον (olympic)|h|2|13|25ης Μαρτιου 143|704 00|||||1

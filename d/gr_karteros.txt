@@ -1,0 +1,4 @@
+@gr_karteros|0|0|gr|Καρτερός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αμμος Κατοικιες (ammos Residence)|h|4|71|Καρτερος Ελαιας Ηρακλειου|715 00|||||1
+Ανανεα Πνοη (ananea Pnoe)|h|5|60|Καρτερος Ηρακλειου Κρητης|715 00|||||1

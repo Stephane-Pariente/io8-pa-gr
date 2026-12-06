@@ -1,0 +1,35 @@
+@gr_robies|38.6|23.1|gr|Ροβιές
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σουρης (souris)|h|2|28|Ροβιες Ευβοιας|340 05|||||1
+Ροβιαι (rovies)|h|2|24|Ροβιες Ευβοιας|340 05|||||1
+Αγναντι (agnanti)|h|2|22||340 05|||||1
+Κατερινα (katerina)|h|2|20|Ροβιες Ευβοιας|340 05|||||1
+Ζαγκας (zagas)|h|1|17|Ροβιες Ευβοιας|340 05|||||1
+Το Ροδι (the Pomegranate)|h|3|10|Ροβιες Ευβοιας|340 05|||||1
+Ναπολεων (napoleon)|h|2|7||340 05|||||1
+Astrolavos Hotel|h||||||1eh|1b8|o
+Concert Apartments|mh||||34005||1bn|1j2|o
+Eleonas Agrotourism|h||||||1ox|ys|o
+Elimnion Resort|h||||||1f9|1ae|o
+Iliahtida|h||||||1lo|zy|o
+Kaminos resort|h||||||14i|1su|o
+Lappas Rooms|h||||||1my|z5|o
+Leventis|h||||||1ma|10c|o
+Lianos Apartments|h||||||1sb|t1|o
+Magnata Seaside|h||||34005||1lp|zm|o
+Ostria|h||||||1bb|1ia|o
+Souris hotel|h|||Ροβιές-Δρυμώνα|||1m3|102|o
+Sungate|mh||||||1rb|th|o
+Αγνάντι|h||||||1n8|yx|o
+Ζάγκας|h||||||1lt|zw|o
+Ζουζουλή|h||||||1n6|z1|o
+Ισαβέλλα|h||||||1mv|z5|o
+Νικήτα|h||||||1my|z7|o
+Ξενώνας "Βατερή"|h||||||1cg|1n5|o
+Σιλλέλης|h||||||1lq|zp|o
+Το Κύμα|h||||||1lk|zm|o
+Chalet (nom non renseigné)|ch|||Limni|||1by|1e3|mo
+Hôtel (nom non renseigné)|h||||||1cf|1n8|mo
+Hôtel (nom non renseigné)|h||||||14h|1su|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1k8|113|mo
+Ροβιες (rovies)|cp|4||Ροβιες Ευβοιας|340 05||||m|1

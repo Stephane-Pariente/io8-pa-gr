@@ -1,0 +1,3 @@
+@gr_loggos|0|0|gr|Λόγγος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μακρα Ακτη -λονγκ Μπητς (long Beach)|h|4|139|Λογγος Αιγιου|250 09|||||1

@@ -1,0 +1,19 @@
+@gr_athens|37.8|23.6|gr|Athens
+Adia Aluma Athens, Curio Collection by Hilton|h||215|Λυκούργου 18|10552||1eu|z8|o
+Athens Commercial|h||||||1dc|zq|o
+Athens Manor|h||||||1d5|zz|o
+Athens Prime Hotel Classic|h|||Chavriou street 7|||1dg|108|o
+Athens Smart Apartments|h|||Νικίου 11|10560||1di|zo|o
+Belle Epoque Suites|h|||Πραξιτέλους 7|10562||1dg|10b|o
+Blend|h||||||1do|zk|o
+Carolina|h|||Kolokotroni 55|10560||1de|zv|o
+Cecil|h|||Αθηνάς 39|||1dt|z6|o
+Grand Hyatt Athens|h|5||Leof. Andrea Siggrou 115|11745||17q|ww|o
+Mosaikon|ah|||Kolokotroni 61|105 60||1dd|zo|o
+NLH Monastiraki - Neighborhood Lifestyle Hotel|h|||Αθηνάς 35|10554||1dp|z6|o
+Perianth Hotel|h|||Λιμπονά 3|10560||1db|zo|o
+Pure Athens prime hotels|h||||||1dg|zq|o
+Rooster Suites|h|||Κολοκοτρώνη 60|||1df|zo|o
+Sfiggos 54 Guest House|mh||||||17f|x6|o
+Student and Travellers Inn|ah|||Κυδαθηναίων 16|||1bu|10i|o
+The Modernist Athens|h|||Ioannou Gennadiou 4|10676||1da|15i|o

@@ -1,0 +1,4 @@
+@gr_loutraoraiaselenes|0|0|gr|Λουτρά Ωραίας Ελένης
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Θαλασσια Θεα (sea View)|h|2|22|Λ.ωραιας Ελενης Κορινθιας|201 00|||||1
+Κακανακος (kakanakos)|h|3|16|Λ.ωραιας Ελενης Κορινθιας|201 00|||||1

@@ -1,0 +1,3 @@
+@gr_margaraiika|0|0|gr|Μαργαραίικα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καρεττα Μπητς 5 (caretta Beach 5)|h|3|38||29100|||||1

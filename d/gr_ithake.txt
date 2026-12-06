@@ -1,0 +1,8 @@
+@gr_ithake|0|0|gr|Ιθάκη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μεντωρ (mendor)|h|3|36|Βαθυ Ιθακης|283 00|||||1
+Περαντζαδα 1811 Αρτ Οτελ (perantzada 1811 Art Hotel)|h|4|19|Βαθυ Ιθακης|283 00|||||1
+Ομηρικον (omirikon)|h|3|13|Λεωφορος Γεωργιου Δρακουλη|283 00|||||1
+Καπεταν Γιαννης (kapetan Ghiannis)|h|2|11|Βαθυ Ιθακης|283 00|||||1
+Κορινα Γκαλερι (korina Gallery)|h|1|8|Βαθυ Ιθακης|283 00|||||1
+Φαμιλια (familia)|h|3|7|Βαθυ Ιθακης|283 00|||||1

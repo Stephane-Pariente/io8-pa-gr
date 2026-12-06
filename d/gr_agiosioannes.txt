@@ -1,0 +1,11 @@
+@gr_agiosioannes|0|0|gr|Άγιος Ιωάννης
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Θερετρο Υδατινο Παρκο (aqualand Resort)|h|4|203|Αγ.ιωαννης Κερκυρας|491 00|||||1
+Νιουμο Ιεραπετρα (numo Ierapetra)|h|4|132|Καθαραδες Λασιθιου|722 00|||||1
+Παραλια Σιδαρι (sidari Beach)|h|3|31|Aghios Ioannis Karousades-Sidari-Corfu|490 81|||||1
+Αυρα Μπιτς (avra Beach)|h|3|27||72200|||||1
+Βλαδιμηρος (vladimir)|h|2|25|Αγ.ιωαννης Κερκυρας|491 00|||||1
+Οθρυς (othris)|h|3|14||371 00|||||1
+Μαριντα (marida)|h|4|13|Αγιος Ιωαννης Τρικλινου Κερκυρας|491 00|||||1
+Νασιμπε (nasibe)|h|5|4|Αγ.ιωαννης Μυλοποταμμου Ρεθυμνης|740 54|||||1
+Φουντας (fountas)|h|2|4|Ο Φούντας - Ξενώνας / Ξενοδοχείο & Παραδοσιακή Ταβέρνα, Άγιος Ιωάννης Β. Κυνουρίας Β. Κυνουρίας, Epar.Od. Tripolis - Paraliou Astrous, Ag. Ioannis 220 01|220 01|||||1

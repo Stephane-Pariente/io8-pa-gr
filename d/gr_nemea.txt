@@ -1,0 +1,4 @@
+@gr_nemea|0|0|gr|Νεμέα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Τερα Βινουμ (terra Vinum)|h|3|12|Ευαγγελιστριας Ο.τ. 167|20500|||||1
+Κερα Νεμε (kera Neme)|h|3|9|Δερβενακιων 14|20500|||||1

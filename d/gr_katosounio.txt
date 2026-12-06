@@ -1,0 +1,7 @@
+@gr_katosounio|0|0|gr|Κάτω Σούνιο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Ακρωτηριου Σουνιου (cape Sounion Beach)|h|5|150|67 Χλμ Αθηνων-σουνιου|195 00|||||1
+Αιγαιον (aegeon)|h|4|45|Σουνιο|195 00|||||1
+Σαρων (saron)|h|2|28|60 Χλμ Αθηνων - Λαυριου|195 00|||||1
+Ποσειδωνειον Μπιτς Βιλλας (poseidon Beach Villas)|h|3|20|67,5 Χλμ Αθηνων Σουνιου|195 00|||||1
+Βακχος (vakchos)|cp|1||71 Χλμ Εο Αθηνων-σουνιου|195 00||||m|1

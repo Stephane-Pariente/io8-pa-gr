@@ -1,0 +1,36 @@
+@gr_loutro|35.0|23.9|gr|Loutró
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πορτο Λουτρο (porto Loutro)|h|2|23|Λουτρο Σφακιων Χανιων|730 11|||||1
+Πορτο (porto)|h|2|19|Λουτρο Σφακιων Χανιων|730 11|||||1
+Anopoli rooms|mh||4||||1os|1fa|o
+Akrogiali|mh||||||1jq|1af|o
+Conny & Jorgo|h||||||1jq|1am|o
+Daskalogiannis|h||||||1j3|1dr|o
+Faros Rooms|mh||||73011||1jp|1dw|o
+Georgos House|mh||||||1jq|1a6|o
+Hotel Maderes|h||||||1j4|1dq|o
+Hotel Porto Loutro on the Beach|h||||||1jd|1dk|o
+Hotel Porto Loutro on the Hill|h||||||1j0|1dv|o
+John Akroyiali Rooms|mh||||||1jp|1dt|o
+Kyma|mh||||||1jo|1du|o
+Limani|mh||||||1jm|1dt|o
+Loutro Bay|mh||||||1j7|1dk|o
+Loutro Holidays|h||||||1j6|1do|o
+Nikos Small Paradise Restaurant and Rooms|mh||||||1jr|1ai|o
+Notos|mh||||||1jk|1do|o
+Oasis Hotel|h||||||1jr|1dr|o
+Pantelitsa Rooms|h||||||1jj|1dg|o
+Rooms Paulos|mh||||73011||1jn|1ds|o
+Scirocco Rooms|h||||73011||1jp|1dx|o
+Sifis|mh||||||1j2|1dv|o
+Sofia Rooms|mh||||||1jl|1dk|o
+The Old Phoenix|mh||||||1jk|1bu|o
+The Small Paradise|mh||||||1jr|1ai|o
+Villa Niki|mh||||||1jm|1dj|o
+Xenofina's House|mh||||||1jm|1dr|o
+Πλάτανος|mh||||||1oh|1fj|o
+Madares|ap||||||1ng|1j3|mo
+Molos Apartments|ap||||||1ja|1di|mo
+Pavlos|ap||||||1jn|1do|mo
+Protopapas|ap||||||1jn|1dq|mo
+Ξενώνας Ανώπολις|ap||||||1on|1gb|mo

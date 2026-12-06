@@ -1,0 +1,3 @@
+@gr_mikro|0|0|gr|Μικρό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Μικρο (micro Beach)|h|2|17||370 06|||||1

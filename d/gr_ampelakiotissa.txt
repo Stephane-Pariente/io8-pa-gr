@@ -1,0 +1,3 @@
+@gr_ampelakiotissa|0|0|gr|Αμπελακιώτισσα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δρυαδες (dryades)|h|2|5|Αμπελακιωτισσα Αιτωλ/νιας|300 23|||||1

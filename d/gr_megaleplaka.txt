@@ -1,0 +1,3 @@
+@gr_megaleplaka|0|0|gr|Μεγάλη Πλάκα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αμμολοφοι Αμμοθινες Θινες (dunes)|h|4|40||84300|||||1

@@ -1,0 +1,88 @@
+@gr_skala|36.7|20.6|gr|Σκάλα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σαν Τζωρτζιο-αγ.γεωργιος (san Giorgio)|h|4|203|Σκαλα Κεφαλληνιας|280 82|||||1
+Αποστολατα (apostolata)|h|5|166|Σκαλα Κεφαλληνιας|280 82|||||1
+Τεσορο Μπλου (tesoro Blu)|h|4|93||280 86|||||1
+Εννεα Μουσες (9 Muses)|h|3|86|Σκαλα Κεφαλληνιας|280 82|||||1
+Skala Hotel|h|3|78||85500||4tk|19uj|o
+Πορτο Σκαλα (porto Skala)|h|4|74|Αγ.γεωργ.σκαλας Κεφαλλην.|280 86|||||1
+Ακτη Ταρα (tara Beach)|h|3|56|Σκαλα Κεφαλληνιας|280 82|||||1
+Αστερις (asteris)|h|4|52|Σκαλα Κεφαλληνιας|280 82|||||1
+Πασπαλης (paspalis)|h|3|49|Σκαλα Κεφαλληνιας|280 82|||||1
+Ακτη Μαρινα (marina Beach)|h|2|47||280 82|||||1
+Μακης (makis)|h|3|45||280 82|||||1
+Μαριεττα (marietta)|h|2|45|Σκαλα Κεφαλληνιας (λαγκαδα)|280 82|||||1
+Οαση (oassi)|h|3|39|Σκαλα Λακωνιας|230 51|||||1
+Η Βασιλισσα Του Νερου (regina Dell Aqua)|h|5|38|Σκαλα Κεφαλληνιας|280 82|||||1
+Ζεφυρος (zephyros)|h|2|34||280 82|||||1
+Κλωνης (klonis)|h|2|33||280 82|||||1
+Θεα Ωκεανου (ocean View)|h|3|32|Σκαλα Κεφαλληνιας|280 82|||||1
+Νηρηιδες (niriides)|h|3|32|Σκαλα Κεφαλονιας|280 02|||||1
+Χωριο Λιβαδακι (livadaki Village)|h|3|32|Σκαλα Κεφ/νιας|280 82|||||1
+Αλικι (aliki)|h|3|31|Σκαλα Κεφαλληνιας|280 82|||||1
+Αιολος (aeolos)|h|2|28||280 82|||||1
+Ακτη Πελαγος (akti Pelagos)|h|2|28|Σκαλα Κεφ/νιας|280 82|||||1
+Το Σπιτι Του Καπετανιου (captain's House)|h|2|28|Σκαλα Κεφαλλονιας|280 82|||||1
+Ανδρεας (andreas)|h|1|26|Σκαλα Αγκιστριου Αιγινας|180 10|||||1
+Ελενη-αννα (eleni-anna)|h|3|26||28100|||||1
+Μανιφεστ (manifest)|h|4|25||23062|||||1
+Διονυσος (dionysos)|h|1|23||18010|||||1
+Πορτο Μερικα (porto Merica)|h|1|22||855 00|||||1
+Σαρωνις (saronis)|h|1|21|Ιωαννου Μεταξα|180 10|||||1
+Γεματο Απο Θεα (pieno Di Vista)|h|3|20||28082|||||1
+Μεγαλο Χωριο (big Village)|h|3|19||280 82|||||1
+Φωτεινο Αστερι (star Light)|h|2|19|Σκαλα Κεφαλληνιας|280 82|||||1
+Γεματο Απο Φως (pieno Di Luce)|h|3|18||28082|||||1
+Ποσειδων (poseidon)|h|2|18|Σκαλα Κεφαλληνιας|280 82|||||1
+Ναταλι (natali)|h|1|17||280 86|||||1
+Πανοραμα (panorama)|h|2|16||352 00|||||1
+Μελυδρον (melydron)|h|3|15||280 82|||||1
+Αλσος (alsos)|h|2|14||230 51|||||1
+Πλαζα (plaza)|h|2|14|Σκαλα Πατμου|855 00|||||1
+Νεφελη (nefeli)|h|2|12|Σκαλα Λακωνιας|230 51|||||1
+Μουντα Μπητς (mounda Beach)|h|3|10|Σκαλα Κεφαλληνιας|280 82|||||1
+Ορθολιθι (ortholithi)|h|2|4||49082|||||1
+Aeolos Beach Hotel|h||||||aos|1jk|o
+Anemos Studios & Apartments|h||||||b74|1cl|o
+Apostolata Island Resort and Spa|h||||28086||auy|1mf|o
+Blue Sky Appartments|h||||||ak7|15a|o
+Casa Montzo Boutique Hotel|h||||||ajc|15s|o
+Costa Azzura|h||||||alo|1iu|o
+Delfini|h||||||4sx|19vj|o
+Filoxenia|h||||||baa|19u|o
+Galini Resort|h||||||al1|14b|o
+Hotel Anastazia|h||||||b67|1fm|o
+Hotel Pacifae|h||||||ale|13r|o
+Hotel Villa Kosta|h||||||an4|1jj|o
+Katemari studios|h||||||alc|1iy|o
+Magnolia Hotel|h||||||alg|14k|o
+Makis Hotel|h||||||am8|1jk|o
+Marina Bay Hotel|h||||||aj6|1dy|o
+Marletta|h||||||al4|1hy|o
+Melidron|h||||||an3|1ja|o
+Mounda Beach Hotel|h||||||ajd|1dr|o
+Muses|h||||||amp|1ji|o
+Nikia|mh||||||29q|g84|o
+Odyssea|h||||||air|155|o
+Patmos Fanos Studios|h||||||4td|19up|o
+Skala Villa|h||||||anq|1eo|o
+Starlight Hotel|h||||||am5|1ii|o
+Tara Beach|h|||Poros-Skala|||am3|1jk|o
+The Rodon Hotel|h||||||4t8|19up|o
+Travlos Studios|h|||Mesologiou 2|||baj|19s|o
+Utopia Resort and Spa|h||||||akd|15y|o
+Villa Mostra|h||||||157|fw3|o
+Villa Zacharo|h||||||4so|19vb|o
+ocean view|h||||||als|1i6|o
+Ξενοδοχείο Alsos|h||||||166|fyy|o
+Ξενοδοχείο Όαση|h|||Γεωργίου Γρυπιώτη|23051||15s|fxr|o
+Ξενοδοχείο Νεφέλη|h||||||164|fyu|o
+Aloni villas|ch||||||amd|1b7|mo
+Eumelia Organic Agrotourism Farm|ap||||||1pu|ggt|mo
+Hôtel (nom non renseigné)|h||||||anl|1it|mo
+Hôtel (nom non renseigné)|h||||||ajo|167|mo
+Hôtel (nom non renseigné)|h||||||ak8|156|mo
+Odyssens palace|ap||||||b75|1c9|mo
+Pelagos Apartments|ap||||||akt|1hj|mo
+Tsimaras Villas|ch||||||av7|1n5|mo
+Venus apartments|ap||||||aj6|15j|mo

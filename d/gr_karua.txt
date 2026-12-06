@@ -1,0 +1,3 @@
+@gr_karua|0|0|gr|Καρυά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καρυατις Ριζορτ (karyatis Resort)|h|3|14|Θεση Βρυσουλες|204 00|||||1

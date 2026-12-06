@@ -1,0 +1,31 @@
+@gr_ammoudia|39.1|20.3|gr|Αμμουδιά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ζευς Παραδεισος Παραλια (zeys Paradise Beach)|h|4|42|Αμμουδια Πρεβεζας|480 62|||||1
+Φιλοξενια (filoxenia)|h|3|27||481 00|||||1
+Ελενη (eleni)|h|2|26||480 62|||||1
+Σπυρος (spyros)|h|3|24|Αμμουδια Πρεβεζης|480 62|||||1
+Πανοραμα (panorama)|h|1|20||480 62|||||1
+Γλαρος (glaros)|h|2|19|Αχερων 1|480 62|||||1
+Κολπος Της Αμμου (ammos Bay)|h|4|18|Αμμουδια Πρεβεζης|480 62|||||1
+Παππας (pappas)|h|2|18|Αμμουδια Πρεβεζης|480 62|||||1
+Αννα (anna)|h|3|17||480 62|||||1
+Αθηνα (athina)|h|2|15|Αμμουδια Φαναριου Πρεβεζας|480 62|||||1
+Μπαμπος Διακοπες (mpampos Holidays)|h|2|14||48064|||||1
+Αγιος Αθανασιος (aghios Athanassios)|h|2|13||480 62|||||1
+Ακταια Μπουτικ Χοτελ (aktaia Boutique Hotel)|h|3|12||480 62|||||1
+Αλεξανδρος (alexandros)|h|3|12|Αμμουδια Πρεβεζης|480 62|||||1
+Γαληνη (galini)|h|2|11|Αμμουδια Φαναριου Πρεβεζας|481 00|||||1
+Αμμουδια (ammoudia)|h|2|10||481 00|||||1
+Βιλλα Αυρα (villa Ayra)|h|3|10||480 62|||||1
+Λαιδη Ελενα (lady Elena)|h|2|10||480 62|||||1
+AmmosBay Hotel|h||||||13a|1ef|o
+Hotel Amoudia|h||||||13g|1dz|o
+Hotel Anna|h|||Mesi Odos|||12t|1es|o
+Hotel Panorama|h||||||13n|1e4|o
+Hotel Pappas|h||||||13e|1ei|o
+Hotel Spiros|h||||||13i|1e3|o
+Kalimera|h||||||13g|1ej|o
+Kostas Christos Studio Rooms|h||||||12s|1ff|o
+Αλεχανδρος|h||||||13q|1el|o
+Hôtel (nom non renseigné)|h||||||134|1ej|mo
+Villa Aspri|ch||||||13r|1ev|mo

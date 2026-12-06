@@ -1,0 +1,7 @@
+@gr_brakhos|0|0|gr|Βράχος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σιγμα (sigma)|h|2|30|Παραλια Βραχου 0|48100|||||1
+Σιρακγαστ Ιονιαν Σι Απαρτμεντς (sirakgast Ionian Sea Apartments)|h|3|28||48062|||||1
+Κουρος (kouros)|h|2|26||481 00|||||1
+Λουκας (loukas)|h|3|26|Παραλια Βραχου Πρεβεζας|480 62|||||1
+Παραλια Βραχου (vrachos Beach)|h|3|26|Βραχος Πρεβεζας|480 62|||||1

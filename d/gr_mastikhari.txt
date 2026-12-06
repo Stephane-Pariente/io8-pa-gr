@@ -1,0 +1,45 @@
+@gr_mastikhari|36.7|26.9|gr|Μαστιχάρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Ποσειδων (neptune Beach)|h|5|593|Μαστιχαρι Κω|853 02|||||1
+Οριζων (horizon)|h|4|432|Μαστιχαρι Κω|853 02|||||1
+Γιουροβιλατζ Αχιλλεας (eurovillage Achilleas)|h|4|345|Μαστιχαρι Κως|853 01|||||1
+Μαρμαρι Μελαθρον (marmari Palace)|h|5|331|Μαστιχαρι Κως|853 02|||||1
+Γκαγια Ρουαγιαλ (gaia Royal)|h|4|286|Μαστιχαρι Κω|853 02|||||1
+Κολπος Μαστιχαρι (mastihari Bay)|h|4|270|Μαστιχαρι Κω|853 02|||||1
+Κουρος Παλλας (kouros Palace)|h|5|196|Μαστιχαρι - Κως|853 02|||||1
+Γκαγια Παλλας (gaia Palace)|h|5|155|Μαστιχαρι Κως|853 02|||||1
+Ζευς Κως Μπιτς (zeus Kos Beach)|h|5|100|Μαστιχαρι Κω|853 02|||||1
+Γιουροβιλατζ Αχιλλεας Μπητς (eurovillage Achilleas Beach)|h|4|88||85300|||||1
+Το Μικρο Χωριο (the Small Village)|h|4|62|Μαστιχαρι Κω|853 02|||||1
+Κυμα Μαρε Ντιουνς Ρεσορτ (kyma Mare Dunes Resort)|h|4|46||85301|||||1
+Λουης (louis)|h|2|20|Μαστιχαρι - Κως|853 02|||||1
+Θαλασσια Αυρα (thalassia Avra)|h|2|18||853 02|||||1
+Ηλιος & Ειρηνη (ilios & Irini)|h|3|14|Μαστιχαρι Κω|853 02|||||1
+Αραντ (arant)|h|2|12||853 02|||||1
+Ακτη Μαστιχαρι (mastihari Beach)|h|2|11|Μαστιχαρι Κως|853 02|||||1
+Λουης Ι (louis I)|h|2|5||853 02|||||1
+Agrellis Apartments|mh|||Mastihari|85302||154|1cx|o
+Andreas Studios|h||||||154|1ct|o
+Arant|h|||Διακλάδωση Μαστιχαρίου|||15n|1cw|o
+Athinas Studios|h||||||15f|1ct|o
+Christina Apartments|h||||||14k|1dq|o
+Fenareti Hotel|h||||||14v|1cw|o
+Ilios Studios|h|||Μαστιχαρίου|||14i|1da|o
+Illios and Irini Apartments|h||||||14f|1dr|o
+Irene Studios|h||||||155|1cr|o
+Karantonis Hotel Apartments|h|||Μαστιχαρίου|||149|1de|o
+Louis Apartments|h||||||14l|1d2|o
+Marika Apartments|h||||||14h|1d2|o
+Mastichari Bay Hotel|h||||||15k|1dx|o
+Mastihari Panorama|h||||||15l|1cp|o
+Panorama Studios|h||||||15i|1cq|o
+Sea Breeze Hotel|h||||||15o|1dc|o
+Seabreeze Villa|h||||||148|1cg|o
+Seaview Apartments|h||||||14g|1cn|o
+Thalia Apartments|h||||||15n|1dd|o
+Villa Carlos|h||||||148|1cr|o
+Yiannis Apartments|h||||||14i|1cv|o
+mastichari beach|h||||||15p|1d0|o
+Κατερινα-εφη|h||||||15c|1cr|o
+Πανσιον Μαρια|h||||||15g|1cp|o
+Hôtel (nom non renseigné)|h||||||149|1c8|mo

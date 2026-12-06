@@ -1,0 +1,8 @@
+@gr_sane|0|0|gr|Σάνη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Σανη Beach Hotel – Αστεριας Suites Hotel (sani Beach Hotel - Asterias Suites Hotel)|h|5|484|Σανη Κασσανδρας Χαλκιδικη|630 77|||||1
+Σημαντρο Ριζορτ (simantro Rerort)|h|5|367|Σανη Κασσανδρας Χαλκιδικ.|630 77|||||1
+Ακτη Σανη Κλαμπ (sani Beach Club)|h|5|253|Σανη Κασσανδρας Χαλκιδικη|630 77|||||1
+Πορτο Σανη (porto Sani)|h|5|188|Σανη Χαλκιδικης|630 77|||||1
+Πολυαστρον Πλεϊς (polyastron Place)|h|4|16|Σανη Κασσανδρας Χαλκιδικης|630 77|||||1
+Γαλαζιο Ονειρο (blue Dream)|cp|3||Σανη Χαλκιδικης|630 77||||m|1

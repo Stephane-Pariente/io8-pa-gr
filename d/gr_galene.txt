@@ -1,0 +1,6 @@
+@gr_galene|40.1|23.6|gr|Γαλήνη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ναξος-φιλοξενεια (naxos-filoxenia)|h|2|9|Γαληνη Ναξου|843 00|||||1
+Thalassokipos|h||||63078||zt|18f|o
+Maison d'hôtes (nom non renseigné)|mh||||63078||zb|17u|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||wv|185|mo

@@ -1,0 +1,166 @@
+@gr_laganas|37.6|20.7|gr|Λαγανάς
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βικτωρια (victoria   ''            '' Majestic)|h|3|286|Λαγανας Ζακυνθου|290 92|||||1
+Ντομς Ολους Ζαντε (domes Aulus Zante)|h|5|250|Λαγανας Ζακυνθου|290 92|||||1
+Ποσειδων (poseidon)|h|3|248|Λαγανας Ζακυνθου|290 92|||||1
+Λευκη Ελια Ελιτ Λαγανας (white Olive Elite Laganas)|h|5|195|Λαγανας Ζακυνθου|290 92|||||1
+Μεγας Αλεξανδρος (megas Alexandros)|h|4|185|Λαγανας Ζακυνθου|290 92|||||1
+Ζαντε Παρκ Ριζορτ & Σπα (zante Park Resort & Spa)|h|5|147||29092|||||1
+Λευκη Ελια Πριμιουμ Λαγανας (white Olive Premium Laganas)|h|4|136||29092|||||1
+Γαλαξιας (galaxy)|h|5|120||291 00|||||1
+Αστηρ Παλλας (astir Palace)|h|4|116|Λαγανας Ζακυνθου|290 92|||||1
+Θερετρο Ακτη Μεσογειου (mediterranean Beach Resort)|h|5|116|Λαγανας Ζακυνθου|290 92|||||1
+Ικαρος (ikaros)|h|3|115|Λαγανας Ζακυνθου|290 92|||||1
+Μαργαριτα (margarita)|h|4|115|Λαγανας Ζακυνθου|290 92|||||1
+Αναστασια (anastassia)|h|3|84|Λαγανας Ζακυνθου|290 92|||||1
+Astir Beach|h|3|83||29100||zk|1bl|o
+Αστηρ (astir)|h|3|83|Λαγανας Ζακυνθου|290 92|||||1
+Περκε (perque)|h|3|82|Λαγανας Ζακυνθου|290 92|||||1
+Λαμπερος Ηλιος (sunshine)|h|2|77|Λαγανας Ζακυνθου|290 92|||||1
+Ιονις (ionis)|h|4|73|Λαγανας Ζακυνθου|290 92|||||1
+Ionis Art hotel|h|4|72||||ym|19h|o
+Ζαντε Ατλαντικ (zante Atlantic)|h|3|72|Λαγανας Ζακυνθου|290 92|||||1
+Μπλου Παλμ (blue Palm)|h|2|71|Λαγανας|290 92|||||1
+Μοτζο (mojo)|h|3|70||290 92|||||1
+Εσπερια (esperia)|h|3|69|Λαγανας Ζακυνθου|290 92|||||1
+California Beach|h|3|67||||z8|1av|o
+Καλιφορνια Ακτη (california Beach)|h|3|67|Λαγανας Ζακυνθου|290 92|||||1
+Παλλας (palace)|h|4|65|Λαγανας Ζακυνθου|290 92|||||1
+Πλαγια Μπεϊ (playa Bay)|h|3|64|Λαγανας Ζακυνθου|290 92|||||1
+Λευκη Ελια (white Olive)|h|2|63||290 92|||||1
+Κηπος (garden)|h|3|60|Λαγανας Ζακυνθου|290 92|||||1
+Σειρηνα (sirene)|h|2|60|Λαγανας Ζακυνθου|290 92|||||1
+Γαλαζια Κυματα (galazia Kymata)|h|2|59|Λαγανας Ζακυνθου|291 00|||||1
+Ολυμπια (olympia)|h|3|59|Λαγανας Ζακυνθου|290 92|||||1
+Γιαννοπουλος Μπητς (giannopoulos Beach)|h|2|57||290 92|||||1
+Καρρας (karras)|h|4|56|Λαγανας Ζακυνθου|290 92|||||1
+Τζαντε Χοτελ (zante Hotel)|h|3|56|Λαγανας Ζακυνθου|290 92|||||1
+Λευκη Ελια Πριμιουμ Λαγανας Ιι (white Olive Premium Laganas Ii)|h|2|54||29092|||||1
+Καναντια Οτελ (canandia Hotel)|h|4|53||290 92|||||1
+Καστελλι (castelli)|h|4|53|Αγ.σωστης Λαγανα Ζακυνθου|290 92|||||1
+Ηλιος (ilios)|h|3|51|Λαγανας Ζακυνθου|290 92|||||1
+Μαρινα (marina)|h|2|43||290 90||dzx|j0f||1
+Κωνσταντινα (konstantina)|h|2|42|Λαγανας Ζακυνθου|290 92|||||1
+Ναταλυ (natali)|h|3|42|Λαγανας Ζακυνθου|290 92|||||1
+Βιβιαν (vivian)|h|1|41|Λαγανας Ζακυνθου|290 92|||||1
+Ανδρεωλας Μπητς (andreolas Beach)|h|2|40||291 00|||||1
+Αφροδιτη (afroditi)|h|2|40||290 92|||||1
+Ιονις Αρτ Λουξουρυ Σουιτς (ionis Art Luxury Suites)|h|5|40||29092|||||1
+Διομαρ (diomar)|h|3|38|Λαγανας|290 92|||||1
+Μπουκαβιλια Βιλατζ (boukavilia Village)|h|2|38|Αγιος Σωστης|290 92|||||1
+Πιερρος (pierros)|h|3|38||290 92|||||1
+Dados Hotel|h||37||||z6|1ap|o
+Μαουι (maui)|h|2|37|Λαγανας|290 92|||||1
+Μαριος (marios)|h|3|37|Λαγανας Ζακυνθου|290 92|||||1
+Αιων (aeon)|h|2|36||29092|||||1
+Ουρανιο Τοξο (ouranio Toxo)|h|2|36|Λαγανας Ζακυνθου|290 92|||||1
+Σαββας (savvas)|h|2|36||290 92|||||1
+Αντζελα (antzela)|h|1|35||291 00|||||1
+Αλκυωνις (alkyonis)|h|2|34|Ταχ.θυρις 44|290 92|||||1
+Αλμπατρος (albatros)|h|1|33||290 92|||||1
+Κακτους (cactus)|h|3|33|Λαγανας Ζακυνθου|290 92|||||1
+Η Χαρα Της Θαλασσας (i Hara Tis Thalassas)|h|2|32|Λαγανας Ζακυνθου|290 92|||||1
+Ντενις Μπητς (denise Beach)|h|4|30||290 92|||||1
+Σοφια (sofia)|h|2|30||290 92|||||1
+Παρασκευη (paraskevi)|h|2|27|Μαχειραδο|290 92|||||1
+Βιβιαν Ι (vivian I)|h|2|25||291 00|||||1
+Ζαντε Ντριμς (zante Dreams)|h|3|25||29092|||||1
+Βαϊς (vice)|h|3|24||29092|||||1
+Συδνεϋ (sydney)|h|2|23|Λαγανας Ζακυνθου|290 92|||||1
+Ακτη Ποσειδωνας Σουιτες (poseidon Beach Suites)|h|3|22||29100|||||1
+Καλημερα Κουκλα (kalimera Koukla)|h|2|21|Λαγανας Ζακυνθου|290 92|||||1
+Αυστραλια (australia)|h|4|20|Λαγανας Ζακυνθου|290 92|||||1
+Σανμπεϊ (sun Bay)|h|2|20||29092|||||1
+Νταντος (dandos)|h|2|16|Λαγανας Ζακυνθου|29092|||||1
+Πανοραμα (panorama)|h|2|13|Λαγανας Ζακυνθου|290 92|||||1
+Armonia Rooms|h||10||||yq|17c|o
+Κυανη Ακτη (blue Coast)|h|2|10|Λαγανας Ζακυνθου|290 92|||||1
+Βεζαλ (vesal)|h|2|9|Λαγανας Ζακυνθου|290 92|||||1
+Γαλαζια Θαλασσα (galazia Thalassa)|h|1|8|Λαγανας Ζακυνθου|290 92|||||1
+Acapulco|h||||||123|197|o
+Agrilia hotel|h||||||13m|19o|o
+Aktypis Studios|h||||||yc|1a0|o
+Albatros hotel|h||||||za|19j|o
+Alex Studio|mh||||||xx|193|o
+Alexander|h||||||10e|1av|o
+Alexandros|h||||||xr|18n|o
+Anastasia hotel|h||||||zm|1by|o
+Angela hotel|h||||||zv|19e|o
+Apollon-hotel|h||||||127|1c0|o
+Appartamenti Mavra|h||||||10l|199|o
+Astir Palace|h|4|||||zn|1br|o
+Blue wave hotel|h||||||zl|1bx|o
+Bona Vista|h||||||10s|18w|o
+Canadian Hotel|h||||||10d|1bd|o
+Castelli|h||||||ww|182|o
+Cristina studio|h||||||xt|18f|o
+Delfini|h||||||z4|1al|o
+Denise Beach Hotel Apts|h||||||xc|18q|o
+Dimis apartments|h||||||12j|194|o
+Drosos|h||||||z4|1au|o
+Esperia hotel|h||||||yk|19o|o
+Galaxy|h|3|||||zc|1b2|o
+Galini studios|h||||||10q|199|o
+Gardelli resort|h||||||z3|1am|o
+Garden Palace Hotel|h||||||100|1av|o
+Gemini|h||||||zr|19g|o
+Hotel Yakinthos|h||||||145|18z|o
+Ikaros hotel|h||||||10o|1b8|o
+Ilaria Hotel|h||||||11j|1de|o
+Insomnia|h||||||yx|19q|o
+Korfiati Apartments|h||||||vi|18i|o
+Lemonia Accomodations|h||||||uo|17g|o
+MAJESTIC Hotel & SPA|h|||Main Road|||zj|19j|o
+Margarita hotel|h||||||112|1as|o
+Maria Studios|h||||||10a|1b8|o
+Marios hotel|h||||||10f|1aw|o
+Maui Laganas Zante|h||||||11f|199|o
+Mediterranean hotel|h||||||zn|1ay|o
+Megara Hotel|h||||290 92||xe|181|o
+Metsovo|h||||||y6|196|o
+Must hotel|h||||||12k|190|o
+Natalie|h||||||xk|18w|o
+Nemesis Hotel|h||||||zp|1b7|o
+Nuola Studios|ah||||||10t|1aq|o
+Olympia hotel|h||||||11r|195|o
+Paradise apartments|h||||||12s|190|o
+Perkes hotel|h||||||12m|192|o
+Pierros Hotel|h||||||xg|18w|o
+Playa bay hotel|h||||||z2|1am|o
+Poseidon Beach Hotel|h||||||zh|1bg|o
+Pythari apartments|h||||||11d|196|o
+Rose club|h||||||z9|18w|o
+Sea Diamond Suites|h|||Laganas|29092||yw|1at|o
+Sokratis|h||||||xq|18p|o
+Sunshine studio|h||||||y7|197|o
+Sydney|h||||||10i|1c5|o
+The Elinis|h||||||115|190|o
+Timos & sofia|h||||||yq|1a1|o
+Trinity hotel|h||||||yx|19l|o
+Tzante hotel|h||||||yl|19o|o
+Villa Alexia Emily Ella Kimberly|h||||||13k|1az|o
+Villa Eleon|h||||||13f|1b2|o
+Villa doris|h||||||zw|1c8|o
+Vivian hotel|h||||||10q|1at|o
+White Olive|h||||||zv|1bi|o
+Zante Atlantis|h||||||10y|1ap|o
+Zante Park|h|4|||||10b|1be|o
+Zante Plaza|h||||||yp|19y|o
+Zante Sun|h||||||vo|18e|o
+Zante blue beach|h||||||uw|17b|o
+Zante doro apartments|h||||||z4|1am|o
+Zefyros|h||||||10h|1c5|o
+alba boutique apartments|h||||||z2|18s|o
+Appartement touristique (nom non renseigné)|ap||||||wh|18a|mo
+Christina Studios|ap||||||z9|18x|mo
+Hôtel (nom non renseigné)|h|||Agrilia|29092||142|18k|mo
+Hôtel (nom non renseigné)|h|||Laganas Road, Laganas 291 00, Griechenland|||z4|1ac|mo
+Hôtel (nom non renseigné)|h||||||103|1d5|mo
+Hôtel (nom non renseigné)|h||||||zz|1cd|mo
+Hôtel (nom non renseigné)|h||||||113|1al|mo
+Hôtel (nom non renseigné)|h||||||10s|1av|mo
+Hôtel (nom non renseigné)|h||||||10o|1be|mo
+Lucia Studios|ap||||29092||z4|1a3|mo
+Nancy's budget villa|ch||||||10z|1a8|mo
+Nastazia Studios|ap||||||110|19v|mo
+San Salvatore|ap||||||wj|18p|mo

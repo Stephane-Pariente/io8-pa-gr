@@ -1,0 +1,9 @@
+@gr_paraliaturou|0|0|gr|Παραλία Τυρού
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καμβυσης (kamvyssis)|h|2|22|Παραλια Τυρου Αρκαδιας|223 00|||||1
+Χρυση Ακτη (golden Beach)|h|2|20|Τηγανι|223 00|||||1
+Μαντω (manto)|h|2|17||220 29|||||1
+Απολλων (apollon)|h|2|12|Παραλια Τυρου|223 00|||||1
+Αρμονια (armonia)|h|1|12|Παραλια Τυρου|223 00|||||1
+Παρασκευας (paraskevas)|h|3|12|Παραλια Τυρου|220 29|||||1
+Τσακωνια (tsakonia)|h|1|8|Παρ.τυρου Κυνουριας|220 29|||||1

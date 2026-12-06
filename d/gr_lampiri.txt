@@ -1,0 +1,6 @@
+@gr_lampiri|0|0|gr|Λαμπίρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλς Ριζορτ (als Resort)|h|4|18||25100|||||1
+Γαληνη (galini)|h|2|12|Λαμπιρι Αχαιας|251 00|||||1
+Τα Ψηλα Βουνα (ta Psila Vouna)|h|3|10||30008|||||1
+Τσωλης (tsolis)|cp|2||Λαμπιρι Αχαϊας|251 00||||m|1

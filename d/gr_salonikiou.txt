@@ -1,0 +1,8 @@
+@gr_salonikiou|40.1|23.5|gr|Σαλονικιού
+Akti-S Resort|h||||63078||1hu|1ha|o
+Krotiri Resort|h||||63078||1gs|1hl|o
+Louvis House|mh||||63078||1ho|1h5|o
+Salty Olive Cabana|mh||||63078||1hs|1h1|o
+Villa Fani|mh||||63078||1hd|1hu|o
+Salonikiou Beach Deluxe Apartments|ap||6||63078||1la|1hw|mo
+Salonikiou Beach Luxury Residences|ap||2||63078||1l9|1ht|mo

@@ -1,0 +1,6 @@
+@gr_olumpiada|40.4|23.6|gr|Ολυμπιάδα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Θερος Ολυμπιαδα 1 (theros Olympiada 1)|h|5|71||63074|||||1
+Λιοτοπι (liotopi)|h|2|16|Μιχαηλ Γεωργιαδη|570 14|||||1
+Ολυμπικ (olympic)|h|2|12|Ολυμπιαδα Χαλκιδικης|570 14|||||1
+Aristotelia Gi Private Villas|mh||||||1ge|1eo|o

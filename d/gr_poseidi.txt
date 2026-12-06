@@ -1,0 +1,7 @@
+@gr_poseidi|0|0|gr|Ποσείδι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ποσιδι Παρανταις (possidi Paradise)|h|4|81|Ποσειδι Χαλκιδικης|630 77|||||1
+Ακτη Δελφινι (dolphin Beach)|h|3|67|Ποσειδι Καλανδρας Χαλ/κης|630 77|||||1
+Θεα (thea)|h|3|38|Ποσειδι Καλανδρας Χαλκιδ.|630 77|||||1
+Παραλιον (paralion)|h|3|24||630 77|||||1
+Καλανδρας Καμπινγκ (kalandras)|cp|3||Ποσειδι Χαλκιδικης|630 77||||m|1

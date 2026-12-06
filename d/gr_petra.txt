@@ -1,0 +1,35 @@
+@gr_petra|39.2|26.0|gr|Πέτρα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλμα (alma)|h|4|122|Πετρα Λεσβου|811 09|||||1
+Θεοφιλος (theophilos)|h|3|97|Πετρα Λεσβου|811 09|||||1
+Κλαρα Ριζορτ (clara Resort)|h|3|49|Αυλακι Πετρας Λεσβου|811 09|||||1
+Ηλιοβασιλεμα (sunset)|h|3|46||811 09|||||1
+Πανοραμα (panorama)|h|3|40|Πετρα Λεσβου|811 09|||||1
+Θεοφιλος Σουπεριορ (theofilos Superior)|h|4|38||81109|||||1
+Γαλαζιος Ουρανος (blue Sky)|h|3|36||811 09|||||1
+Λασια (lassia)|h|3|34||811 09|||||1
+Ιλιον (ilion)|h|2|31|Πετρα Λεσβου|811 09|||||1
+Μιχαηλια (mihailia)|h|2|30|Πετρα Λεσβου|811 09|||||1
+Θεοδωρα (theodora)|h|2|22||811 09|||||1
+Δευκαλιων (defkalion)|h|3|17|Πετρα Λεσβου|811 09|||||1
+Ηλιος & Θαλασσα (sea & Sun)|h|3|13||811 09|||||1
+Αγνη (agni)|h|2|10|Πετρα Λεσβου|811 03|||||1
+Αρχοντικο Πετρας 1821 (archontiko Petras 1821)|h|4|5|Πετρα Λεσβου|811 09|||||1
+Αρχοντικο Ζουρου (archontiko Zourou)|h|3|4|Πετρα Λεσβου|811 09|||||1
+Alma Hotel|h||||||xv|19n|o
+Hotel Petra (closed)|h||||||zm|1cv|o
+Hotel Τούλα|h||||||z1|1c2|o
+Ilion Hotel|h||||||zz|1de|o
+Marinas House|ah||||||z3|1d3|o
+Martin's Hideaway|ah||||||w6|1w1|o
+Michaelia|h||||||z2|1c4|o
+Miramare|h||||||yt|1by|o
+Nikis Suites Petra|h||||||yw|1c5|o
+Paradise studios|h||||||yv|1cc|o
+Studio Ippokratis|h||||||z0|1c1|o
+Theofilos|h||||||z5|1eb|o
+Villa Marianthi|h||||||xw|1al|o
+Δευκαλίων|h||||||x8|199|o
+Molivos Hills Apartments|ap||||||14q|1jw|mo
+Shining Star|ap||||||z3|1do|mo
+Troyan Hill Apartments|ap|||Ligona|81109||11t|1g9|mo

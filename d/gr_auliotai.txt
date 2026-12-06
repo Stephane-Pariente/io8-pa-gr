@@ -1,0 +1,3 @@
+@gr_auliotai|0|0|gr|Αυλιώται
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σπυρος Και Μαρια (spyros Kai Maria)|h|2|22||49081|||||1

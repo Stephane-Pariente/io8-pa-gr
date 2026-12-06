@@ -1,0 +1,9 @@
+@gr_katakolo|37.5|21.2|gr|Κατάκολο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλθαια Διαμερισματα Κατακολο (althea Apartments Katakolo)|h|3|24||27067|||||1
+PHEIA / West Peloponnese|h||22|Agios Andreas 1|270 67||19l|ut|o
+Οριζοντες Βιου (horizons View)|h|3|18|Κατακολο Ηλειας|271 00|||||1
+Αρεθουσα (arethoussa)|h|3|12||270 67|||||1
+Ιονιον (ionio)|h|2|10|Κατακολο Ηλειας|270 67|||||1
+Tsoukalas Ioannis (Yannis)|mh||||||14m|w9|o
+Vriniotis|h||||||19l|ur|o

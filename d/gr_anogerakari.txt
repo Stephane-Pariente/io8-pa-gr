@@ -1,0 +1,9 @@
+@gr_anogerakari|0|0|gr|Άνω Γερακάρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ζακυνθινο Χωριο (zante Village)|h|3|109|Ανω Γερακαρι Ζακυνθου|290 90|||||1
+Πλεσσας (plessas Hotel)|h|2|47||290 90|||||1
+Ελπιδα (elpida)|h|2|30||291 00|||||1
+Καθαρος Οριζοντας (katharos Orizontas)|h|2|20||291 00|||||1
+Κοζανος Ιι (kozanos Ii)|h|2|18||29090|||||1
+Ροζα (roza)|h|2|11||291 00|||||1
+Καστελλο Σουιτες Στη Ζακυνθο (castello Suites Di Zante)|h|3|10||29100|||||1

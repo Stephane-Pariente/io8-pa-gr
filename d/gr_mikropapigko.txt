@@ -1,0 +1,5 @@
+@gr_mikropapigko|0|0|gr|Μικρό Πάπιγκο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ανταλκη (adalki)|h|3|11||440 16|||||1
+Πινοκιο Μικρο Παπιγκο (pinocchio Mikro Papigo)|h|3|8||440 04|||||1
+Μικρο Παπιγκο – 1700 (mikro Papigo - 1700)|h|4|4|Μικρο Παπιγκο Ζαγορ.ιωαννινων|440 04|||||1

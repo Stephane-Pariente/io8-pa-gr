@@ -1,0 +1,4 @@
+@gr_emponas|0|0|gr|Έμπωνας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ατταβυρος (attavyros)|h|2|14||851 08|||||1
+Αμπελλα Σουιτες Εμπωνας (abella Suites Embonas)|h|3|5||85108|||||1

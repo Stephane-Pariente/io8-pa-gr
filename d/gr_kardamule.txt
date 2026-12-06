@@ -1,0 +1,30 @@
+@gr_kardamule|36.7|22.1|gr|Καρδαμύλη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καρδαμυλη Μπητς (kardamyli Beach)|h|3|43|Καρδαμυλη Μεσσηνιας|240 22|||||1
+Αννισκα-λιακωτο (anniska-liakoto)|h|2|39|Καρδαμυλη Μεσσηνιας|240 22|||||1
+Ελιες (elies)|h|3|37|Ντερμα Καρδαμυλη Μεσσηνιας|240 22|||||1
+Αννισκα (anniska)|h|2|35|Καρδαμυλη Μεσσηνιας|240 22|||||1
+Καλαμιτσι (kalamitsi)|h|3|35|Καρδαμυλη Μεσσηνιας|240 22|||||1
+Εσπεριδες (esperides)|h|2|30|Καρδαμυλη Μεσσηνιας|240 22|||||1
+Μελιτσινα Βιλατζ (melitsina Village)|h|3|27||240 22|||||1
+Βαρδια (vardia)|h|2|26|Καρδαμυλη Μεσσηνιας|240 22|||||1
+Διαπορι (diapori)|h|4|26||24022|||||1
+Νοτος (notos)|h|2|18|Ριζα|240 22|||||1
+Πατριαρχεας (patriarcheas)|h|2|17|Καρδαμυλη Μεσσηνιας|240 22|||||1
+Πιεριδες (pierides)|h|3|13|Καρδαμυλη Μεσσηνιας|240 23|||||1
+Θεανω (theano)|h|2|9|Καρδαμυλη Μεσσηνιας|240 22|||||1
+Diapori Hotel|h||||24022||1f3|11t|o
+Faraggi|h||||||1l9|1bt|o
+Ifigenia Rooms|h||||||1fs|118|o
+Kardamili Beach|h||||24022||1im|xc|o
+Liakoto|h||||||1g0|10e|o
+Manolou Resort|h||||||1ex|146|o
+Melitsina Village Hotel|h||||||1io|ws|o
+Olympia Zervea Studios|h||||||1fx|11m|o
+Skarmadoula's Garden Apartments|h||||||1gb|10o|o
+Vardia|h||||||1gx|11t|o
+Ελιές|h||||24022||1ie|y8|o
+Amoni|ap||||||1f2|11y|mo
+Athina’s Stone House|ap||||||1gg|12e|mo
+Ourania's Studios|ap||||||1im|10l|mo
+Sea And Sun apartments kardamili|ap|||Επαρ.Οδ. Καλαμάτας - Αρεόπολις|240 22||1fn|117|mo

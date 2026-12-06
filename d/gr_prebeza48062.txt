@@ -1,0 +1,23 @@
+@gr_prebeza48062|39.1|20.3|gr|Πρέβεζα 480 62
+Acheron Rooms|h||||||11l|1ev|o
+Aktaia Boutique Hotel|h|||Ammoudia,|||129|1ez|o
+Ammoudia Residence|h||||||11o|1ew|o
+Corali|h||||||11q|1f4|o
+Eleftheria Rooms|h||||||12l|1eu|o
+Gogas Palace|h||||||11j|1fx|o
+Hotel Asteras|h||||||11t|1eq|o
+Hotel Dolphin|h||||||11s|1es|o
+Hotel Eleni|h||||||11y|1ev|o
+Hotel Galini|h||||||127|1er|o
+Hotel Glaros|h||||||11q|1eo|o
+Hotel Paradies|h||||||11w|1eo|o
+Ikaros|h||||||11t|1f9|o
+Posidon Apartments|h||||||128|1ek|o
+Rooms to Rent|h||||||12h|1ek|o
+Villa Ionio|h||||||128|1f1|o
+Villa Xenia|h||||||11s|1em|o
+Xrysa Rooms|h||||||12d|1f7|o
+Αθηνα|h||||||129|1f8|o
+Πήγασος|h||||||11i|1f3|o
+Τα Κύματα|h||||||11u|1en|o
+Hôtel (nom non renseigné)|h||||||120|1er|mo

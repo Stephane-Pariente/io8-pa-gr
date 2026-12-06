@@ -1,0 +1,5 @@
+@gr_khruseakte|0|0|gr|Χρυσή Ακτή
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ποσειδων (poseidon)|h|5|49|Χρυση Ακτη-δρυος Παρου|844 00|||||1
+Παρος-φιλοξενεια (paros Philoxenia)|h|3|43|Ν.χρυση Ακτη Παρου|844 00|||||1
+Ασημενιοι Βραχοι (silver Rocks)|h|3|35|Χρυση Ακτη|844 00|||||1

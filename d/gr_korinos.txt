@@ -1,0 +1,4 @@
+@gr_korinos|0|0|gr|Κορινός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ορφεας Μπλε Θερετρο (orfeas Blue Resort)|h|2|49|Κορινος Πιεριας|600 62|||||1
+Κοχυλι (kochyli)|h|2|45|Παραλια Κορινου|600 62|||||1

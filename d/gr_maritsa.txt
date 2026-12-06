@@ -1,0 +1,4 @@
+@gr_maritsa|36.2|28.0|gr|Μαριτσά
+Garden-Pastida|h||||||1fc|10g|o
+White Villa|h||||||1c4|xr|o
+Marble Pool Villa|ap||||||1dl|yb|mo

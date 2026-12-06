@@ -1,0 +1,3 @@
+@gr_alepou|0|0|gr|Αλεπού
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Φωλιες (folies)|h|2|51|Αλεπου Κερκρας|491 00|||||1

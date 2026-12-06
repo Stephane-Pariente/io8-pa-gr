@@ -1,0 +1,4 @@
+@gr_kamariotissa|0|0|gr|Καμαριώτισσα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Νικη Μπητς (niki Beach)|h|3|37||680 02|||||1
+Διας (dias)|h|1|5||680 02|||||1

@@ -1,0 +1,4 @@
+@gr_thermo|0|0|gr|Θέρμο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Θερμιος Απολλων (thermios Apollon)|h|3|36|Κουτσουρο Θερμου Αιτωλ/νιας|300 08|||||1
+Αιτωλια (aetolia)|h|1|6|Χαριλαου Τρικουπη 35|300 08|||||1

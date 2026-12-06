@@ -1,0 +1,3 @@
+@gr_boubopotamos|0|0|gr|Βουβοπόταμος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πηγες (piges)|h|3|10|Βουβοποταμος Πρεβεζης|480 62|||||1

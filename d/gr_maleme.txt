@@ -1,0 +1,47 @@
+@gr_maleme|35.3|23.7|gr|Μάλεμε
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ατλαντικα Θερετρο Ακτης Ωκεανος (atlantica Ocean Beach Resort)|h|5|420|Τ.θ.9|731 00|||||1
+Αυτοκρατορικο-ιμπεριαλ (imperial)|h|4|241|Μαλεμε Χανιων|73014|||||1
+Φουτουρα (futura)|h|2|89|Μαλεμε Χανιων|731 00|||||1
+Μικε (mike)|h|2|84|Μαλεμε Χανιων Κρητης|731 00|||||1
+Παλαιοκαστρο Ακτη (paleokastro Beach)|h|4|78||731 00|||||1
+Mike's Studios & Apartments|h||61||||1qq|144|o
+Μπελλα Παϊς (bella Pais)|h|4|60|Μαλεμε Χανιων|731 00|||||1
+Bella Pais|h||54||||1q9|150|o
+Μιστραλ (mistral)|h|2|35||731 00|||||1
+Αλμπατρος (albatros)|h|3|32|Μαλεμε Χανιων|730 14|||||1
+Ληδρα Μαλεμε (ledra Maleme)|h|3|30|Μαλεμε Χανιων|731 00|||||1
+Αλεξανδρος Μ. (alexandros M.)|h|2|27|Μαλεμε Χανιων|731 00|||||1
+Ακτη Μυθος (mythos Beach)|h|2|22|Μαλεμε Κυδ.χανιων|731 00|||||1
+Ακτη Περλ Ξενοδοχειο Σουιτων (pearl Beach Suites Hotel)|h|4|18||73014|||||1
+Ληδρα (ledra)|h|2|17|Μαλεμε Κυδων.χανιων|731 00|||||1
+Mike's Hotel & Restaurant|h||14||||1q6|143|o
+Ερια (eria)|h|2|13||731 00|||||1
+Solon appartments|h||12||||1q6|14y|o
+Albatross|h||||||1po|15n|o
+Asterion|h||||||1pr|193|o
+Athina Luxury Villas|h||||||1h4|11u|o
+Carisa Maleme|h||||||1po|17e|o
+Castro Beach Hotel|h||||||1qe|15j|o
+Creta Princess by Atlantica|h||||||1ql|13b|o
+Daphnis Villas|h||||||1p4|18n|o
+Eria Resort Accessible|h|||Platanias|73014||1pz|12y|o
+Futura Hotel|h||||||1pm|15y|o
+Ilion Beach Hotel|h||||||1pf|1a3|o
+Ledra Maleme|h|3|||||1ps|164|o
+Maleme Imperial|h||||||1ql|13y|o
+Maleme Mare|h||||||1qe|15q|o
+Metochi Georgila Boutique Hotel|h||||||1nt|17x|o
+Paradalakis Studios|h||||||1oi|1b1|o
+Secret Garden Hotel|h|||Pirgos Psilonerou 43|73014||1ox|185|o
+Solimar Aquamarine|h||||||1p9|1a1|o
+Stavros appartments|mh||||||1q3|197|o
+Villa Miguela|mh||||||1ou|yu|o
+Hôtel (nom non renseigné)|h||||||1q4|12p|mo
+Konaki Apartments|ap||||||1pi|15x|mo
+Kydonia Studios|ap||||||1pd|1a6|mo
+Mitos villas|ap||||||1oe|197|mo
+Olga Suites|ap||||||1oq|177|mo
+Summer Lodge|ap||||||1p4|17a|mo
+Villa Elia|ch||||||1gc|163|mo
+Villa Fliera|ap||||||1ph|19h|mo

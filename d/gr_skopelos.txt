@@ -1,0 +1,69 @@
+@gr_skopelos|38.9|23.5|gr|Σκόπελος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ρηγας (rigas)|h|3|78|Σταφυλου|370 03|||||1
+Αιολος (aeolos)|h|4|63||370 03|||||1
+Διονυσος (dionyssos)|h|3|52|Σκοπελος|370 03|||||1
+Πριγκηπας Σταφυλος (prince Stafylos)|h|4|51|Λειβαδι Σκοπελου|370 03|||||1
+Αμαλια (amalia)|h|4|50|Σκοπελος|370 03|||||1
+Ιωνια (ionia)|h|2|47|Σκοπελος|370 03|||||1
+Μιννο (minno)|h|5|47||37003|||||1
+Αλκηστις (alkistis)|h|3|42|2 Χλμ.οδ.σκοπελου-γλωσσας|370 03|||||1
+Ανατολη (sun Rise)|h|3|41||370 03|||||1
+Ελενη (eleni)|h|1|37|Σκοπελος|370 03|||||1
+Σκοπελιτικο Χωριο (skopelos Village)|h|5|37|Σκοπελος Μαγνησιας|370 03|||||1
+Δελφινι (delfini)|h|2|34|Χωρα Σκοπελου|370 03|||||1
+Απερριτον (aperitton)|h|3|31|Αγ.νικολαος|370 03|||||1
+Καπετανιος (captain)|h|2|27|Ελευθερωτρια|370 03|||||1
+Ντενιζ (denise)|h|2|25|Σκοπελος|370 03|||||1
+Σποραδες (sporades)|h|2|24|Σκοπελος|370 03|||||1
+Ελλη (elli)|h|2|23|Σκοπελος|370 03|||||1
+Ολια Γκριν Ρεζιντενς (olia Green Residence)|h|3|23|Νέα Παραλιακή Σκοπέλου 1|37003|||||1
+Οστρια (ostria)|h|2|22|Σκοπελος|370 03|||||1
+Σκοπελος Διακοπες (skopelos Holidays)|h|5|21|Γυφτολακας Σκοπελου|370 03|||||1
+Αμαλια 2 (amalia Ii)|h|1|20|Σκοπελος|370 03|||||1
+Αγγελικη (angeliki)|h|2|19|Γεφυρακι|370 03|||||1
+Αιγαιο (aegeon)|h|2|15|Σκοπελος Μαγνησιας|370 03|||||1
+Ανελλη (anelli)|h|2|13|Σκοπελος|370 03|||||1
+Θεα Ηομε-τηεα Ηομε (thea Home)|h|1|12|Σκοπελος|370 03|||||1
+Καβουρης (kavouris)|h|2|12|Σκοπελος|370 03|||||1
+Κυρ Σωτος (kyr-sotos)|h|1|12|Σκοπελος Μαγνησιας|370 03|||||1
+Γεωργιος Λ. (georgios L.)|h|1|11|Σκοπελος|370 03|||||1
+Παντελης (pantelis)|h|1|11|Σκοπελος|370 03|||||1
+Ρεγγινα (regina)|h|2|11|Σκοπελος|370 03|||||1
+Αρχοντικο (archontiko)|h|4|10|Σκοπελος|370 03|||||1
+Meraki Skopelos|mh||1||||1oh|1sl|o
+Aegean Wave Hotel|h||||||220|wq|o
+Aeolos Hotel|h||||37003||1ok|1to|o
+Alkistis|mh|4|||||1kz|1si|o
+Anna-Maria Vanessa|h||||||1ud|148|o
+Del Sol|h||||||1ow|1ty|o
+Delphi|h||||||1u5|15m|o
+Elios Holiday Hotel|h|||Skopeos|||1ue|15i|o
+Evlalia Studios & Villas|h|||Αμπελική, Skopelos|370 03||1p5|1v4|o
+Georgios L Hotel|h||||||1qb|1rs|o
+Ionia Skopelos|h||||||1pb|1r1|o
+Mariren|mh||||||1uo|13y|o
+Minno Hotel|h||||37003||1oh|1tg|o
+Oasis|mh||||||1un|13s|o
+Oasis Appartments|mh||||||1ug|142|o
+Olia Green Residence|h||||37003||1or|1tq|o
+Panorama|h||||||1g5|1wd|o
+Panormos Beach Hotel|h||||||1n2|19t|o
+Pansion Platana|h||||||24d|y7|o
+Rastoni Guest House|mh||||||1no|1sc|o
+Rigas Hotel Skopelos|h||||37003||1o1|1s8|o
+Skopelos Holidays Hotel - The bungalows|h||||370 03||1lp|1t5|o
+Skopelos Holidays Hotel by GHH|h||||370 03||1lw|1t3|o
+Studios Filippos|mh||||||1o0|1sw|o
+Sun Accommodation|h||||37003||1o3|1sd|o
+Villa Ble Skopelos|h||||37003||1o9|1qh|o
+Amaranthos Garden Retreat|ch||||||1nc|1r9|mo
+Chalet (nom non renseigné)|ch||||||1si|1oz|mo
+Fasolaki Eco Residences|ap|||Peripheriaké Odós, Skopelos, 37003, Griechenland|||1pc|1q8|mo
+Fasolaki Skopelos - Eco Residence|ap||||370 03||1pb|1q7|mo
+Liofoto Studios|ap||||||1ll|1sg|mo
+Olea Skopelos Villas|ap|||Epar.Od. Skopelou-Loutrakiou, Klíma|370 03||21e|ye|mo
+Pyrgos Accomodations|ap||||370 03||1mj|19w|mo
+SK studios & apartments|ap||||370 03||1ul|143|mo
+Sofia‘s Garden Studios|ap||||||1pd|1rc|mo
+Villa Salkim|ch||||||1jz|1g8|mo

@@ -1,0 +1,3 @@
+@gr_philia|0|0|gr|Φίλια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γεωργακειον (georgakion)|h|2|7|Φιλια Καλαβρυτων|250 07|||||1

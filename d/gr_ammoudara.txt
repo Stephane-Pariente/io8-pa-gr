@@ -1,0 +1,20 @@
+@gr_ammoudara|35.2|24.9|gr|Αμμουδάρα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αμμουδαρα Μπιτς (ammoudara Beach)|h|1|31|Αμμουδαρα Αγ.νικολ.κρητης|721 00|||||1
+Αλκυων (alcyon)|h|2|28|Αμμουδαρα Αγ. Νικολαου|721 00|||||1
+Γερανι (gerani)|h|2|24|Κ.σφακιανακη 17|721 00|||||1
+Καρμα Μινωαν (karma Minoan)|h|2|23|Ληστη Σπηλιο|721 00|||||1
+Apollonia|h|5|||||12m|17v|o
+Aptera beach|h|||Αρτέμιδος 2|71414||12j|19j|o
+Atlantica Akti Zeus|h||||||12j|17p|o
+Emi Seaside|h|||Κουφονησίου 5|71414||11x|1cp|o
+Frank Apartments|h||||||123|1cn|o
+Hotel Apollina Resort & Spa|h||||||12i|180|o
+Marirena|h||||||11q|1b8|o
+Nikolas Apartments|mh|||Κω 1|71414||11z|1be|o
+Paralos Lifestyle Beach|h|||Ανδρέα Παπανδρέου 108-110|71414||11u|1br|o
+Tropical Kreta|h||||||12j|19j|o
+Violetta Hotel|h||||||11h|1cs|o
+Yannis Appartments|mh||||||123|1b9|o
+Yianna Caravel|h|3|||||12k|19f|o
+Chalet (nom non renseigné)|ch||||||12c|1cb|mo

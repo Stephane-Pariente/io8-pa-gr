@@ -1,0 +1,14 @@
+@gr_arguroupole|35.1|24.2|gr|Αργυρούπολη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σαλεμ (salem)|h|2|21|Μ.γερουλανου 1|164 52|||||1
+Θολος Σουιτες (arcus Suites)|h|5|10||73132|||||1
+Nice View Apartments|h||7||74055||1gf|11l|o
+Arcus Suites|h|4|5||74055||1g1|11q|o
+Βιλλα Ελευα (villa Eleva)|h|3|3||740 55|||||1
+Lappa Apartments|mh||||||1f7|116|o
+Taverns & Rooms|h||||||1f9|11h|o
+Villa Lambros|mh||||||1l3|1av|o
+Zografakis|mh||||||1fb|11i|o
+Hôtel (nom non renseigné)|h||||||1h5|11x|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ic|173|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1j1|19l|mo

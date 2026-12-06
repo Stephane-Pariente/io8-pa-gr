@@ -1,0 +1,36 @@
+@gr_peukoi|35.9|27.9|gr|Πεύκοι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ματινα Πευκοι (matina Pefkos)|h|3|205|Πευκοι Λινδου Ροδου|851 07|||||1
+Αμμο, Πολυτελες Θερετρο Ροδος (amoh A Luxury Collection Resort, Rhodes)|h|5|198||85100|||||1
+Πευκος Μπητς (pefkos Beach)|h|3|122|Πευκοι Ροδου|851 07|||||1
+Μπλε Νησι (island Blue)|h|3|120|Πευκοι Ροδου|851 07|||||1
+Πευκοι Αιλαντς Ρησορτ (pefki Islands Resort)|h|2|112|Πευκοι Λινδου Ροδου|851 07|||||1
+Φινας (finas)|h|3|111|Πευκοι Λινδου-ροδος|851 09|||||1
+Λευκη Ελια Πριμιουμ Λινδος (white Olive Premium Lindos)|h|4|97|Πευκοι Ροδου|851 07|||||1
+Στελλα (stella)|h|3|93|Πευκοι Λινδου Ροδου|851 07|||||1
+Λινδια Θαλασσα (lindia Sea)|h|3|90|Πευκοι Λινδου Ροδου|851 07|||||1
+Καταλυμα Χωριου Πευκος (pefkos Village Resort)|h|3|86|Πευκοι Λινδου Ροδου|851 07|||||1
+Θαλεια (thalia)|h|3|79||851 07|||||1
+Κολπος Φοινικων 2 (bay Of Palms 2)|h|2|79|Πευκοι Λινδου Ροδου|851 07|||||1
+Λινδος Γκοσλα Νεστ (lindos Ghosla Nest)|h|4|52|Πευκοι Λινδου Ροδου|851 07|||||1
+Αμφιτριτη (amphitriti)|h|2|48|Πευκοι Λινδου|851 07|||||1
+Δημητριος (james)|h|2|48||851 09|||||1
+Φιλημων (filimon)|h|4|46||851 09|||||1
+Καλοκαιρινες Αναμνησεις (summer Memories)|h|3|40|Πευκοι Ροδου|851 07|||||1
+Γαλαζιο Κοραλι (coralli Blue)|h|2|26||851 00|||||1
+Κηπος Του Ηλιου (sun's Garden)|h|2|18||851 07|||||1
+Amoh Luxury Collection Resort Rhodes|h||||||1a0|16v|o
+CrossRhodes Villas|h|||Πεύκοι κεντρική οδός|||1ao|17u|o
+Eagles Nest|h||||||1am|18e|o
+Eleni Apartments|h||||||1ap|186|o
+George Beach Studios|h||||||1at|17d|o
+Lia Studios|h||||||1b6|18c|o
+Pefkos Filoxenia|h||||||1ac|17s|o
+Pefkos Village Resort|h|4|||85107||1a8|17z|o
+Sifis studios|h||||||1az|17d|o
+Yannis Studios & Apartments|h||||||1am|17p|o
+litos rodes|h||||||1ax|17c|o
+Hôtel (nom non renseigné)|h||||||1a0|16m|mo
+Milos Villas|ch||||||1ag|186|mo
+Spilia Bay Villas|ch||||||19s|1bx|mo
+Villa Bellina|ch||||||1aw|180|mo

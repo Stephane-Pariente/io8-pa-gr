@@ -1,0 +1,4 @@
+@gr_grabia|0|0|gr|Γραβιά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καστρο Λιλαιας (kastro Lilaias)|h|3|10|Γραβια Λιλαια Φωκιδος|330 57|||||1
+Μετοχι (metohi)|h|3|10|Γραβια|330 57|||||1

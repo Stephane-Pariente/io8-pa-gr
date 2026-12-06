@@ -1,0 +1,31 @@
+@gr_neakallikrateia|40.2|22.9|gr|Νέα Καλλικράτεια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μπιρδας (birdas)|h|2|69|Ηπειρου 13|630 80|||||1
+Αιγαιο Γαλαζιο (aegean Blue)|h|2|57|Ν.καλλικρατεια Χαλκιδικης|630 80|||||1
+Αλκυονις (alcyonis)|h|2|41|Κατσιρμα 11|630 80|||||1
+Μυστικος Παραδεισος (secret Paradise)|h|4|39|Γεωργιου Παπανδρεου 11|630 80|||||1
+Βιλλα Καρυατις (villa Karyatis)|h|2|37||630 80|||||1
+Μαλλας (mallas)|h|3|37|Νεα Καλλικρατεια Χαλκ/κης|630 80|||||1
+Παρακτιον (paraktion)|h|2|31|Ν.καλλικρατεια Χαλκιδικης|630 80|||||1
+Καρυατις (cariatis)|h|2|24|Ν.καλλικρατεια Χαλκ/κης|630 80|||||1
+Ιρις (iris)|h|2|22|Ν.καλλικρατεια Χαλκιδικης|630 80|||||1
+Νερο Και Θαλασσα (aqua Mare)|h|2|21||630 80|||||1
+Γεωργαλας (georgalas)|h|3|18||630 80|||||1
+Μικες (mikes)|h|1|14|Ν.καλλικρατεια Χαλκ/κης|630 80|||||1
+Ατλαντις (atlantis)|h|1|10|Ν.καλλικρατεια Χαλκιδικης|630 80|||||1
+Ηραιον (hereon)|h|2|10|Νεα Καλλικρατεια|630 80|||||1
+Aegean Blue|h|||Λεωφόρος Νίκης|63080||uk|1a5|o
+Alkyonis|h|||Κατσιρμά 11|63080||uy|1a1|o
+Epavli|h||||||ut|19m|o
+Filoxenia|h||||||11x|xl|o
+Mallas|h||||||uz|18y|o
+Nea Kallikratia|h|2||Πιτσούλη 49|63080||v4|1a9|o
+Secret Paradise Hotel & Spa|h|4||Γιώργος Παπανδρέου 9-11|63080||un|1aq|o
+Villa Blue House|mh||||||sr|1hl|o
+Apartments Ana|ap||||||v1|18w|mo
+Appartement touristique (nom non renseigné)|ap||||||up|1b8|mo
+Davidana Apartments|ap||||||up|1a1|mo
+Elena Studios & Apartments|ap||||||146|wg|mo
+Familienfreundliche Villa|ap||||||12d|10o|mo
+Helena's Beach House|ap||||||14e|vk|mo
+Αιγεας (aegeas)|cp|2||Νεα Καλλικρατεια Χαλκ/κης|630 80||||m|1

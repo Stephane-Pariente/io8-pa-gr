@@ -1,0 +1,3 @@
+@gr_upate|0|0|gr|Υπάτη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+ΟΙΤΗ (OETE (Iti)|h|2|38|Υπατη|350 16|||||1

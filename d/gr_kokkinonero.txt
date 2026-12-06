@@ -1,0 +1,13 @@
+@gr_kokkinonero|39.6|22.5|gr|Κόκκινο Νερό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κοκκινο Νερο (kokkino Nero)|h|2|27||400 07|||||1
+Χλιδη (hlidi)|h|2|16|Κοκκινο Νερο Λαρισας|400 07|||||1
+Γιουλη (giouli)|h|2|14|Κοκκινο Νερο Λαρισας|400 07|||||1
+Dohos Hotel Experience|h|3|||||1xz|1yx|o
+Leaves & Waves|h||||||22a|1te|o
+Mary's Apartaments|mh||||||22b|1t7|o
+Mary's Apartanents|mh||||||22c|1t8|o
+Vlasis|h||||||21m|1we|o
+Ευσταθίου|h||||||22g|1s7|o
+Καλυψώ|mh||||40007||1sr|29b|o
+Μετόχι|h|||Συκούριο - Σπηλιά|400 06||1i2|143|o

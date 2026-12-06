@@ -1,0 +1,12 @@
+@gr_messene|36.9|21.8|gr|Μεσσήνη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κλεοπατρα Ιν (kleopatra Inn)|h|3|35|Εθνάρχου Μακαρίου|242 00|||||1
+Λευκος Γαϊδαρος (white Donkey)|h|4|26||24010|||||1
+Ακρη (akri)|h|2|22|Δαριωτου 22|242 00|||||1
+Μεσσηνη (messini)|h|2|21|Λεωφ.εθν.μακαριου|242 00|||||1
+Δροσια (drossia)|h|2|13|Μεσηνη Μεσηνιας|242 00|||||1
+Κοσμαπολιταν (kosmapolitan)|h|3|12|Ναυαρινου 116|24200|||||1
+Bouka Resort Hotel|h|3|||||ve|1h0|o
+Kleopatra Inn|h|||Εθνάρχου Μακαρίου 61|24200||14a|1kk|o
+Valira cozy maisonette|ap||3||||22d|1dv|mo
+Hôtel (nom non renseigné)|h||||||ub|1e0|mo

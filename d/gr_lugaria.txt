@@ -1,0 +1,4 @@
+@gr_lugaria|0|0|gr|Λυγαριά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αθηνα Παλλας (athina Palace)|h|5|359|Λυγαρια Αχλαδας Ηρακλειου|715 00|||||1
+Λυγαρια Ακτη (ligaria Beach)|h|4|39||715 00|||||1

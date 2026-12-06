@@ -1,0 +1,104 @@
+@gr_skalapotamias|40.6|24.6|gr|Skala Potamias
+Litore|mh||2||64004||vv|17p|o
+Achilion|h||||||wd|146|o
+Aliston Hotel Studios|h|2|||||we|172|o
+Amalthia|h||||||uw|16p|o
+Anastasia|mh||||||108|100|o
+Anna Apartments|h||||||10s|18m|o
+Annassa|h||||||uz|16f|o
+Antigone View Apartments 1|h||||||u7|16l|o
+Apartament Vila Periklis|mo||||||wb|172|o
+Ariadni Hotel Bungalows|h||||64004||v5|15i|o
+Celine's Rose|h||||||v6|17q|o
+Dimitris Hotel|h||||||ze|16j|o
+Dionysos|h||||||119|19s|o
+Doreta Studios & Apartments|h||||64004||ul|16l|o
+Ellas|h||||||wy|172|o
+Emerald II|h||||||10m|17z|o
+Enavlion Hotel|h||||||zw|17v|o
+Euphoria|h||||||zl|17f|o
+Fedra|h||||||10d|18k|o
+Golden Sun|h||||||vh|15u|o
+Golden View Studios|h||||||zv|16j|o
+Hotel Golden Sand|h||||||10c|18i|o
+Hotel Hermes|h||||||10c|101|o
+Ioannis Golden|h||||||zf|17e|o
+Ipsario Garden Hotel|h||||||wk|12n|o
+Irini|h||||||vu|12e|o
+Island View|h||||||10u|1ax|o
+Loretta|mh||||||103|17m|o
+Makrina|h||||||x1|16p|o
+Marajo Villas and Suites|h|||Potamia 640 04|||xd|16g|o
+Mare Monte Small Boutique Hotel|h||||||zr|178|o
+Natasa|h||||||vn|140|o
+Niki Room|ah||||||vw|10o|o
+Perla Beach Thassos|h||||||x2|173|o
+Pleiades Apartments|h|||Ποταμιά - Λιμεναριά|||vj|17h|o
+Porto Thassos Apartments & Studios|h|||Skala Potamias, Скала-Потамиас 640 04, Греция|||w5|178|o
+Posidonia|h||||||wh|16u|o
+Rainbow Apartments|h||||||wh|16p|o
+Studio Nefeli|mh||||||v7|17s|o
+Studios Dimitra|h||||||vp|14u|o
+Studios Nostos|h||||||zc|16b|o
+Sunny|h||||||114|18w|o
+Sunrise Studios|h||||||vs|17p|o
+Suzana Studios|h||||||wb|16x|o
+Suzie|h||||||vr|17a|o
+Thalassa Apartments|h||||||va|17j|o
+Thassos Inn|h||||||10g|ze|o
+Vathi Cove Luxury Resort & Spa|h||||||13z|1an|o
+Vile Eric's|h||||||ur|16m|o
+Villa Alice|h||||||10f|18e|o
+Aithrion 1 Studios|ch|||skara potatoes thassos|64004||x0|16g|mo
+Alex Dim|ch||||||vu|14t|mo
+Apartments Esperides|ch||||||wj|17c|mo
+Appartments Dimitrious|ap||||||ym|178|mo
+Asteras Kalives|ch||||||vy|11c|mo
+Bilena|ch||||||vn|154|mo
+Billy's studios|ch||||||v9|160|mo
+Dryades apartments & studios|ch||||||vp|11r|mo
+Eiliá|ch||||||vv|14x|mo
+Escape|ap||||||z5|171|mo
+Golden Sunrise|ap||||||yl|17c|mo
+Iovi|ch||||||uy|165|mo
+Katerina|ch||||||vp|14c|mo
+Kladis Club Holidays|ch||||||wz|16v|mo
+Ladikas|ap||||||zn|17h|mo
+Lini|ap||||||zo|17k|mo
+Mary's Residence suites|ch||||||x7|170|mo
+Meltemi villas|ap||||||ym|17d|mo
+Niki|ap||||||zn|17j|mo
+Porto Marina|ap||||||z1|177|mo
+Studios & Appartments Avra|ap||||||y5|175|mo
+Studios Afrodite|ap||||||yk|17d|mo
+Studios Amaryllis|ap||||||y5|178|mo
+Studios Anemos|ap||||||yr|179|mo
+Studios Anne|ch||||||vs|17f|mo
+Studios Argiri|ch||||||vu|172|mo
+Studios Filipidis|ap||||||yr|17d|mo
+Studios Filippina|ch||||||vt|11m|mo
+Studios Gorgona|ch||||||y9|177|mo
+Studios KAITH|ap||||||yt|17d|mo
+Studios Kastrinou|ch||||||v9|15w|mo
+Studios Liolios|ch||||||wr|171|mo
+Studios Maria|ch||||||vu|14e|mo
+Studios Milan|ap||||||102|18a|mo
+Studios Nicolas|ap||||||z0|17f|mo
+Studios Stefanos|ap||||||z6|17h|mo
+Studios Stella|ch||||||vi|15g|mo
+Studios Thoma|ch||||||vf|161|mo
+Studios Yanna|ch||||||vu|170|mo
+Studios Zeus|ap||||||x9|16j|mo
+The Castles Studios|ch||||||vg|15x|mo
+Verolino|ch||||||w4|131|mo
+Villa Angelo|ch||||||wy|16p|mo
+Villa Lithos|ap||||||zb|15l|mo
+Villa Olivia|ap||||||z7|175|mo
+Μελαθρο|ch||||||wy|169|mo
+Νηρηιδες|ap||||||yy|177|mo
+Παντελιδης|ch||||||vt|11v|mo
+Πενσιόν Εδέμ|ch||||||vu|14n|mo
+Περαμα|ch||||||vz|12w|mo
+Σμαρω|ch||||||vy|13i|mo
+Χατζηγιωργης|ap||||||yu|178|mo
+στούντιο Αναστασία|ap||||||y9|17a|mo

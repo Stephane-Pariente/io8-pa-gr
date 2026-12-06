@@ -1,0 +1,14 @@
+@gr_kastania|37.7|22.1|gr|Καστανιά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μανακος (manakos)|h|2|20|Καστανια Καλαμπακας|420 36|||||1
+Ξενων Καστανιας (xenon Kastanias)|h|2|12||431 00|||||1
+Αστρα (astra)|h|3|10|Καστανια Κορινθιας|200 16|||||1
+Καλλιστω (kallisto)|h|2|9||431 00|||||1
+Guesthouse Kastania|h||5|Στυμφαλία - Φενεός (μέσω Καστανιάς)|20016||1a4|27q|o
+Φενεάτις|ah||5||||1pc|1gk|o
+Καστανιανη (kastaniani)|h|2|4|Καστανεα Κονιτσας|451 00|||||1
+Olvios Hotel|h||||||1uc|1uk|o
+Άστρα|h||||20016||1ah|268|o
+Ακροθέα|h||||||1tg|1um|o
+Ξενώνας Σεμέλη|mh||||||1s8|1um|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1b6|2t7|mo

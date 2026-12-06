@@ -1,0 +1,10 @@
+@gr_boula|37.7|23.6|gr|Βούλα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μπλειζερ Σουιτες (blazer Suites)|h|4|28|Κ.καραμανλη 1|166 73|||||1
+Μιναυρα (minavra)|h|2|27|Δωδεκανησου  &  Ι.μεταξα 2|166 73|||||1
+Παρθενης (parthenis)|h|2|24|Κων/νου Καραμανλη 21|166 73|||||1
+Blazer Suites|h|||Κωνσταντίνου Καραμανλή 1|16673||16j|16c|o
+Minavra|h||||||164|16l|o
+Parthenis|h||||||15r|16k|o
+91 Αθενς Ριβιερα (91 Athens Riviera)|cp|5||Αλκυονιδων 4|16673||||m|1
+Hôtel (nom non renseigné)|h||||||15y|16j|mo

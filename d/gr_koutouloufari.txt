@@ -1,0 +1,17 @@
+@gr_koutouloufari|35.2|25.2|gr|Koutouloufari
+Imperial Belvedere|h|4|341||||t4|1jx|o
+Aqua Sun Village|h||||||rx|1k4|o
+Astra Village|h||||||tq|1gx|o
+Casa Bianca Boutique Hotel|h|||Agiou Vasileiou|||to|1hn|o
+Eri Sun Village|h||||||s7|1kc|o
+Galaxy Villas|h|4|||70014||to|1hx|o
+Marni village|h||||||t1|1if|o
+Nikolas Villas|h||||||tf|1jx|o
+Sun club Olympia|h||||||sl|1l6|o
+The Village Holiday Club|h||||||tk|1h5|o
+Villa Elite|h||||||tp|1he|o
+Villa Zoë|ap||5||||to|1ij|mo
+Esperidas Villas|ap||||||te|1hw|mo
+Hôtel (nom non renseigné)|h||||||sq|1j4|mo
+Hôtel (nom non renseigné)|h||||||tf|1ic|mo
+Hôtel (nom non renseigné)|h||||||sq|1i2|mo

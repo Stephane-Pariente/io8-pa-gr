@@ -1,0 +1,4 @@
+@gr_skhinias|0|0|gr|Σχινιάς
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χωριο Του Λεοναντι (leonadi's Village)|h|3|141|Ποσειδωνος 200|190 07|||||1
+Ραμνους (ramnous)|cp|2||Λ.ποσειδωνος 174|190 07||||m|1

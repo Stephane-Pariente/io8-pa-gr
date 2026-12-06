@@ -1,0 +1,6 @@
+@gr_korphos|37.6|23.0|gr|Κόρφος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βαλερα (vallera)|h|1|13|Κορφος Κορινθιας|200 04|||||1
+Κορφος (korfos)|h|1|10|Κορφος Κορινθου|200 04|||||1
+Celana|h||||||19k|10q|o
+Lavender Cove|h||||20004||18g|10g|o

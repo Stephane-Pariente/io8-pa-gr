@@ -1,0 +1,10 @@
+@gr_kastrosukia|0|0|gr|Καστροσυκιά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Νινος Γκραντ Μπιτς Ριζορτ (ninos Grand Beach Resort)|h|4|340|Καστροσυκια Πρεβεζης|481 00|||||1
+Ποσειδων Παραθαλασσιο (poseidon Beach)|h|4|54|Καστροσυκια Πρεβεζης|481 00|||||1
+Ακτη Κλεοπατρα (kleopatra Beach)|h|2|52||481 00|||||1
+Νεφελη (nefeli)|h|4|25|Καστροσυκια Πρεβεζας|481 00|||||1
+Ωκεανος (ocean)|h|4|20||48100|||||1
+Οριζοντας (orizontas)|h|3|10|Καστροσυκια|481 00|||||1
+Αστεριας (asterias)|cp|2||Καστροσυκια Πρεβεζας|481 00||||m|1
+Νησος Καμπινγκ (nissos Camping)|cp|3|||48100||||m|1

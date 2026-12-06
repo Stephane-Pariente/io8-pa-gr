@@ -1,0 +1,9 @@
+@gr_korone|0|0|gr|Κορώνη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καμβιλια Ριζορτ (camvillia Resort)|h|5|71|Βουναρια|240 04|||||1
+Ξενωνας Της Ακτης (auberge De La Plage)|h|2|43|Κορωνη Μεσσηνιας|240 04|||||1
+Ζαγκα Μυλος (zaga Mylos)|h|2|32||240 04|||||1
+Σι Βιου Ζαγκα Μπιτς (sea View Zaga Beach)|h|3|24||24004|||||1
+Μαρινος (marinos)|h|2|17||240 04|||||1
+Διανα (diana)|h|1|8|Κορωνη Μεσσηνιας|240 04|||||1
+Κορωνη (koroni)|cp|2||Κορωνη Μεσσηνιας|240 04||||m|1

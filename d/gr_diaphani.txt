@@ -1,0 +1,9 @@
+@gr_diaphani|35.6|27.1|gr|Διαφάνι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γλαρος (glaros)|h|2|19||857 00|||||1
+Dorana|h||15||||173|uk|o
+Μπαλασκας (balaskas)|h|2|14|Διαφανι Καρπαθου|857 00|||||1
+Νικος (nikos)|h|1|13|Διαφανι Καρπαθου|857 00|||||1
+Αλφα (alfa)|h|2|6|Διαφανι Καρπαθου|857 00|||||1
+Μαιστραλι (maistrali)|h|1|4||857 00|||||1
+Maistrali Studios & Rooms|ap||7||85700||170|uq|mo

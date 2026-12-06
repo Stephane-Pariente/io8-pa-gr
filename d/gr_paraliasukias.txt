@@ -1,0 +1,4 @@
+@gr_paraliasukias|0|0|gr|Παραλία Συκιάς
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μελισσης (melissis)|cp|2||Βιγλα Συκιας Χαλκιδικης|630 72||||m|1
+Πιτσωνης (pitsonis)|cp|2||Συκεα Χαλκιδικης - Παραλια|630 72||||m|1

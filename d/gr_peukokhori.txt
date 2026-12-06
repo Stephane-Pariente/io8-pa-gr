@@ -1,0 +1,88 @@
+@gr_peukokhori|39.8|23.4|gr|Πευκοχώρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλια Παλας (alia Palace)|h|5|144|Πευκοχωρι Χαλκιδικης|630 85|||||1
+Φιλοξενια (filoxenia)|h|4|139|Πευκοχωρι Χαλκιδικης|630 85|||||1
+Αιθριον (atrium)|h|4|123||630 85|||||1
+Ιολη (ioli)|h|3|116|Πευκοχωρι Χαλκιδικης|630 85|||||1
+Φλεγρα Παλλας (flegra Palace)|h|4|82|Πευκοχωρι Χαλκιδικης|630 85|||||1
+Λιτους Ολιβα (litus Oliva)|h|3|70|Πευκοχωρι Χαλκιδικης|630 85|||||1
+Ανναμπελλα (annabella)|h|3|65||630 85|||||1
+Κοραλλιαν Β (corallian B)|h|1|49||630 85|||||1
+Αννα Μαρια (anna Maria)|h|1|46||63085|||||1
+Πηλαλιδης (pilalidis)|h|3|46|Πευκοχωρι Χαλκιδικης|630 85|||||1
+Ποσειδων (possidon)|h|2|41||630 85|||||1
+Αδωνις (adonis)|h|1|40||630 85|||||1
+Κοραλλιαν Γ (corallian C)|h|1|39|Πευκοχωρι Χαλκιδικης|630 85|||||1
+Ολυμπια (olympia)|h|1|38|Πευκοχωρι Χαλκιδικης|630 85|||||1
+Χανιωτη Βιλλατζ (hanioti Village)|h|2|36|Πευκοχωρι Χαλκιδικης|630 85|||||1
+Διανα (diana)|h|1|35|Πευκοχωρι Χαλκιδικης|630 85|||||1
+Ρηγακης (rigakis)|h|2|27|Πευκοχωρι Χαλκιδικης|630 85|||||1
+Φλοισβος (flisvos)|h|2|27|Πευκοχωρι Χαλκιδικης|630 85|||||1
+Αμμων (ammon)|h|3|26||630 85|||||1
+Εσπεριδες (esperides)|h|1|26|Πευκοχωρι Χαλκιδικης|630 85|||||1
+Καψοχωρα Ινν (kapsohora Inn)|h|1|26||630 85|||||1
+Αμπελια (ampelia)|h|1|25||630 85|||||1
+Αγνεσα Μπιουτι Χοτελ (agnesa Beauty Hotel)|h|3|24||63085|||||1
+Κοψαχειλη (kopsi's)|h|1|24|Πευκοχωρι Χαλκιδικης|630 85|||||1
+Χωριο Χρυσου Ηλιου (golden Sun Village)|h|1|24|Πευκοχωρι Χαλκιδικης|630 85|||||1
+Μαραμπου (marabou)|h|2|23|Πευκοχωρι Χαλκιδικης|630 85|||||1
+Αεολλος (aeollos)|h|3|22||630 85|||||1
+Αλωνι (aloni)|h|2|21|Πευκοχωρι Χαλκιδικης|630 85|||||1
+Μαγδαλενα (magdalena)|h|2|20|Πευκοχωρι Χαλκιδικης|630 85|||||1
+Ξενιος (xenios)|h|1|20|Πευκοχωρι Χαλκιδικης|630 85|||||1
+Χαλκιας (halkias)|h|1|20||630 85|||||1
+Αλεξανδρος (alexander)|h|2|19|Πευκοχωρι Χαλκιδικης|630 85|||||1
+Σπιτι Της Πελλας (pella's House)|h|1|19||630 85|||||1
+Παρθενης (parthenis)|h|1|17||630 85|||||1
+Νικος (nikos)|h|1|16|Πευκοχωρι Χαλκιδικης|630 85|||||1
+Σαντυ (sandy)|h|2|16|Πευκοχωρι Χαλκιδικης|630 85|||||1
+Γκατος (gatos)|h|1|15|Πευκοχωρι Χαλκιδικης|630 85|||||1
+Τασος-δεσποινα (tassos-despina)|h|1|14||630 85|||||1
+Αpartments Villa Castor|h||10|πευκοχωρι|||1g6|1nk|o
+Adriana Studios|h||||||1h6|1my|o
+Alexander **|h||||||1g1|1ng|o
+Alia Palace Luxury Hotel and Villas *****|h||||||1ez|1ne|o
+Aloni Hotel **|h||||||1g3|1lu|o
+Ammon Garden Hotel ***|h||||63085||1fx|1ox|o
+Anna Hotel *|h||||||1fe|1om|o
+Anna Maria Paradise|h||||||1hn|1iw|o
+Apanemia by Flegra Hotels|h||||||1fp|1nr|o
+Armyra Studios|h||||||1gt|1mu|o
+Atrium Hotel|h||||||1f1|1md|o
+Avra|h||||||1g7|1m2|o
+Blue Carpet Luxury Suites|h|||Παράδρομος Χανιώτης - Πευκοχωρίου|63085||1hr|1jw|o
+Coralli|h||||63085||1g8|1p1|o
+Dimitra|h||||||1g5|1nj|o
+Dionisos Resort|h|4|||||1er|1s0|o
+Elsa Apartments|h||||63085||1fq|1mr|o
+Flegra Beach Boutique Apartments|h||||||1g7|1q1|o
+Flegra Palace Hotel|h|4||Πευκοχωρίου -Χανιώτης|63085||1hh|1jc|o
+Hesperides Hotel|h||||||1fp|1og|o
+Hotel Aeollos|h||||63085||1g9|1p4|o
+Hotel Apartments AKritas|h||||||1fq|1ob|o
+Hotel Flesvos **|h||||||1gq|1ms|o
+Hotel Kassandros|h||||||1g9|1nk|o
+Hotel Pilalidis ***|h||||63085||1fl|1ph|o
+Ifigenia Palace|h||||||1hw|1i6|o
+Kassandra Village Resort|h||||||1fi|1n4|o
+Kopana Resort|h||||||1cu|1u7|o
+Kopsis Beach Hotel *|h||||||1hw|1ja|o
+Kripis House - vila|mh||||||1fu|1p9|o
+Kripis Studio Pefkohori|mh||||||1gl|1nd|o
+Lemon Garden Apartments|h||||||1fn|1nz|o
+Marabou Hotel **|h||||||1gw|1na|o
+Mirablue Luxury Residences|h||||63085||1fr|1m1|o
+Olia Seaside Residence|mh||||63085||1ew|1s3|o
+Olympia|h||||||1fq|1no|o
+Petridis|h||||||1g9|1m9|o
+Port Marina|h||||||1d3|1z0|o
+Villa Bredegg|h||||||1e4|1nv|o
+Villa Nikki|h||||||1hm|1j4|o
+Villa Vatalis|h||||||1fr|1n0|o
+White Pearl Villas|h||||||1eu|1rl|o
+Xenios Hotel|h||||||1gv|1ne|o
+Art Boutique Suites|ap||18|Παραλιακός Πευκοχωρίου 0|63085||1gr|1nl|mo
+Fouli House|ap||||63085||1g0|1ow|mo
+Nymphes Deluxe Accommodation|ap||||||1g4|1mh|mo
+Ocean Private Villas|ap||||63085||1f0|1rt|mo
+Villa Katerina|ap|||Παράδρομος Πευκοχώρι - Γλαρόκαβος|63085||1fd|1qd|mo

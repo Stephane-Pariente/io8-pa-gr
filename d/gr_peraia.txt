@@ -1,0 +1,11 @@
+@gr_peraia|40.6|21.6|gr|Περαία
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χρυσο Αστερι (golden Star)|h|4|56|Ακτης 73|570 19|||||1
+Αιγλη (aegli)|h|2|55||570 19|||||1
+Αυρα (avra)|h|2|26|Αμπελοκηπων 2|570 19|||||1
+Περαια (perea)|h|1|22|Δημοκρατιας 15|570 19|||||1
+Σκαϊ (sky)|h|4|20|Δευκαλίωνος 4|57019|||||1
+Ο Σταυρος (o Stavros)|h|1|12|Κουντουριωτου 41|570 19|||||1
+Vegoritida Apartments|h||4|Peraia 0|58002||119|1pd|o
+Braxos|h||||||zi|16a|o
+Hotel Panorama|h||||||x2|14m|o

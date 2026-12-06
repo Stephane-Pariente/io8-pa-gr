@@ -1,0 +1,5 @@
+@gr_triobasalos|36.6|24.3|gr|Τριοβάσαλος
+Milos village|h|3|2||84800||14i|10w|o
+Efthimias Rooms|h||||||14p|zm|o
+Milos Dream Life|ap||||||14f|zu|mo
+Vilos Suites|ap||||||180|zq|mo

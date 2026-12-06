@@ -1,0 +1,38 @@
+@gr_aigina|37.6|23.3|gr|Αίγινα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δαναη (danae)|h|3|52|Νικου Καζαντζακη 43|180 10|||||1
+Φαρος (faros)|h|2|43|Παληοπυργο|180 10|||||1
+Ναυσικα (nausica)|h|3|36|Λ.καζατζακη 55|180 10|||||1
+Αυρα (avra)|h|2|33|Καζαντζακη 2|180 10|||||1
+Αρετη (areti)|h|2|25|Καζαντζακη 3|180 10|||||1
+Μπραουν (brown)|h|2|25|Τοττη Χατζη 4|180 10|||||1
+Αφροδιτη (afroditi)|h|2|24|Καναρη 20|180 10|||||1
+Μιραντα (miranda)|h|2|22|Γυμναστηριου 10|180 10|||||1
+Κυριακος Κλωνος (kyriakos Klonos)|h|2|20|Νικολαου Καζαντζακη 48|180 10|||||1
+Κλωνος Αννα (klonos Anna)|h|2|19|Κολωνα Αιγινας|180 10|||||1
+Μαρμαρινος (marmarinos)|h|1|19|Λ.λαδα 24|180 10|||||1
+Ραστωνη (rastoni)|h|3|19|Στρ.δημ.πετριτη 31|180 10|||||1
+Σισσυ (sissy)|h|1|17|Μαραθωνας Αιγινας|180 10|||||1
+Ουλρικα (ulrika)|h|1|11|Π.γρηγοριου Ε 1|180 10|||||1
+Τογιας (toghias)|h|1|11|Πλ.εθνεγερσιας|180 10|||||1
+Αιγινητικον Αρχοντικον (aeginitikon Arhontikon)|h|4|10|Αγ.νικολ. &  Θωμαιδου 1|180 10|||||1
+Πλαζα (plaza)|h|2|8|Καζαντζακη 4|180 10|||||1
+Κολωνα Απαρτμεντς (colona)|h|2|6|Αγ.φωτιος|180 10|||||1
+Aftodite|h||||||153|za|o
+Ela Mesa|h||||||1bu|1f6|o
+Ephie|h||||||1c3|1fp|o
+Galaxy|h||||||1bu|1fi|o
+Hotel Brown|h||||||13s|10b|o
+Hotel Danae|h||||||177|yd|o
+Hotel Klonos|h|||Kazantzaki Str 48|180 10||172|yk|o
+LaLiBay Resort & Spa|h||||18010||tb|19w|o
+Plaza|h|||Καζαντζάκη 4|18010||153|yz|o
+Ulrika|h||||||15e|z3|o
+Xanthippi Hotel Apartments|h||||||1bs|1gy|o
+Αίγινα|h|||Stratigou Dimitriou Petriti 23|18010||15c|zc|o
+Αιγινίτικο Αρχοντικό|h||||||14y|zx|o
+Αρετή|h||||18010||151|yz|o
+Αύρα|h|||Καζαντζάκη 2|18010||152|yz|o
+Ραστώνη|h|||Statigou Dimitri Petriti 31, Aegina, 18010, Egina 180 10, Grecia|||15o|z8|o
+Τόγιας|h||||||14z|z4|o
+Villa Marini|ap||||18010||13e|1am|mo

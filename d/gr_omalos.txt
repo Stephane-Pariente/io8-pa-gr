@@ -1,0 +1,4 @@
+@gr_omalos|0|0|gr|Ομαλός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Νεος Ομαλος (neos Omalos)|h|2|26|Ομαλος Χανιων|730 05|||||1
+Το Εξαρι (to Exari)|h|2|24|Ομαλος Κυδωνιας Χανιων|730 05|||||1

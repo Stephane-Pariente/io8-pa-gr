@@ -1,0 +1,4 @@
+@gr_arkhontokhori|0|0|gr|Αρχοντοχώρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Θεσμος Χωριο (thesmos Village)|h|3|20||30019|||||1
+Αγναντευοντας Τον Κολπο (bay View)|cp|2|||30019||||m|1

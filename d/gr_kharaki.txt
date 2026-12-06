@@ -1,0 +1,9 @@
+@gr_kharaki|36.0|27.9|gr|Χαράκι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Maria Studios and Apartments|h||9|Haraki|||1a5|1ht|o
+Κουρος Πετρινες Σουιτες (kouros Stone Suites)|h|3|9||85102|||||1
+Agathi Studios|h||||||1bu|1h8|o
+G&K Stone Suites|h||||||1ax|1hg|o
+Haraki Mare|h||||||1aj|1iu|o
+Hôtel (nom non renseigné)|h||||||1as|1hm|mo
+Melita Apartment Seaside|ap||||||1a0|1ht|mo

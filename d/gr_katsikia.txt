@@ -1,0 +1,3 @@
+@gr_katsikia|0|0|gr|Κατσίκια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πορτο Ντι Καντια-καντια Παρκ Βιλατζ (porto Di Candia-candia P.village)|h|4|250|Χαβανια|721 00|||||1

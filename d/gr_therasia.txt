@@ -1,0 +1,4 @@
+@gr_therasia|0|0|gr|Θηρασία
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δε Ντατσες (the Duchess)|h|4|11||84700|||||1
+Περιβολας Χαϊνταγουεϊ (perivolas Hideaway)|h|5|3|Θηρασια Οιας Κυκλαδων|847 00|||||1

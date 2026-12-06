@@ -1,0 +1,3 @@
+@gr_alika|0|0|gr|Άλικα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλικα Ριζορτ (alika Resort)|h|4|17||230 71|||||1

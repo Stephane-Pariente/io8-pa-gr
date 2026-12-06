@@ -1,0 +1,5 @@
+@gr_zemenoarakhobas|0|0|gr|Ζεμενό Αράχοβας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ζεμενο (zemeno)|h|2|18|Ζεμενο Βοιωτιας|320 04|||||1
+Αγγελος (aggelos)|h|2|14||320 04|||||1
+Το Χανι Του Ζεμενου (to Hani Tou Zemenou)|h|3|10|Ζεμενο Βοιωτιας|320 04|||||1

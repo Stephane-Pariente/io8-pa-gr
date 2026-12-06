@@ -1,0 +1,3 @@
+@gr_aigane|0|0|gr|Αιγάνη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καστρι (kastri)|h|3|23||400 07|||||1

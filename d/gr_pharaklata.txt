@@ -1,0 +1,3 @@
+@gr_pharaklata|0|0|gr|Φαρακλάτα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γεωργιος Μολφετας (george Molfetas)|h|4|5|Φαρακλατα|281 00|||||1

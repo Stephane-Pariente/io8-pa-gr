@@ -1,0 +1,3 @@
+@gr_gargalianoi|0|0|gr|Γαργαλιάνοι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καλλιστω Παραθαλασσιες Κατοικιες & Σουιτες (callisto Seaside Homes & Suites)|h|3|23||24400|||||1

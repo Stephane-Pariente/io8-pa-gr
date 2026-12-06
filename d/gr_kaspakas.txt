@@ -1,0 +1,3 @@
+@gr_kaspakas|0|0|gr|Κάσπακας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ηλιοβασιλεμα (sunset)|h|1|14|Κασπακα Λημνου|814 00|||||1

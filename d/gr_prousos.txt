@@ -1,0 +1,3 @@
+@gr_prousos|0|0|gr|Προυσός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βια Φερατα (via Ferrata)|h|2|10|Προυσσος Ευρυτανιας|360 74|||||1

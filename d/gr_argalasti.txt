@@ -1,0 +1,5 @@
+@gr_argalasti|39.1|23.1|gr|Argalasti
+Hotel Elytis|h||||||1a0|1g1|o
+Villa Athina|mh||||||18u|1gr|o
+Villa Mina|mh||||||19r|1gd|o
+Eleonas Apartments|ap|||Xinovrisi, Potistika|37006||1a8|1dx|mo

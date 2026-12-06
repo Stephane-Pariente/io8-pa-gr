@@ -1,0 +1,8 @@
+@gr_neraidokhori|39.4|21.3|gr|Νεραιδοχώρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μαγκιωση (maghiossi)|h|3|23|Νεραιδοχωρι Τρικαλων|420 32|||||1
+Παπαναγιωτου (papapanayotou)|h|2|11||420 32|||||1
+Ξενωνας Αγναντι|h||7||42032||zm|11x|o
+Hotel Niavis|h||||||zo|12j|o
+Μαγκιόσης|h||||||105|13n|o
+Hôtel (nom non renseigné)|h||||||12v|s1|mo

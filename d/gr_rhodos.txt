@@ -1,0 +1,5 @@
+@gr_rhodos|36.3|28.1|gr|Rhodos
+Hotel Carina|h||64|Γεωργίου Γρίβα 56|85131||16b|x2|o
+Amaryllis|h||||||16a|x0|o
+Bellevue Suites|h|||Tilou|85100||16z|x9|o
+Diana|h||||||169|x1|o

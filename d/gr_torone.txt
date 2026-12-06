@@ -1,0 +1,25 @@
+@gr_torone|39.8|23.7|gr|Τορώνη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Τορωνη Γαλαζια Θαλασσα (toroni Blue Sea)|h|2|50|Τορωνη Χαλκιδικης|630 72|||||1
+Ακτη Τορωνη (toroni Beach)|h|4|46|Τορωνη Συκεας Χαλκ/κης|630 72|||||1
+Χριστινα (christina)|h|1|25||630 72|||||1
+Αλλεα (allea)|h|2|22|Τορωνη Χαλκιδικης|630 72|||||1
+Ονειρο (oniro)|h|4|20||63072|||||1
+Χρυση Αμμουδια (chryssi Ammoudia)|h|1|20|Τορωνη Συκεας Χαλκιδικης|630 72|||||1
+Αλεξανδρος 2 (alexandros 2)|h|1|19|Τορωνη Χαλκιδικης|630 72|||||1
+Αλεξανδρος 1 (alexandros 1)|h|1|14|Τορωνη Συκιας Χαλκιδικης|630 72|||||1
+Στουντιο Λαινης (studio Lainis)|h|1|14||630 72|||||1
+Νεστωρ (nestor)|h|1|13|Τορωνη Συκεας Χαλκιδικης|630 72|||||1
+Hotel Porto Koufo|h|3|||||19d|1qz|o
+Katerina's Appartment|mh||||||1fk|1kr|o
+Studios ANNA|h||||||1fk|1l2|o
+Studios Meliton|h||||||19a|1qy|o
+Studios Nestor|h||||||1go|1iy|o
+Sunset Studios|mh||||63072||1ey|1kr|o
+Toroni Blue Sea|h||||||1ej|1l1|o
+Αστερίας|h||||||195|1re|o
+Amadeus Golden Resort|ch|||0|63072||1fn|1kb|mo
+Haus Risos Studios|ap||||||1fn|1mk|mo
+Jolandas house apartments|ap||||||1fh|1kx|mo
+Sofia’s House (New)|ap||||||1gd|1jy|mo
+Vesanos Mezonet|ap||||||1gb|1jx|mo

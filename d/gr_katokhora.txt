@@ -1,0 +1,3 @@
+@gr_katokhora|0|0|gr|Κάτω Χώρα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ξενιος (xenios)|h|3|19||300 23|||||1

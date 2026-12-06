@@ -1,0 +1,6 @@
+@gr_limenaslitokhorou|0|0|gr|Λιμένας Λιτοχώρου
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Διον Παλας Ρεσορτ (dion Palace Resort)|h|5|191|Γριτσα Λιτοχωρου|602 00|||||1
+Ναυσικα (nafsika)|h|1|29|Γριτσα Λιτοχωρου Πιεριας|600 63|||||1
+Ευριδικη (evridiki)|cp|2||Γριτσα Λιτοχωρου Πιεριας|602 00||||m|1
+Μυτικας (mytikas)|cp|2||Γριτσα Λιτοχωρου Πιεριας|602 00||||m|1

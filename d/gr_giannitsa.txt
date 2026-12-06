@@ -1,0 +1,4 @@
+@gr_giannitsa|0|0|gr|Γιαννιτσά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πελλα (pella)|h|3|32|Μητροπολεως 3|581 00|||||1
+Αλεξανδρος (alexandros)|h|2|30|Κουγιουμτζιδη 5|581 00|||||1

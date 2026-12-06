@@ -1,0 +1,15 @@
+@gr_megalopole|37.2|21.8|gr|Μεγαλόπολη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λυκαιον (likaion)|h|3|28|Αγ.νικολαου 9καιπαπαντωνη|222 00|||||1
+Παρις (paris)|h|1|20|Αγιου Νικολαου 9|222 00|||||1
+Λητω (leto)|h|2|14|Παν.κεφαλα 12|222 00|||||1
+Παν (pan)|h|1|14|Παπαναστασιου 7|222 00|||||1
+Abeliona Retreat|h||||||1ty|15j|o
+Αρέθουσα|mh||||||23r|24v|o
+Λύκαιον|h|3|||||1jl|2kl|o
+Ξενώνας Σάλεσι|mh||||22200||1k6|2pp|o
+Πάρης|h||||||1js|2kv|o
+Παν|h||||||1jz|2lk|o
+Hôtel (nom non renseigné)|h||||||1k7|2md|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1tr|10u|mo
+Maison d'hôtes (nom non renseigné)|mh||||||19y|1fp|mo

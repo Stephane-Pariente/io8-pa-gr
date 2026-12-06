@@ -1,0 +1,5 @@
+@gr_antimakheia|0|0|gr|Αντιμάχεια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σμυ Κως Μπιτς Και Σπλας (smy Kos Beach And Splash)|h|4|249||853 02|||||1
+Ατλαντικα Μπελβεντερε Ρεζορτ (atlantica Belvedere Resort)|h|5|238|Καρδαμαινα|853 02|||||1
+Οικογενεια Τσιριλλο (cirillo Family)|h|2|21||853 02|||||1

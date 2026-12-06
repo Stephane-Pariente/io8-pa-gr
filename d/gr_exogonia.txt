@@ -1,0 +1,7 @@
+@gr_exogonia|36.2|25.3|gr|Έξω Γωνιά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μακαριος (makarios)|h|2|46|Εξω Γωνια Θηρας|847 00|||||1
+Aecon Suites|h||||||1g3|17b|o
+Nano Suites|h||||||1g5|181|o
+White Cave Private villa|h||||84700||1gf|183|o
+Pueblo viejo suites|ap||||||1f5|192|mo

@@ -1,0 +1,46 @@
+@gr_sarte|39.9|23.8|gr|Σάρτη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Σαρτη (sarti Beach)|h|1|88|Σαρτη Χαλκιδικης|630 72|||||1
+Ποντος (pontos)|h|2|56|Σαρτη Χαλκιδικης|630 72|||||1
+Ξενοδοχειο Αγνη Στην Παραλια (hotel Agni On The Beach)|h|1|37|Σαρτη Χαλκιδικης|630 72|||||1
+Βαμβινη (vamvini)|h|1|34||630 72|||||1
+Στεφανη (stefani)|h|2|29|Σαρτη Χαλκιδικης|630 72|||||1
+Αστερας (asteras)|h|2|27|Σαρτη Χαλκιδικης|630 72|||||1
+Θαλασσα Βουνο (mare-monti)|h|2|26|Ταχ.θυριδα 167|630 72|||||1
+Μιχαλης (michalis)|h|1|23|Σαρτη Χαλκιδικης|630 72|||||1
+Αποστολος (apostolos)|h|1|22||630 72|||||1
+Παλμερα Σαρτη (palmera Sarti)|h|2|22|Σαρτη Χαλκιδικης|630 72|||||1
+Πανοραμα (panorama)|h|1|21|Σαρτη Χαλκιδικης|630 72|||||1
+Απολλων (apollon)|h|1|20|Σαρτη Χαλκιδικης|630 72|||||1
+Γεωργιος (georgios)|h|1|20||630 75|||||1
+Κοραλι (corali)|h|1|20|Σαρτη Χαλκιδικης|630 72|||||1
+Μπαρακουντα (barakounda)|h|1|18|Σαρτη Χαλκιδικης|630 72|||||1
+Αυρα (avra)|h|1|16|Σαρτη Χαλκιδικης|630 72|||||1
+Ολγα (olga)|h|1|16|Σαρτη Χαλκιδικης|630 72|||||1
+Βεργινα (vergina)|h|1|15|Σαρτη Χαλκιδικης|630 72|||||1
+Βικη (vicky)|h|2|15||630 72|||||1
+Στελιτσα (stelitsa)|h|1|13||630 72|||||1
+Ανατολη (sun Rise)|h|1|12|Σαρτη Χαλκιδικης|630 72|||||1
+Σαρτη Μπευ Ιν (sarti Bay Inn)|h|2|11|Σαρτη Χαλκιδικης|630 72|||||1
+Τα Βραχακια (ta Vrahakia)|h|1|11||63072|||||1
+Κυριακη (kyriaki)|h|1|10|Σαρτη Χαλκιδικης|630 72|||||1
+SartiVista|h||6||||1e6|1bl|o
+Anthia House|mh||||||1ic|1do|o
+Asteras Sartis|h||||||1hl|1de|o
+Dora|ah||||63702||1hk|1dp|o
+Greenotel|h||||||1jd|1dh|o
+House Elefteria|mh||||||1ih|1dp|o
+Maistrali|h||||||1jd|1dd|o
+Sarti Inn|h||||63072||1ia|1dc|o
+Sarti Plaza|h||||||1hu|1de|o
+Sky Hotel Sarti|h||||||1hj|1di|o
+Thrive|mo||||||1ec|1cn|o
+Villa Maria|mh||||||1j1|1dk|o
+White Pearl|mo||||||1l3|1fs|o
+Σκήτη Θεοτόκου|ah||||||1wb|3s5|o
+Святая Анна|ah||||||1ur|3u0|o
+Alexandros Studios|ap||||||1do|1d7|mo
+Appartement touristique (nom non renseigné)|ap|||Sarti 630 72|||1id|1dk|mo
+Iliadis House|ap||||||1ig|1dn|mo
+Αρμενιστης (armenistis)|cp|4||Σαρτη Χαλκιδικης|630 72||||m|1
+Πλατανιτσι (platanitsi)|cp|2|||630 72||||m|1

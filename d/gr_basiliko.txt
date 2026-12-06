@@ -1,0 +1,6 @@
+@gr_basiliko|0|0|gr|Βασιλικό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λευκαντι (lefkandi)|h|2|61||340 02|||||1
+Ποσειδων (poseidon)|h|2|40|Λευκαντι Ευβοιας|340 02|||||1
+Κατερινα (katerina)|h|2|38||340 08|||||1
+Χαλκιδιωτης Βιλατζ (chalkidiotis Village)|h|2|16|Βασιλικο Ευβοιας|340 02|||||1

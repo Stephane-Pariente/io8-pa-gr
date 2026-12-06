@@ -1,0 +1,5 @@
+@gr_orma|0|0|gr|Όρμα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λεωνιδας (leonidas)|h|2|12||584 00|||||1
+Ναϊαδες (naiades)|h|4|11|Ορμα Αριδαιας Πελλας|584 00|||||1
+Υδρακτις (idraktis)|h|1|11|Ορμα Αριδαιας Πελλης|584 00|||||1

@@ -1,0 +1,6 @@
+@gr_servia|40.0|21.7|gr|Servia
+Kastro|h|2|13|Ελασσόνα - Κοζάνη|50500||1ec|296|o
+Αγνάντι|h||||||1x5|2yl|o
+Vai Guesthouse|ap||4||||1ue|22a|mo
+Hôtel (nom non renseigné)|h||||||19m|yf|mo
+Hôtel (nom non renseigné)|h||||||1x6|2yl|mo

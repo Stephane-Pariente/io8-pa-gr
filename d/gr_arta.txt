@@ -1,0 +1,6 @@
+@gr_arta|0|0|gr|Άρτα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βυζαντινο (vyzantino)|h|4|87|Φιλοθεη Αρτας|470 42|||||1
+Αρτα Παλλας (arta Palace)|h|4|73|5 Χλμ. Αρτας-αθηνων|472 00|||||1
+Κρονος (cronos)|h|3|53|Αρτα|471 00|||||1
+Ρεξ (rex)|h|1|6|Σκουφα 9|471 00|||||1

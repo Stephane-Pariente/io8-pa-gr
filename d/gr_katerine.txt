@@ -1,0 +1,20 @@
+@gr_katerine|40.1|22.1|gr|Κατερίνη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μυθικ Σαμμερ (mythic Summer)|h|4|73|Αρ.αγροτεμαχιου 947|60100|||||1
+Ολυμπιον (olympion)|h|2|56|Ειρηνης 15|601 00|||||1
+Κλασσικο Ορφεας (klassiko Orfeas)|h|2|25|Εθν.αντιστασης 3|601 00|||||1
+Λιντο (lido)|h|3|24|Π. Τσαλδαρη 16|601 00|||||1
+Park Hotel|h||22|Μουσών 16|601 34||1dg|386|o
+Παρκ (park)|h|3|22|1 Χλμ Παλαιας Εο Κατερινης Αθηνων|601 00|||||1
+Ολυμπους Θαλασσι (olympus Thalassea)|h|3|20|Μ. Αλεξανδρου & Ερμου|60100|||||1
+Ολυμπους Γιανκεα (olympus Jankaea)|h|3|14|Τρικαλων 4|60150|||||1
+Γαληνη (galini)|h|1|12|Εστιας 1|601 00|||||1
+Το Πατρικό|h||12|Ελατοχώρι|60100||1p3|19a|o
+Atrion Highland Hotel|h||||||1nb|17d|o
+Hote Grand Mint Serbia|h|||Kvarnerska 4, Savski Venac, Belgrade|11000||1uy|3bc|o
+Lido|h|||Παναγή Τσαλδάρη 16|601 34||1bp|360|o
+Nikelli Hotel|h|3|||||1p0|17e|o
+Orfeas Classic|h|||Εθνικής Αντιστάσεως 3|601 33||1br|35k|o
+Αρκω|mh||||||1p9|19e|o
+Ολύμπιον|h|||Ειρήνης 15|601 34||1bf|364|o
+Hôtel (nom non renseigné)|h||||||1m6|19p|mo

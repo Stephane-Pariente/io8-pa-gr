@@ -1,0 +1,16 @@
+@gr_bolimes|37.7|20.5|gr|Βολίμες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλιβ Σουιτς (aliv Suites)|h|4|24||29091|||||1
+Λα Γκροττα (la Grotta)|h|3|15|Αγ.νικολαος|290 91|||||1
+Xenonas Alexandra's Coffee House|mh||1|Ζακύνθου - Βολιμών|29091||1ci|17z|o
+Blue Caves Luxury Villas|h||||||1p6|1lb|o
+Boutique Hotel Galini|h||||||1gf|1h5|o
+Crystal Villa|mh||||||1pc|1lm|o
+Deep Blue Villa|mh||||||1pb|1m0|o
+Fantasia Villa|mh||||||1pb|1la|o
+Harmonia Villa|mh||||||1p8|1lb|o
+Palace Villa|mh||||||1pg|1lc|o
+Purple Villa|mh||||||1pe|1ll|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1k0|1jb|mo
+Blue Caves Luxury Villas|ch||||||1pg|1ln|mo
+Villa Windmill|ap||||||1cw|18n|mo

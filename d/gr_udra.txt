@@ -1,0 +1,54 @@
+@gr_udra|37.2|23.3|gr|Ύδρα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Υδρουσα (hydroussa)|h|3|39||180 40|||||1
+Λητω (leto)|h|5|22|Υδρα|180 40|||||1
+Αγγελικα (angelica)|h|4|21|Υδρα|180 40|||||1
+Γκρεκο (greco)|h|3|19|Υδρα|180 40|||||1
+Μπρατσερα Μπουτικ Ξενοδοχειο (bratsera Boutique Hotel)|h|4|18|Αγια Βαρβαρα|180 40|||||1
+Ιπποκαμπος (ippokampos)|h|2|17|Υδρα|180 40|||||1
+Μαιστραλι (mistral)|h|3|17|Υδρα|180 40|||||1
+Παραθαλασσιο Θερετρο Μανδρακι (mandraki Beach Resort)|h|5|17|Μανδρακι|180 40|||||1
+Σιδρα (sidra)|h|3|16|Υδρα|180 40|||||1
+Υδρα (hydra)|h|4|13|Βουλγαρη 8|180 40|||||1
+Εικονες Της Υδρας-υδρα Αϊκονς (hydra Icons)|h|1|12|Υδρα|180 40|||||1
+Μιραντα (miranda)|h|4|12|Υδρα|180 40|||||1
+Δελφινι (delfini)|h|1|11|Υδρα|180 40|||||1
+Αμαρυλλις (amaryllis)|h|1|10|Τομπαζη 15|180 40|||||1
+Φως Υδρα Ρεζιντενς (fos Hydra Residence)|h|3|9||18040|||||1
+Ορλωφ (orlof)|h|4|8|Υδρα|180 40|||||1
+Υδραια (hydrea)|h|5|8|Υδρα|180 40|||||1
+Χιλια Οκτακοσια Ογδοντα (1880) (xilia Oktakosia Ogdonta)|h|4|8|Δ.ραφαλια|180 40|||||1
+Κοτομμαται 1810 (cotommatae 1810)|h|4|7|Υδρα|180 40|||||1
+Φαιδρα (phaedra)|h|4|7|Υδρα|180 40|||||1
+Σοφια (sophia)|h|3|6|Μιαουλη 1|180 40|||||1
+Φιλενια (filenia)|h|2|6||180 40|||||1
+Καλλιοπη 1 (kalliopi I)|h|1|2|Ανδρεα Μιαουλη|180 40|||||1
+Καλλιοπη Ιι (kalliopi Ii)|h|3|2||180 40|||||1
+Alexandra Guesthouse|mh||||||15i|1ar|o
+Amaryllis Hitel|h||||||15g|1ai|o
+Amaryllis Hotel|h||||||15g|1ai|o
+Areti Pension|mh||||||15h|1aj|o
+Attina Guesthouse|mh||||||15g|1ba|o
+Botsis Guest House|h||||||15d|1a3|o
+Bratsera Hotel|h|||Tombazi Street|180 40||15f|1an|o
+Cactos|h||||||159|1aa|o
+Delfini|h||||||15u|1ad|o
+Gkaros|mh||||||15n|1ah|o
+Hotel Mistral|h||||180 40||154|1az|o
+Hotel sydra|h||||||15b|1ae|o
+Kalliopi|mh||||||14x|1a9|o
+Kirki Hotel|h|||Andreas Miaoulis Street|18040||15f|1a3|o
+Koutsikou Hydra|ah||||||15r|1af|o
+Luxury Unique Suites|mh||||||15b|1av|o
+Mandraki Beach Resort|h||||||16o|1fh|o
+Orloff Boutique Hotel|h||||||156|19y|o
+Pansion Efi|mh||||||15i|19t|o
+Phaedra Hotel|h||||||15a|1as|o
+Piteoussa Guest House|mh||||||15c|1au|o
+Piteoussa Rooms & co|mh||||||15a|1ax|o
+Sofia|h||||||15l|1a2|o
+Υδρούσα (Ξενία)|h||||||158|1a0|o
+Alkionides Pension|ap||||||15c|1af|mo
+Hôtel (nom non renseigné)|h||||||14z|194|mo
+Maison d'hôtes (nom non renseigné)|mh||||||189|1pk|mo
+Nef House|ap||||||147|1as|mo

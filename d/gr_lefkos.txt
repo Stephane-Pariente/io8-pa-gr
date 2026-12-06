@@ -1,0 +1,28 @@
+@gr_lefkos|35.4|26.9|gr|Lefkos
+Miraluna hotel|mh||7||58700||1gl|1eo|o
+Akrogiali Apartments|mh||||||1f6|1dq|o
+Albatros Studios & Apartments|h||||||1ee|1e1|o
+Aparthotel Lefkos Village|h||||||1gh|1bj|o
+Avra Studios|mh||||||1gf|1b1|o
+Galini|ah||||||1fb|1de|o
+Golden Sand|ah||||||1gn|1b0|o
+Kourka Studios and Apartments|h||||||1fg|1c5|o
+Krinos Hotel|h||||||1fi|1bs|o
+Lefkorama|h||||||1ik|1fp|o
+Nikos Studio|ah||||||1g8|1bg|o
+Roi Studios|h||||||1ft|1dw|o
+Sea Melody|h||||||1gb|1bn|o
+Sunset|h||||||1h3|1bd|o
+White Sands|h||||||1h5|1b1|o
+Appartement touristique (nom non renseigné)|ap||6||||1g5|1bh|mo
+Appartement touristique (nom non renseigné)|ap||||||1h3|1az|mo
+Astraea|ap||||||1fa|1dv|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1fx|1ar|mo
+Blue Horizon Studios|ap||||||1fw|1e5|mo
+Blue Swan Apartments|ap||||||1fe|1d0|mo
+Blue and White Studios|ap||||||1h2|1b0|mo
+Coralli|ap||||||1fi|1di|mo
+Lefkos Studios and Apartments|ap||||||1g6|1c3|mo
+Lefkosia Studios|ap||||||1fe|1dg|mo
+Reisis Family Residence|ch||||||1gz|1f5|mo
+The Three Dolphins|ap||||||1gb|1b4|mo

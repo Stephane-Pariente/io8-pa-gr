@@ -1,0 +1,7 @@
+@gr_agioslaurentios|0|0|gr|Άγιος Λαυρέντιος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δρυαδες (dryades)|h|3|18||373 00|||||1
+Κενταυρος (kentavros)|h|2|17|Αγ.λαυρεντιος Μαγνησιας|385 00|||||1
+Αρχοντικο 1716 (archontiko 1716)|h|4|5|Αγιος Λαυρεντιος Μαγνησιας|385 00|||||1
+Αρχοντικο Της Μελλιως (archontiko Tis Mellios)|h|4|5|Αγιος Λαυρεντιος Μαγνησιας|383 00|||||1
+Ηλιοπετρα (heliopetra-sunrock)|h|3|5||37300|||||1

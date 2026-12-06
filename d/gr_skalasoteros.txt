@@ -1,0 +1,7 @@
+@gr_skalasoteros|40.6|24.4|gr|Σκάλα Σωτήρος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Παναγιωτης (panagiotis)|h|2|15||640 10|||||1
+Βιλλα Βρανας (villa Vranas)|h|2|10||640 10|||||1
+Μονεμβασια (monemvassia)|h|2|10|Σκαλα Σωτηρος Θασου Καβαλας|640 10|||||1
+Vila Theo|h|||Θάσος - Λιμενάρια|64010||10h|15t|o
+Δαιδαλος (dedalos)|cp|2|||640 02||||m|1

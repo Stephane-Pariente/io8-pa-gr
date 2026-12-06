@@ -1,0 +1,3 @@
+@gr_aposkepos|0|0|gr|Απόσκεπος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Εναστρον (enastron)|h|4|17|Σλιβενι|521 00|||||1

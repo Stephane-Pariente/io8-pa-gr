@@ -1,0 +1,6 @@
+@gr_bonitsa|0|0|gr|Βόνιτσα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βονιτσα (vonitsa)|h|3|34|Μαρκαντωνατων 8|300 02|||||1
+Μπελ Μαρε (bel Mare)|h|2|29||300 02|||||1
+Πηγασος (pegasus)|h|2|16|Βονιτσα Αιτωλ/νιας|300 02|||||1
+Σωζος Ιν (sozos In)|h|3|15|2χλμ Βονιτσας-λευκαδας|300 02|||||1

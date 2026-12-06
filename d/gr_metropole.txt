@@ -1,0 +1,3 @@
+@gr_metropole|0|0|gr|Μητρόπολη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Θεσσαλικον Γκραντ (thessalikon Grand)|h|5|71|3χλμ.καρδιτσας-μητροπολις|431 00|||||1

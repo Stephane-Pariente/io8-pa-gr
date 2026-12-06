@@ -1,0 +1,17 @@
+@gr_petalidi|36.7|21.8|gr|Petalidi
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γκρεκης (grekis)|h|2|24|Θεση Μπαταρια|240 05|||||1
+Σαν-ραιζ Σαρελας (sunrise Sarela's)|h|3|9|Πεταλιδι Μεσσηνιας|240 05|||||1
+Anastasios Olive Garden Apartments|mh||||||26a|yv|o
+Erato Apartments|h||||||1z8|10e|o
+Grekis|h||||||1yo|114|o
+Hotel Theoxenia|h||||||1kn|yb|o
+Logga Beach|h||||24010||1dp|yc|o
+Sias Hotel Bungalows|ch||||||2cx|192|o
+Sias Reception|h||||||2cs|191|o
+Sunrise Village Beach Hotel|h||||||1tb|10y|o
+Hôtel (nom non renseigné)|h||||||2c2|19r|mo
+Hôtel (nom non renseigné)|h||||||2br|19c|mo
+Peters Village / Villa Petri|ch|||Πεταλίδι - Κορώνη|24005||1rc|10j|mo
+Villa Petalida|ap||||24005||266|za|mo
+Πεταλιδι Μπητς (petalidi Beach)|cp|2||Πεταλιδι Μεσσηνιας|240 05||||m|1

@@ -1,0 +1,3 @@
+@gr_anoboubes|0|0|gr|Άνω Βούβες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ελια (elia)|h|4|11|Ανω Βουβες Χανιων|730 06|||||1

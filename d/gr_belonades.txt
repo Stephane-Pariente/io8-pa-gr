@@ -1,0 +1,3 @@
+@gr_belonades|0|0|gr|Βελονάδες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Φαεθων (phaethon)|h|3|10||490 61|||||1

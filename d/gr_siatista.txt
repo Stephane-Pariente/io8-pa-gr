@@ -1,0 +1,7 @@
+@gr_siatista|0|0|gr|Σιάτιστα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αρχοντικον (archontikon)|h|2|26|Μεγ.αλεξανδρου 1|503 00|||||1
+Σιατιστα (siatista)|h|3|20|Βιοπα|503 00|||||1
+Ιβερις (iberis)|h|3|14|Αγ.γεωργιος|503 00|||||1
+Σιατιστινο Αρχονταρικι (siatistino Archontariki)|h|3|13|Καρατζια 2|503 00|||||1
+Ξενωνας Δημητριος Παπανικολαου (xenonas Dimitrios Papanikolaou)|h|3|7|Παπαζωη 2-φουρκα|503 00|||||1

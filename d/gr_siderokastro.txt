@@ -1,0 +1,5 @@
+@gr_siderokastro|0|0|gr|Σιδηρόκαστρο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πηγη (pighi)|h|3|91|6 Χλμ.εο Σιδηροκαστρου-προμαχωνα|623 00|||||1
+Ολυμπικ (olympic)|h|3|48|Παλατιδη 1|623 00|||||1
+Αγναντιο (agnantio)|h|3|20|Σιδηροκαστρο Σερρων|623 00|||||1

@@ -1,0 +1,3 @@
+@gr_peristeri|0|0|gr|Περιστέρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αθενς-αθηνα (athens)|cp|2||Λεωφ.αθηνων 198-200 - 7 Χλμ Εο Αθηνων-κορινθου|121 36||||m|1

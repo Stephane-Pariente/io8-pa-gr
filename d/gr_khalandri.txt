@@ -1,0 +1,4 @@
+@gr_khalandri|0|0|gr|Χαλάνδρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακροπολ (acropole)|h|3|55|Πεντελης 71|152 33|||||1
+Ολυμπικ (olympic)|h|3|24|Σουρη 1|152 32|||||1

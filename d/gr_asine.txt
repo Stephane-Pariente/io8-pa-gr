@@ -1,0 +1,5 @@
+@gr_asine|0|0|gr|Ασίνη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ανσιεντ Ασινη Μπητς (ancient Assini Beach)|cp|2|||211 00||||m|1
+Καστρακι Καμπινγκ (kastraki Camping)|cp|3||Ναυπλιου 210|211 00||||m|1
+Ξενι (xeni)|cp|3|||211 00||||m|1

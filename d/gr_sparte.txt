@@ -1,0 +1,22 @@
+@gr_sparte|36.9|22.3|gr|Σπάρτη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μανιατης (maniatis)|h|3|80|Παλαιολογου 72  &  Λυκουργου|23100|||||1
+Μυστρας Μεγα Θερετρο (mystras Grand Resort)|h|5|72||23100|||||1
+Κυνισκα Παλλας (kyniska Palace)|h|5|62||23100|||||1
+Μενελαιον (menelaion)|h|3|48|Κων. Παλαιολογου 91|231 00|||||1
+Απολλων (apollo)|h|2|47|Θερμοπυλων 84|231 00|||||1
+Διοσκουροι (dioscouri)|h|3|30|Λυκουργου 182 & Ατρειδων|231 00|||||1
+Λακωνια (laconia)|h|2|30|Κωστη Παλαιολογου 61|231 00|||||1
+Σεσιλ (cecil)|h|1|13|Κ.παλαιολογου 125|231 00|||||1
+Apollon|h||||||1da|102|o
+Cecil|h||||||1d8|zs|o
+Hotel Lakonia|h|||Κωνσταντίνου Παλαιολόγου 89|23100||1cl|102|o
+Hotel Menelaion|h|||Κωνσταντίνου Παλαιολόγου 91|23100||1cn|101|o
+Maniatis Hotel|h|||Κωνσταντίνου Παλαιολόγου 72|23100||1cj|107|o
+Sparta Inn|h||||||1d2|zg|o
+Taygetos|mh|||Ουρανίας 3|||192|zb|o
+Λήδα|h|4|||||1c8|ym|o
+Μελίες|h||||23100||1kw|13j|o
+Castor - The Spartan Home|ap|||Likourgou 93|||1cb|zq|mo
+K6 Fashion Sparta Apartment|ap||||||1ds|10i|mo
+To Selas|ch||||||21a|y0|mo

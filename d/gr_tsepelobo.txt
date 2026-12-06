@@ -1,0 +1,19 @@
+@gr_tsepelobo|39.8|20.7|gr|Τσεπέλοβο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δρακολιμνη (drakolimni)|h|3|31|Τσεπελοβο Ιωαννινων|440 10|||||1
+Πετροτεχνο (petrotexno)|h|3|18|Τσεπελοβο Ιωαννινων|440 10|||||1
+Στις Καμαρες (to The Arches)|h|3|12|Τσεπελοβο Ιωαννινων|440 10|||||1
+Τσουκα Ροσα (tsouka Rossa)|h|2|8||440 10|||||1
+Ορεινο (oreno)|h|4|7||44010|||||1
+Τυμφη (tymfi)|h|2|7||440 10|||||1
+Χαγιατι (hayati)|h|2|7|Τσεπελοβο Ιωαννινων|440 10|||||1
+Βιλλα Παροραια (villa Paroraia)|h|4|6|Τσεπελοβο Ιωαννινων|440 10|||||1
+Το Φαραγγι (to Faragi)|h|2|6||440 10|||||1
+Free Inn Zagori|mh||||||10e|1nz|o
+Guesthouse Gouris|mh||||44010||t5|xi|o
+Hotel Drakolimni|h||||||sy|xc|o
+Καμάρες|mh||||||sr|xr|o
+Παρωραία|h||||||t4|x6|o
+Το Καδί|mh||||||sr|y4|o
+Το Ραδιό|mh||||||v1|15j|o
+Τύμφη|h||||||sr|y9|o

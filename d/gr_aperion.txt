@@ -1,0 +1,3 @@
+@gr_aperion|0|0|gr|Απέριον
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κυρα Παναγια (kyra Panaghia)|h|3|45|Κυρα Παναγια|857 00|||||1

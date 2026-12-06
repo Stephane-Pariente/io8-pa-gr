@@ -1,0 +1,26 @@
+@gr_myrina|39.7|24.9|gr|Myrina
+Abandoned resort|h||||||24w|3gf|o
+Andreas Studios|mh|||Ρωμανό - Ρεπανίδι|||1lm|31b|o
+Archontiko Tsikari|h||||||1rp|2sg|o
+Artemis|h|||Αγίου Παντελεήμονος 1|81400||1fd|1a7|o
+Aurelia Luxury Apartments|h||||||1sb|19k|o
+Avra Studios|mh||||||1nx|1c1|o
+Enalion Apartments|h||||||1nh|1bt|o
+Hotel Sotiris|h|||Λύσης Κύπρου 3|81400||1fl|19v|o
+Keros Blue luxury in wilderness|h||||||1ou|3lg|o
+Konstalia|ah||||||1c9|2ti|o
+LAHTARA Keros eco-seaside apartments|ah||||||1na|3kq|o
+Porto Plaza Beach Resort|h||||||1r0|1ar|o
+Studio appartment|h||||||1r3|1ai|o
+Varos Village|h||||||1s9|2tb|o
+Villa Saravari|h|||Σαράβαρη 0|||21u|3gh|o
+Ήφαιστος|h||||||1f2|1a3|o
+Ακρογιάλι|ah||||||1o8|1bz|o
+Γαλάζιο λιμάνι|ah||||||1br|2ts|o
+Afrodite Apartments|ap|||Varnali 13|81400||1fe|19t|mo
+Eftrepi Rooms|ap||||||1fm|1ao|mo
+Kalliopi Luxury Apartments|ap||||||1pb|3db|mo
+Rooms Victoria|ap||||||1eb|19n|mo
+Villa Panorama|ch||||||1af|2x5|mo
+Αλεξανδρος|ap|||Κυπρίων Αγωνιστών 4|81400||1fd|19o|mo
+Ευανθία|ap|||Αγίου Παντελεήμονος|81400||1fc|1ah|mo

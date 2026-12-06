@@ -1,0 +1,3 @@
+@gr_akrata|0|0|gr|Ακράτα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Παραλια Ακρατας (akrata Beach)|h|3|35|Ακρατα Αιγιαλειας|250 06|||||1

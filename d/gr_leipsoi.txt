@@ -1,0 +1,5 @@
+@gr_leipsoi|0|0|gr|Λειψοί
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λειψοι Μπλου (lipsi Blue)|h|3|48|Καμπος Λειψων|850 01|||||1
+Αφροδιτη (afroditi)|h|3|23|Λειψοι Δωδ/σου|850 01|||||1
+Καλυψω (calypso)|h|1|10|Λειψοι Δωδεκανησου|850 01|||||1

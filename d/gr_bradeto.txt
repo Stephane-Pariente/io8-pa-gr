@@ -1,0 +1,3 @@
+@gr_bradeto|0|0|gr|Βραδέτο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μπαλκονι Ζαγοριου (balkoni Zagoriou)|h|3|10|Βραδετο Ιωαννινων|440 18|||||1

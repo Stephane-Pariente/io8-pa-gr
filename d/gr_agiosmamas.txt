@@ -1,0 +1,10 @@
+@gr_agiosmamas|40.1|23.2|gr|Άγιος Μάμας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ποτειδαιας Μελαθρον (potidea Palace)|h|4|226|Αγ.μαμας Χαλκιδικης|632 00|||||1
+Πορτες Μπητς (portes Beach)|h|4|195|Αγιος Μαμας Χαλκιδικης|632 00|||||1
+Ροδι Ευεξια (pomegranate Wellness)|h|5|187|Αγιος Μαμας Χαλκιδικης|632 00|||||1
+Πορτες Λιθος Πολυτελες Θερετρο (portes Lithos Luxury Resort)|h|5|130||63200|||||1
+Μεντιτε Θερετρο Κασσανδρας (medite Kassandra Resort)|h|5|89|4ο χλμ. Ν. Μουδανιών - Ποτίδαιας|632 00|||||1
+Πορτες Θερος (portes Theros)|h|5|75||63200|||||1
+Flamingo View Suites & Villas|ap||||63200||110|za|mo
+Οελια (oelia)|cp|4||Τ.θ.1517|632 00||||m|1

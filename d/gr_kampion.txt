@@ -1,0 +1,3 @@
+@gr_kampion|0|0|gr|Καμπίον
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μαμπελυ Γκραντ (mabely Grand)|h|5|108|Καμπι Ελατιων Ζακυνθου|291 00|||||1

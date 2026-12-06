@@ -1,0 +1,61 @@
+@gr_mutilene|38.9|26.3|gr|Μυτιλήνη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μυτιλανα Χωριο (mytilana Village)|h|3|62|{θερμα Κολπου Γερας}|811 00|||||1
+Γαλαζια Θαλασσα (blue Sea)|h|3|58|Κουντουριωτη 91|811 00|||||1
+Λεσβιον (lesvion)|h|3|32|Π. Κουντουριωτου 27|811 00|||||1
+Θεοφιλος Παρανταϊς Μπουτικ (theofilos Paradise Boutique)|h|4|24|Σκρα 7|811 00|||||1
+Ορφεας (orfeas)|h|3|20|Καλσακουλη Κιοσκι 3|811 00|||||1
+Ακλειδι (aklidi)|h|3|14|Ευαγγελιστριας 26|811 00|||||1
+Πορτο Λεσβος (porto Lesvos)|h|2|12|Κομνηνακη 21|811 00|||||1
+Αρχοντικο Ολυμπιας (archontiko Olympias)|h|4|10|Ε.βοστανη 3|811 00|||||1
+Πυργος Σοφοκλεους (pirgos Sofokleous)|h|3|10||81100|||||1
+Ισσα Λεσβος Ξενωνας Φιλοξενιας Νεων (issa Lesvos Youth Hostel)|h||8|Αγίου Ευστρατίου 15|81132|||||1
+Βιλλα Ερμογενης (villa Ermogenis)|h|2|7|Αλκαιου 1|811 00|||||1
+Aeolis|h||||||18s|1gd|o
+Asty|ah||||||1l5|1yn|o
+Blue Sea|h||||||xi|1yd|o
+Blue Sea|h||||||1kt|207|o
+Container Luxury House|ah||||||1pw|1x1|o
+Elysion|h||||81100||1a3|2ad|o
+Havenly Loft|mh||||||1lf|1z8|o
+Heliotrope The Studios|h|||Κυπαρισσιων 6|81100||1lp|1yr|o
+ISSA Lesvos|h||||||1lj|1zj|o
+King Hotel|ap||||||1lb|20c|o
+Mythical Coast Wellness Retreat|h||||||10f|2f4|o
+Olimpias Butique Hotel|h|||Ευστρατιου Βοστανη 3|81100||1ik|1yd|o
+Silver Bay|h|||Μυτιλήνης – Καλλονής|81100||1ln|1lp|o
+Thalia's|mh||||||1md|1zt|o
+Theofilos Paradise Boutique Hotel|h||||||1lb|202|o
+Villa Ariadni|mh||||||185|1h6|o
+Villa Chrisanthi|mh||||||1dm|16m|o
+Αγγελου|mo||||||1ne|1yc|o
+Ακλειδι|h||||||1fz|21k|o
+Αλκαιος|ah||||||1l8|1yp|o
+Αργώ|h||||||1kb|1z8|o
+Ασβεστά|mh||||||1mz|1zr|o
+Βασιλεία|h||||||131|1l5|o
+Γηροκομείο|mh||||||1hb|1xj|o
+Ζαρουλη|mo||||||1m1|1xu|o
+Ζουμπούλης|mh|||Ναυμαχίας Έλλης|||1my|1zo|o
+Κορακα Ενοικ|mh||||||1lz|1yy|o
+Κουτσαφτη Ενοικ|mh||||||1b7|283|o
+Λα Μιραζ|h||||||1lt|1yh|o
+Λασία|h||||||1au|29k|o
+Λεσβιον|h||||||1l7|1z1|o
+ΟΙKIES Small & Elegant Hotel|h||||||1b2|286|o
+Ορφέας|h|||Κατσακούλη|||1le|20f|o
+Πορτο Λεσβος 1|h||||||1ld|1zx|o
+Πορτο Λεσβος 2|mh||||||1l6|1yn|o
+Πυργος Μυτιληνης|h||||||1hs|1zv|o
+Σαπφω|h||||||1l9|1z3|o
+Σελανα|mh||||||1m0|1yu|o
+Σουράδα Studios|mh|||Μουρα 25|81100||1gp|20m|o
+Ταρλάς|mh||||||1io|1yk|o
+Φοντανα 1|mh||||||1ld|1yw|o
+Φοντανα 2|mo||||||1k9|1zc|o
+Χαραμίδα|h||||||x5|20z|o
+Mikos Traditional Mansion|ap||5|Κομνηνάκη 39|81100||1l7|200|mo
+Appartement touristique (nom non renseigné)|ap||||||18s|1gj|mo
+Hôtel (nom non renseigné)|h||||||1dl|16m|mo
+Hôtel (nom non renseigné)|h||||||1n4|1jd|mo
+New Lufe Rooms|ap||||||1lh|1z2|mo

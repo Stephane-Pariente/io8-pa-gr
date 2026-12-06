@@ -1,0 +1,3 @@
+@gr_khoriste|0|0|gr|Χωριστή
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κουρος (kouros)|h|4|117|3 Χλμ Ε.ο.δραμας-καβαλας|661 00|||||1

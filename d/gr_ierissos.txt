@@ -1,0 +1,19 @@
+@gr_ierissos|40.2|23.7|gr|Ιερισσός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μαουντ Αθως Ριζορτ (mount Athos Resort)|h|5|70||630 75|||||1
+Παραδεισος (paradise)|h|1|27||630 75|||||1
+Αλκυονις (alkyonis)|h|1|21|Ιερισσος Χαλκιδικης|630 75|||||1
+Μαρκος (marcos)|h|1|18|Ιερισσος Χαλκιδικης|630 75|||||1
+Ακανθος (akanthos)|h|1|17|Ιερισσος Χαλκιδικης|630 75|||||1
+Παπανικολαου (papanikolaoy)|h|1|16|Ιερισσος Χαλκιδικης|630 75|||||1
+Ποπη (popi)|h|1|16||630 75|||||1
+Γ.κ.ε.ε.α (gkeea)|h|1|14|Ιερισσος Χαλκιδικης|630 75|||||1
+Βιλλα Γιουλη (villa Giouli)|h|1|8|Ιερισσος Χαλκιδικης|630 75|||||1
+Crystal Studios|h||||||1jo|1df|o
+Meditarrenean Holidays|h||||63075||1j7|1co|o
+Alexander Private Villa|ch||||||1dr|1qe|mo
+Calma Guest House|ap||||||1ja|1bn|mo
+Hôtel (nom non renseigné)|h||||||1jo|1df|mo
+Kristel|ch||||||1iy|1el|mo
+Villa Papapostolou|ap||||||1pu|176|mo
+Ιερισσος (ierissos)|cp|2||Ιερισσος Χαλκιδικης|630 75||||m|1

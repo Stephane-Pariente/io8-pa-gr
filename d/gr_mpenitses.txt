@@ -1,0 +1,28 @@
+@gr_mpenitses|39.4|19.8|gr|Μπενίτσες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ανγκσανα Κορφου (angsana Corfu)|h|5|214||490 84|||||1
+Βαλμαρ Κορφου (valmar Corfu)|h|5|201|Τσακι Μπενιτσων Κερκυρας|490 84|||||1
+Μπελβεντερε (belvedere)|h|4|170|Τσακι Στρογγυλης Κερκυρας|49080|||||1
+Ποταμακι (potamaki)|h|3|167|Μπενιτσες Κερκυρας|490 84|||||1
+Potamaki Beach Hotel|h||165||||143|vn|o
+Λιντο Κορφου Σαν (lido Corfu Sun)|h|4|54||49084|||||1
+Παραλια Μπελλος (bellos Beach)|h|4|53|Τσακι Μπενιτσων Κερκυρας|490 84|||||1
+Γκραντε Μαρε Χοτελ & Γουελνες (grande Mare Hotel & Wellness)|h|5|52|Μπενιτσες Κερκυρας|490 84|||||1
+Καμαρες Μπενιτσων (kamares Benitson)|h|2|41|Μπενιτσες Κερκυρας|490 84|||||1
+Κορφου Μαρις (corfu Maris)|h|4|40|Μπενιτσες Κερκυρας|490 84|||||1
+Λε Μιραζ (le Mirage)|h|2|33|Μπενιτσες Κερκυρας|490 84|||||1
+Μπελλα Βιστα (bella Vista)|h|3|23|Μπενιτσες Κερκυρας|490 84|||||1
+Σιορα Λενη (siora Leni)|h|2|23|Τσακι Μπενιτσων Κερκυρας|490 84|||||1
+Αελορια Χοτελ Κορφου (aeloria Hotel Corfu)|h|2|22|Μπενιτσες Κερκυρας|490 84|||||1
+Αυρα (avra)|h|1|20|Μπενιτσες Κερκυρας|490 84|||||1
+Ριβιερα (riviera)|h|1|15|Μπενιτσες Κερκυρας|490 84|||||1
+Ερως (eros)|h|1|14|Μπενιτσες Κερκυρας|490 84|||||1
+Μπενιτσα (benitsa)|h|1|14|Μπενιτσες Κερκυρας|490 84|||||1
+Ριβιερα Μπενιτσες (riviera Benitses)|h|2|14|Μπενιτσες Κερκυρας|490 84|||||1
+Art Studios Benitses|h||||||13i|vj|o
+Hotel Riviera|h||||||13u|vo|o
+Loutrouvia Hotel|h||||||13r|vp|o
+Skevolis studios|mh||||||14h|un|o
+Sunlight Hotel|h|||Benitses|49084||13w|vk|o
+Gardelis Gardens|ap|||Benitses|490 84||13j|vj|mo
+Hôtel (nom non renseigné)|h||||||142|vm|mo

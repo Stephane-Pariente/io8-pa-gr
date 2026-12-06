@@ -1,0 +1,6 @@
+@gr_kalonero|0|0|gr|Καλό Νερό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μεσσινα Ρεσορτ (messina Resort)|h|4|64|Καλο Νερο Κυπαρισσιας|245 00|||||1
+Οασις (oassis)|h|3|32|Καλο Νερο Μεσσηνιας|245 00|||||1
+Ακρογιαλι (akroyali)|h|1|26|Καλο Νερο Μεσσηνιας|245 00|||||1
+Ασπασια (aspasia)|h|3|13|Θεση Μαχαιρα|245 00|||||1

@@ -1,0 +1,7 @@
+@gr_skalaeresou|0|0|gr|Σκάλα Ερεσού
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αιολικο Χωριο (aeolian Village)|h|4|148|Σκαλα Ερεσου Λεσβου|811 05|||||1
+Γαληνη (galini)|h|2|20|Σκαλα Ερεσσου Λεσβου|811 05|||||1
+Σαπφω Η Ερεσσια (sappho The Eressian)|h|2|18||811 05|||||1
+Κυμα (kyma)|h|2|10||811 00|||||1
+Λισια (lisia)|h|2|9||81105|||||1

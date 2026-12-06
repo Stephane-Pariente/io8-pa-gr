@@ -1,0 +1,5 @@
+@gr_kastri|40.0|23.5|gr|Καστρί
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ammoa|h|5|||||1i1|1i7|o
+Kastri Elia Suites|ap||||63088||1in|1fz|mo
+Καστρι (kastri)|cp|2||Καστρι Προμυρ.πηλιου|370 06||||m|1

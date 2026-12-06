@@ -1,0 +1,7 @@
+@gr_dilopho|0|0|gr|Δίλοφο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αρχοντικο Διλοφου (archontiko Dilofou)|h|4|8|Διλοφο Ζαγοριου Ιωαννινων|440 07|||||1
+Γαια (gaia)|h|4|7|Διλοφο Ζαγοριου|440 07|||||1
+Αιθριο (aithrio)|h|4|5|Διλοφο Ζαγοριου|440 07|||||1
+Διλοφο Ξενοδοχειο Πολυτελεια Σουιτες (dilofo Hotel Luxury Suites)|h|4|5|Διλοφο|440 07|||||1
+Ξενωνας Βερα (vera Inn)|h|3|5||44007|||||1

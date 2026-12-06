@@ -1,0 +1,4 @@
+@gr_kalami|0|0|gr|Καλάμι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σαν Αντονιο Κορφου Ρεζορτ (san Antonio Corfu Resort)|h|4|108|Καλαμι Γιμαριου Κερκυρας|491 00|||||1
+Καλαμι (kalami)|h|2|21||491 00|||||1

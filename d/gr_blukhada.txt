@@ -1,0 +1,9 @@
+@gr_blukhada|36.2|25.3|gr|Βλυχάδα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πετρινο Χωριο (stone Village)|h|4|44|Βλυχαδα Μπαλι Ρεθυμνου|740 57|||||1
+Τ Ξενοδοχειο Ιδιαιτερες Σουιτες (t Hotel Premium Suites)|h|4|35||74057|||||1
+Porto Villa|h||||84703||125|11x|o
+Rooms Stella|mh||||84703||128|11s|o
+Hôtel (nom non renseigné)|h||||||12b|113|mo
+Hôtel (nom non renseigné)|h||||||12e|126|mo
+Vlychade Diamond Apartments|ap||||||12d|128|mo

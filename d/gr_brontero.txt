@@ -1,0 +1,4 @@
+@gr_brontero|0|0|gr|Βροντερό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Στο Βουνο (al Monte)|h|3|10||53077|||||1
+Αρχοντικο Χριστοδουλου (archontiko Christodoulou)|h|2|7||420 32|||||1

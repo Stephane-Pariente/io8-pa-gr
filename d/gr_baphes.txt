@@ -1,0 +1,5 @@
+@gr_baphes|0|0|gr|Βαφές
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πατρικο (patriko)|h|4|12|Βαφες Χανιων|730 07|||||1
+Καλαματο (kalamato)|h|4|7|Βαφες Κρυονεριδας Χανιων Κρητης|730 07|||||1
+Βαφες (vafes)|h|3|6|Βαφες Χανιων|730 07|||||1

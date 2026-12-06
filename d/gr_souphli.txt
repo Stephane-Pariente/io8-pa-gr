@@ -1,0 +1,13 @@
+@gr_souphli|40.9|26.1|gr|Σουφλί
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ορφευς (orpheus)|h|2|20|Σουφλι Εβρου|684 00|||||1
+Το Κουκουλι (to Koukouli)|h|3|11|Μοκαλη 14|684 00|||||1
+Σηροτροφειο (sirotrofio)|h|2|10|Βασ.γεωργιου 200|684 00|||||1
+Εγνατια (egnatia)|h|1|8|Βασ.γεωργιου 225|684 00|||||1
+Hotel Orpheus|h||||||2a0|1l6|o
+Koukouli|h||||68400||2aa|1kw|o
+La Strada|h||||68003||ya|17x|o
+Thrassa|h|2|||68003||xz|1fe|o
+Απολιθωμένο Δάσος Holiday Villas|h||||||xv|uh|o
+Hôtel (nom non renseigné)|h||||||2v4|27h|mo
+Triada 2|ap||||||z7|1if|mo

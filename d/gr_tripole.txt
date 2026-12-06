@@ -1,0 +1,14 @@
+@gr_tripole|37.2|22.2|gr|Τρίπολη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μαιναλον Ρηζορτ (menalon Resort)|h|3|32|Πλατεια Αρεως 8|221 00|||||1
+Αλεξ (alex)|h|2|25|Γεωργιου Α  26|221 00|||||1
+Ανακτορικον (anaktorikon)|h|4|20|Εθνικης Αντιστασης 48|22132|||||1
+Arhontiko Kaltezioti|h||||||37h|14w|o
+Foresta in Medias Mores|h||||||1ab|1ae|o
+Hotel Alex|h||||||2e0|1c9|o
+Lykos Mansion|h||||||37v|141|o
+Mainalon Resort|h|||Πλατεία Άρεως 8|22100||2ev|1cr|o
+Tripoli City Hotel|h||||||2j2|1bt|o
+Ανακτορικόν|h||||||2ex|1cb|o
+Akrothea suites|ap||||22100||2rf|1hs|mo
+Tegea Luxury suites|ap||||22012||236|1pp|mo

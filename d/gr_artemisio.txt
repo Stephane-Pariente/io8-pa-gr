@@ -1,0 +1,4 @@
+@gr_artemisio|0|0|gr|Αρτεμίσιο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλταμαρ (altamar)|h|4|19|Αρτεμισιο Ευβοιας|342 00|||||1
+Κακουρι (kakouri)|h|3|4|Κακουρι|221 00|||||1

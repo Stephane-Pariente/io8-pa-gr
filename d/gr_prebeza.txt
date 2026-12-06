@@ -1,0 +1,28 @@
+@gr_prebeza|38.8|20.5|gr|Πρέβεζα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μαργαρωνα (margarona)|h|3|113|Πρεβεζα|481 00|||||1
+Πρεβεζα Πολις (preveza City)|h|3|55|Λεωφ.ειρηνης 61|481 00|||||1
+Διωνη (dioni)|h|4|54|Ιωαν.καλου 4|481 00|||||1
+Ζηκας (zikas)|h|3|54|Σελευκειας 47|481 00|||||1
+Αυρα (avra)|h|2|29|Ελευθ.βενιζελου 19|481 00|||||1
+Καλαμιτσι (kalamitsi)|h|3|26|Πρεβεζα|481 00|||||1
+Μινως (minos)|h|2|25|21ης Οκτωβριου 11|481 00|||||1
+Ακτη Ιονιου (ionion Beach)|h|2|19|Τ.θ.27|481 00|||||1
+Ουρανια (ourania)|h|2|17|Λεωφ.ειρηνης 33|481 00|||||1
+Ιονιον Σταρ (ionion Star)|h|4|14|Αγιος Γεωργιος Λευκαδιτικα|481 00|||||1
+Piges Hotel at Acheron Springs|h|3|10|Βουβοπόταμος|48062||42l|xt|o
+Το Σπιτι Του Καπετανιου (the Captain's House)|h|4|9|Καρυωτακη 6|481 00|||||1
+Chrysavgi Penthouse|mh||2|Εθνικής Αντιστάσεως 4|48100||17z|1yk|o
+Acherontas|h||||||41a|u2|o
+Captain's House|h|4|||||177|1yo|o
+Margarona Royal Hotel|h|4|||48100||1cr|1zn|o
+Minos|h||||||17a|1yd|o
+Preveza City|h||||||17d|1y5|o
+Q Suites|h||||||14q|1u3|o
+Xenonas Andoula|h||||||4lp|26l|o
+Zikas Hotel|h||||||1a1|1yt|o
+Διώνη|h|||Καλού|48100||17e|1ye|o
+Εν Πρεβέζη-In Preveza|mh||||||17y|1yp|o
+Maison d'hôtes (nom non renseigné)|mh||||||15s|1xk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||4ba|13d|mo
+vanilla Loft house|ap||||||16q|1yt|mo

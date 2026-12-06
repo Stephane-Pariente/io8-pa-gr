@@ -1,0 +1,7 @@
+@gr_purgosdirou|0|0|gr|Πύργος Διρού
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πυργοι Της Εδεμ (eden Towers)|h|5|32|Χαρουδα Δυρου|230 63|||||1
+Ηλιος Και Θαλασσα (ilios & Thalassa)|h|3|21||230 63|||||1
+Αλθεα Βιλατζ (althea Village)|h|3|20|6χλμ Αρεοπολης-γερολιμενα|230 63|||||1
+Διρος (diros)|h|1|13|Πυργος Δυρου Λακωνιας|230 63|||||1
+Ολεα Πετρινο Σπιτι (olea Stone House)|h|4|4||230 62|||||1

@@ -1,0 +1,7 @@
+@gr_pylos|36.8|21.6|gr|Pylos
+Hotel Zoe|h|||Gialova|24001||161|sa|o
+W Costa Navarino|h||||||12z|ux|o
+Appartement touristique (nom non renseigné)|ap||||||160|ti|mo
+Eleonas|ch||||||16n|tt|mo
+Eleonas|ch||||||171|t9|mo
+Fairway Residences|ch||||||15r|vc|mo

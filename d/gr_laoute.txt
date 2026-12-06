@@ -1,0 +1,3 @@
+@gr_laoute|0|0|gr|Λαούτη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλασι (alasi)|h|3|12||84200|||||1

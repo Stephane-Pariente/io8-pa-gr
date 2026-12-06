@@ -1,0 +1,4 @@
+@gr_kalarrutes|0|0|gr|Καλαρρύτες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αρχοντικο Βογιαρου (archontiko Vogiarou)|h|3|10||440 01|||||1
+Πετραδι 1873 (petradi 1873)|h|3|7|Καλαρυτες Ιωαννινων|440 01|||||1

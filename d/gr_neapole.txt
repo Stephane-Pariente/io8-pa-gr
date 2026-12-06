@@ -1,0 +1,8 @@
+@gr_neapole|0|0|gr|Νεάπολη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γαληνη (galini)|h|1|35|25ης Μαρτιου 5|500 01|||||1
+Ελισιον (elysion)|h|5|35|Νεαπολη Λεσβου|811 00|||||1
+Πριγκηπισσα (princess Studios)|h|2|27|Νεαπολη Μυτιληνης|811 00|||||1
+Λασια (lasia)|h|3|26|Νεαπολη Λεσβου|811 00|||||1
+Νεαπολις (neapolis)|h|1|12|Ευαγγελιστριας 16|724 00|||||1
+Αρχοντικο (archontiko)|h|3|3|Περικλεους 14|724 00|||||1

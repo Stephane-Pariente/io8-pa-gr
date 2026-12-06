@@ -1,0 +1,4 @@
+@gr_anatole|0|0|gr|Ανατολή
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δικτυννα (diktynna)|h|4|13|Ανατολη Ιεραπετρας|722 00|||||1
+Αριαδνη (ariadne)|h|3|7||722 00|||||1

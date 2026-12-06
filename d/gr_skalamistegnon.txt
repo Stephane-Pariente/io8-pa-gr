@@ -1,0 +1,3 @@
+@gr_skalamistegnon|0|0|gr|Σκάλα Μιστεγνών
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Εννεα Μουσες (ennea Mousses)|h|2|24|Παραλια Μυστεγνων Λεσβου|811 00|||||1

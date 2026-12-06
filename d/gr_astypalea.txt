@@ -1,0 +1,20 @@
+@gr_astypalea|36.4|26.2|gr|Astypalea
+Kallichoron Art Boutique Hotel|h||10|Chora|85900||14e|15z|o
+Kallichoron Country Houses|h||2|Livadi|85900||14y|13j|o
+Kallichoron Signature Villa|h||2|Επαρχιακή Οδός Λιβάδια-Βαθύ|85900||14j|16g|o
+(Under construction)|h||||||149|16e|o
+Aegean|h||||||15a|162|o
+An̈ixi Studio|h|||Επαρχιακή Οδός Λιβάδια-Βαθύ|85900||14y|136|o
+Castellano Village|h|||Maltezana Analipsi|85900||1c5|1dx|o
+Castillio|h||||||1da|1e9|o
+Popi Studios|h||||||14a|16t|o
+Pylaia|h||||||148|156|o
+Pylaia Boutique Hotel & Spa|h|||Τσισεμές|859 00||146|158|o
+Tholaria Boutique Hotel|h||||||141|155|o
+Butterfly View House|ap||3||||15u|163|mo
+Agnadi Studios|ap||||||1d6|1e6|mo
+Andromeda|ap||||||159|160|mo
+Filina's Luxury House|ap||||||1cx|1f4|mo
+Stampalia Studios|ap||||||15d|164|mo
+Villa Barbara|ap||||||1cz|1ex|mo
+Xenios Zeus Studios|ap||||||14u|16p|mo

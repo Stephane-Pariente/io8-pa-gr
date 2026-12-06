@@ -1,0 +1,3 @@
+@gr_anosuros|0|0|gr|Άνω Σύρος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αργινη Ξενοδοχειο Συρος (argini Hotel Syros)|h|5|13|Απολλωνος 11-13|84100|||||1

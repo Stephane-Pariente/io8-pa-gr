@@ -1,0 +1,17 @@
+@gr_sarti|39.9|23.8|gr|Sarti
+Sarti Beach|h||92||||1f2|1de|o
+Erifili At Sarti Beach|h||12|Περιμετρική Οδός Σιθωνίας|63072||1e4|1dq|o
+Agni|h||||||1ef|1du|o
+Apartment-Haus Sithon|mh||||||1f6|1d0|o
+Blue Senses|h||||||1ee|1dz|o
+Haus Irini|h||||||1e8|1ds|o
+Makedon|h||||||1e9|1du|o
+Paradise|h||||||1eg|1dx|o
+Pontos|h|||Σάρτη|||1fe|1dc|o
+Sarti Bay Inn|h||||||1es|1dn|o
+Sunrise|h||||||1es|1dr|o
+Villa Panajota|h||||||1e6|1ds|o
+Callisti Suites|ap||||||1fb|1dj|mo
+Hôtel (nom non renseigné)|h||||||1ep|1dp|mo
+Irini Zaravela|ap||||||1eb|1e1|mo
+Sartios Villa|ap||||||1e6|1dr|mo

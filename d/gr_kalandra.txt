@@ -1,0 +1,7 @@
+@gr_kalandra|0|0|gr|Καλάνδρα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μενδη (mendi)|h|4|163|Καλανδρα-χαλκιδικης|630 77|||||1
+Ποσειδι Χολιντεις (possidi Holidays)|h|4|136|Καλανδρα Χαλκιδικης|630 77|||||1
+Ακροπολις (acropolis)|h|1|43||630 77|||||1
+Τροπικον-τροπικαλ (tropical)|h|4|42|Καλλανδρα Χαλκιδικης|630 77|||||1
+Μαρια (maria)|h|1|16|Καλανδρα Χαλκιδικης|630 77|||||1

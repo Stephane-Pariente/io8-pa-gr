@@ -1,0 +1,3 @@
+@gr_kasanos|0|0|gr|Κασάνος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ξενωνας Του Αντωνη (adoni's House)|h|3|3||703 00|||||1

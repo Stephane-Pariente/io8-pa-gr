@@ -1,0 +1,6 @@
+@gr_xylokastro|37.9|22.5|gr|Xylokastro
+Sette Suites Hotel|h||12|Panagi Tsaldari 67|20400||1dn|109|o
+Gardens Gallery Hotel|h|||Agiou Makariou 1, Xilokastro 204 00, Greece|||1dc|12c|o
+Hotel Arion|h||||||1dc|12d|o
+Hotel Κυανή Ακτή|h||||||1do|101|o
+Miramare|h||||||1c5|13m|o

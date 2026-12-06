@@ -1,0 +1,5 @@
+@gr_katokhori|0|0|gr|Κατωχώρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Στεβαλια (stevalia)|h|3|17|Κατηχωρι Μαγνησιας|370 11|||||1
+Ηλιαννα (ilianna)|h|3|10|Κατηχωρι Πορταρια Βολου|370 11|||||1
+Σαντα Μαυρα (santa Mavra)|cp|2|||311 00||||m|1

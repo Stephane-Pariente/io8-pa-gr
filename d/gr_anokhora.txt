@@ -1,0 +1,5 @@
+@gr_anokhora|0|0|gr|Άνω Χώρα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Νεραϊδοπηγη (the Ravine With Fairies)|h|3|10||30023|||||1
+Βιλλατζ Ιν (village Inn)|h|3|8||300 23|||||1
+Τα Πετρινα Της Ανω Χωρας (ta Petrina Tis Ano Horas)|h|3|8||300 23|||||1

@@ -1,0 +1,43 @@
+@gr_kassiope|39.6|19.8|gr|Κασσιόπη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βασιλευς Φιλιππος (vassilefs Filippos)|h|2|76||491 00|||||1
+Μικελαντζελο Βιλατζ (michelangelo Village)|h|3|61|Καμπος Κογιεβινα Κασσιοπη|491 00|||||1
+Μικελαντζελο Ρηζορτ (michelangelo Resort)|h|4|61|Κασσιωπη Κερκυρας|491 00|||||1
+Ωραια Θαλασσα (bella Mare)|h|4|57|Αυλακι Κασσωπαιων Κερκυρας|491 00|||||1
+Ακτη Κατια (katia Beach)|h|2|49|Καμπος Κασσιωπης Κερκυρας|491 00|||||1
+Λοφος (lofos)|h|2|29|Κασσιωπη Κερκυρας|490 83|||||1
+Μελινα Οασις (melina Oasis)|h|3|26|Κασσιωπη Κερκυρας|491 00|||||1
+Μελινα Μπεϋ (melina Bay)|h|3|21|Κασιωπη Κερκυρας|491 00|||||1
+Οι Κηποι Της Φροσυνης (frossyni's Gardens)|h|3|18|Κασσιωπη Κερκυρας|491 00|||||1
+Ποσειδων (poseidon)|h|2|14|Κασσιωπη Κερκυρας|491 00|||||1
+Μικελαντζελο (michelantzelo)|h|2|12|Κασσιωπη Κερκυρας|491 00|||||1
+Αρτεμης Χιλ Εστεϊτ (artemis Hill Estate)|h|3|10||49081|||||1
+Γροτα (grota)|h|1|10|Κασσιωπη Κερκυρας|491 00|||||1
+Κασσιος Ζευς (kassios Zeus)|h|2|9||491 00|||||1
+Ντανυ (dany)|h|2|6|Κασιωπη Κερκυρας|491 00|||||1
+Bella Mare|h||||||1ds|123|o
+Emily's Apartments|h||||||1f4|y3|o
+Melina Bay Boutique Hotel|h||||||1h0|xv|o
+Memento Kassiopi Resort Hotel 4|h|||Avlaki beach road|||1ey|z0|o
+Oassis|h||||||1gt|xn|o
+Priodi villa|h||||||1c9|10e|o
+Theofilos apartments|h||||||1gi|x1|o
+Villa Petroula|mh||||||1e6|wt|o
+Angela Studios|ch||||||1g1|xr|mo
+Appartement touristique (nom non renseigné)|ap||||||1ge|x2|mo
+Bounias Apartments|ch||||||1eb|10z|mo
+Olive Grove House|ch||||||1g3|y7|mo
+The Beach House|ch||||||1ey|zt|mo
+The Central Suites|ch||||||1g3|xu|mo
+Villa Apleton|ch||||||1ez|z9|mo
+Villa Christos|ch||||||1g6|yg|mo
+Villa Elia|ch||||||1f3|zm|mo
+Villa Helios|ch||||||1e4|10q|mo
+Villa Himara|ch||||||1fr|yh|mo
+Villa Kyma|ch||||||1ef|114|mo
+Villa Levante|ch||||||1fu|yw|mo
+Villa Petrino|ch||||||1g1|yc|mo
+Villa Soukia|ch||||||1f9|zi|mo
+Villa Thanos|ch||||||1fo|yu|mo
+Villa Yeraki|ch||||||1fb|zn|mo
+Villa Yolanda|ch||||||1ga|yq|mo

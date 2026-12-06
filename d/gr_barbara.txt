@@ -1,0 +1,3 @@
+@gr_barbara|0|0|gr|Βαρβάρα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αγια Βαρβαρα (aghia Varvara)|h|3|29||630 74|||||1

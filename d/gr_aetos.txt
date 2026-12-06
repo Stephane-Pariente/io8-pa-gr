@@ -1,0 +1,3 @@
+@gr_aetos|0|0|gr|Αετός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καρυστος Νησακι (karystos Nissaki)|h|2|16||340 01|||||1

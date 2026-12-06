@@ -1,0 +1,9 @@
+@gr_neakios|37.4|22.6|gr|Νέα Κίος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ιγνατια (ignatia)|h|3|31|Νεα Κιος|210 53|||||1
+Αλεξανδρος Μπουτικ Ξενοδοχειο (alexandros Boutique Hotel)|h|3|14|Νεα Κιος|210 53|||||1
+Ακταιον (aktaeon)|h|1|5||210 53|||||1
+Alexandros Boutique Hotel|h|||Παρασκευοπούλου 1|21053||1fu|14r|o
+Ignatia Hotel|h||||||1fe|150|o
+Argo Apartments|ap||16||||1g9|142|mo
+Wine & Music Reflections Apartments|ap||2|Θεόδωρου Κολοκοτρώνη 23|21053||1g9|137|mo

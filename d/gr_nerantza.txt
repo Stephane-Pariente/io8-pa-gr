@@ -1,0 +1,3 @@
+@gr_nerantza|0|0|gr|Νεράντζα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Νεραντζα (nerantza)|h|2|25|Παναγη Τσαλδαρη 13 Βελο|200 02|||||1

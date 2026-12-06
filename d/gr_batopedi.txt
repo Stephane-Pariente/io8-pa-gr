@@ -1,0 +1,3 @@
+@gr_batopedi|0|0|gr|Βατοπέδι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μπιανκο Ολυμπικο (bianco Olympico)|h|4|99|Παραλια Βατοπαιδιου|630 71|||||1

@@ -1,0 +1,6 @@
+@gr_daphne|0|0|gr|Δάφνη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δημητρα (dimitra)|h|3|11||250 04|||||1
+Δαφνη (dafni)|h|1|9||250 04|||||1
+Πανθεον (pantheon)|h|2|8|Δαφνη Νεροτριβιας Ευβοιας|344 00|||||1
+Αρχοντικον Καρανικολα (archontiko Karanikola)|h|3|5||622 00|||||1

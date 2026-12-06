@@ -1,0 +1,5 @@
+@gr_mukenes|0|0|gr|Μυκήνες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μικρος Πλανητης (la Petite Planete)|h|3|29|Μυκηνες|212 00|||||1
+Ατρευς (atrefs)|cp|2||Πλατυ Λαχιδι|212 00||||m|1
+Μυκηναι (mycenae)|cp|2|||212 00||||m|1

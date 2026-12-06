@@ -1,0 +1,5 @@
+@gr_psara|0|0|gr|Ψαρά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ψαρα (psara)|h|1|21|Ψαρα Χιου|821 04|||||1
+Χοτελ 1801 Ψαρα (hotel 1801 Psara)|h|3|10||82104|||||1
+Κατω Γιαλος (kato Yalos)|h|1|7||821 04|||||1

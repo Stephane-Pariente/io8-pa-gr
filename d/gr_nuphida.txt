@@ -1,0 +1,3 @@
+@gr_nuphida|0|0|gr|Νυφίδα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Νυφιδα (nifida)|h|3|13||813 00|||||1

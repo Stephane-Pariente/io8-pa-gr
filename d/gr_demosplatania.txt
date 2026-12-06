@@ -1,0 +1,6 @@
+@gr_demosplatania|35.3|23.8|gr|Δήμος Πλατανιά
+Amaryllis Hotel Apartments|h||||73014||1o4|u5|o
+Esthisis suites|h|||Νεοζηλανδών Μαχητών|73014||1no|um|o
+Hotel Varouxakis|h||||||1o2|u8|o
+Villa Varouxakis|h||||||1nc|u9|o
+Villa orgoni|h||||||1hn|sm|o

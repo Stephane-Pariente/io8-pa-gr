@@ -1,0 +1,13 @@
+@gr_agioiapostoloi|38.3|24.0|gr|Άγιοι Απόστολοι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Καλαμου (kalamos Beach)|h|3|189|Αγ.αποστολοι Αττικης|190 14|||||1
+Δελφινια (delfinia)|h|3|101|Αγ.αποστολοι Αττικης|190 14|||||1
+Ελαφος (elafos)|h|2|51|Αγιοι Αποστολοι Αττικης|190 14|||||1
+Αγαμεμνων (agamemnon)|h|2|21|Αγαμεμνωνος 14|190 17|||||1
+Κανουσης (kanoussis)|h|2|19||190 14|||||1
+Bel mare|mh||||34017||vy|1kc|o
+Studios Avra|mh||||||1da|1fr|o
+Telonis|ah||||||15k|1ew|o
+Wooden Nest|mh||||||1co|1gh|o
+Τ' Ακρογιάλι|mh||||||1dh|1g7|o
+Τότα Μαρίνου|ah||||||15o|1f0|o

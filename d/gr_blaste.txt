@@ -1,0 +1,6 @@
+@gr_blaste|0|0|gr|Βλάστη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λαμπας (lambas)|h|3|34||500 09|||||1
+Γαλανου (galanou)|h|3|25||500 09|||||1
+Γιαννος (giannos)|h|3|18||500 09|||||1
+Κτημα Γιαννιωτη (ktima Giannioti)|h|3|11|Βλαστη Κοζανης|500 09|||||1

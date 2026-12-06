@@ -1,0 +1,16 @@
+@gr_tragaki|0|0|gr|Τραγάκι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ελαιων Μεγα Θερετρο (eleon Grand Resort)|h|5|205|Τραγακι Ζακυνθου|291 00|||||1
+Αλουα Σοουλ Ζακυνθος (alua Soul Zakynthos)|h|4|162||291 00|||||1
+Ακουα Μπεη (aqua Bay)|h|5|130||29100|||||1
+Καρεττα Παρανταϊς 6 (caretta Paradise 6)|h|4|110||29100|||||1
+Λεσαντε Μπλου Εξκλουσιβ Μπιτς Ριζορτ (lesante Blu Exclusive Beach Resort)|h|5|92||29100|||||1
+Ματζικ Μπλου Σουιτς (magique Bleu Suites)|h|5|70||29100|||||1
+Μιραζ Μπλου (mirage Bleu)|h|5|70||29100|||||1
+Πελαγος Χοτελ Ζαντε (pelagos Hotel Zante)|h|4|64||29100|||||1
+Μαϊστραλι (maistrali)|h|4|60||29100|||||1
+Καρεττα Παρανταϊς 7 (caretta Paradise 7)|h|4|58|Γεφυρι Χρονοπουλου|29100|||||1
+Λουκας Πανω Στο Κυμα (loukas On The Wave)|h|2|16||29100|||||1
+Πορτο Ζαντε Κλαμπ (porto Zante Club)|h|5|16||29100|||||1
+Ακτη Αμπουλα (amboula Beach Apartments)|h|2|12|Τραγακι Ζακυνθου|291 00|||||1
+Ζαντε (zante)|cp|2|||291 00||||m|1

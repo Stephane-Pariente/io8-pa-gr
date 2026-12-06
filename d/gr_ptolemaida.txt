@@ -1,0 +1,7 @@
+@gr_ptolemaida|40.3|21.4|gr|Πτολεμαίδα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Παντελιδης (pantelidis)|h|3|80|Πτολεμαιδα|502 00|||||1
+Πτολεμαιος (ptolemaeos)|h|3|47|4 Χλμ Πτολεμ.-γαλατειας|502 00|||||1
+Κωστης (costis)|h|2|27|Φιλιππου 6|502 00|||||1
+Λαμπας|h||||||171|zd|o
+Ξενοδοχείο Παντελίδης|h||||502 00||1ud|26t|o

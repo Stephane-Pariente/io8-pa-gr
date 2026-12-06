@@ -1,0 +1,4 @@
+@gr_kalubialibadiouarakhobas|0|0|gr|Καλύβια Λιβαδίου Αράχωβας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μπαμπης (bambis)|h|3|25||320 04|||||1
+Ταγλη Θερετρο (tagli Resort)|h|5|19|Λιβαδι Παρνασσου|320 04|||||1

@@ -1,0 +1,4 @@
+@gr_rentina|0|0|gr|Ρεντίνα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Τα Τεμπη (tembi)|h|3|53|Κοιν.επιχ.λουτρ.σμοκοβου|430 68|||||1
+Δολοπια (dolopia)|h|3|14||430 68|||||1

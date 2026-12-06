@@ -1,0 +1,176 @@
+@gr_naxos|36.8|25.2|gr|Νάξος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ναξος Παλλας (naxos Palace)|h|4|75|Χωρα Ναξου|843 00|||||1
+Διακοπες (holidays)|h|3|60|Χωρα Ναξου|843 00|||||1
+Ετζιαν Λαντ (aegean Land)|h|3|56|Καλαμουρια|843 00|||||1
+Γαλαξιας (galaxy)|h|3|52|Χωρα Ναξου|843 00|||||1
+Ναξος Πρασινο Χωριο (naxos Green Village)|h|3|51|Ναξος|843 00|||||1
+Σεργης (sergis)|h|2|48|Χωρα Ναξου|843 00|||||1
+Αλκυονη Ακτη (alkyoni Beach)|h|4|47|Αγιος Γεωργιος|843 00|||||1
+Αστερια (asteria)|h|2|40|Χωρα Ναξου|843 00|||||1
+Σαχτερρα (sagterra)|h|2|39||843 00|||||1
+Τρια Αδελφια (three Brothers)|h|3|39|Καλαμουρια|845 00|||||1
+Ακτη Ναξου (naxos Beach)|h|2|38|Ναξος|843 00|||||1
+Αστερι Της Ναξου (astir Of Naxos)|h|4|35|Μπαγκοι|843 00|||||1
+Κηπος Κοραλιου (korali Garden)|h|2|34||843 00|||||1
+Πορτο Ναξος -λιμανι Της Ναξου (porto Naxos)|h|4|33|Κοττη Ναξου|843 00|||||1
+Στελλα Ναξος Αϊλαντ (stella Naxos Island)|h|3|33||84300|||||1
+Σφιγξ (sphinx)|h|3|31|Χωρα Ναξου|843 00|||||1
+Αιολις (aeolis)|h|3|30|Χωρα Ναξου|843 00|||||1
+Κορωνις (coronis)|h|2|30|Λεωφ.πρωτοπαπαδακη|843 00|||||1
+Ανατολη (anatoli)|h|2|26|Ναξος|843 00|||||1
+Νησακι (nissaki)|h|5|26|Αγιος Γεωργιος|843 00|||||1
+Ακτη Λαγκουνα Ριζορτ (laguna Coast Resort)|h|5|23||84300|||||1
+Ηλιοβασιλεμα (iliovassilema)|h|2|23|Αγιος Γεωργιος Ναξου|843 00|||||1
+Γροττα (grotta)|h|2|22|Χωρα Ναξου|843 00|||||1
+Country Villas|h||20||||26w|163|o
+Πριγκηπισσα Της Ναξου (princess Of Naxos)|h|3|19|Αγιος Γεωργιος|843 00|||||1
+Αναστασια (anastasia)|h|2|18|Χωρα Ναξου|843 00|||||1
+Ανδριανη (adriani)|h|1|18|Χωρα Ναξου|843 00|||||1
+Ζευς (zeus)|h|2|18|Χωρα Ναξου|843 00|||||1
+Κοσμος (cosmos)|h|3|18||84300|||||1
+Ναξος Ερθ Σουιτς (naxos Earth Suites)|h|2|18||84300|||||1
+Αργω (argo)|h|4|17|Χωρα Ναξου|843 00|||||1
+Ποσειδων (poseidon)|h|1|17|Χωρα Ναξου|843 00|||||1
+Ανοιξις (anixis)|h|2|16|Αμφιτριτης 330|843 00|||||1
+Ηλιολουστη Παραλια (sunshine Beach)|h|2|16|Αγ.γεωργιος Ναξου|843 00|||||1
+Ναξος Μπλε Νησι (naxos Blue Island)|h|5|16|Αγιος Προκοπιος|843 00|||||1
+Ξενια (xenia)|h|3|16|Ναξος|843 00|||||1
+Πανοραμα (panorama)|h|2|16|Χωρα Ναξου|843 00|||||1
+Φυκας (fikas)|h|2|16||843 00|||||1
+Μπαρμπουνι (barbouni)|h|2|14|Χωρα Ναξου|843 00|||||1
+Ακρογιαλι (acroyali)|h|2|13|Χωρα Ναξου|843 00|||||1
+Ελισσαβετ (elisabeth)|h|1|13|Χωρα Ναξου|843 00|||||1
+Γαληνη (galini)|h|1|12|Ναξος|843 00|||||1
+Εσπεριδες (esperides)|h|2|12|Χωρα Ναξου|843 00|||||1
+Πανορμος (panormos)|h|1|12|Αγιος Γεωργιος Ναξου|843 00|||||1
+Αιγαιον (aegeon)|h|2|11|Αγιος Γεωργιος Ναξου|843 00|||||1
+Ελλη (elli)|h|1|11|Χωρα Ναξου|843 00|||||1
+Μαρουλης (maroulis)|h|1|11|Ναξος|843 00|||||1
+Σοφια Λατινα (sofia Latina)|h|2|11|Αγιος Γεωργιος Ναξου|843 00|||||1
+Απολλων (apollon)|h|2|10||843 00|||||1
+Γλαρος (glaros)|h|2|10|Ναξος|843 00|||||1
+Κρινα Μαρε (krina Mare)|h|3|10|Κορωνου|84300|||||1
+Λυγδαμης (ligdamis)|h|2|10|Χωρα Ναξου|843 00|||||1
+Παλατια (palatia)|h|1|10||843 00|||||1
+Πλαζ-ανοιξις (plage-anixis)|h|1|10|Αγ.γεωργιος Ναξου|843 00|||||1
+Πυργος Ζευγωλη (pirgos Zevgoli)|h|2|10|Χωρα Ναξου|843 00|||||1
+Σανουδος (sanoudos)|h|1|10|Χωρα Ναξου|843 00|||||1
+Συριανος (syrianos)|h|1|10|Αγιος Γεωργιος Ναξου|843 00|||||1
+Αλε Νορ (ale Nor)|h|2|9||84300|||||1
+Καπαρη (kapari)|h|2|9||843 00|||||1
+Κοραλι (korali)|h|2|9|Αγιος Γεωργιος Ναξου|843 00|||||1
+Ikaros Studios & Apartments|h||8|Chora|84300||29l|1e5|o
+Ktima Bianco|h||8||||28t|1e3|o
+Αναπολω Μπουτικ Χοτελ (anapollo Boutique Hotel)|h|3|8||84300|||||1
+Βιλλα Φλωρα (villa Flora)|h|2|8|Αγιος Γεωργιος Ναξου|843 00|||||1
+Γαλαζιος Ουρανος Καλοκαιρινος (blue Sky Summer)|h|2|8|Χωρα Ναξου|843 00|||||1
+Δελφινι (delfini)|h|1|8|Αγιος Γεωργιος Ναξου|843 00|||||1
+Χαρα (hara)|h|1|8|Χωρα Ναξου|843 00|||||1
+Βακχος (vakchos)|h|1|7|Χωρα Ναξου|843 00|||||1
+Ονειρο Παραλια (oniro Beach)|h|2|6|Χωρα Ναξου|843 00|||||1
+Taki's Guests|h|2|5|Γεωργίου Βαλληνδρά|843 00||2by|1dr|o
+Μπιρμπας (birbas)|h|2|5||843 00|||||1
+Πανθεον (pantheon)|h|1|5|Χωρα Ναξου|843 00|||||1
+18 grapes|h||||||252|16f|o
+Adriani Hotel|h||||||2dl|1e0|o
+Aggeliki's Diamond|h||||||224|17s|o
+Alkyoni Beach Hotel|h|4|||||29y|1cs|o
+Ammoudia Studios|mh||||||18v|1rb|o
+Ampelos Suites|h||||||2by|1db|o
+Anatoli|h||||||2bs|1f2|o
+Anna Studio|h||||||241|16t|o
+Annita's Village|h||||||22i|193|o
+Aotés|mh||||||2cr|1cw|o
+Apartament Vrahia|mh||||||18l|1r8|o
+Apricot And Sea Villas Naxos|mh||||||1sz|1da|o
+Astir Hotel Naxos|h||||||2a2|1dd|o
+Athina Studios|h||||||208|180|o
+B&B Hotel|h||||84300||25m|15b|o
+BIRBAS Hotel|h|||Αγια Αννα, Ag. Anna 843 00, Greece|||22h|1a4|o
+Blu August Private Residences|h|4|||843 00||2ip|1ny|o
+Castello Studios|h|||Agia Anna, Naxos Greece|||22m|179|o
+Chateau Zevgoli|h||||||2d6|1cz|o
+Cosmos Hotel|h||||||20x|17q|o
+Despina's Rooms|mh||||||2d6|1cw|o
+Dolfin kastraki studios|mh||||||1ju|1h0|o
+Dolphin-Studios Agia Anna|h||||||22f|17o|o
+Fikas Hotel|h||||||29c|1dp|o
+Finikas Beach Hotel|h||||||1dv|1ie|o
+Flisvos Kite Center|h||||||1rc|1c1|o
+Flisvos Naxos Beach 1|h||||||29x|1d1|o
+Flora|mh||||||22w|17a|o
+Hotel (Studios) Aspasia|h||||||22j|17l|o
+Hotel Anixis|h||||||2d7|1d6|o
+Hotel Apollon, Ξενοδοχείο|ap||||84300||2dh|1df|o
+Hotel Grotta|h||||||2e0|1e6|o
+Hotel Princess Naxos|h||||||29b|1cl|o
+Iliapa studios|mh||||||2dy|1e2|o
+Iphimedia|h||||||27w|1cq|o
+Iria Beach Art Hotel|h||||||22g|17f|o
+Isalos studios|mh||||||1qo|1at|o
+Kapetanos Rooms|h||||||2bp|1co|o
+Kavuras|h||||||26d|14w|o
+Korali Garden Hotel|h||||||2ai|1ee|o
+Krina Mare|h||||||2bj|1dl|o
+Magic View|mh||||||2e1|1e8|o
+Manolis studios|mh||||||1o5|1gc|o
+Maria's|mh||||||20v|17m|o
+Mediterranean Hotel|h||||||272|157|o
+Mikri Vigla|h||||||1qt|1bf|o
+Naxos Green Village|mh||||||2cw|1e9|o
+Naxos Island Hotel|h||||||24d|165|o
+Naxos Summerland|h||||84300||1la|1gg|o
+Naxos holidays|h||||||2a4|1dz|o
+Oasis studios|mh||||||1qx|1bp|o
+Orkos Blue Coast|mh||||||1t6|1cr|o
+Orkos View|mh||||||1t3|1cn|o
+Panorama|h||||||2d6|1d1|o
+Paradiso|mh||||||20z|17h|o
+Pension Avra|h||||||2bo|1cf|o
+Pension Irene|ah||||||2bv|1dt|o
+Pension Kastell|mh||||||2ct|1dl|o
+Pension Sofi|h||||84300||2dd|1dv|o
+Porto Naxos|h|4|||||2a8|1dq|o
+Pyrgaki Sun And Moon Luxury Villas And Suites|h|||Pyrgaki Naxos 1|84300||1em|1kj|o
+Sagterra|h||||||2ay|1e6|o
+Saint Vlassis|h||||||2ak|1eo|o
+Santana|h||||||22p|177|o
+Sofia Dream Studio|h||||||22t|18x|o
+Something Else|h||||||22p|17m|o
+Stella Apartments|h||||||20w|17e|o
+Studio Petra|mh||||||1l6|1h1|o
+Sunday Studios|mh||||||232|171|o
+Sunset|h||||||23l|16m|o
+Sweet Home Naxos|h||||||2bq|1f4|o
+The Key|h||||84300||1rp|1d2|o
+Venetiko Apartments|h||||||2db|1da|o
+Villa Danai|h||||||22p|188|o
+Villa Marandi Luxury Suites|h|||Stelida Area|84300||27w|15x|o
+Virtú Suites|h||||||246|162|o
+Xenia|h||||||2ce|1cu|o
+Zas Studios|h|||Καλαβρύτων|84300||2bp|1ch|o
+liana Maragliano apartment|mh||||||1m9|1fi|o
+Αγία Άννα|h||||||223|17i|o
+Airbnb|ap||||||2cc|1db|mo
+Anna Maria Pansion|ch||||||2d7|1dj|mo
+Chalet (nom non renseigné)|ch||||||1r1|1vf|mo
+Hôtel (nom non renseigné)|h||||||1qs|1ah|mo
+Hôtel (nom non renseigné)|h||||||29k|1e5|mo
+Hôtel (nom non renseigné)|h||||||26v|168|mo
+Hôtel (nom non renseigné)|h||||||27x|15w|mo
+Isalos Villas|ap||||||282|1ch|mo
+Katerina Roza Studios|ap|||Ανδρέα Παπανδρέου|843 00||2bi|1e0|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2ci|1cy|mo
+Maison d'hôtes (nom non renseigné)|mh||||||18q|1ra|mo
+Manda Luxury Apartments|ap||||||2bk|1dn|mo
+Naxos Petite|ap||||||2bn|1dn|mo
+Saint Anna Estate|ap||||||231|1sb|mo
+Secret Oasis Aptms|ap||||||1dp|1k0|mo
+StelStel|ap||||||267|15x|mo
+Studios Alsos|ap||||||2bf|1ef|mo
+Thea Suites Naxos|ap||||||25v|163|mo
+Villa Veranda|ap||||||208|18b|mo
+Zefiri Studios|ap||||||2b1|1ef|mo
+Zeidoron Country Houses|ap||||||23b|1sh|mo
+Ναξος Καμπινγκ (naxos Camping)|cp|2||Αγιος Αρσενιος|843 00||||m|1

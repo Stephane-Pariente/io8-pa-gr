@@ -1,0 +1,4 @@
+@gr_kariotes|0|0|gr|Καριώτες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καμπινγκ Νιρικος (camping Nirikos)|cp|3|||31100||||m|1
+Καρυωτες Ακτη (kariotes Beach)|cp|2||Μεγαλη Βρυση|311 00||||m|1

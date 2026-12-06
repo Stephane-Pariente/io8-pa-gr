@@ -1,0 +1,27 @@
+@gr_lakhania|35.7|27.6|gr|Λαχανιά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λαχανια (lahania)|h|1|8|Λαχανια Ροδου|851 09|||||1
+Aspasia|mh||||||1yl|1a1|o
+Atrium Prestige Thalasso Spa & Villas|h||||||1uv|228|o
+Kedros|h|2|||||1hd|1c0|o
+Light House II|h||||||1hh|1c9|o
+Magic Life Plimmiri|h||||||1sc|1xw|o
+Oasis|mh||||||1ha|1c9|o
+Ocean Palace|h||||||1hd|1c9|o
+Villa Meitani|h||||85109||1yq|1ab|o
+Zanetos|h||||||1h8|1c1|o
+Amara Luxury Villas|ap|||Λαχανιά - Μεσαναγρού|||20t|25u|mo
+Anemos Villas|ap|||Λαχανιά - Μεσαναγρού|||20w|25u|mo
+Astrea villas|ap||||||20l|27x|mo
+Blue di Mare Villas|ap|||Λαχανιά - Μεσαναγρού|||20t|25w|mo
+Dorieus Villa|ap||||||20f|26h|mo
+Galini Villas Lachania|ap||||||20t|25y|mo
+Kallipateira Villa|ap||||||20g|26i|mo
+Olga villas|ap||||||20e|28t|mo
+Sea Breeze Villas|ap||||||1zv|25z|mo
+Seafish Villa|ap||||||1zu|26a|mo
+Seasand Villa|ap||||||1zs|267|mo
+Seashell Villa|ap||||||1zx|26c|mo
+Seashore Villa|ap||||||1z0|25y|mo
+Seawater Villa|ap||||||1zw|26b|mo
+Turmhaus Lacunes, Lachania, Rhodos|ch|||Λαχανιά - Μεσαναγρού 124|85109||226|20n|mo

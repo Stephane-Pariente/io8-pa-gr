@@ -1,0 +1,3 @@
+@gr_thumiana|0|0|gr|Θυμιανά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ηλιολουστο Χωριο (sun Village)|h|3|35|Θυμιανα Χιου|821 00|||||1

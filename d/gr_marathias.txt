@@ -1,0 +1,5 @@
+@gr_marathias|0|0|gr|Μαραθιάς
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Απολλο (apollo Beach)|h|3|51||330 56|||||1
+Καπταιν Τζιμης (captain Jimmys)|h|3|15|Μαραθια Φωκιδας|330 56|||||1
+Πρασινο Και Γαλαζιο (green And Blue)|h|3|10||330 56|||||1

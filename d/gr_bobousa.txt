@@ -1,0 +1,3 @@
+@gr_bobousa|0|0|gr|Βοβούσα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βοβουσα (vovoussa)|h|2|8||440 14|||||1

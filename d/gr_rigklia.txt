@@ -1,0 +1,13 @@
+@gr_rigklia|36.7|22.1|gr|Ρίγκλια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αναξω (anaxo)|h|3|15|Συροκα Ριγκλιων Λευκτρου|240 24|||||1
+Anaxo Resort|h||||||yz|1jh|o
+Katafigio Village|h||||||su|1ir|o
+Mani Apartments|h||||||u2|1ik|o
+Mani Suites|h||||||tw|1ip|o
+PolianaEstate|h||||||vq|1k6|o
+Villa Leda|h||||||tz|1il|o
+Chalet (nom non renseigné)|ch||||||yy|1jj|mo
+Chalet (nom non renseigné)|ch||||||zb|1ju|mo
+Hôtel (nom non renseigné)|h||||||vr|1k6|mo
+Villa Aniara|ch||||||vt|1l6|mo

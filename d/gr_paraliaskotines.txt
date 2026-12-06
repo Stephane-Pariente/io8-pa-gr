@@ -1,0 +1,6 @@
+@gr_paraliaskotines|0|0|gr|Παραλία Σκοτίνης
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Συντριβανης (syntrivanis)|h|3|30|Παραλια Σκοτινας Πιεριας|600 63|||||1
+Γερομιχαλος (geromichalos)|h|2|29|Παραλ.σκοτινας Πιεριας|600 63|||||1
+Λευκες (lefkes)|h|2|22|Παρ.σκοτινης Πιεριας|600 63|||||1
+Ελ Γκρεκο (el Greco)|h|1|21||600 63|||||1

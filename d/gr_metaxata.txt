@@ -1,0 +1,11 @@
+@gr_metaxata|38.0|20.4|gr|Metaxata
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κουρκουμελατα (kourkoumelata)|h|2|20|Κουρκουμελατα Κεφαλληνιας|281 00|||||1
+Ai Helis Hotel Apartments|ap||||||tp|yl|o
+Ammes Hotel|h||||||tc|v6|o
+Astra Village Hotel & Spa|h|4|||||uv|vx|o
+Avithos Resort|h|4|||||u6|zt|o
+Koxyli Village|h||||28100||y8|12n|o
+Leventis Villas Complex with Shared Pool|h||||||yo|14f|o
+Menegata Garden Home|ap||||||10w|vv|mo
+Pythos Apartment & Studios|ap||||||v2|wr|mo

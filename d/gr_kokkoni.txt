@@ -1,0 +1,4 @@
+@gr_kokkoni|0|0|gr|Κοκκώνι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+ΒΕΡΝΤΕ ΚΑΙ ΜΑΡΕ (VERDE e MARE)|h|3|44|Αυρας 119 & Καναρη|200 02|||||1
+Ακτη Κοκκωνι-κοκκωνι Μπητς (kokoni Beach)|h|2|34|Βελο|200 02|||||1

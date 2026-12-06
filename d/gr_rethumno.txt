@@ -1,0 +1,296 @@
+@gr_rethumno|35.1|24.3|gr|Ρέθυμνο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κρετα Παλλας (grecotel Creta Palace)|h|5|370|Πλατανες Μυσσιρια|741 00|||||1
+Κρετα Σταρ (creta Star)|h|4|324|Σταυρωμενος Ρεθυμνης|741 00|||||1
+Μπιο – Βιο (bio)|h|4|241|Αλβερτου Σβαιτσερ 13|741 00|||||1
+Hotel Aquila Porto Rethymno|h|5|200|Άγγελου Σικελιανού & Βενιζέλου 52Α|74100||21y|1fs|o
+Πορτο Ρεθυμνο (porto Rethymno)|h|5|199|Σικελιανου  &  Βενιζελου 52|741 00|||||1
+Ορος Πολυτελες Θερετρο Παραθερισμου (oros Luxury Beach Resort)|h|5|185||74055|||||1
+Γκρεκοτελ Καζα Αδελε (grecotel Casa Adele)|h|4|180|Μαχης Κρητης 197|741 00|||||1
+Μινως (minos)|h|4|177|Μαχης Σχολης Χωρ/κης 5|741 00|||||1
+Θεαρτεμις Παλλας (theartemis Palace)|h|4|175|Πορταλιου 26|741 00|||||1
+Πλαζα Σουιτες (plaza Suites)|h|3|151|Περιβολια Ρεθυμνης|741 00|||||1
+Ακτη Περλα (pearl Beach)|h|4|148|Αυστραλων Πολεμιστων 28|741 00|||||1
+Ρεθυμνο Βιλλατζ (rethymno Village)|h|3|137|Μαχης Κρητης 199 & Αερ.κ.λ Μαμαλακ|741 00|||||1
+Νεφελη (nefeli)|h|4|135|Μαχης Κρητης 161|741 00|||||1
+Ατριουμ (atrium)|h|4|130|Μ.πορταλιου 24|741 00|||||1
+Ακτη Ατλαντις (atlantis Beach)|h|5|127|Αρη Βελουχιωτη 26|741 00|||||1
+Ιβισκος (iviskos)|h|4|122|Μαχ.χωροφυλακης 19|741 00|||||1
+Μινως Θαλασσα (minos Mare)|h|4|121|Τερμα Π.δρανδακη|741 00|||||1
+Περλα Αιγαιου (aegean Pearl)|h|5|112|Κουτσολιδι|741 00|||||1
+Νοτιλουξ (nautilux)|h|5|110|Αυστραλων Πολεμιστων 23|74133|||||1
+Ακτη Σκαλετα (scaleta Beach)|h|3|108|Σκαλετα|741 00|||||1
+Ευα Μπεη (eva Bay)|h|4|108|Αδελε Ρεθυμνου|741 00|||||1
+Ιδαιον (ideon)|h|3|108|Νικ. Πλαστηρα 10|741 00|||||1
+Ακτη Κρητης (kriti Beach)|h|5|94|Α.παπαναστασιου 18|741 00|||||1
+Δημητριος (dimitrios)|h|4|89|Αυστραλων Πολεμιστων 16|741 00|||||1
+Μαρινος Μπητς (marinos Beach)|h|3|89|Πλατανες Ρεθυμνης|741 00|||||1
+Εικονες Σουιτες (ikones Suites)|h|5|87|Αρη Βελουχιωτη 47|741 00|||||1
+Μπρασκος (brascos)|h|3|86|Δασκαλακη 1|741 00|||||1
+Απολλων (apollon)|h|3|83|Νεας Φωκαιας|741 00|||||1
+Ηλιος (ilios)|h|3|83|Σοφ.βενιζελου 50|741 00|||||1
+Ακτη Λευκονοικο (lefkoniko Beach)|h|3|80|Λ.καφατου 3|741 00|||||1
+Χαρα Μπητς-ακτη Χαρα (hara Beach)|h|3|80|Μαχης Κρητης 200|741 00|||||1
+Δημητριος Βιλλατζ (dimitrios Village)|h|4|76|Μανδηλαρα 27|741 00|||||1
+Μαιος (may)|h|4|76|Μ.κρητης 122|741 00|||||1
+Ολυμπικ Παλλαντιουμ (olympic Palladium)|h|3|75|Μοατσου 42  &  Δημοκρατιας|741 00|||||1
+Achillion Palace|h|4|72|Γιαμπουδάκη 27|74133||21w|1ec|o
+Αριστεα (aristea)|h|2|72|110 Μαρτυρων|741 00|||||1
+Αχιλλειον Παλλας (achillion Palace)|h|4|72|Γιαμπουδακη Κ. 27|741 00|||||1
+Γαλεανα (galeana)|h|2|72|Μαχης Κρητης 196|741 00|||||1
+Θεαρτεμις (theartemis)|h|4|72|Καπετ.λεμονια  & 28ης Οκτ.|741 00|||||1
+Ολυμπικ Ιιι (olympic Iii)|h|2|72|Καποδιστριου 38|741 00|||||1
+Τζο Αν (jo-an)|h|4|71|Δημητρακακη 8|741 00|||||1
+Jo-An Palace|h|4|70|Δημητρακάκη 8|74100||21m|1ca|o
+Αρχιπελαγος (archipelagos)|h|3|67|Οδυσσεα Ελυτη 2|741 00|||||1
+Καλοκαιρινα Ονειρα (summer Dreams)|h|3|64|Oπλαρχηγού Παχλά 98|741 00|||||1
+Κρετα Ακουαμαρινε Χοτελ (creta Aquamarine Hotel)|h|3|62|Λασηθιου 8|741 00|||||1
+Λευκονοικο Μπευ (lefkoniko Bay)|h|3|62|Μαχης Ποταμων  &  Πανεπιστ.|741 00|||||1
+Γκρεκοτελ Βιλλα Αδελε (grecotel Villa Adele)|h|4|61|Μαχης Κρητης 197|741 00|||||1
+Δημητριος Πλαζα (dimitrios Plaza)|h|4|61|Μανδηλαρα 27|741 00|||||1
+Αβορα (avora)|h|3|60|Γιαμπουδακη 48|741 00|||||1
+Αξος (axos)|h|2|60|Πλατανια Ρεθυμνου|741 00|||||1
+Αριαδνη (ariadni)|h|2|59|Μαχη Κρητης 171|741 00|||||1
+Ελινα Χολιντεις Απαρτμεντς (elina Holidays)|h|3|59|Κουντουριωτου 157|741 00|||||1
+Μελροουζ (melrose)|h|4|59|Μαχης Ποταμων & Κ.λεμονια|741 00|||||1
+Μινως Θαλασσα Βασιλικο (minos Mare Royal)|h|5|55|Πλατανιας Ρεθυμνης|741 00|||||1
+Ακτη Οδυσσεια (odyssia Beach)|h|4|54|Νικηφορ.μανδηλαρα 18|741 00|||||1
+Αμαλθεια (amalthia)|h|1|54|Κονδυλακη 55|741 00|||||1
+Φορτετσα (fortezza)|h|3|54|Μελισσινου 16|741 00|||||1
+Μινως Αμπασσαντορ (minos Ambassador)|h|5|51|Γ & Λ Κανακακη  1|74133|||||1
+Φορεστ Παρκ (forest Park)|h|3|50|Ευληγια Ρεθυμνης|741 00|||||1
+Forest Park Hotel|h|3|47||||204|1ek|o
+Πλατανες (platanes)|h|2|44||741 00|||||1
+Ανιτα (anita Beach)|h|3|43|Αυστραλων Πολεμιστων 20|741 00|||||1
+Μπλου Ση (blue Sea)|h|3|43|Αρη Βελουχιωτη 13α|741 00|||||1
+Hotel Jason|h||42||||21v|1ej|o
+Ελεονορα (eleonora)|h|2|42|Χορταντζη 10|741 00|||||1
+Ακτη Κυμα Σουιτες (kyma Suites Beach)|h|5|41|Πλατ.αγνωστου Στρατιωτη|741 00|||||1
+Μαραβελ Σταρ Αρτ (maravel Star Art)|h|4|41|Παλαια Εθνικη Οδος Ρεθυμνου-ηρακλειου|74100|||||1
+Ελτινα (eltina)|h|2|40|Οπλιτων Χωροφυλακης 39|741 00|||||1
+Πετραδι Ακτη (petradi Beach)|h|4|40|Σταμαθιουδακη 79|741 00|||||1
+Τρυφων (tryfon)|h|3|40|Πλατανες Ρεθυμνου|741 00|||||1
+Μαιρη (mary)|h|2|39|Λασηθιου 8|711 00|||||1
+Μπελβεντερε (belvedere)|h|2|39|Σταμαθιουδακη 25|741 00|||||1
+Μελμαρ (melmar)|h|2|38|Μαχητων Σχ.χωροφυλακ. 20|741 00|||||1
+Ασταλι (astali)|h|3|36|Κουντουριωτου 172α & Γεωργιου Παπανδρεου 1|741 00|||||1
+Λα Στελλα (la Stella)|h|4|36|Νικομηδειας 7|731 00|||||1
+Υακινθος (yacinthos)|h|2|36|Μαρκου Μπριλακη 4|741 00|||||1
+Εβελυν (evelyne)|h|2|35|Σαμου 17|741 00|||||1
+Μαρεμ (marem)|h|2|35|Εμμ.πορταλλιου 5|741 00|||||1
+Μεντα (menta)|h|3|35|Ψυχουντακη 26|741 00|||||1
+Θερος (theros)|h|2|33|Ροδινου 5|74100|||||1
+Μελιττη (meliti)|h|2|33|Σγουραφογιαννη 12|741 00|||||1
+Παλατσο Βεχιο (palazzo Vecchio)|h|3|33|Ηρ.πολυτεχνειου  & Μελισσινου|741 00|||||1
+Ακτη Στερις (steris Beach)|h|3|32|Κωνσταντινουπολεως 1|741 00|||||1
+Σειρηνες (sirines)|h|4|32|Σωτ.πετρουλα  & Καλογερακη|741 00|||||1
+Υπεριων Παραλιακο Ξενοδοχειο (iperion Beach Hotel)|h|4|32||74100|||||1
+Τεο (theo)|h|2|31|Σοφοκλ.βενιζελου 60|741 00|||||1
+Μεδουσα (medusa)|h|2|30|Σοφοκλη Βενιζελου & Πανεπιστημιου|741 00|||||1
+Ολυμπια (olympia)|h|3|30|Περιβολια Ρεθυμνου|741 00|||||1
+Ακουαριους (aquarius)|h|2|29|Γιαμπουδακη 26|741 00|||||1
+Αννα (anna)|h|3|29|Στρατηγου Καμπελ|741 00|||||1
+Αρης (ares)|h|2|29|Ν. Καζατζακη 47|741 00|||||1
+Ατερμονο Ριζορτ (atermono Resort)|h|5|29||74100|||||1
+Βεκιο (vecchio)|h|3|29|Νταλιανη 4|741 00|||||1
+Ικαρος (ikaros)|h|2|29|28ης Οκτωβριου & Ελευθεριας|741 00|||||1
+Ιωνια (ionia)|h|4|28|Γιαμπουδακη 52|741 00|||||1
+Σουελ (swell)|h|4|28|Σ.βενιζελου Και Κ.λεμονια|741 00|||||1
+Βεργινα (vergina)|h|2|27|Αρη Βελουχιωτη 46|741 00|||||1
+Κλεονικη Μαρε (kleoniki Mare)|h|2|27|Μαχης Ποταμων 30|741 00|||||1
+Μαιρυλιν (marylin)|h|2|27|Γοργοποταμου Και Αρη Βελουχιωτη|741 00|||||1
+Μπατης Αερο (batis Aero)|h|4|27|Αρ.βελουχιωτη 7 Περιβολια|741 00|||||1
+Μπουενο (bueno)|h|3|27|Πλατανες Ρεθυμνου|741 00|||||1
+Αρχοντικο Κορινα (pallazzino Di Corina)|h|4|26|Δαμβεργη & Αθ.διακου|741 00|||||1
+Λεωνιδας (leonidas)|h|3|26|Μιχ.παπαδακη 4|741 00|||||1
+Πετρης (petris)|h|2|26|Κωνσταντινουπολεως 30|741 00|||||1
+Δεσποινα Παραλια (despoina Beach)|h|2|25|Σαραφη 34|74100|||||1
+Ζαννις (zannis)|h|3|25|Περιβολια Ρεθυμνου|741 00|||||1
+Ιλιαν Μπητς (ilian Beach)|h|1|25|Ηρωων 110 Μαρτυρων|741 00|||||1
+Παλμ Μπιτς Ξενοδοχειο Διαμερισματα (palm Beach Hotel Apartments)|h|3|25|Σοφοκλη Βενιζελου 66|74100|||||1
+Λιμπερτυ (liberty)|h|3|24|Μοατσου & Πρεβελακη|741 00|||||1
+Grecotel Villa Oliva|h||21||||23i|1uy|o
+Ακτη Ζαντινα (zantina Beach)|h|2|21|Αρη Βελουχιωτη 10|741 00|||||1
+Ολυμπικ Σουιτς (olympic Suites)|h|4|21|Περιβολια Ρεθυμνης|741 00|||||1
+Διαμερισματα Κατερινης (katerini Apartments)|h|3|20|Πλατανες Ρεθυμνης|741 00|||||1
+Λοτζεττα (loggeta)|h|2|20|Καποδιστριου 45|741 00|||||1
+Μπιο Μπιτς (bio Beach)|h|4|20|Σ.βενιζελου 56|741 00|||||1
+Ομηρος (omiros)|h|2|20|Ιωνιας 27|741 00|||||1
+Παλατσο Ριμοντι (palazzo Rimondi)|h|4|20|Ξανθουδιδου 21|741 00|||||1
+Θαλασσα Οδυσσεια (odyssia Mare)|h|2|19|Μανδηλαρα 29|741 00|||||1
+Μαρντινικ (mardinic)|h|2|19|28ης Οκτωβριου 7|741 00|||||1
+Ερατω (erato)|h|2|18|Ανδρεα Ροδινου 1|741 00|||||1
+Κοσμος (cosmos)|h|3|18|Αλβερτου Σβαιτσερ 2|741 00|||||1
+Κουρος (kouros)|h|2|18|Καστρινακη 6|741 00|||||1
+Μυθος (mythos)|h|3|18|Καραολη  &  Δημητριου 12|741 00|||||1
+Δεσποινα Μαρε (despoina Mare)|h|2|17|Σαραφη 32|74100|||||1
+Ιπποκαμπος (hippocambus)|h|2|17|Γ.παπαγιαννακη 4|741 00|||||1
+Μαντενια (mantenia)|h|3|17||741 00|||||1
+Ντομενικα (domenika)|h|2|17|Μυσσιρια Ρεθυμνης|741 00|||||1
+Πεπη (pepi)|h|3|17|Τσουδερου 22|74100|||||1
+Ειρηνη (irene)|h|3|16|Αρη Βελουχιωτη 55|741 00|||||1
+Η Πολις Ξενοδοχειο  &  Σουιτες (the City Hotel & Suites)|h|3|16|Δημοκρατιας 24|741 00|||||1
+Περλ Ση Μπρηζ (pearl Sea Breeze)|h|3|16|Αυστραλων Πολεμιστων|741 00|||||1
+Αμμος (ammos)|h|4|15|Αρη Βελουχιωτη 6|741 00|||||1
+Λαϊνς Κονσεπτ Ακομοντεϊσον (lines Concept Accommodation)|h|3|15||74132|||||1
+Σαβους (savus)|h|3|15|Σοφοκλη Βενιζελου 4α|74133|||||1
+Κρετα Ελτινα (creta Eltina)|h|1|14|Χωροφυλακης 39|741 00|||||1
+Αιμιλια (emilia)|h|2|13|Καλογερακη 5|741 00|||||1
+Βενετο (veneto)|h|4|13|Επιμενιδου 4|741 00|||||1
+Θαλασσα Μαυρη Χοτελ (thalassa Black Hotel)|h|4|13|Σταμπαθιουδακη 89|741 00|||||1
+Αφροδιτη (afroditi)|h|2|12|Δασκαλογιαννη 5|741 00|||||1
+Ριμοντι Εστεϊτ (rimondi Estate)|h|4|12|Ξανθουδιδου 10|741 00|||||1
+Ρεθυμνιωτικο Σπιτι (rethemniotiko Spiti)|h|2|11|Βικεντιου Κορναρου 1|741 00|||||1
+Η Πολη Του Ρεθυμνου (civitas Rethymnae)|h|4|10|Ελευθ.βενιζελου 20|741 00|||||1
+Κηπος (kipos)|h|3|10|Ηγουμενου Γαβριηλ 9|741 00|||||1
+Βυζαντιο (vyzantio)|h|4|9|Βοσπορου 26|741 00|||||1
+Ποσειδων (possidon)|h|2|9|Σοφ.βενιζελου 61|741 00|||||1
+Σπιτι Των Δελφινιων (casa Dei Delfini)|h|3|9|Νικηφ.φωκα 66-68|741 00|||||1
+Λεο (leo)|h|3|8|Βαφε 2|741 00|||||1
+Μανσιο (mansio)|h|4|8|Παπαμιχελακη 23|74100|||||1
+Ξενωνας Νεοτητας Ρεθυμνου (rethymno Youth Hostel)|h||8|Τομπαζη  41|74100|||||1
+Οικια Τζο Αν (ikia Tzoan)|h|4|8|Αγιας Βαρβαρας 2|741 00|||||1
+Αυλη (avli Longe Apartments)|h|4|7|Παλαια Πολη Ρεθυμνου|741 00|||||1
+Καλανταρε (kaladare)|h|3|7|Καλανταρε|740 52|||||1
+Το Σπιτι Της Ζωης (casa Vitae)|h|4|7|Ν.πατελαρου 3|741 00|||||1
+Χαμαμ Οριενταλ Σουιτες (hamam Oriental Suites)|h|4|7|Νικηφορου Φωκα 84-86|74100|||||1
+Elia Meronas Village|h||6||||12d|2jz|o
+Μπελλατζιο (bellagio)|h|5|5|Αγια Βαρβαρας 21 Παλαια Πολη|741 00|||||1
+Σοχωρα (sohora)|h|3|5|Ηρωων Πολυτεχνειου & Ρηγα Φερ. 11|741 00|||||1
+Αρχοντικο Η Παλια Πολη (archontiko I Palia Poli)|h|4|4|Πατελαρου 4|741 00|||||1
+Καμαροσπιτο (kamarospito)|h|3|4|Παπαμιχελακη 27-29|741 00|||||1
+Σμαραγδη (smaragdi)|h|4|4|Ελευθεριου Βενιζελου  41|74132|||||1
+Ακρωτηρι (cavo)|h|4|3|Ακρωτηριου 13|741 00|||||1
+Ο Δρομος – Λα Στραντα (la Strada)|h|4|3|Ξανθουδιδου 16|741 00|||||1
+Ανασσα (anassa)|h|2|2|Χατζηγρηγορακη 5|741 00|||||1
+Adele Beach Hotel|h|3|||||23w|1vf|o
+Aegean Pearl|h|||Άρη Βελουχιώτη 47|74100||22h|1l4|o
+Agelia Hotel|h||||||26b|26x|o
+Alkion|h||||||254|220|o
+Amazing Villas|h||||||22q|2ah|o
+Amira Beach Luxury Resort And Spa|h||||||249|1yb|o
+Amnissos|h||||||258|22i|o
+Aquila Rithymna Beach|h|||Αδελιανός Κάμπος|||240|1w7|o
+Aravanes|mh||||||17r|2nb|o
+Asteri Villas & Suites|h|||Asterion|74100||22b|2au|o
+Axos Hotel|h||||||22s|1sr|o
+Barbara Studios|h||||||23b|1ck|o
+Bio Beach|h||||||220|1g4|o
+Bio Suites Hotel|h|4|||||21t|1fn|o
+Blue sky|h||||||22c|1jh|o
+Brascos|h|3||Moatsou kai Daskalaki 1|74132||21s|1cn|o
+Bueno Hotel|h||||||22v|1s9|o
+CHC Imperial Palace|h|4|||||25e|23l|o
+Caramel Grecotel Boutique Resort|h|4|||74100||247|1x8|o
+Cressa Suites|h|||Nikiforou Foka 48|||22l|1c1|o
+Creta Residence|h|3|||||235|1rt|o
+Danaos beach|h||||||264|25y|o
+Dimitrios Beach|h|3|||||226|1ld|o
+Ekavi Beach Hotel|h||||||26j|27a|o
+Elegant Villa Liakos|mh||||||20d|23h|o
+Eva Bay|h|4|||||23u|1vh|o
+Faros Beach Hotel|h|||Ελευθερίου Βενιζέλου 88|74100||231|1d3|o
+Galeana Mare|h||||||23s|1un|o
+Golden Beach|h|3|||74100||23k|1u3|o
+Golden Coast Apartments|h|||Αρη Βελουχιώτη 58|74100||22f|1ka|o
+Helidonia Villas|h||||||1z4|24n|o
+Hotel Christina|h||||||23l|1up|o
+Hotel Fortezza|h||||||236|1c8|o
+Hotel Palladion|h||||||23b|1u5|o
+Hotel Vecchio|h||||||233|1cl|o
+House of Europe|h||||||23d|1cq|o
+Iperion Beach Hotel|h|4||110 Μαρτύρων|74133||22j|1lr|o
+Jo-An Beach|h|4|||||249|1xp|o
+Kathrin Beach|h||||||23l|1tw|o
+Kipos Hotel|h||||||225|1cd|o
+Krini Beach Hotel|h|4|||||265|262|o
+Kriti Beach|h||||||21z|1fe|o
+Kyma Suites Beach Hotel|h||||||222|1e2|o
+Leo|h||||||22w|1cs|o
+Liberty hotel|h||||||21o|1d2|o
+Loggia Suites|mh||||||22z|1cd|o
+Makri Steno|h|||Νικηφόρου Φωκά 56|74131||22n|1c0|o
+Maravel|h||||||249|1yv|o
+Maravel Land|h|3|||||249|1xk|o
+Maravel Land S.A.|h||||||23v|1xg|o
+Maria' comfort studio|mh||||||21u|1j3|o
+Matthias Hotel Apartments|h|2|||||23m|1vl|o
+May Beach|h|4||Μάχης Κρήτης 122|74100||22d|1q2|o
+Melitti|h||||||22b|1kd|o
+Michael Apartments|h|||Afstralon Polemiston 18|||229|1le|o
+Minos Mare|h||||||236|1rq|o
+Minos Mare Royal|h|5|||||22x|1ru|o
+NEME Slow Living Retreat|h||||74150||21d|22c|o
+Nautilux Rethymno by Mage Hotels|h|5|||||22h|1lk|o
+Oleander Apartments|h||||||22s|1sk|o
+Oliv apartments|h||||||22t|1si|o
+Olympia|h||||||21z|1jk|o
+Olympic II Apartments|h||||||22g|1kn|o
+Olympic Palladium Hotel|h|||Θεμιστοκλή Μοάτσου 42|74132||21n|1d6|o
+Palazzo Vecchio|h||||||233|1bc|o
+Pearl Beach|h|||Αυστραλών Πολεμιστών 28|74100||22g|1l9|o
+Pearl Seabreeze Suites|h||||||22i|1lb|o
+Pepi|h||||||22k|1cn|o
+Pinelopi|h||||||22v|1rr|o
+Plaza Beach House|h|||Άρη Βελουχιώτη 61|74100||22h|1kw|o
+Princess Irini Sea Front ApartHotel|h||||||22g|1kr|o
+Rethymno Arts|h||||||21y|1e4|o
+Rethymno House|mh|||Αρκαδίου 3-5|741 00||22p|1cv|o
+Rethymno Le Grand Blue|h||||||22s|1vy|o
+Rethymno Palace|h|5|||||24b|1xy|o
+Rethymno Residence Hotel & Suites|h|3|||||23v|1x8|o
+Retymno Sunset|h||||||22q|1vy|o
+Rosebay apartments|h||||||261|25x|o
+SAVUS Boutique Hotel|h|||Sofokli Venizelou 4|74132||221|1ec|o
+Sentido Pearl Beach|h||||||22c|1l8|o
+Separe House|h|||Πλατεία νικολάου πλαστήρα 12|74100||23f|1cj|o
+Sofia|h||||||26g|273|o
+Sohora Boutique Hotel|h|||Ηρώων Πολυτεχνείου 11|741 00||22s|1bc|o
+Stellas Kitchen|h|||Σουλίου 57|74100||22s|1cn|o
+Thegaia Studios|h||||||21t|1k9|o
+Trefon hotel|ap||||||233|1s5|o
+Valantis House|mh|||Μεσολογγίου 3|74100||232|1ch|o
+Varvara's Diamond Hotel|h||||||22s|1s9|o
+Villa Myli|mh||||||1tp|1kw|o
+White Palace|h|4|||||25d|218|o
+dedalos beach hotel|h||||||26a|26u|o
+Ασταλη|h|||Γ. Παπανδρέου 1|||21s|1eu|o
+Ιδαιον|h|||ΠΛΑΤΕία νικολάου πλαστήρα 10|74100||23e|1ck|o
+Νεφέλη|h|||Μάχης Κρήτης 161|74100||22m|1si|o
+Φλοίσβος Μπιτς|h|||Άρη Βελουχιώτη 47|74100||22d|1k6|o
+Adele Riva|ap||||||23m|1v1|mo
+Alexiou Apartments Blue (AA Blue)|ap||||||21e|1f0|mo
+Archontiko old town suites|ap||||||22u|1bx|mo
+Ariadni Click&Flat Perivolia - Συγκρότημα Καλογεράκη|ap|||Σωτήρη Πέτρουλα 8|74100||222|1ji|mo
+Casa Vitae|ap||||||22s|1bw|mo
+Casa d'oro|ap||||||22k|1c1|mo
+Casa dei Delfini|ap|||Νικηφόρου Φωκά 70|||22q|1c0|mo
+Casa del Balsamo|ap||||||22j|1c1|mo
+Castelvecchio Suites|ap||||||23f|1c3|mo
+Crete Residences|ch||||||1z9|1z5|mo
+Eco Villas|ch||||||1zs|1zg|mo
+Elira centro suite|ap|||Λουκάρεως 3|74132||21g|1e9|mo
+Ermis Apartments|ap||||||22q|1rw|mo
+Great Escape Villas|ch||||||1xm|1x4|mo
+Hamam Oriental Suites|ap|4||Nikiforou Foka Street 86|74131||22t|1bz|mo
+Hillside Vacation Home|ap||||||1ve|1ff|mo
+Hôtel (nom non renseigné)|h||||||1ya|1li|mo
+Hôtel (nom non renseigné)|h||||||226|1jm|mo
+Hôtel (nom non renseigné)|h||||||23u|1xb|mo
+Hôtel (nom non renseigné)|h||||||26i|27b|mo
+Hôtel (nom non renseigné)|h||||||22c|1k3|mo
+Hôtel (nom non renseigné)|h||||||259|227|mo
+Ionia Suites|ap||||||21t|1eo|mo
+Maroulas Villa Estate|ch||||||1yt|1xc|mo
+Mary Apartments|ap||||||22q|1rw|mo
+Palazzo Fortezza|ap|||Χειμάρρας 12|74100||23c|1c9|mo
+Panorama Studio Apartment|ap|||Σοφοκλή Βενιζέλου 48|74133||221|1fm|mo
+Studio Lefaki|ap|||Νικηφόρου Φωκά 21|74100||22h|1c2|mo
+Thalasses Villas|ch||||||25u|23t|mo
+Villa Garifallia|ch||||||1x6|1x5|mo
+Villa Michalis|ch||||||1x6|1xa|mo
+Villa Sevos|ch||||||1x6|1x8|mo
+Yiannis Apartments|ap||||||23n|1v0|mo
+disCrete Villa Maroulas|ch||||||1z1|1ya|mo
+Ελιζαμπεθ (elizabeth)|cp|2||Μυσσιρια Ρεθυμνης|741 00||||m|1
+Σπίτι Κατρίνα|ap|||Αn. Τσίχλη 1|||230|1c6|mo

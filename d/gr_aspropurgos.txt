@@ -1,0 +1,3 @@
+@gr_aspropurgos|0|0|gr|Ασπρόπυργος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ναταλια (natalia)|h|2|10|Παραλια|193 00|||||1

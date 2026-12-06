@@ -1,0 +1,6 @@
+@gr_artemida|37.8|23.9|gr|Αρτέμιδα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Περις Χοτελ Διαμερισματα (peris Hotel Apt)|h|2|12|25ης Μαρτιου 28-βορινεζα|190 16|||||1
+Σηζαμπελ Δε Χοτελ (seasabelle The Hotel)|h|2|12|Λεωφορος Αρτεμιδος 2|190 16|||||1
+Natalie Apartments|h||||||18n|sp|o
+SeaSabelle|h|||Αρτέμιδος 2|19016||1bp|u5|o

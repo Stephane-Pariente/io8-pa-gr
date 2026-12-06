@@ -1,0 +1,15 @@
+@gr_agiosdemetrios|39.3|23.0|gr|Άγιος Δημήτριος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ο Κεδρος (o Kedros)|h|3|20||30022|||||1
+Θητα (theta)|h|4|19||370 12|||||1
+Αρχοντικο Ελντα (archontiko Elda)|h|2|15|Αγιος Δημητριος Πηλιου|370 12|||||1
+Δηματης (dimatis)|h|3|14|Αγ.δημητριος Πιεριας|601 00|||||1
+Κτημα Μπελλου (ktima Bellou)|h|4|12||601 00|||||1
+Ερωτας (erotas)|h|3|10||370 12|||||1
+Βρυωνης (vryonis)|h|2|9|Αγιος Δημητριος Πηλιου|370 12|||||1
+Magic Balcony|h||||||zj|167|o
+Αρχοντικό Έλντα|h||||37012||w5|159|o
+Καίτη|h||||||yj|16m|o
+Hôtel (nom non renseigné)|h||||||ya|16z|mo
+Kalikalos Alexandros|ch||||||yq|15n|mo
+Kalikalos Anilio|ch||||||yb|127|mo

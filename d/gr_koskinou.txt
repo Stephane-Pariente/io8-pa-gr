@@ -1,0 +1,96 @@
+@gr_koskinou|36.2|28.1|gr|Κοσκινού
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καλλιθεα Μαρε Παλλας (kallithea Mare Palace)|h|4|722|6χλμ.ροδου-καλλιθεας|851 00|||||1
+Θερετρο Αμαδα Κολοσσος (amada Colossos Resort)|h|5|700|Τ.θ 105 Φαληρακι|851 00|||||1
+Ελεα (helea)|h|5|626||851 00|||||1
+Μαρκησια (la Marquise)|h|5|390|Αμμουδες Κοσκινου|851 00|||||1
+Εντεν Ροκ Ρεσορτ (eden Roc Resort)|h|5|366|Ρενι Κοσκινου Ροδος|851 00|||||1
+Ελυσιουμ (elysium)|h|5|332|Αμμουδες|851 00|||||1
+Βιργινια (virginia)|h|4|286||85100|||||1
+Κρεστεν Παλλας (kresten Palace)|h|4|283|6χλμ Λεωφ.ροδου-καλλιθεας|851 00|||||1
+Ηλιοκηπος (sun Garden)|h|4|270|5 Χλμ Λεωφ.ροδου Καλλιθ.|851 00|||||1
+Ηλιου Πτερυξ (sunwing)|h|4|264|5χλμ Ροδου-καλλιθεας|851 00|||||1
+Κρεστεν Ρουαγιαλ (kresten Royal)|h|5|242|6χλμ. Ροδου-καλλιθεας|851 00|||||1
+Ελισα (elissa)|h|5|209|Ρενι Κοσκινου Ροδου|851 00|||||1
+Καλυψω Παλλας (calypso Palace)|h|4|139|Ρενι Κοσκινου Ροδου|851 00|||||1
+Ηλιος Καλλιθεας (kallithea Sun)|h|3|113|Κοσκινου(ρενι) Ροδος|851 00|||||1
+Οριζοντας Καλλιθεας Βλ (kallithea Horizon Bl)|h|5|94|Καβουρακια Ροδου|851 00|||||1
+Ρομαντζα Μαρε (romantza Mare)|h|3|45|6 Χλμ.καλλιθεας-ροδου|851 00|||||1
+Καλλιθεα (kallithea)|h|2|35|6χλμ Ροδου-καλλιθεας|851 00|||||1
+Ανκερ (anker)|h|2|26|7χλμ.λεωφ.καλλιθεας|851 00|||||1
+Castello di Rodi|h||||||1jj|z1|o
+Dorothea|h||||||1f8|w4|o
+Kalithea Sun and Sky|h||||||1iu|yp|o
+La Marquise|h||||||1ax|wt|o
+Mitsis Alila Resort & Spa|h||||||1bg|y4|o
+Rodos Palladium|h||||||1av|xk|o
+Aegean Blue Villa|ap||||||1es|w4|mo
+Aetheria Traditional House 1|ap||||||1fi|vc|mo
+Ampela Houses|ap||||||1g4|vu|mo
+Anastasia Koskinou Traditional House|ap||||||1fo|v9|mo
+Antigone Estate Villa|ap||||||1gw|yu|mo
+Antonio Apts|ap||||||1f6|wd|mo
+Artemis Apartment|ap||||||1fw|sk|mo
+Aspasia's traditional house|ap||||||1fr|uy|mo
+Athina's Villa|ap||||||1gw|tl|mo
+Casa Di Famiglia Rhodes|ap|||Διγενή|||1gl|vy|mo
+Casa Koskinou|ap||||||1fm|va|mo
+Despoina Traditional House|ap||||||1fu|uu|mo
+Dias Luxury Homes #3|ap||||||1ft|w5|mo
+Dias Luxury Villa|ap||||||1hm|w2|mo
+Emarmene Country Home|ap||||||1ey|sr|mo
+Evi's Traditional House|ap||||||1fi|v7|mo
+Green Garden Studios|ap||||||1gi|vq|mo
+Hamilton Grand Villa|ap||||||1g0|z0|mo
+Harmony Villa|ap||||||1e5|ua|mo
+Heliareti Traditional House|ap||||||1g0|vv|mo
+Hill House Koskinou|ap||||||1ex|z5|mo
+House Marigo|ap||||||1ft|v5|mo
+Hôtel (nom non renseigné)|h||||||1bs|yh|mo
+Hôtel (nom non renseigné)|h||||||1be|y7|mo
+Irma & Jon Family Home Koskinou|ap||||||1f9|x7|mo
+Jasmine Suites|ap||||||1fv|vn|mo
+Jasmine Suites Rhodos Holiday Home|ap||||||1fy|w0|mo
+Kalithea Hills Apartments|ap||||||1fr|vd|mo
+Koskinou|ap||||||1g0|vv|mo
+Kyrangelo Traditional House - Koskinou|ap||||||1fl|va|mo
+La Casa di Tsampika - Koskinou|ap||||||1ik|xr|mo
+La Luna Villa|ap||||||1fw|s4|mo
+Lemonia|ap||||||1fx|vw|mo
+Levanda House|ap||||||1fx|v3|mo
+Louloudi Traditional House Koskinou|ap||||||1g2|uz|mo
+Maison a Rhodes|ap||||||1f4|sb|mo
+Mandarin House|ap||||||1g6|v4|mo
+Marouli Traditional House|ap||||||1g4|v2|mo
+Melia Villa|ap||||||1ez|x1|mo
+Mont Fleury Resort|ap||||||1go|10h|mo
+Naya Pool & Garden View Bungalow|ap||||||1ed|t8|mo
+Nefelis Home|ap||||||1gr|w4|mo
+Nostrana Villa|ap||||||1ec|tc|mo
+Pinehill Residence|ap||||||1i2|vx|mo
+Rhodes Sunrise Maisonette|ap||||||1fl|wi|mo
+Rodos Paradise Villa|ap||||||1hy|w1|mo
+Sea View Villa Koskinou|ap||||||1gm|tb|mo
+Seaesta Villas|ap||||||1h9|tn|mo
+Spiti Aggelou|ap||||||1gk|10k|mo
+Sunny Rhodes Villa|ap||||||1g9|te|mo
+The Dream House|ap||||||1fr|vg|mo
+The Red door in Koskinou|ap||||||1fv|uw|mo
+Thea Sunrise Luxury Villa|ap||||||1gx|10k|mo
+Traditional House in Koskinou|ap||||||1fz|v3|mo
+Tsampikos Traditional House|ap||||||1ft|uy|mo
+Ventus Villas|ap||||||1ey|za|mo
+Villa Akrochori|ap||||||1ff|v9|mo
+Villa Artemis|ap||||||1i5|wy|mo
+Villa Davinci|ap||||||1hc|sy|mo
+Villa Julius TM|ap||||||1gm|z1|mo
+Villa Kefi|ap||||||1fj|vd|mo
+Villa La Bianca|ap||||||1er|z0|mo
+Villa Louloudi|ap||||||1h2|zs|mo
+Villa Maria|ap||||||1fu|w0|mo
+Villa Michele|ap||||||1g0|vn|mo
+Villa Michelle|ap||||||1e8|x8|mo
+Villa Poulima|ap||||||1fm|vh|mo
+Villa Rafaela|ap||||||1fx|wz|mo
+Villa Rene|ap||||||1hq|tq|mo
+Villa Venetia|ap||||||1el|vi|mo

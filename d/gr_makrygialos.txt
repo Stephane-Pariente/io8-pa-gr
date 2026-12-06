@@ -1,0 +1,5 @@
+@gr_makrygialos|34.9|25.8|gr|Makry-Gialos
+Aspros Potamos|h|||Makrygialos 720 55|||159|1g4|o
+Natura Cottages|mh||||||14x|1ft|o
+White River Cottages|h|||Aspros Potamos|72055||150|1fr|o
+Appartement touristique (nom non renseigné)|ap||||||1eq|2av|mo

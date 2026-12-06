@@ -1,0 +1,3 @@
+@gr_mesokampos|0|0|gr|Μεσόκαμπος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Νισεα Χοτελ Σαμος (nisea Hotel Samos)|h|3|26||831 00|||||1

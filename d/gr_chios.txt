@@ -1,0 +1,9 @@
+@gr_chios|38.2|26.0|gr|Chios
+Castle Hotel|h||||||18s|13t|o
+Chios Rooms|mh||||||1a9|13b|o
+Kyma|h||||||1ab|13t|o
+Pearl Island Chios Hotel & Spa|h|||Ενώσεως 8-14|||18l|13k|o
+Πάγκαλου|h||||||15z|103|o
+Σαρακήνα|h||||||16o|10w|o
+Τέττερη|h||||||13v|114|o
+Χανδρής|h||||||1ae|13s|o

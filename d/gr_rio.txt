@@ -1,0 +1,18 @@
+@gr_rio|38.1|21.6|gr|Ρίο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πορτο Ριο (porto Rio)|h|4|235|Ριο Πατρων|265 00|||||1
+Ριον Μπητς (rion Beach)|h|2|85|Ακτη Ποσειδωνος 40|265 00|||||1
+Castello Hotel|h||37|Παλαιά Εθνική Οδός Αιγίου - Πατρών 21|26504||1i2|1gs|o
+Καστελο (castello)|h|3|37|Ριο Πατρων|265 00|||||1
+Καλλιρροη (kallirroe)|h|3|34|Αθηνων 67α|265 00|||||1
+Απολλων (apollon)|h|2|25|Σωμερσετ 14|265 00|||||1
+Γεωργιος (georgios)|h|2|14|Ιωνιας 9|265 00|||||1
+Achaia Beach|h||||||1hd|1af|o
+Floridahotel|h||||||1qo|26l|o
+Hotel Apollon|h||||||1lu|1eb|o
+Kalliroe Hotel|h|3|||||1hi|1fc|o
+Porto Rio Casino|h||||||1jd|1bu|o
+Τζακι|h||||||1fn|18s|o
+Hôtel (nom non renseigné)|h||||||1hh|1fd|mo
+Hôtel (nom non renseigné)|h||||||1hd|1af|mo
+Ριον (rion)|cp|2|||265 00||||m|1

@@ -1,0 +1,32 @@
+@gr_plomari|38.8|26.2|gr|Πλωμάρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πορτο Πλωμαρι (porto Plomari)|h|5|50||81200|||||1
+Απολλων (apollon)|h|3|17||81200|||||1
+Κοραλι (corali)|h|1|16|Πλωμαρι Λεσβου|812 00|||||1
+Aegean Sun|h||||||1bk|1fw|o
+Albatros|h||||||1am|1hv|o
+Ammoudeli Apartments|ah||||||1d0|19u|o
+Blue Waves|h||||||19p|1k5|o
+Frini Studios|h||||||1bv|1e8|o
+Hotel Holiday Dream|h||||||1bx|1e2|o
+Hotel Vicky I & II & III|h||||||1b6|1hc|o
+Irini Studios and Apartments|mh||||||1d6|19e|o
+La Mer Villa|ah||||||1dg|17x|o
+Lida|ah||||||1cs|1aw|o
+Litsa Boutique Studios|h||||||1av|1h8|o
+Mare Studios|h||||||1c0|1dv|o
+Maria Plomari Apartments|h||||||1ca|1dq|o
+Marilena Hotel Plomari - Maria Marsoni|h||||||1b5|1h7|o
+Mirsini|h||||||1b5|1i6|o
+Ouzo villas|h||||||1bh|1h5|o
+Pebble Beach|h||||||1b4|1gd|o
+Porto Plomari|h||||||1bj|1f8|o
+Sandy Bay|h||||||1bc|1h5|o
+enplomare|h||||||1ao|1hg|o
+Αφροδίτη|h||||||1ah|1hv|o
+Βίλλα Κατερίνα|h||||||1b2|1h3|o
+Πάνω στο κύμα|ah||||||1am|1hj|o
+Io the cosy home|ap||1||||1cf|1ca|mo
+Als Plomari|ap|||Αμμουδέλι|81200||1d1|19q|mo
+Lygiros Studios|ap||||||1d9|292|mo
+Sea Sun Apartments|ap||||81200||19r|1jv|mo

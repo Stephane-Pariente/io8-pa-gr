@@ -1,0 +1,17 @@
+@gr_mochlos|35.0|25.7|gr|Mochlos
+Blue Sea|h||6||||1e4|1m5|o
+Hotel Mochlos|h||||||1f8|1kp|o
+Μόχλος Μάρε|h|||Μόχλος|||1e3|1lt|o
+Auberge de jeunesse (nom non renseigné)|ah||||||y9|17t|mo
+Chara's Residence|ap||||||1f0|1kr|mo
+Chez cécile home|ap||||||1f5|1ku|mo
+Despina studios|ap||||||1f0|1kt|mo
+Despina's house|ap||||||1f8|1ku|mo
+Koilon apartments|ap||||||1f4|1l2|mo
+Mochlos Holiday House|ap||||||1f3|1l4|mo
+Mochlos Waterside|ap||||||1fa|1ko|mo
+Romantic house|ap||||||1f9|1ko|mo
+Sun & Sea apartments|ap||||||1f9|1ks|mo
+The wave house|ap||||||1f1|1l2|mo
+Villa Menelaos|ap||||||1fc|1ks|mo
+Ροδανφη|ap||||||1ex|1ki|mo

@@ -1,0 +1,3 @@
+@gr_pauliane|0|0|gr|Παύλιανη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κατερινα (katerina)|h|2|8|Παυλιανη Φθιωτιδας|351 00|||||1

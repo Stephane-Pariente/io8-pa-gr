@@ -1,0 +1,22 @@
+@gr_agiosioannesporto|37.4|25.0|gr|Άγιος Ιωάννης, Πόρτο
+Stelios Cave House|mh||1||||13p|1p2|o
+Alexander|h||||||112|1ni|o
+Anatoli tou Porto|h||||||11x|1oa|o
+Anemos Tinos|mh||||||11r|1mp|o
+Antique|h||||||11d|1oe|o
+Carlo Bungalows|h||||||12u|1p2|o
+Nostos Resort Tinos|h||||||114|1ol|o
+Porto Calma|h||||||117|1oq|o
+Porto Tango Hotel|h||||||12f|1oq|o
+Porto Vlastos|h||||||127|1om|o
+Porto's Bella Vista|h||||84200||13b|1ox|o
+The houses of dreams|mh||||||1hh|1oo|o
+Tinos Habitart|h||||||17j|1if|o
+Tinos Villages|h||||||129|1or|o
+White Tinos|mh||||||1cu|1j6|o
+Αιγαίον|h||||||116|1nq|o
+Απόδραση|mh||||||1cs|1ij|o
+Κυκλάδες|h||||||122|1pm|o
+ARK Tinos|ap||||84200||118|1nn|mo
+Hôtel (nom non renseigné)|h||||||11t|1ph|mo
+Τinos Apartments Zalonis|ap||||||112|1oq|mo

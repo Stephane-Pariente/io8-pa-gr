@@ -1,0 +1,6 @@
+@gr_milatos|0|0|gr|Μίλατος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μινως Ιμπεριαλ Λουξουρι Μπιτς Ριζορτ Μιλατος (minos Imperial Luxury Beach Resort Milatos)|h|5|318|Μιλατος Νεαπολη Κρητης|724 00|||||1
+Αγγελικα Διαμερισματα (angelika Apartotel)|h|3|32|Μιλατος|724 00|||||1
+Πανδοχειο Παραδεισος (paradise Inn)|h|1|14|Μιλατος Λασηθιου|724 00|||||1
+Πορτο Μπελλο (porto Bello)|h|1|12|Μιλατος Λασηθιου|724 00|||||1

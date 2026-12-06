@@ -1,0 +1,13 @@
+@gr_aspraggeloi|39.6|20.5|gr|Ασπράγγελοι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αρχοντικο Κρανα (archontiko Krana)|h|3|10|Ασπραγγελοι Ιωαννινων|440 07|||||1
+Μελιτειον (melition)|h|2|10|Ασπραγγελοι Ζαγοριου Ιωαννινων|440 07|||||1
+Πυρρειον (pirrion)|h|4|10|Ανω Πεδινα|440 07|||||1
+Βιργινια (virginia)|h|3|4|Ασπραγγελοι Ζαγ.ιωαννινων|440 07|||||1
+Dovra Hotel|h||||||1ri|1r8|o
+Lazy loft farm house|mh||||||17c|1a6|o
+Αγγέλων Καταφύγιο|h||||||1u6|1md|o
+Αγνάντι|h||||||167|141|o
+Αιολίδες|mh||||||1pw|1qo|o
+Αρχοντικό Κρανά|h||||44007||1q7|1rg|o
+Δρυόφυλο|mh||||||1qt|1ww|o

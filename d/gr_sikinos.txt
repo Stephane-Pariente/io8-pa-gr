@@ -1,0 +1,6 @@
+@gr_sikinos|36.5|25.0|gr|Sikinos
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πορτο Σικινος (porto Sikinos)|h|2|18|Ανω Προνοια -σικινος|840 10|||||1
+Zetine Suites Sikinos|h|4|5|Unknown 0|84010||1dz|14t|o
+Zetine Suites Sikinos|h|||Alopronia 0|84010||1dl|14j|o
+Hôtel (nom non renseigné)|h||||||1ea|143|mo

@@ -1,0 +1,12 @@
+@gr_kastro|36.8|24.6|gr|Κάστρο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ρομπινσον Κλαμπ Κυλληνη Μπιτς (robinson Club Kyllini Beach)|h|4|309|Καστρο Κυλληνης|270 50|||||1
+Ολυμπια Γκολντεν Μπητς (olympia Golden Beach)|h|5|63|Καστρο Ηλειας|270 50|||||1
+Παραδεισος (paradise)|h|2|42|Καστρο Κυλληνης|270 50|||||1
+Φουρνια Χωριο (fournia Village)|h|3|38||270 68|||||1
+Βιγλα Χωριο (vigla Village)|h|2|17|Καστρο-κυλληνης|270 50|||||1
+Ακτη Καστρο (castro Beach)|h|3|11||270 50|||||1
+Appartement touristique (nom non renseigné)|ap||||||1e7|10o|mo
+Μελισσα (melissa)|cp|2||Καστρο Ηλειας|270 50||||m|1
+Πέτρα Και Φως|ap||||840 03||1dc|123|mo
+Φουρνια Ακτη (fournia Beach)|cp|3|||270 50||||m|1

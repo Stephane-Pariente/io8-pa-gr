@@ -1,0 +1,5 @@
+@gr_karues|0|0|gr|Καρυές
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αραχωβιτικα Καλυβια (arachovitika Kalivia)|h|3|10|Καλυβια|230 67|||||1
+Τα Πετρινα (ta Petrina)|h|3|10||230 67|||||1
+Το Αγναντιο (to Agnantio)|h|2|4||230 67|||||1

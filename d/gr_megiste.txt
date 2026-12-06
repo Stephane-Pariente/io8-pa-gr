@@ -1,0 +1,9 @@
+@gr_megiste|0|0|gr|Μεγίστη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καστελλοριζο (kastellorizo)|h|3|20||851 11|||||1
+Μεγιστη (megisti)|h|4|19|Μεγιστη Τ.θ 465|851 11|||||1
+Καζα Μεντιτερανεο (casa Mediterraneo)|h|3|5||85111|||||1
+Καζα Ντι Καστελο Ροσο (casa Di Castello Rosso)|h|3|5||85111|||||1
+Στεφανος (stefanos)|h|2|5|Αγ.μερκουριου 11|851 11|||||1
+Αιγαιο (aegeon)|h|2|4||851 11|||||1
+Χαμπος (habos)|h|3|3||851 11|||||1

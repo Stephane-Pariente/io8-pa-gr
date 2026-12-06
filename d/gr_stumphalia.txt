@@ -1,0 +1,3 @@
+@gr_stumphalia|0|0|gr|Στυμφαλία
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ερμης (ermis)|h|1|9|Στυμφαλια Κορινθιας|200 16|||||1

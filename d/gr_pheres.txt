@@ -1,0 +1,4 @@
+@gr_pheres|0|0|gr|Φέρες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ανθη (anthi)|h|2|24|Φερες Εβρου|685 00|||||1
+Αργυρορρυτης (argyrorrytis)|h|3|10||685 00|||||1

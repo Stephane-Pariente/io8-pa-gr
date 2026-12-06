@@ -1,0 +1,6 @@
+@gr_kalogria|0|0|gr|Καλόγρια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καλογρια Μπιτς Ρεζορτ (kalogria Beach Resort)|h|4|176|Καλογρια Αχαιας|270 52|||||1
+Ακτη Χριστινα (christina Beach)|h|3|45|Καλογρια Αχαιας|270 52|||||1
+Πρασινο Στη Θαλασσα (verde Al Mare)|h|3|20||270 52|||||1
+Αμαλια (amalia)|h|2|12||270 52|||||1

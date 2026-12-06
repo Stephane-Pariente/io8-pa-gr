@@ -1,0 +1,106 @@
+@gr_tolo|37.3|22.6|gr|Τολό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βασιλιας Μινως (king Minos)|h|4|61|Ανδρεα Μιαουλη 6|210 56|||||1
+Γιωργος – Γιαννης (giorgos-giannis)|h|4|61|Βασιλειου Χαλη 8|210 56|||||1
+Απολλων (apollon)|h|3|53|Τολο Αργολιδος|210 56|||||1
+Σοφια (sophia)|h|3|50|Ακτης 29|210 56|||||1
+Χαμενος Παραδεισος (lost Paradise)|h|3|49|Τολο Αργολιδας|210 56|||||1
+Φλοισβος Ρουαγιαλ (flisvos Royal)|h|4|46|Μπουμπουλινας 26|210 56|||||1
+Ζακρος (zakros)|h|3|45|Τολο Αργολιδας|210 56|||||1
+Μινωα (minoa)|h|3|45|Ακτης 56|210 56|||||1
+Αμαρυλλις (amaryllis)|h|3|42|Περιφερειακη Οδος Τολου|210 56|||||1
+Εσπερια (esperia)|h|2|42|Τολο Αργολιδος|210 56|||||1
+Επιδαυρια (epidavria)|h|3|39|Σεκερη 52|210 56|||||1
+Τολο (tolo)|h|3|39|Μπουμπουλινας 15|210 56|||||1
+Αστερια (asteria)|h|4|38|Τολο|210 56|||||1
+Τολον Διακοπες (tolon Holidays)|h|4|36|Διοβουνιωτη 6|210 56|||||1
+Φλοισβος (flisvos)|h|3|36|Μπουμπουλινας 13|210 56|||||1
+Δελφινι (dolfin)|h|3|34|Ακτης 50|210 56|||||1
+Ζακρος Μπιτς (zakros Beach)|h|3|32|Τολο|210 56|||||1
+Αρης (aris)|h|2|30|Ακτης 28|210 56|||||1
+Σολων (solon)|h|2|28|Μπουλιλινας 5|210 56|||||1
+Ακταιον (aktaeon)|h|2|26|Ακτης 58|210 56|||||1
+Πιτσακης Κλαμπ (pitsakis Club)|h|3|26|Μπουμπουλινας 8|21056|||||1
+Σερενιτυ (serenity)|h|3|23|Μπουμπουλινας 15|210 56|||||1
+Φρυνη (fryni)|h|3|22|Σεκερη 21|210 56|||||1
+Φοργκοτ Μι Νοτ (forgtmenot)|h|4|21|Μπουμπουλινας 7|210 56|||||1
+Αρτεμις (artemis)|h|2|20|Τολο Αργολιδος|210 56|||||1
+Ηλεκτρα (electra)|h|2|20|Καρδαμακη 4|210 56|||||1
+Σικαντα (cicada)|h|2|20|Καστρακιου 9|210 56|||||1
+Φαιστος (phaestos)|h|2|20|Τολο Αργολιδας|210 56|||||1
+Κορωνις (coronis)|h|2|19|Τολο|210 56|||||1
+Θετις (thetis)|h|2|17|Καρδαμακη 3|210 56|||||1
+Κνωσσος (knossos)|h|2|16|Ακτης 46|210 56|||||1
+Κατερινα (katerina)|h|1|15|Κολοκοτρωνη 5|210 56|||||1
+Καλη Καρδια (kali Kardia)|h|1|13|Ακτης 54|210 56|||||1
+Παυλος (pavlos)|h|2|12|Μπουμπουλινας 4|210 56|||||1
+Σαντα Μαρια (santa Maria)|h|1|11|Τολο Ναυπλιου|210 56|||||1
+Μαρια Λενα (maria-lena)|h|1|9|Μπουμπουλινας 4|210 56|||||1
+Akrotopi Apartments & Studios|h||7|Ευαγγέλου Σέκερη 96|21056||1nx|1zd|o
+Αντζελο (angelo)|h|2|7|Μπουμπουλινας 4|210 56|||||1
+Ασσινη Μπητς (assini Beach)|h|2|7|Μπουμπουλινας 11|210 56|||||1
+Aktaion|h||||||1ny|1zi|o
+Amaryllis|h||||||1pn|1z3|o
+Ammogion|h|||Σέκερη 77|||1ny|1zg|o
+Angelo|h||||||1r0|21n|o
+Aretousa|h|||Ring Road|||1oi|1yz|o
+Aris Hotel|h||||||1p5|202|o
+Assini Beach Tolo|h||||||1qh|218|o
+Barbouna|h||||||1rf|22e|o
+Daphne Bungalows|h||||||1o8|1yq|o
+Dimitris Beach house|h||||||1rs|26n|o
+Dolphin Hotel|h||||||1o9|1zq|o
+Dukes|h||||||ul|16a|o
+Elenas|h|||Bouboulinas str. Tolo 21056 6A|||1qr|21d|o
+Esperia|h||||||1r5|21u|o
+Flisvos|h|3|||||1qd|216|o
+Flisvos Royal|h|4|||||1qj|212|o
+Golden Beach|h||||||1rb|226|o
+Golden Moon Hotel|h||||||1o1|1zo|o
+Hotel ASKLEPIOS|h||||||1r9|21d|o
+Hotel Apollon|h||||||1pu|20e|o
+Hotel Aris|h||||||1oq|1zu|o
+Hotel Artemis|h||||||1ql|21b|o
+Hotel Christina|h||||||1qn|21d|o
+Hotel Frini|h||||||1p9|201|o
+Hotel GOOD HEART|h||||||1o0|1zn|o
+Hotel KING MINOS|h||||||1ob|1z8|o
+Hotel Koronis|h||||||1oj|1zm|o
+Hotel MINOA|h||||||1nz|1zm|o
+Hotel Mari|h||||||1po|20k|o
+Hotel Romvi|h|||Aktis 32|21056||1oi|1zs|o
+Hotel Santa Maria|h||||||1q5|20z|o
+Hotel Sofia|h|||Aktis street 29|21056||1on|1zt|o
+Hotel Solon|h||||||1qo|21g|o
+Hotel Tolo|h||||||1qb|214|o
+Katerina Hotel|h|||Θεόδωρου Κολοκοτρώνη 5|21056||1ox|1ze|o
+Kleoni Hotel & Apartments|h|||Σόλωνος 2|21056||1p2|1z3|o
+Lido Apartment|h||||||1qd|20q|o
+Malenia Hotel|h||||||1q5|20w|o
+Nafplion Villa Artemis|mh||||||1t3|1ya|o
+Nelly's|h||||||1pq|20l|o
+Ninemia|mh||||||1p9|1z5|o
+Onira|h|||Mpoumpoulinas 6|21056||1qs|21f|o
+Panorama in Tolo|h||||||1r6|20t|o
+Paradise Lost Hotel Apartments|h||||||1qb|20l|o
+Pavlos|h|||Mpoumpoulinas 4|21056||1qy|21l|o
+Pitsakis|h|||Mpoumpoulinas 8|21056||1qq|21a|o
+Porto Assini Apartments|h||||||1ro|25f|o
+Poseidon|h||||||1q7|210|o
+SOFIA Apartments|h|||Sekeri 90|21056||1od|1zj|o
+Serenity|h||||||1qe|20z|o
+Stella|h|||Mpoumpoulinas 42|21056||1ps|20j|o
+Viaros Hotel Apartments|h|||Minoos 31|||1pu|1za|o
+Appartement touristique (nom non renseigné)|ap||||||1tc|25h|mo
+Foufas Houses|ch||||||rv|15q|mo
+Houdis Houses|ch||||||u5|16s|mo
+Hôtel (nom non renseigné)|h||||||1rd|21d|mo
+Hôtel (nom non renseigné)|h||||||1qr|210|mo
+Hôtel (nom non renseigné)|h||||||1qx|20k|mo
+Hôtel (nom non renseigné)|h||||||1ru|21e|mo
+Lefkos Apartments Asini|ap||||||1uy|22a|mo
+Marianna's Escape|ap||||||1pm|1zx|mo
+Muses|ap||||||18h|14q|mo
+New panorama apartment|ap||||||v6|18a|mo
+Ηλιοβασιλεμα (sunset)|cp|2||Ναυπλιου 11|210 56||||m|1
+Λιντο 2 (lido Ii)|cp|2||Τολο Αργολιδος|210 56||||m|1

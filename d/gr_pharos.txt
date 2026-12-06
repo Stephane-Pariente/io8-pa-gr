@@ -1,0 +1,5 @@
+@gr_pharos|0|0|gr|Φάρος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σιφνεικο Αρχοντικο (sifneiko Archontiko)|h|1|16|Φαρος Σιφνου|840 03|||||1
+Φαρος (faros)|h|2|13|Ραχαμος|840 03|||||1
+Φασολου (fassolou)|h|2|13|Φαρος Απολλωνιας Σιφνου|840 03|||||1

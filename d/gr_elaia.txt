@@ -1,0 +1,7 @@
+@gr_elaia|0|0|gr|Ελαία
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καρτερος (karteros)|h|3|55|Αμνησσος Ηρακλειου Κρητης|715 00|||||1
+Πριγκηπας Των Κρινων (prince Of Lillies)|h|2|40|Αμνισσος Ηρακλειου|715 00|||||1
+Αλας Ριζορτ (alas Resort)|h|5|37|Θεση Καβος|230 52|||||1
+Ελαια Μαρε (elea Mare)|h|2|27||230 52|||||1
+Τζωρτζια (georgia)|h|2|10|Ελαια Μολαων Λακωνιας|230 52|||||1

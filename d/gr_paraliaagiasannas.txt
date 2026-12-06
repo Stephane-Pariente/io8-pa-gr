@@ -1,0 +1,13 @@
+@gr_paraliaagiasannas|38.6|23.2|gr|Παραλία Αγίας Άννας
+Thalatta Seaside Hotel|h|4|||||1za|1wx|o
+Verano Apartments|h|||Μπολοβίναινας|34010||259|1te|o
+Villa Averoff|h||||||1m1|1wf|o
+Xenia Residence|h||||||19u|31u|o
+Όσιος Ιωάννης ο Ρώσος|mh||||||10x|28e|o
+Ακτή|h||||||24n|1tv|o
+Αριάδνη|h||||||24k|1tt|o
+Agia Anna Apartments|ap||||||245|1u1|mo
+AgroPhilia|ch||||||1t6|12c|mo
+Amandola Villas|ch||||||21w|1rt|mo
+Fay's Apartments|ap||||||24y|1tk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||11d|29e|mo

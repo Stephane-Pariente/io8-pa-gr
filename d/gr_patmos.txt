@@ -1,0 +1,50 @@
+@gr_patmos|37.2|26.4|gr|Πάτμος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πατμος Ακτις (patmos Aktis)|h|5|98|Γροικος Πατμου|855 00|||||1
+Σκαλα (skala)|h|3|78|Σκαλα Πατμου|855 00|||||1
+Αναμαρ Πατμος (anamar Patmos)|h|3|56|Σκαλα Πατμου|855 00|||||1
+Κρις (chris)|h|2|44|Πατμος (σκαλα)|855 00|||||1
+Αστερι (asteri)|h|2|37|Νετια Σκαλας Πατμου|855 00|||||1
+Παραδεισος Της Πατμου (patmos Paradise)|h|3|37||855 00|||||1
+Εφη (efi)|h|2|36|Καστελλι Σκαλας Πατμου|855 00|||||1
+Ελληνις (hellinis)|h|2|34|Σκαλα Πατμου|855 00|||||1
+Καστελλι (kasteli)|h|2|34|Σκαλα Πατμου|855 00|||||1
+Γαλαζιος Κολπος (blue Bay)|h|2|26|Σκαλα Πατμου|855 00|||||1
+Νικος (nikos)|h|2|25||855 00|||||1
+Χρυσος Ηλιος (golden Sun)|h|3|24|Γροικος Πατμου|855 00|||||1
+Πορτο Σκουταρι Ρομαντικ (porto Scoutari Romantic)|h|3|23|Γιορνταμι Πατμου|855 00|||||1
+Ιωαννα (ioanna)|h|2|21|Γροικος Πατμου|855 00|||||1
+Αδωνις (adonis)|h|2|19||855 00|||||1
+Αυστραλις (afstralis)|h|1|18|Σκαλα Πατμου|855 00|||||1
+Γροικος (grikos)|h|2|18||855 00|||||1
+Πετρα (petra Apts)|h|2|17|Γροικος Πατμου|855 00|||||1
+Αθηνα (athina)|h|2|16|Γροικος Πατμου|855 00|||||1
+Ασημενια Παραλια (silver Beach)|h|3|16|Γροικος Πατμου|855 00|||||1
+Ροδον (to Rodon)|h|2|16|Σκαλα Πατμου|855 00|||||1
+Δωριζα Μπαιη (doriza Bay)|h|2|15||855 00|||||1
+Η Απολαυσις (apolafsis)|h|2|15|Γροικος Πατμου|855 00|||||1
+Το Σπιτι Του Καπετανιου (captain's House)|h|2|14|Σκαλα Πατμου|855 00|||||1
+Βυζαντιον 2 (byzance Ii)|h|2|13|Σκαλα Πατμου|855 00|||||1
+Αλεξανδρος (alexandros)|h|2|12|Γροικος Πατμου|855 00|||||1
+Δελφινι (delfini)|h|2|12|Σκαλα Πατμου|855 00|||||1
+Μικρο Και Ομορφο (pico Bello)|h|2|12||855 00|||||1
+Πατμος Αϊ (patmos Eye)|h|3|12||85500|||||1
+Βυζαντιον (byzance I)|h|2|11|Σκαλα Πατμου|855 00|||||1
+Γαληνη (galini)|h|2|11|Σκαλα Πατμου|855 00|||||1
+Αρμυρα (armyra)|h|2|10||85500|||||1
+Βιλλα Ζαχαρω (villa Zacharo)|h|2|8|Σκαλα Πατμου|855 00|||||1
+Καμαρακια (kamarakia)|h|4|3|Αγ.φωτεινη-χωρα|855 00|||||1
+Hellenis|h||||||107|14j|o
+Patmos Aktis Suites & Spa|h||||||sx|18s|o
+Νίκος|h||||||t4|19l|o
+Villa Patmos Netia - Location Netia|ap||8|Σκάλα - Κάμπος|85500||103|14z|mo
+Villa Patmos Netia - Location Xoxlakas|ap||8|Xoxlakas, Skala|85500||xn|12i|mo
+Kalamoti|ap||||||v2|12g|mo
+Klavdia Traditional cottage house|ap||||||tu|155|mo
+Koulas House Patmos in Chora Center with Views|ap||||||u3|159|mo
+Manos House in Chora Patmos|ap||||||ud|162|mo
+Patmos house Leo & Mary|ap||||||ue|160|mo
+Penelope Mansion|ap||||||u5|15r|mo
+Philoxenia Patmos - Ενοικιαζόμενα Δωμάτια Χώρα Πάτμου|ap||||||u0|150|mo
+Sofouliou Luxury Villa Patmos|ap||||||u0|15q|mo
+Îakovos|ap||||||tu|15a|mo

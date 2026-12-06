@@ -1,0 +1,3 @@
+@gr_nikopole|0|0|gr|Νικόπολη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πανοραμα (panorama)|cp|2||Μονολιθι Πρεβεζας|481 00||||m|1

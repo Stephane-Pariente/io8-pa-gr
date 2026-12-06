@@ -1,0 +1,3 @@
+@gr_boulgaro|0|0|gr|Βουλγάρω
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Το Κτημα Της Μαριας (maria's Estate)|h|4|14|Κατοχωρι-βουλγαρω Χανιων|730 10|||||1

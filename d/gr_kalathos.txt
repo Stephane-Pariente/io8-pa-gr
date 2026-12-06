@@ -1,0 +1,18 @@
+@gr_kalathos|36.0|27.9|gr|Κάλαθος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αιθριον Παλλας (atrium Palace)|h|5|316|Παραλ.καλαθου Ροδου|851 02|||||1
+Αιθριον Αιγλης (atrium Prestige)|h|5|251|Λαχανια|851 09|||||1
+Καλλιγα (kaliga)|h|2|16||851 02|||||1
+Ηλιος Καλαθου (kalathos Sun)|h|1|13|Καλαθος Ροδου|851 02|||||1
+Atrium Palace Resort|h|5|||||z0|1aa|o
+Daniel|h||||||xg|18i|o
+Lindos Grand|h||||||ut|19q|o
+Lindos Royal|h|4|||||v4|1a1|o
+Lindos Village Resort and Spa|h||||||vj|19t|o
+Sea Harmony|h||||||xy|1a2|o
+TUI Blue Lindos Bay Resort & Spa|h||||||tv|1a8|o
+Villa Ellada|h|||Vlicha , Rhodes|||u0|18x|o
+Athoniki Villas|ap||||||yo|170|mo
+Hôtel (nom non renseigné)|h||||||uw|1a0|mo
+Villa Elite Kalathos|ap||||||yl|19n|mo
+Villa Kalathos|ap||||||yp|19l|mo

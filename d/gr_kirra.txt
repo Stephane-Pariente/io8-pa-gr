@@ -1,0 +1,3 @@
+@gr_kirra|0|0|gr|Κίρρα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αγιαννης (ayannis)|cp|2||Κιρρα Φωκιδος|332 00||||m|1

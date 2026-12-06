@@ -1,0 +1,4 @@
+@gr_psarades|0|0|gr|Ψαράδες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ψαραδες (psarades)|h|2|16|Ψαραδες Φλωρινας|530 77|||||1
+Φιλιππος (philippos)|h|3|4|Ψαραδες Φλωρινας|530 77|||||1

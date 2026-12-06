@@ -1,0 +1,75 @@
+@gr_kissamos|35.3|23.5|gr|Κίσσαμος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ηλιολουστος Κολπος (sunny Bay)|h|3|54|Καστελλι Κισσαμου|734 00|||||1
+Μωλος Μπεϊ (molos Bay)|h|4|45|Καστελλι Κισαμου|734 00|||||1
+Ελενα Μπητς (helena Beach)|h|3|40|Κισσαμος Χανιων|734 00|||||1
+Ερμης (hermes)|h|3|39|Κισσαμος Χανιων|734 00|||||1
+Μιρτιλος (mirtilos)|h|1|39||734 00|||||1
+Ακτη Αφροδιτη (aphrodite Beach)|h|2|38|Αγαμεμνονος 49|734 00|||||1
+Ναυτιλος Μπει (nautilus Bay)|h|3|29|Καστελλι Χανιων|734 00|||||1
+Πελη (peli)|h|2|29|Καστελι|734 00|||||1
+Σταυρουλα (stavroula)|h|2|28||734 00|||||1
+Ακτη Γαληνη (galini Beach)|h|1|25||734 00|||||1
+Δημητρα (dimitra)|h|1|24|Κολυμπαρι|730 06|||||1
+Δημητρης-χρυσαννη (dimitris-chryssani)|h|2|24||734 00|||||1
+Κισσαμος (kissamos)|h|2|24|Καστελλι Κισσαμου Χανιων|734 00|||||1
+Ακτη Χριστινα (christina Beach)|h|2|23||734 00|||||1
+Σερενε (serene)|h|4|23||73400|||||1
+Tella Thera|h||21||734 00||1kf|10d|o
+Ευτυχισμενος Κρυσταλλινος Κολπος (happy Crystal Bay)|h|3|19||73400|||||1
+Αιολος (aeolos)|h|2|16||730 06|||||1
+Σαλ Χοτελ Κισσαμος (sal Hotel Kissamos)|h|4|11||73400|||||1
+Καστρον (castle)|h|2|9|Γεωργιλαδακη 6|734 00|||||1
+Ακτη Μαρια (maria Beach)|h|2|8||734 00|||||1
+Στυλιανος Κισσαμος (stylianos Kissamos)|h||4|Ηρωων Πολυτεχνειου  86-88|73400|||||1
+Δελφινι (delfini)|h|2|3|Κισσαμος Χανιων|734 00|||||1
+Agora apartment|h|||Αννουσάκη 1|73400||1hy|17d|o
+Aphrodite Beach Hotel|h||||||1jk|14d|o
+Castell|h||||||1ib|16z|o
+Christina Beach Hotel|h||||||1ja|167|o
+Edgewater Studios Hotel|h||||||1j4|16b|o
+Eleftheria|h||||||1ix|1kf|o
+Elena Beach|h||||||1jr|147|o
+Espina AirB&B|mh|||Ηρώων Πολυτεχνείου 190|||1ig|15u|o
+European Mediterranean Youth Centre|ah||||||1m5|1pj|o
+Family Bikakis|h||||||1hz|17q|o
+Galini Beach|h||||73400||1ho|18i|o
+Gramvoussa Bay|h||||||1my|101|o
+Hostel Styianos Kissamos|ah|||Ηρώων Πολυτεχνείου 86-88|73400||1hu|17l|o
+Hotel Hermes|h||||||1jc|149|o
+Kallistefan|h||||||1i7|18j|o
+Kissamia Rooms|mh||||||1j1|16w|o
+Mandy|h||||||1j1|174|o
+Mediterranean Apartments & Studios|h||||||1ip|1dy|o
+Mesogios Beach Hotel|h||||||1j8|1ds|o
+Mirtilos Studios & Apartments|h||||||1ie|174|o
+Molos Bay|h||||||1jm|148|o
+Myloi|h||||||1j2|1j1|o
+NUSA retreat|h||||||1m0|114|o
+Nautilus Bay Hotel|h||||73400||1jg|15q|o
+Peli|h||||||1j8|14w|o
+Revekka B&B|mh|||Telonio Beach|||1iy|16z|o
+Stavroula Palace|h||||||1j6|16l|o
+Sunny Bay Hotel|h||||||1iz|193|o
+V & G Cozy Apartments|h||||||1kn|1od|o
+diamerisma|mh||||||1ip|149|o
+Αργώ|mh||||||1j4|16s|o
+Εργοστασιο|mh||||||1ih|16r|o
+Отель Леонидас|h||||||1k4|1k6|o
+Ammos appartment|ap||||||1iq|17j|mo
+Appartement Zefyros|ch||||||1ju|1ie|mo
+Appartement touristique (nom non renseigné)|ap||||||1jd|1s6|mo
+Appartement touristique (nom non renseigné)|ap||||||1is|178|mo
+Arodamos Aparts|ap||||||1jf|143|mo
+Beautiful Eleni|ch||||||1kk|1lh|mo
+Bee House|ap||||||1he|1ak|mo
+Cory Apartmen|ap||||||1gy|1ao|mo
+Drapania Beach Marinakis Apartments|ch||||||1jy|1ix|mo
+Efrilias Studios|ap||||||1ji|13z|mo
+Emmanouela's Apts|ap||||||1jf|14q|mo
+Margie's Apartments|ap||||73400||1is|178|mo
+Thalassa|ch||||||1kg|1kz|mo
+Vasso Apartmens 3|ap||||||1iy|1ao|mo
+Villa Veghera|ap|||Kissamos|73400||1ft|175|mo
+Xirouchakis farm|ch||||||1hi|14u|mo
+Zoe's Place|ap|||43|||1jg|14l|mo

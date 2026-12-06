@@ -1,0 +1,3 @@
+@gr_neosoikismos|0|0|gr|Νέος Οικισμός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κορεστεια (korestia)|h|1|4||520 55|||||1

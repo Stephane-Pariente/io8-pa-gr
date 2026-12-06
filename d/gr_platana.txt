@@ -1,0 +1,4 @@
+@gr_platana|0|0|gr|Πλατάνα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πανοραμα (panorama)|h|3|23||340 03|||||1
+Πελαγος Στουντιος (pelagos Studios)|h|3|15|Πλατανα Κυμης Ευβοιας|340 03|||||1

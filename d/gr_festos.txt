@@ -1,0 +1,15 @@
+@gr_festos|34.8|24.6|gr|Festos
+Matala Hostel|ah||24|Γορτύνης - Λιμένος Ματάλων|70200||1is|176|o
+Hotel Neos Matala|h||20||||1ip|171|o
+Armonia Hotel|h||||70400||1jq|18d|o
+Calypso|h||||||1ik|16u|o
+Dimitris Villa|h||||||1i8|17f|o
+Hotel Calypso|h||||||1il|17d|o
+Hotel Coral|h||||||1im|16w|o
+Hotel Fragiskos|h||||||1hu|164|o
+Matala Bay|h||||||1ia|16s|o
+Matala Valley Village|h||||||1ji|181|o
+Melissa|h||||||1jz|18l|o
+Orama|h||||||1hz|17m|o
+Paradise|h||||||1hz|17i|o
+Hôtel (nom non renseigné)|h||||||1ht|167|mo

@@ -1,0 +1,4 @@
+@gr_palaiakabala|0|0|gr|Παλαιά Καβάλα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πορτο Παληο (porto Palio)|h|3|30|Μ.μερκουρη 33|655 00|||||1
+Αμαλια (amalia)|h|3|22|Σεφερη 59|655 00|||||1

@@ -1,0 +1,8 @@
+@gr_amarunthos|0|0|gr|Αμάρυνθος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ευβοια Ριβιερα Ρεσορτ (evia Riviera Resort)|h|4|218|Αμαρυνθος Ευβοιας|340 06|||||1
+Στεφανια (stefania)|h|4|82|Αμαρυνθος Ευβοιας|340 06|||||1
+Πορτο Ευβοια (porto Evia)|h|2|33||340 06|||||1
+Αρτεμις (artemis)|h|2|22|Ελλησποντου 4|340 06|||||1
+Ηλιαχτιδες (iliaktides)|h|3|16|Ανδρ. Κυρηκου 1|340 06|||||1
+Το Κυμα (to Kyma)|h|3|14|Αμαρυνθος Ευβοιας|340 06|||||1

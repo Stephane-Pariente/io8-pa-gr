@@ -1,0 +1,11 @@
+@gr_palaiaepidauros|37.5|23.0|gr|Παλαιά Επίδαυρος
+Hotel Poseidon|h|3|9|Limani Palaia Epidavros|21059||12f|17u|o
+Akron|h||||||14n|16t|o
+Evgenia Studios|h||||||12t|17l|o
+Hotel Aigaio|h||||||12f|17n|o
+Hotel Aktis|h||||||127|17j|o
+Hotel Aura|h||||||1dv|160|o
+Hotel Christina|h||||||12a|17k|o
+Mike|h||||||12h|17x|o
+Verdelis Inn|h||||||122|17h|o
+Το Είδωλον|ap||||||11a|17x|mo

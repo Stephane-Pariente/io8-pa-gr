@@ -1,0 +1,4 @@
+@gr_riza|0|0|gr|Ριζά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακρογιαλι (acroyali)|cp|3|||481 00||||m|1
+Το Κοραλι (to Korali)|cp|2|||481 00||||m|1

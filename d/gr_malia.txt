@@ -1,0 +1,223 @@
+@gr_malia|35.0|25.3|gr|Μάλια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλεξαντερ Μπητς Χοτελ & Βιλατζ Ριζορτ (alexander Beach Hotel & Village Resort)|h|5|337|Μαλλια Ηρακλ.κρητης|700 07|||||1
+Μαλλια Μπητς (malia Beach)|h|4|278|Μαλλια|700 07|||||1
+Ακτη Κερνος (kernos Beach)|h|4|271|Μαλλια Ηρακλ.κρητης|700 07|||||1
+Ακτη Σειρηνων (sirens Beach)|h|4|252|Μαλλια-ηρακλειου|700 07|||||1
+Ικαρος Βιλατζ (ikaros Village)|h|5|251|Μαλλια Ηρακλειου|700 07|||||1
+Καρολινα Θαλασσα (carolina Mare)|h|4|240|Μαλλια Ηρακλειου|700 07|||||1
+Φαεα Κρεταν Μαλια (phaea Cretan Malia)|h|5|204|Μαλια Πεδιαδος Ηρακλειου|700 07|||||1
+Μεροπη (meropi)|h|4|201|Γραμματικακη|700 07|||||1
+Κολπος Μαλιων (malia Bay)|h|4|163|Μαλια Πεδ.ηρακλ.κρητης|700 07|||||1
+Χωριο Κονι (koni Village)|h|3|161|Μαλλια Ηρακλειου Κρητης|700 07|||||1
+Αριαδνη Μπητς (ariadni Beach)|h|4|127||700 07|||||1
+Κυκνος (kyknos)|h|4|121|Συνορο Μαλλιων Ηρακλειου|700 07|||||1
+Σαν Μπητς-ακτη Ηλιου (sun Beach)|h|5|113|Μαλλια Ηρακλ.κρητης|700 07|||||1
+Malia Holidays Hotel|h||106|Ματθαίου Ζαχαριάδη 4|70007||26s|18q|o
+Μαλλια Χολιντεις (malia Holidays)|h|3|106||700 07|||||1
+Θαλασσα Κακτος (cactus Mare)|h|4|90|Μαλλια Ηρακλειου|700 07|||||1
+Υψηλη Ακτη (high Beach)|h|5|86||700 07|||||1
+Αμμος Μπιτς (ammos Beach)|h|5|80||700 07|||||1
+Γιαννης-μανος (yiannis-manos)|h|1|77||700 07|||||1
+Ηλιος (ilios)|h|1|73||700 07|||||1
+Αναστασια (anastassia)|h|3|72|Μαλλια Ηρακλειου Κρητης|700 07|||||1
+Χωριο Σειρηνες (sirens Village)|h|4|67|Μαλλια Πεδιαδος Ηρακλειου Κρ.|700 07|||||1
+Ματεο – Ματηεο (matheo)|h|4|66|Σαββιδη 19|700 07|||||1
+Νεον (neon)|h|2|66|Μαλλια Ηρακλειου|700 07|||||1
+Τριτων (triton)|h|3|66|Μαλια Ηρακλειου|700 07|||||1
+Χρυσος Κολπος (golden Bay)|h|2|64||700 07|||||1
+Θεο Σταρ Μπητς (theo Star Beach)|h|2|62|Νικολαου Γραμματικακη|700 07|||||1
+Μαλια Δαιδαλος (malia Dedalos)|h|3|62|Μαλια Πεδ.ηρακλειου|700 07|||||1
+Δε Νοβεριαν Σινικ Κρητης 5* Χιλτοπ Βιλα Ριζορτ (the Noverian Scenic Crete 5* Hilltop Villa Resort)|h|5|60|Πεζουλα Μαλιων|700 07|||||1
+Παραλια Ακρογιαλι (akrogiali Beach)|h|3|57||70007|||||1
+Σολιμαρ Ρουμπι (solimar Ruby)|h|4|54|Μαλλια Ηρακλ.κρητης|700 07|||||1
+Ερμης (hermes)|h|2|53|Μαλλια Ηρακλειου|700 07|||||1
+Καλυψω (kalypso)|h|4|48|Μαλλια Ηρακλειου|700 07|||||1
+Διονυσος (dionyssos)|h|4|47|Μαλλια Ηρακλειου|700 07|||||1
+Μαρια Ρους (maria-rousse)|h|3|47||700 07|||||1
+Ακτη Αγγελο (aggelo Beach)|h|3|44|Αγιου Ιωαννου 1|700 07|||||1
+Σωκρατης (socrates)|h|1|43|Μαλια Κρητης|700 07|||||1
+Μιραζ (mirage)|h|1|41|Παροδος Δημοκρατιας|700 07|||||1
+Triton Garden|h||40||||283|1bt|o
+Στελιος (stelios)|h|1|39|Αλμυρολακος|700 07|||||1
+Κηπος Τριτων (triton Garden)|h|3|37|Μαλλια Ηρακλ.κρητης|700 07|||||1
+Νικοελεν (nicoelen)|h|3|37||700 07|||||1
+Αγλαια (aglaia)|h|1|36|Ελευθεριου Βενιζελου 20|700 07|||||1
+Μιστραλ (mistral)|h|2|36|Μαλλια Ηρακλειου|700 07|||||1
+Νικος (nikos)|h|1|36||700 14|||||1
+Παρθενης (parthenis)|h|2|36|Μαλια Ηρακλειου|700 07|||||1
+Φριξος (frixos)|h|2|36|Μαλλια Ηρακλειου|700 07|||||1
+Χωριο Φασις (fasis Village)|h|1|36|Αντ.μιχελογιαννακη 12|700 07|||||1
+Θαλασσα Μαλλιων (malia Mare)|h|2|34|Δημοκρατιας 10|700 07|||||1
+Κωστας (costas)|h|3|34|Μαλλια Ηρακλειου|700 07|||||1
+Αληθινα Μαλια (real Malia)|h|1|33|Λακα Μαλιων|700 07|||||1
+Αλκυονιδες (alkyonides)|h|3|32|Μαλλια Ηρακλειου|700 07|||||1
+Καστρο Μπητς (kastro Beach)|h|1|32|Δημοκρατιας|700 07|||||1
+Φριξος Αστερι (frixos Star)|h|1|32||700 07|||||1
+Δροσια Ιι (drossia Ii)|h|1|31|Μαλλια Ηρακλ.κρητης|700 07|||||1
+Εμεραλντ (emerald)|h|1|31|Ελευθεριου Βενιζελου 94|700 07|||||1
+Θαλασσα Κακτος 2 (cactus Mare 2)|h|4|31||700 07|||||1
+Μαλλιωτακης Μπητς (malliotakis Beach)|h|3|30||700 07|||||1
+Μπελλα Ελενα (bella Elena)|h|1|30|Ομηρου 30|700 07|||||1
+Οασις (oassis)|h|1|30|Δημοκρατιας 118|700 07|||||1
+Παρθενης Παραλια (parthenis Beach)|h|1|30|Μαλια Ηρακλειου|700 07|||||1
+Φιλοξενια (filoxenia)|h|3|30|Μαλια Ηρακλειου|700 07|||||1
+Στελα – Μαρια (stella-maria)|h|1|29|Μαλλια|700 07|||||1
+Πετρινο (stone Well)|h|1|28|Καπεταν Καζανη 6|700 07|||||1
+Αμβροσια (amvrossia)|h|2|27|Μαλλια Ηρακλειου|700 07|||||1
+Αρμονια (armonia)|h|1|27|Μαλλια Ηρακλειου Κρητης|700 07|||||1
+Νοτος (notos)|h|1|27|Μαλια Ηρακλειου|700 07|||||1
+Αργω (argo)|h|1|26|Μαλλια Ηρακλειου|700 07|||||1
+Δαναϊδες (danaides)|h|4|26|Δημοκρατιας 82|700 07|||||1
+Ανεμομυλος (windmill)|h|1|25|Μαλλια Ηρακλειου Κρητης|700 07|||||1
+Ηλιακτιδα (sunshine)|h|2|25|1821 3|700 07|||||1
+Εικοσι Τεσσερα-επτα (twenty Four - Seven)|h|1|24|Παυλου Μελα 4|700 07|||||1
+Βιλλα Μαλλια (villa Malia)|h|3|21|Μαλλια Ηρακλ. Κρητης|700 07|||||1
+Αρκαδι (arcadi)|h|1|20|Μαλλια Ηρακλ.κρητης|700 07|||||1
+Μινωα (minoa)|h|2|20|Λεωφ.δημοκρατιας 135|700 07|||||1
+Σεληνοφως (moonlight)|h|2|20|Νικολαου Γραμματικακη 329|700 07|||||1
+Σεργιανι (sergiani)|h|2|20||700 07|||||1
+Ανεση (anesea)|h|4|19|Μαλλια Πεδιαδ.ηρακλειου|700 07|||||1
+Δροσια Ι (drossia)|h|1|19|Δημοκρατιας 121|700 07|||||1
+Εφη (efi)|h|2|19|Μαλλια Ηρακλειου|700 07|||||1
+Νηρηιδες (niriides)|h|3|19||700 07|||||1
+Πασιφαη (passiphae)|h|2|19||700 07|||||1
+Σολ-ηλιος (sol)|h|2|19||700 07|||||1
+Θεονη (theoni)|h|1|18|Μαλλια Ηρακλειου|700 07|||||1
+Κολπος Μαλλιων Ιι (malia Bay Ii)|h|1|18|Μαλια|70007|||||1
+Αλτις (altis)|h|2|17|Μαλλια Ηρακλειου|700 07|||||1
+Μιλα Μαλια Στουντιος Χοτελ (mila Malia Studios Hotel)|h|2|15|Μαλλια Ηρακλειου Κρητης|700 07|||||1
+Μινωικος Ηλιος (minoa Sun)|h|2|11|Δημοκρατιας|700 07|||||1
+Γιαννης-μαρια (ghiannis-maria)|h|2|10|Ελ.βενιζελου 53|700 07|||||1
+Ιβισκος (ibiscus)|h|1|9|Μαλλια Ηρακλειου|700 07|||||1
+Bella Elena|h||3||||261|19n|o
+AMMOS Beach Hotel|h|5|||||29d|18d|o
+Akrogiali Beach Hotel|h||||||28z|173|o
+Alexandros|h||||||2cw|1ng|o
+Allsun Malia Beach|h||||||29b|188|o
+Ambrosia|h||||||28h|16r|o
+Anesea Hotel|h||||||28d|15s|o
+Angela Suites Boutique Hotel|h||||||2d5|1qh|o
+Anixi Apartments|h||||||2dk|1nk|o
+Arkadi Hotel|h|||Δημοκρατίας 18|70007||274|197|o
+Armonia|h|||Eleftheriou Venizelou|70007||282|15f|o
+Avdou Collection|h||||||1rc|104|o
+Bella Vista|h|||Σισσι|||2be|1kx|o
+Carolina Mare|h|4|||||29w|1dy|o
+Castello Boutiqe Resort & Spa|h||||||2do|1q1|o
+Castello Boutique Suites|h||||||2dt|1pt|o
+Castello Village|h||||||2du|1py|o
+Cloud 9|h||||||288|18x|o
+Country Hotel Velani|h||||||1ol|xq|o
+Cretan Malia Park|h||||||29m|1dc|o
+Dictamus Homes|h||||||19w|151|o
+Dimamiel|h||||||28h|16x|o
+Drossia Palms Studios|mh||||||28u|18h|o
+Family Tavern Dionyssos|mh||||||18a|180|o
+Fanouraki|h||||||265|194|o
+Frixos Hotel|h||||||279|182|o
+Frossini Apartments|mh||||||2cy|1px|o
+Gallini Hotel|h||||||28n|194|o
+Golden Sun|h|3|||||27c|1a6|o
+Grecotel Meli Palace|h||||||2ax|1jg|o
+Hermes|h||||||26s|181|o
+High Beach|h||||||29d|18w|o
+High Beach White|h||||||29g|18n|o
+Hotel Altis|h||||||28g|180|o
+Hotel Malia Bay|h||||||29w|1ea|o
+Hotel Maliatim|h|||Fr. Tsagaraki 11|70007||26g|18d|o
+Hotel Palm Bay|h|3|||||2df|1op|o
+Ibiscus|h||||||26x|17x|o
+Icandy sol|h|||Οδυσσέα Ελύτη 2|70007||278|18p|o
+Ikaros Beach Luxury Resort & SPA|h||||||28x|15d|o
+Kalimera Kriti|h|4|||||2ei|1sl|o
+Kalypso|h||||||28e|15k|o
+Kernos Beach|h||||||28t|168|o
+Maila Mare|h|||Δημοκρατίας 10|70007||270|197|o
+Malia Central|h|3||Ζαχαριάδη Μάτθ. 79|||27m|18s|o
+Malia Energy by Estia|h|||Ζαχαριάδη Μάτθ.|||276|18u|o
+Malia Odyssey|h||||||28x|18l|o
+Malibu Resort|h||||||277|18z|o
+Manolis Apartments|h||||||281|16e|o
+Maria|h||||||1an|1f6|o
+Marigianna|h||||||2d0|1oh|o
+Maritimo Beach Hotel|h||||||2dj|1o7|o
+Matheo|h||||||26q|16f|o
+Meramaglia|h||||||267|18l|o
+Merapi|h||||||28j|17i|o
+Minoa Anex|h||||||28o|18h|o
+Nikos|h|2|||||28e|1d5|o
+Nisos Beach Suites|mh||||||29d|18j|o
+Notos Heights Hotel and Suites|h|||Παύλου Μελά|70007||25s|1an|o
+Palm Bay Beach|h||||||2d7|1oo|o
+Paradise|h||||||28e|154|o
+Parthenis Palace Hotel|h||||||285|16z|o
+Pasiphae Hotel|h|||Δημοκρατίας 50|70007||27f|197|o
+Pearl Beach Road City Hotel Malia|h|||Δημοκρατίας 66|70007||27m|193|o
+Philoxenia Hotel Malia|h||||||28r|192|o
+Pleasure Beach|h||||||298|18m|o
+Porto Sisi Hotel Apartments|h||||||2dr|1pg|o
+Pyrgos Beach|h||||||29m|1aa|o
+Radisson Blu Luxury Milatos Beach Resort|h||||||2h5|1xp|o
+Sarpidon|h||||||26c|19p|o
+Sentido Vasia Resort & Spa|h||||||2d9|1nz|o
+Sirens Beach & Village|h|4||Εμμανουήλ Τσαγκαράκη|70007||29a|195|o
+Sissi Bay|h||||||2do|1qc|o
+Sissi Mare|h||||||2dr|1pj|o
+Socrates Hotel|h|||Αρσινόης|||286|174|o
+Solimar Ruby Hotel|h||||||27j|19i|o
+Stelios Gardens|h|3||Αρμυρόλακου|70007||291|18y|o
+Stella Maria|h|||Εμμανουήλ Τσαγκαράκη|70007||28s|19d|o
+SunSet|h||||||28c|168|o
+Sunshine Boutique|h||||||27a|19n|o
+Theo Star|h||||||294|17c|o
+Triton Hotel|h||||||28j|188|o
+Vasia Island|h||||||2d5|1nj|o
+Vasia Village|h||||||2cx|1n6|o
+Vasilikata|mh||||||1cp|1kh|o
+Villa Malia|h||||||28i|156|o
+Villa Mare Monte|h||||||26e|164|o
+Villa Vista apartments & Studios|mh|||milatos beach|72400||2gp|220|o
+Yiannis Manos|h||||||28v|1b7|o
+Zygos|h||||||2cz|1nu|o
+eltina|h||||||278|17i|o
+Όασης village|h||||||25t|192|o
+Δαίδαλος|h|||Οδυσσέα Ελύτη|70007||27h|18e|o
+Διόνυσος|h|||Δημοκρατίας 74|70007||28d|18w|o
+Amara|ap||||||28f|168|mo
+Angela Studios Apartments|ap||||||2d9|1qi|mo
+Anna Maria|ap||||700 07||26c|19y|mo
+Apollo Apartments|ap||||||29k|1al|mo
+Appartement touristique (nom non renseigné)|ap||||||279|173|mo
+Appartement touristique (nom non renseigné)|ap||||||28t|17e|mo
+Appartement touristique (nom non renseigné)|ap||||||296|19w|mo
+Argo Studios|ap||||||26v|185|mo
+Argoulias|ap||||||1jn|1gl|mo
+Blue Sky Apartments|ap|||Δημοκρατίας|70007||286|18r|mo
+Danelis|ap||||||27j|19y|mo
+Despina Apartments|ap||||||28l|18y|mo
+Dimitris|ap||||||25l|1as|mo
+Golden Bay|ap||||||28i|185|mo
+Hermagio|ch||||||292|1am|mo
+Hôtel (nom non renseigné)|h||||||28l|155|mo
+Icons Sea Of Crete|ap||||||24k|1am|mo
+Kastro Beach Apartments|ap|||Δημοκρατίας|70007||295|18f|mo
+Limnakaros naturally|ch||||||13r|1eh|mo
+Maison Kronio|ap||||||1h0|1hz|mo
+Marianna|ap|||Μάχης Κρήτης 37|70007||284|1au|mo
+Mason Homes|ch||||||26b|19k|mo
+Melissa|ap||||||26b|18d|mo
+Nuovo|ap||||||28b|18s|mo
+One Suite|ap|||Δημοκρατίας|70007||298|18d|mo
+Paradise Retreat|ch||||||24z|1b5|mo
+Princess|ap|||Οδυσσέα Ελύτη|70007||27e|18m|mo
+Semiramis|ap|||Δημοκρατίας 76|70007||28g|18u|mo
+Stelios|ap||||||264|19c|mo
+Stonewell|ap|||Εμμανουήλ Τσαγκαράκη|70007||28t|197|mo
+Studio Δήμα|ap|||Ταξιαρχών|70007||26k|18x|mo
+Sun Shine Garden|ap||||||28l|16y|mo
+Vergina studios & apts|ap||||||28k|18x|mo
+Villa Sonia|ap||||||28e|15q|mo
+Villa Sun Kiss|ap||||||28g|16z|mo
+Violet|ap||||||29e|1du|mo
+akrogiali garden|ap||||||28i|171|mo

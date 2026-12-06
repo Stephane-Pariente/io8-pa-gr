@@ -1,0 +1,3 @@
+@gr_anokourouni|0|0|gr|Άνω Κουρούνι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Εφη (ephi)|h|2|9|Ανω Κουρουνι Ευβοιας|340 16|||||1

@@ -1,0 +1,118 @@
+@gr_kamari|36.2|25.3|gr|Καμάρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ετζιαν Πλαζα (aegean Plaza)|h|4|106|Καμαρι Θηρας|847 00|||||1
+Ραντισσον Μπλου Ζαφφρον Ρηζορτ Σαντορινη (radisson Blu Zaffron Resort Santorini)|h|5|103|Απολλωνος & Μακεδονιας|84700|||||1
+Βενους-αφροδιτη (venus)|h|4|96|Καμαρι Θηρας|847 00|||||1
+Σαντμπλου (sandblu)|h|5|71|Καμαρι|84700|||||1
+Πολυδευκης (polydefkis)|h|4|68||84700|||||1
+Ακτη Καμαρι (kamari Beach)|h|3|62|Καμαρι Θηρας|847 00|||||1
+Σαντορινη Καστελλι Ρηζορτ (santorini Kastelli Resort)|h|5|60|Καμαρι Θηρας|847 00|||||1
+Αλεξανδρα (alexandra)|h|2|57||847 00|||||1
+Rose Bay|h||55||||1e9|1fm|o
+Γαλαζια Κυματα (blue Waves)|h|2|49|Καμαρι|847 00|||||1
+Βασιλικος Κολπος (royal Bay)|h|4|48||85301|||||1
+Λεβαντε (levante)|h|2|48|Καμαρι Θηρας|847 00|||||1
+Ριβαρι Σαντορινη (rivari Santorini)|h|3|48|Καμαρι Σαντορινης|847 00|||||1
+Στρογγυλη (strogili)|h|4|48|Καμαρι Θηρας|847 00|||||1
+Επαυλις (epavlis)|h|2|45|Καμαρι Θηρας|847 00|||||1
+Θαλασσα Λαμερ Σαντορινης (la Mer Santorini)|h|5|45|Καμαρι Σαντορινης|847 00|||||1
+Ερμης (hermes)|h|4|44|Καμαρι Θηρας|847 00|||||1
+Ζεφυρος (zephyros)|h|3|44|Καμαρι Θηρας|847 00|||||1
+Αντινεα (antinea)|h|4|41|Καμαρι Θηρας|847 00|||||1
+Πικροδαφνη (rose-bay)|h|4|41|Καμαρι Θηρας|847 00|||||1
+Μαρ Και Μαρ Στεμμα (mar And Mar Crown)|h|4|40|Καμαρι Θηρας|847 00|||||1
+Μπελλονια Βιλλας (bellonia Villas)|h|4|40|Καμαρι Θηρας|847 00|||||1
+Ακτη Αρτεμις (artemis Beach)|h|2|38|Καμαρι Θηρας|847 00|||||1
+Ακτη Ρουσσος (roussos Beach Hotel)|h|3|38|Καμαρι Θηρας|847 00|||||1
+Ηλιαχτιδα (sunshine)|h|3|35|Καμαρι Σαντορινης|847 00|||||1
+Γαλαζια Θαλασσα (blue Sea)|h|2|34|Καμαρι Θηρας|847 00|||||1
+Ποσειδων (poseidon)|h|2|34|Καμαρι Θηρας|847 00|||||1
+Ακτη Κοκκαλακη (kokalakis Beach)|h|2|33||853 01|||||1
+Καβο Μπιανκο (cavo Bianco)|h|5|33|Καμαρι Θηρας|847 00|||||1
+Τερα Μπλου (terra Blue)|h|2|33|Καμαρι Θηρας|847 00|||||1
+Βατος (vatos)|h|2|32|Καμαρι Θηρας|847 00|||||1
+Δεντρο Της Θαλασσας (tamarix Del Mar Suites)|h|5|32|Καμαρι Θηρας|847 00|||||1
+Μαυρη Αμμος (black Sand)|h|2|31||84700|||||1
+Μοχιτερο (mohitero)|h|3|31|Αχιλλεως|847 00|||||1
+Ανδρεας (andreas)|h|3|30|Καμαρι Θηρας|847 00|||||1
+Αρμονια (armonia)|h|3|30|Καμαρι Θηρας|847 00|||||1
+Σεληνη (selini)|h|3|30||847 00|||||1
+Εικοσι Οχτω (twenty Eight)|h|3|29|Καμαρι Θηρας|847 00|||||1
+Νικολινα 1 (nikolina I)|h|1|29|Καμαρι Θηρας|847 00|||||1
+Αλισαχνη Παραλια (alesahne Beach)|h|2|28|Καμαρι Θηρας|847 00|||||1
+Επαυλις Μινωα (epavlis Minoa)|h|3|28|Καμαρι Θηρας|847 00|||||1
+Γλαρος (glaros)|h|3|26|Καμαρι Θηρας|847 00|||||1
+Ματινα (matina)|h|3|26|Καμαρι Θηρας|847 00|||||1
+Σαντελλινη (santellini)|h|3|26||847 00|||||1
+Σαντορινη Κρισταλ Μπλου (santorini Crystal Blue)|h|4|24|Καμαρι Θηρας|847 00|||||1
+Μακρης (makris)|h|3|23|Καμαρι Θηρας|847 00|||||1
+Πρεκα Μαρια (prekamaria)|h|1|23|Καμαρι Θηρας|847 00|||||1
+Αριων Μπεϊ (arion Bay)|h|3|22||84700|||||1
+Βοκα Χοτελ & Σουιτς (voca Hotel & Suites)|h|4|22||84700|||||1
+Καζα Βιταε (casa Vitae)|h|5|22||846 00|||||1
+Σανφλαουερ (sunflower)|h|3|22|Καμαρι Θηρας|847 00|||||1
+Σιγαλας 1 (sigalas 1)|h|3|22|Καμαρι Θηρας|847 00|||||1
+Δελφινια (delfinia)|h|3|21|Καμαρι Θηρας|847 00|||||1
+Καρυδης (karydis)|h|3|21||847 00|||||1
+Σιγαλας (sigalas)|h|3|21|Καμαρι Θηρας|847 00|||||1
+Ακης (akis)|h|2|20|Καμαρι Θηρας|847 00|||||1
+Αλκυων (alcyon)|h|3|20|Καμαρι Θηρας|847 00|||||1
+Ανασσα (anassa)|h|4|20|Καμαρι Θηρας|847 00|||||1
+Δαφνοκηπος (rose Bay Garden)|h|4|20|Καμαρι|841 00|||||1
+Διοσκουροι (dioskouri)|h|3|20||847 00|||||1
+Σεηλ Ιν Σαντορινη (sail Inn Santorini)|h|2|20|Καμαρι Θηρας|847 00|||||1
+Σελλαδα (sellada)|h|3|20|Καμαρι Θηρας|847 00|||||1
+Αμαρα Σουιτες Σαντορινη (amara Suites Santorini)|h|3|19||84700|||||1
+Αρετη (areti)|h|3|19|Καμαρι Σαντορινης|847 00|||||1
+Μον Σινιορ (mon Signor)|h|5|18||84700|||||1
+Εστια (estia)|h|3|17|Καμαρι Θηρας|847 00|||||1
+Καλοκαιρινο Ονειρο (summer Dream)|h|3|17||847 00|||||1
+Χοραϊζον Ριζορτ Σαντορινη (horizon Resort Santorini)|h|3|17||84700|||||1
+Παραλιακο Β. Αννα (beach B. Ann)|h|1|16|Καμαρι Θηρας|847 00|||||1
+Ζευς (zeus)|h|2|15|Καμαρι Θηρας|847 00|||||1
+Αιγαιοπελαγιτικη Θεα (aegean View)|h|4|14|Καμαρι Θηρας|847 00|||||1
+Βιβα Νοβε (viva Nove)|h|4|14||84700|||||1
+Κοραλι (korali)|h|3|14|Καμαρι Θηρας|847 00|||||1
+Απολαυση Διακοπων (enjoy Holidays)|h|3|11|Καμαρι Θηρας|846 00|||||1
+Σαντορινη Καστελι Λαξαρι Σουιτες (santorini Kasteli Luxury Suites)|h|3|10||84700|||||1
+Akis|h||||||1bs|1e7|o
+Alesahne Beach|h||||||1ce|1ez|o
+Alia Hotel|h||||||1e1|1dv|o
+Antinea Suites & Spa|h|4|||||1bm|1d8|o
+Areti Hotel|h|3|||84700||1en|1ei|o
+Beach Boutique|h||||||1dn|1fq|o
+Bellonias Villas|h||||||1c6|1ew|o
+Blue Waves|h||||||1bm|1e8|o
+Castro|h|||Αχιλλέως|84700||1du|1dg|o
+Enjoy Villas|h||||||1cl|1f5|o
+Epavlis|h||||||1ba|1dl|o
+Felicity Villas|h||||||1cr|1ea|o
+Hermes|h|4|||||1e7|1ex|o
+Hipocampus|h|||Main Street|84700||1d0|1f8|o
+Hotel Armonia|h||||84700||1dl|1ff|o
+Imperial Med|h||||||1i1|1f7|o
+Kamari Beach|h||||||1c3|1er|o
+La Mer Deluxe Hotel & Spa.|h|5|||||1du|1fm|o
+Levante Beach Hotel|h||||847 00||1d8|1fi|o
+Makarios Hotel|h||||||1f5|1et|o
+Matina|h|||P.O. Box 5213 Kamari Strand|84700||1c4|1dv|o
+Mediterranean Beach|h||||||1ji|1fr|o
+Mediterranean Royal|h||||||1jj|1ex|o
+Nissia Apartments|h||||||1dl|1fp|o
+Poseidon Beach Hotel|h||||||1by|1en|o
+Radisson Blu Zaffron Resort Santorini|h|||Απολλονος|||1dj|1f7|o
+Rk Beach|h||||||1c9|1eu|o
+Studios Marios|h||||||1bk|1e8|o
+Sunflower Santorini|h||||||1cp|1dv|o
+Sunshine|h||||||1bx|1el|o
+Terra Blue Hotel|h||||||1bm|1dd|o
+Thalassa Seaside Resort|h|||Thera|||1f2|1fo|o
+Villa Adrali|mh||||||1b1|1dx|o
+Zephyros|h||||||1cp|1e2|o
+elmarel villas|h||||||1dk|1fp|o
+Μανρη Αμμος|h||||||1ca|1ej|o
+Hôtel (nom non renseigné)|h||||||1bj|1ee|mo
+Hôtel (nom non renseigné)|h||||||1dw|1ft|mo
+Hôtel (nom non renseigné)|h||||||1c4|1em|mo
+Kamari Dome|ap||||||1dh|1du|mo
+Marilia's|ap||||||1di|1du|mo

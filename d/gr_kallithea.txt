@@ -1,0 +1,167 @@
+@gr_kallithea|36.2|23.3|gr|Καλλιθέα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+lti Amada Colossos Resort|h|4|699||||19s|11y5|o
+Ακτη Παλληνη (pallini Beach)|h|4|485|Καλλιθεα Χαλκιδικης|630 77|||||1
+Αιγαιον Μελαθρον (aegean Melathron)|h|5|255|Καλλιθεα Χαλκιδικης|630 77|||||1
+Μεσογειος Χωριο (mediterranean Village)|h|5|176|Παραλια Καλλιθεας Ν. Πιεριας|601 00|||||1
+Hilton Garden Inn Athens Syggrou Avenue|h||129|Ανδρέα Συγγρού 234|17672||dim|35r|o
+Χιλτον Γκαρντεν Ιν Αθενς Συγγρου Αβενιου (hilton Garden Inn Athens Syggroy Avenue)|h|4|129|Λ. Συγγρου  234|17672|||||1
+Αμμων Ζευς (ammon Zeus)|h|5|126|Καλλιθεα Χαλκιδικης|630 77|||||1
+Αθενς Αβενιου (athens Avenue)|h|4|94|Λεωφορος Συγγρου 182|176 71|||||1
+Αθινιουμ Γκραντ (athenaeum Grand)|h|4|92|Λεωφ.συγγρου 142|176 72|||||1
+Λακομπα (lacoba)|h|2|84|Ταγματαρχου Πλεσσα 23-25|176 74|||||1
+Λι Λα Λο (li La Lo)|h|2|62||601 00|||||1
+Ατλαντικ (atlantic)|h|2|49|Πεισιστρατου 99|176 75|||||1
+The Convo Athens Riviera|h||45|Leoforas Eleftherio Venizelio 336|176 75||dgb|2yx|o
+Δε Κονβο 336 (the Convo 336)|h|2|45|Ελ.βενιζελου 336|176 75|||||1
+Κοσμοπολιταν (cosmopolitan)|h|4|39|Παραλια Καλλιθεας Ν. Πιεριας|601 00|||||1
+Αλκυων (alkyone)|h|3|34|Λεωφόρου Στρατού 2|601 00|||||1
+Το Σπιτι Των Αδελφων (to Spiti Ton Adelfon)|h|1|32||630 77|||||1
+Μαργαριτα (margarita)|h|4|30|Καλλιθεα Χαλκιδικης|630 77|||||1
+Αννα-μπιλλ (anna-bill)|h|1|27||630 77|||||1
+Hotel Oceanis *|h||25|Ellispontou 9|63077||tvw|155|o
+Ωκεανις (oceanis)|h|1|25|Καλλιθεα Κασσανδρας Χαλκιδικης|630 77|||||1
+Αφροδιτη (afroditi)|h|1|24||601 00|||||1
+Αδωνις (adonis)|h|1|23||630 77|||||1
+Ελισσαβετ (elissavet)|h|2|23|Φιλιππου 15|630 77|||||1
+Επαυλις Ελευθεριαδη (epavlis Eleftheriadi)|h|1|23|Παραλια Καλλιθεας Πιεριας|601 00|||||1
+Κολπος Μαγια (maya Bay)|h|2|23|Καλλιθεα Χαλκιδικης|630 77|||||1
+Πρωταγωνιστης (principal)|h|3|23||601 00|||||1
+Καλυψω (calypso)|h|1|21||601 00|||||1
+Τζων – Ευη (john-eve)|h|1|21|Παλαιά Ε.Ο. Κορίνθου Πατρών 42, Κάτω Διμηνιό, Kiato 202 00|601 00|||||1
+Παρης (paris)|h|2|20||60100|||||1
+Δελφινι (delfini)|h|2|19|Καλλιθεα Κασανδρας|630 77|||||1
+Μελισσα (melissa)|h|1|19|Αριστοτελη 4 - Ταχ.θυριδα 59|630 77|||||1
+Ρεα (rea)|h|1|19|Ταχ.θυριδα 14|601 00|||||1
+Κωστης (kostis)|h|1|18|Αγιου Νικολαου 14|601 00|||||1
+Καστελι (kasteli)|h|1|17||630 77|||||1
+Οασις (oassis)|h|1|15|Λεωφόρος Μακεδονίας, Παραλία Κατερίνης|601 00|||||1
+Μιστραλ (mistral)|h|1|13||630 77|||||1
+Πελοτον (peloton)|h|3|13||60150|||||1
+Αγνη (agni)|h|1|12|Καλλιθεα Χαλκιδικης|630 77|||||1
+Τορωναιον (toroneon)|h|1|11||630 77|||||1
+Χρυσος Ηλιος (golden Sun)|h|1|11||630 77|||||1
+Καλντερα (kaldera)|h|1|10||630 77|||||1
+Giorgio Apartments|h||5|Nikis 3|63077||twg|13y|o
+Achtis|h||||||u2u|11x|o
+Achtis|h||||||u26|11n|o
+Adonis *|h||||||txl|14f|o
+Aegean Blue Studios|h||||||u22|12r|o
+Afitis|h|4|||||u35|12u|o
+Agnanti Studios|h||||||u1l|11n|o
+Alkionis Studios|h||||||tx1|14f|o
+Aloni Rooms|mh||||||u2b|129|o
+Amada Colossos Resort|h||||||19s|11y8|o
+Ammon Zeus ****|h||||||twp|15m|o
+Anker|h|4|||||1g4|122t|o
+Apartments Eytyxia|h||||||tvq|13x|o
+Aphrodite Studios|h||||||txq|145|o
+Athenaeum|h|||Ανδρέα Συγγρού|||dkj|38a|o
+Athenian Montaza|h|||Ανδρέα Συγγρού 156|||dkb|37z|o
+Athens Avenue Hotel|h|4||Ανδρέα Συγγρού 182|17671||dju|37c|o
+Atlantic Hotel|h|||Πεισιστράτου 99|||dge|2yp|o
+Atlantis|h||||||tw5|14n|o
+Big Blue Studios|h||||||tx1|14s|o
+Blue & Green Villa|h||||||1jv|11xb|o
+Blue Bay Hotel ****|h||||||u0v|131|o
+Blue Sea Beach Resort|h|4|||||17f|11w1|o
+Blue Star|h||||||17l|11vo|o
+Brother's House|h||||||tx2|145|o
+Calypso|h|4|||||16o|11vg|o
+Calypso Palace|h|4|||||16q|11v2|o
+Casa Afytos|mh||||||u21|125|o
+Casa Mameli|mh|||Amaranton 3|63077||twq|13v|o
+Chris Studios|mh|||Ελλήσποντου 11|63077||tvu|154|o
+Daniel's Studios|h||||||tzo|12m|o
+Delfini **|h||||||txl|154|o
+Dessole Olympos Beach Resort|h||||||17x|11wi|o
+Domes Apartments|h||||||twv|13p|o
+Drenos Rooms|h||||||twy|14v|o
+Eden Hotel|h||||||u2z|11m|o
+Elia Apartments|h||||||u2k|12i|o
+Elies 33 Bio Retreat Hotel|h||||||u7c|yt|o
+Elizabeth Hotel **|h||||||twt|14r|o
+Epsilon Ammades Apartments|h|||Leoforos Kallitheas|85100||17t|11w4|o
+Erato Apartments|h||||||twh|14v|o
+Erifili|h||||||tw5|13e|o
+Esperides Beach|h||||||18n|11wx|o
+Esperides Beach Family Resort|h||||||18n|11wu|o
+Esperos Mare|h||||||196|11xh|o
+Esperos Palace|h|4|||||18z|11x8|o
+Esperos Village|h|5|||||18s|11w1|o
+Evripidis Hotel *|h||||||ty5|148|o
+Filoxenia Studios|h||||||u2q|11d|o
+Grecotel Rhodos Royal|h||||||18b|11wb|o
+Horizon Studios|mh||||||u2a|12d|o
+Hotel Agni|h||||||twh|14m|o
+Hotel Belvedere|h||||||tvk|15l|o
+Hotel Division|h|||Λυκούργου 248|||din|306|o
+Hotel Lacoba|h|||Ταγματάρχου Πλέσσα 19-25|17674||dgb|329|o
+Hotel Roza|h|||Αιγέως 56|||dh1|2ys|o
+Hotel Zeus *|h||||||u29|12f|o
+House Georgia|h||||||twv|14e|o
+House Meli|h||||||tx3|147|o
+Iades suites|h||||||u2t|11t|o
+Kalithea Horizon Royal|h|4|||||1ft|1252|o
+Kalithea Hotels Elite & Suite|h||||||1ge|1242|o
+Kallithea Mare Palace|h|4|||||1fw|124f|o
+Katsaneiko|h||||||u2x|12g|o
+Kondilenias House|h||||||txk|148|o
+Kresten Palace|h|4|||||1h3|122s|o
+Kresten Royal|h|5|||||1h5|123q|o
+Lagaria Hotel|h||||||u1x|120|o
+Limna Beach|h||||||u40|123|o
+Madre|mh||||||twl|14o|o
+Maltepe|h||||63077||tvo|14b|o
+Maria|h||||||txb|140|o
+Medousa Hotel|h|2||Ευριπίδου 4|17674||dft|323|o
+Melis Apartments|mh||||||tx8|148|o
+Milos Apartments|h||||||u3k|119|o
+Nikos Apartments|h||||||u2r|11l|o
+Nostos Hotel|h||||||tyd|142|o
+Orchidea|h||||||twq|14c|o
+Oscar Hotel *|h||||||twf|13z|o
+Palatino|h||||||u56|107|o
+Panorama|h||||||txd|13z|o
+Pegasos|h|4|||||171|11vp|o
+Petrino Suites|h||||||u5e|z3|o
+Phaethon Apartments and Studios|h||||||tw8|14l|o
+Phillis Maisonettes|h||||||tvm|15h|o
+Rappos Studios Dimitra|h||||||tw0|15a|o
+Rhodos Royal|h|4|||||189|11wl|o
+Rigas Hotel ***|h||||||u3t|11k|o
+Sakis House|h||||||u3g|11r|o
+Sante|h||||||tw8|14g|o
+Sivilla Hotel|h||||||u3h|10x|o
+Sivilla boutique|h||||||u2t|11k|o
+Stamos Hotel|h||||||u38|11x|o
+Stone Mansion|h||||||u2x|12g|o
+Stratos Hotel ***|h||||||u32|11c|o
+Studio NASTASIA|h||||||u1o|11r|o
+Studios Afitos|h||||||u36|12q|o
+Sunway|h||||||twp|139|o
+Toroneon Studios *|h||||||tw3|15d|o
+Tzogalis Apartments 1|h||||||twt|14j|o
+Tzogalis Apartments 2|h||||||twu|14h|o
+Venia Apartments|ah||||||u2h|117|o
+Villa Magda|h||||||u6v|yr|o
+Villa Maro Apartments|ah||||||u3b|10r|o
+Ξενοδοχειο Αριστοτελης Αθυτου|h||||||u8k|xn|o
+Ξενοδοχειο Αχτης|h||||||u1e|11x|o
+Ξενοδοχειο Γιαννης Φωτεινη|h||||||u24|11h|o
+Πέτρινο|h||||||u3m|10c|o
+Athens Stay|ap||||||dj1|32u|mo
+Bello Blu Luxury Villa|ap||||||1l2|11xc|mo
+Chalet (nom non renseigné)|ch||||||18a|11wo|mo
+Drakos Estate - Luxury Pool Villas|ap||||||1l3|11w4|mo
+Eleon Suits and Apartments|ap||||||u28|12b|mo
+Emmenidis|ap||||||twl|14z|mo
+Hôtel (nom non renseigné)|h||||||u32|12e|mo
+Ivy Kalithea Apartment|ap||||||1g9|122c|mo
+Kallithea Residence|ap||||||1ec|123g|mo
+La Mirage|ap||||||u9h|wp|mo
+Louis Luxury Villa|ap||||||1gj|1230|mo
+Maison d'hôtes (nom non renseigné)|mh||||||u2q|11z|mo
+Nest Apartments|ap||||||dja|365|mo
+Penny's ikia|ap||||||twk|14x|mo
+The Convo|ap|||Ανδρέα Συγγρού 212|||dj2|36d|mo

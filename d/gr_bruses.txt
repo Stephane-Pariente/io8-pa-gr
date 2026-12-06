@@ -1,0 +1,3 @@
+@gr_bruses|0|0|gr|Βρύσες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Νιμα (nima)|h|4|24||73007|||||1

@@ -1,0 +1,67 @@
+@gr_paleochora|35.1|23.4|gr|Paleochora
+Hotel Lybian Princess|h|4|34||||113|26v|o
+Studio George|h||13||||10q|26g|o
+Hotell Lissos|h||10||||10y|26r|o
+Polydoros|h||7||||10a|268|o
+Alfa Hotel|h||||||1bt|2hf|o
+Ammos Paleochora Hotel|h||||||10o|25r|o
+Anatoli|mh||||||112|277|o
+Anchris Apartments|h||||||10m|25x|o
+Anma & Athinais|h||||||yw|25p|o
+Aris Hotel|h||||||z0|268|o
+Artemis Studios|mh||||||zd|26h|o
+Auntie's Apts|mh||||||122|26x|o
+Blue Horizon|mh||||||105|25x|o
+Blue Sky|mh||||||10e|26a|o
+Christina|mh||||||zn|26k|o
+Christos|mh||||||10u|275|o
+Elafonisi Resort Artemis|mh||||||1d5|14i|o
+Elafonisi Resort Athina|mh||||||1cz|14a|o
+Elafonisi Resort Elafos|mh||||||1d2|14o|o
+Elafonisi Village|mh|||Elafonisi 73400|||1cu|149|o
+Elisabeth Apartements|h||||||10j|25y|o
+Glaros Hotel|h||||73001||10o|26j|o
+Haris Studios|h||||||z9|26j|o
+Hotel Margarita|ap||||||101|265|o
+Hotel Rea|h||||||10m|26i|o
+Hotel Zafiri|h||||||zw|25z|o
+Hotel on the Rocks|h||||||zl|26k|o
+Katerina|mh||||||119|270|o
+Klima|mh||||||zb|26i|o
+Kountoura Rooms|mh||||||131|1pd|o
+Koxuai|mh||||||100|25z|o
+Lara|mh||||||107|262|o
+Margaritha|mh||||||100|264|o
+New Wave|mh||||||zv|25x|o
+Olive Tree|mh||||||130|2ab|o
+Oriental Bay|mh||||||117|27m|o
+Pal Beach Hotel|h||||||100|25v|o
+Pasarodoula|mh||||||106|265|o
+Scorpios|mh||||||10s|273|o
+Sunset|mh||||||104|25t|o
+Tasoula's Rooms|h||||||zw|25s|o
+Villa Glykeria|mh||||||11s|23k|o
+Villa Rena-Christina|mh||||||116|27a|o
+Hôtel (nom non renseigné)|h||10||||yy|26b|mo
+Johanna Place|ap||10||||yz|26c|mo
+Adamas|ap||||||114|278|mo
+Blue Paradiso|ch||||||11w|28m|mo
+Calypso Studios|ap||||73001||10c|264|mo
+Corali Studios|ap||||||10j|26q|mo
+Elafonisi Resort Mouses|ch||||||1d0|14r|mo
+Elafonisi Resort Poseidon|ch||||||1cw|14n|mo
+En Lefko House|ap||||||100|26j|mo
+Finikas & Elizabeth|ap||||||10f|25u|mo
+Harbour|ap||||||104|26m|mo
+Ios Paleochora|ap||||||11r|28i|mo
+Libyan Sunrise Studios|ap||||||10s|270|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1dj|14k|mo
+Nikis Rooms|ap||||||zt|25u|mo
+Nikos|ap||||||10z|275|mo
+Oasis Studios|ap||||||10s|26k|mo
+Oreia|ap||||||114|271|mo
+Paleochora Apartments|ap||||||10q|26x|mo
+Petrakis Sea View|ap||||||10t|271|mo
+Rosemary Apartments|ap||||||114|26b|mo
+Yiorgos Studios|ap||||||zd|26f|mo
+Ευτυχια|ap||||||10y|275|mo

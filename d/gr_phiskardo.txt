@@ -1,0 +1,38 @@
+@gr_phiskardo|38.3|20.4|gr|Φισκάρδο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Εμελισσε Νεϊτσουρ Ρισορτ (emelisse Nature Resort)|h|5|70|Φισκαρδο Κεφαλληνιας|280 84|||||1
+Αλμυρα Φισκαρδο Μπουτικ Ξενοδοχειο (almyra Fiskardo Boutique Hotel)|h|4|31|Φισκαρδο Κεφαλληνιας|280 84|||||1
+Καλοκαιρι (kalokeri)|h|2|31||280 84|||||1
+Βιλλα Χαρα (villa Hara)|h|2|20|Αντιπατα Ερισσου|280 84|||||1
+Καμινακια (kaminakia)|h|2|19|Πανορμου 115|280 84|||||1
+Οδυσσεας (odysseas)|h|3|15|Φισκαρδο Κεφαλληνιας|280 84|||||1
+Κολπος Φισκαρδου (fiskardo Bay)|h|3|11||280 84|||||1
+Στελλα (stella)|h|3|10|Φισκαρδο Κεφαλληνιας|280 84|||||1
+Πανορμος (panormos)|h|2|6|Φισκαρδο Κεφαλλονιας|280 84|||||1
+Almyra|h||||||19t|1ad|o
+Emelisse Nature Resort|h||||||1a6|1cy|o
+Fiskardo Bay Hotel|ah||||||184|1cq|o
+Hotel Odysseas|ah||||||181|1df|o
+Nostos|h||||||17q|20k|o
+The Old Seaman|mh||||||18a|1cv|o
+To Apxontiko|mh||||||18i|1d5|o
+Villa Delia|h||||||18l|1ca|o
+Agnandio|ap||||||15u|27v|mo
+Amaryllis House|ap||||||17u|1dm|mo
+Anthi's Apartments|ap||||||183|1d4|mo
+Anthia's Apartments|ap||||||185|1d4|mo
+Appartement touristique (nom non renseigné)|ap||||||17d|1dc|mo
+Bathambra Suites|ap||||||18e|1cx|mo
+Cavos sunset view cottages|ap||||||109|1ve|mo
+Faros Suites|ap||||||181|1dc|mo
+Fiscardo Studios|ap||||||18x|1cn|mo
+Kanas Appartements|ch||||||17t|20g|mo
+Karteri Apartments|ap||||||18g|1d9|mo
+Kiki Apartments|ap||||||180|1d6|mo
+Mannona Suite|ap||||||17s|1dk|mo
+Port Fiscardo Apartments|ap||||||17x|1dc|mo
+Regina|ap||||||188|1cw|mo
+Villa Janet|ap||||||19n|1b7|mo
+Villa Lidi|ap||||||149|1y8|mo
+Villa Romantza|ap||||||187|1cv|mo
+Κυματάκι|ap||||||186|214|mo

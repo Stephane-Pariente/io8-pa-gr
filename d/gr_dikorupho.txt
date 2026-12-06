@@ -1,0 +1,4 @@
+@gr_dikorupho|0|0|gr|Δικόρυφο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Τεχνη Διακοσμησης (art Deco)|h|4|5|Δικορυφο Ιωαννινων|440 07|||||1
+Κατω Μαχαλας (kato Machalas)|h|3|4|Ιωαννινων|440 07|||||1

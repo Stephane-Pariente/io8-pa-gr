@@ -1,0 +1,3 @@
+@gr_eptalophos|0|0|gr|Επτάλοφος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Το Μπαλκονι Της Αγοριανης (balcony Agorianis)|h|2|22|Επταλοφος Φωκιδος|330 57|||||1

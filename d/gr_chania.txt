@@ -1,0 +1,73 @@
+@gr_chania|35.3|23.7|gr|Chania
+Aulus Chania Resort, Curio Collection by Hilton|h||201|Macherida Street / Μαχαιρίδα Όδος|731 00||271|2we|o
+Hilton Chania Old Town Resort & Spa|h|5|85|Akti Kanari, Nea Chora|731 31||1of|2ep|o
+Hilton Garden Inn Chania City|h|4|48|Kidonias 65|731 35||1mz|2g9|o
+Mary|h|3|25||73014||1os|1jw|o
+Hotel Akrotiri|h||13|Προφήτη Ηλία 127|731 33||1p3|2ps|o
+Alisahni|h||4||||1mm|24c|o
+Ammos Hotel|h|||Ηρ. Αυγουλά 6|73100||1mq|24e|o
+Atlantica Kalliston|h|5|||||1mm|23z|o
+Blue sea villas|mh||||||1ov|1is|o
+Boho City Hostel|ah|||Αγίων Δέκα 22|||1ny|2gg|o
+Camere Maritima|mh|||47|||1o5|2fx|o
+Chrysiida Luxury Suites|mh|||Tersanas Street|73100||21b|302|o
+Dimitris Apartments|mh||||||1oe|1jc|o
+Domes Noruz Chania, Autograph Collection|h|||Στρατή Παντελάκη 5|73100||1mt|24z|o
+Domes Zeen Chania, a Luxury Collection Resort, Crete|h|||Απτερων|73100||1m7|2ab|o
+Elia Zampeliou|h||||||1o5|2fy|o
+Evelyn’s House|mh|||Ερυθρού Σταυρού 5|||1o1|2kg|o
+Eλia Dorotheou|h||||||1nx|2gi|o
+Geraniotis|h||||||1ov|1ii|o
+Hanim|h|||Αγίων Δέκα 19|||1nx|2gh|o
+Hotel Alexis|h|||Kallergidon 99|73100||1lm|2ax|o
+Hotel Eλia|h|||Betolo 1|73100||1np|2gk|o
+Hotel Tina|h||||||1mz|2hj|o
+Lagon Hotel|h||||||1on|2pm|o
+Lidia Rooms|mh||||||1nu|2gd|o
+Little Bay Apartments|h||||||28j|32c|o
+M City Hotel|h||||||1mo|2h2|o
+Minoa Palace Beach Resort|h||||||1or|1iz|o
+Minoa Palace Hotel|h||||||1oa|1j0|o
+Mosaic urban rooms|h|||Mylonogianni st. 81|||1ms|2gl|o
+Nikolas Rooms|mh||||||1nu|2gc|o
+Nostos Hotel|h|||Zambeliou 42-46|||1o7|2fu|o
+Oasis|h||||||1ho|2d1|o
+Oileas Art Hotel|h||||||1nq|2g5|o
+Panos Beach Hotel|h||||||1ow|1j4|o
+Paradisio Baby & Kinder Hotel|ap||||||25x|349|o
+SanSal Boutique Hotel|h|||Akti Kanari|73131||1og|2ew|o
+Santa Helena Beach Resort Hotel|h||||||1op|1jj|o
+Sea View Aparthotel|mh||||||1m2|2a1|o
+Serenissima|h||||||1o3|2fx|o
+Skamagkas|h||||||260|2zf|o
+Skamgkas|h||||||264|2zl|o
+Soleado Villa Chania|h||||||1kj|2b1|o
+Sunprime|h||||||1os|1hy|o
+Telchinia hotel|h||||||1mw|255|o
+Vilelmine Hotel|h|||Bettolo 32|73100||1nq|2gb|o
+Villa Venezia|h||||||1o8|2fu|o
+Vranas Suites|h||||||1nw|2gh|o
+Yakinthos Hotel|h|3|||||1mj|24e|o
+Youth Hostel Chania|ah||||||1ny|2k5|o
+hotel Kedrissos|h|||Parigoria|73100||1lq|2ak|o
+metropolitan pearl boutique hotel|h||||||1nq|2gg|o
+Κυδων|h||||73100||1nb|2h1|o
+Ξνοδοχειον Λουκια|h||||||1o7|2fw|o
+Afeidia Luxury Villa|ch||||||24v|2wp|mo
+Airbnb|ap||||||27z|30r|mo
+Airbnb|ap||||||28m|300|mo
+Chalet (nom non renseigné)|ch||||||276|2x1|mo
+Diporto|ap||||||1np|2gd|mo
+Hôtel (nom non renseigné)|h||||||1nj|2hj|mo
+JoaMe Villa|ap||||||1lt|23c|mo
+Mirma City Studio and Appartment|ap||||||1no|2gn|mo
+Mme Bassias rooms for rent|ap||||||1np|2gc|mo
+Poseidon Estate Villas|ch||||||24u|2wd|mo
+Sea Crete Villas|ch||||||24q|2wb|mo
+Seascape Tersanas|ch||||||24w|2w3|mo
+Stoa Suites Chania|ap||||||1ng|2hf|mo
+Tersanas Villa Nikos|ch||||||24o|2w6|mo
+Tersanas Village Apartments|ap||||||212|2zn|mo
+Villa Hemera|ch||||||24p|2w3|mo
+Villa Kyma|ch||||||24n|2vy|mo
+What a view villa !!!|ch||||||24w|2w1|mo

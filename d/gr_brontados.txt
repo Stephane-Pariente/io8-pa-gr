@@ -1,0 +1,6 @@
+@gr_brontados|0|0|gr|Βροντάδος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κυβελη (kyveli)|h|4|108|Μυκιαδων 14|822 00|||||1
+Αιπος (aepos)|h|3|52||822 00|||||1
+Περλ Μπεϊ (pearl Bay)|h|3|30|Βρονταδος Δασκαλοπετρα Χιου|822 00|||||1
+Αγια Μαρκελλα (aghia Markella)|h|3|21|Βρονταδος Χιου|822 00|||||1

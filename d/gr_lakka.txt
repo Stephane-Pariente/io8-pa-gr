@@ -1,0 +1,5 @@
+@gr_lakka|0|0|gr|Λάκκα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μπαστας (bastas)|h|2|42||490 82|||||1
+Αμφιτριτη (amfitriti)|h|2|25||49082|||||1
+Ηλιος (ilios)|h|1|15|Λακκα Παξων|490 82|||||1

@@ -1,0 +1,30 @@
+@gr_allemeria|39.2|22.8|gr|Άλλη Μεριά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δευκαλίων|h||40|Αγίου Ιωάννου 5|||1as|1f0|o
+Δευκαλιων (defkalion)|h|2|14|Αγιου Ιωαννου 5|385 00|||||1
+Archontiko Anemos|h||||||1ju|1g3|o
+Belina Hotel|h||||||1gr|1j3|o
+Domotel Xenia Portaria|h||||||1g6|1i4|o
+Kenta Mountain Hotel|h||||||1gy|1jk|o
+Mansion & Home Margaritis|mh||||||1jz|1g1|o
+Palladio Hotel|h||||||1gk|1iy|o
+Pelias|h||||||1h0|1jc|o
+Pelion Resort|h||||||1h0|1kd|o
+Pelion Terra Escape|h||||||1i1|1hm|o
+Philos|mh||||||1k5|1fw|o
+Portaria Hotel|h||||||1g9|1k7|o
+Stevalia Hotel & Spa|h||||||1ex|1in|o
+Valeni Hotel|h||||||1g7|1ha|o
+Άλκηστις|h||||||1h7|1jh|o
+Αρχοντικό Ναουμίδη|h||||||1gp|1je|o
+Ερωφίλη|h||||||1h1|1iv|o
+Εστία|h||||||1gx|1jc|o
+Θεοξενεία|h||||||1h5|1ja|o
+Κρίτσας|h||||||1h0|1j9|o
+Μικρός Βοριάς|h||||||1i0|1jb|o
+Ξενώνας Κολέντη|h||||||1ex|1is|o
+Πέτρινο|h||||||1ii|1i4|o
+Φιλοξενία|h||||||1h0|1jb|o
+Hôtel (nom non renseigné)|h||||||1h2|1j6|mo
+Hôtel (nom non renseigné)|h||||||1g7|1j0|mo
+Hôtel (nom non renseigné)|h||||||1gn|1it|mo

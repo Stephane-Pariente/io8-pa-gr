@@ -1,0 +1,4 @@
+@gr_anthokhori|0|0|gr|Ανθοχώρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μοντανεμα Βητα (montanema Bita)|h|4|23||43060|||||1
+Μοντανεμα Χαντμεϊντ Βιλλατζ (montanema Handmade Village)|h|4|19||430 60|||||1

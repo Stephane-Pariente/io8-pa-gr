@@ -1,0 +1,6 @@
+@gr_diakophti|0|0|gr|Διακόφτι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μαιστραλι (maistrali)|h|2|16|Διακοφτι Κυθηρων|802 00|||||1
+Κυθηρα Χρυσο Θερετρο (kythira Golden Resort)|h|4|14|Διακοφτι Κυθηρων|801 00|||||1
+Ακτη Κυθηρα (kythera Beach)|h|2|13|Διακοφτι Κυθηρων|802 00|||||1
+Λιμανι Διακοφτι (porto Diakofti)|h|3|12|Φριλιγκιανικα|802 00|||||1

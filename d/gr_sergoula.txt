@@ -1,0 +1,3 @@
+@gr_sergoula|0|0|gr|Σεργούλα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Θεασις (theassis)|h|3|9|Σεργουλα Ευπαλιου Φωκιδας|330 56|||||1

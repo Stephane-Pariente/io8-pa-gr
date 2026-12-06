@@ -1,0 +1,6 @@
+@gr_mikrebiblaebigla|0|0|gr|Μικρή Βίβλα ή Βίγλα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μικρη Βιγλα (mikri Vigla)|h|3|82|Μικρη Βιγλα Ναξου|843 00|||||1
+Μικρη Παραλια Ορκος (small Orkos Beach)|h|3|50|Μικρη Βιγλα Ναξου|843 00|||||1
+Ευριπους Ζευς (euripus Zeus)|h|3|40||84300|||||1
+Το Κλειδι Της Ναξου (the Key Of Naxos)|h|4|36||84300|||||1

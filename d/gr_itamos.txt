@@ -1,0 +1,3 @@
+@gr_itamos|0|0|gr|Ιταμός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ελατος (elatos)|h|4|86|Ιταμος Επταλοφου Φωκιδας|330 57|||||1

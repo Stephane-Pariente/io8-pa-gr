@@ -1,0 +1,5 @@
+@gr_elaionas|0|0|gr|Ελαιώνας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σημαντρον (semantron)|h|4|66|Ελαιωνας Διακοπτου Αχαιας|250 03|||||1
+Αφρικα (africa)|h|3|27|Ελαιωνας Αιγιου|250 03|||||1
+Χρυσελεν (chrysselen)|h|2|12||271 00|||||1

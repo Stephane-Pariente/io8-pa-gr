@@ -1,0 +1,46 @@
+@gr_syros|37.2|24.7|gr|Syros
+Benois|h||||||1pf|1dr|o
+Blue Sky|mo||||||1p2|1eb|o
+Brazzera|h||||||1it|1ej|o
+Dolphin Bay|h|4|||||1oz|1d9|o
+Emily|h||||||1gb|1uu|o
+Francoise|h||||||1p8|1el|o
+Galassia Studios|h||||||1oz|1e7|o
+Semiramis|h||||||1pc|1e5|o
+Syros Inn|mo||||||1p8|1eb|o
+Vari Beach|h||||||1h0|1w2|o
+Willy's|h||||||1hp|1fo|o
+villa NITES|mh|||Nites Street|84100||1ge|1pz|o
+Άγιος Παύλος|mh||||||1ft|1h8|o
+Ήλιος|mo||||||1iw|1f3|o
+Αγνάντι Σύρου|h||||||1eq|1oa|o
+Αιμιλία|h||||||1dx|1n7|o
+Ακρογιάλι|h||||||1fs|1eh|o
+Ακρογυαλη|h||||||1ft|1ei|o
+Ακρωτήρι|h||||||1e0|1nb|o
+Αλεξάνδρα|h||||||1dx|1m8|o
+Αλκυών|h||||||1fg|1po|o
+Αμυγδαλιά|mh||||||1hg|1hm|o
+Βαγγέλης|h||||||1fk|1nw|o
+Γλαύκη|h||||||1ev|1o0|o
+Δισκοβόλος|mo||||||1p0|1dh|o
+Δώρα|h||||||1eo|1nu|o
+Θαλάσσια Θέα|mo||||||1ov|1dm|o
+Καμελο|h||||||1gu|1wb|o
+Κυκλάδες|h||||||1j4|1du|o
+Μαϊστράλι|h||||||1pa|1dq|o
+Μελτέμι|h||||||1ft|1em|o
+Μπλε Θάλασσα|h||||||1p4|1em|o
+Ξεν. Κοκκινα|h||||||1ik|1bh|o
+Οασης|mo||||||1oo|1eg|o
+Ολυμπία|h||||||1iz|1eb|o
+Ποσειδώνιο - Di Mare|h||||||1gm|1fb|o
+Ρέμβη|mo||||||1ot|1di|o
+Ρεγγίνα|h||||||1i5|1f9|o
+Ρομάντικα|h||||||1h1|1wa|o
+Σεμπάστιαν|mo||||||1iq|1f7|o
+Ταλαράς|h||||||1dx|1md|o
+Φοίνικας|h||||||1iu|1ev|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1oy|1dt|mo
+Caldera Suites|ap||||||1oo|1dc|mo
+Hôtel (nom non renseigné)|h||||||1gt|1we|mo

@@ -1,0 +1,37 @@
+@gr_stegna|36.1|28.0|gr|Stegna
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πορτο Αγγελι (porto Angeli)|h|5|240|Στεγνα Αρχαγγελου Ροδου|851 02|||||1
+Anastasia Studios|h||||||td|12n|o
+Antonia's Apartment|mh||||||vn|ws|o
+Appartments Agnanti|mo||||||sn|12i|o
+Bella Vista|mh||||||sl|11v|o
+George - Studios for Rent|mh||||||tl|12o|o
+George's Studios - Apartments|mh||||||vd|13c|o
+Hotel Tsambika Sun|h||||||v1|ui|o
+Konstantinos|mh||||||ty|12p|o
+Kozas Studios|mh||||||vc|13e|o
+Nikos studios apartments|mh||||||tk|12m|o
+Paradis Studios|h||||85102||tc|12g|o
+Porto Angeli Beach Resort Hotel|h||||||sy|12n|o
+Residence Le Muse Studios|mh||||||t2|12j|o
+Royal Studios|mh||||||u0|125|o
+Saint George Resort|h||||||x4|ur|o
+Semina|h||||||w5|w2|o
+Sergios|mh||||||ts|12p|o
+Sergtos|mh||||||tr|12p|o
+Stegna Sea & Sun|mh||||||tk|12o|o
+Stegna Star|mh||||||ti|12k|o
+Studios - Apartments Antuan & Matina|mh||||||va|136|o
+Studios Stegna Mare|mh||||||tj|12o|o
+Varelis|h||||||y3|w0|o
+Аsteria **|h||||||xj|ur|o
+Agia Galini|ap||||||t3|12c|mo
+Alpha Stegna Sun|ap||||||v3|131|mo
+Antonios Apartments|ap||||||v4|138|mo
+Appartement touristique (nom non renseigné)|ap||||||to|12m|mo
+Kaya Sea Apartments|ap||||||tg|12p|mo
+Mediterraneo Apts|ap||||||sp|12m|mo
+Mediterraneo Luxury Apts|ap||||||t2|12l|mo
+Stegna Dream|ap||||||tn|12o|mo
+Stelios Studios|ap||||||v9|131|mo
+Vista Mare|ch||||||tl|126|mo

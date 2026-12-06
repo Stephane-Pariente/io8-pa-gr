@@ -1,0 +1,35 @@
+@gr_peroulades|39.6|19.5|gr|Περουλάδες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πυλη Του Ηλιου (sungate)|h|4|78|Μελιτσα|490 81|||||1
+Ακρον Σι Σκεϊπ Ρεζορτ (akron Seascape Resort)|h|4|70|Μελιτσα Περουλαδων Κερκ.|490 81|||||1
+Λουιζα (louiza)|h|2|48|Περουλαδες Κερκυρας|490 81|||||1
+Σανσελ (sansel)|h|2|47||490 81|||||1
+Ωκεανιδα Ακτη Κερκυρα (oceanis Beach Corfu)|h|4|47||49081|||||1
+Πολυξενη (polixeni)|h|3|43|Μελιτσα|490 81|||||1
+Δαμεια (damia)|h|2|40||490 81|||||1
+Σιδαρι Ινν (sidari Inn)|h|3|40||49081|||||1
+Σωκρατης (sokratis)|h|2|39|Μελιτσα|490 81|||||1
+Χαρουμενη Ζωη (joy Life)|h|2|37||490 81|||||1
+Αντζελινα (antzelina)|h|2|35|Μελιτσα Περουλαδων Κερκυρας|490 81|||||1
+Κορφου Ανδρομεδα (corfu Andromeda)|h|2|35||490 81|||||1
+Τζωρτζ Σιδαρι (george Sidari)|h|3|35||490 81|||||1
+Τζελα (gela)|h|1|34|Μελιτσα|491 00|||||1
+Σαννυ Κορφου Απαρτμεντς (sunny Corfu Apts)|h|2|33||490 81|||||1
+Κλαμπ Μαρια (club Maria)|h|2|26|Μελιτσα|490 81|||||1
+Τζιμης (jimmys)|h|1|26|Περουλαδες Κερκυρας|490 81|||||1
+Αντζελινα Ι (antzelina I)|h|2|24||490 81|||||1
+Φοινικας Της Κερκυρας (corfu Palmar)|h|2|23||490 81|||||1
+Ακτη Μαρια (maria Beach)|h|2|20|Μελιτσα Περουλαδων Κερκυρας|490 81|||||1
+Τερεζας (terezas)|h|4|20||490 81|||||1
+Ελαιωνας (olive Grove)|h|2|18|Μελιτσα|490 81|||||1
+Τερεζα Ουαν Χοτελ (tereza One Hotel)|h|3|16|Περουλαδες Κερκυρας|49081|||||1
+Κορφου Μελιτσα (corfu Melitsa)|h|3|12|Ταχ.θυριδα 205|490 81|||||1
+Βιλλα Ντε Λουλια (villa De Loulia)|h|4|10|Περουλαδες Κερκυρας|490 81|||||1
+Corfu SunGate|h||||||1hv|1j1|o
+Hotel Trivizas|h||||||1hn|1k4|o
+Natural Blue Apartments|h||||||1i4|1jj|o
+Oceanis|h||||||1i5|1jo|o
+Tondoris Apartments & Studios in Canal D'Amour Corfu|h|||Canal D'Amour|49081||1hx|1j8|o
+Appartement touristique (nom non renseigné)|ap||||||1i0|1jg|mo
+Hôtel (nom non renseigné)|h|||Εξωκαστρινων    (1)|||1hz|1jg|mo
+Vacances Grèce|ap||||||1hz|1jf|mo

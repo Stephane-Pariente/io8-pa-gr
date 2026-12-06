@@ -1,0 +1,3 @@
+@gr_oxulithos|0|0|gr|Οξύλιθος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Στομιου (stomio Beach)|h|2|22|Οξυλιθος Ευβοιας|340 11|||||1

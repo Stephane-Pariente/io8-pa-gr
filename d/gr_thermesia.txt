@@ -1,0 +1,3 @@
+@gr_thermesia|0|0|gr|Θερμησία
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κυμα Της Υδρας (kyma Tis Idras)|cp|2||Θερμησια Ερμιονης|210 51||||m|1

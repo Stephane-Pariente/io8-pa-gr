@@ -1,0 +1,3 @@
+@gr_marathea|0|0|gr|Μαραθέα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μαραθεα (marathea)|h|3|13||232 00|||||1

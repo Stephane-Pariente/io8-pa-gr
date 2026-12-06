@@ -1,0 +1,6 @@
+@gr_melina|0|0|gr|Μηλίνα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Συμπολ (symbol)|h|3|24||37013|||||1
+Γαλαζιος Κολπος (blue Bay)|h|2|18|Μηλινα Μαγνησιας|370 13|||||1
+Οικοσημο (ikosimo)|h|3|10|Μηλινα Βολου|370 13|||||1
+Ολιζων (olizon)|cp|2||Μηλινα Πηλιου|370 13||||m|1

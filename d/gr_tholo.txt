@@ -1,0 +1,3 @@
+@gr_tholo|0|0|gr|Θολό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Θολο-ακτη (tholo Beach)|cp|2||Θολος Ηλειας|270 54||||m|1

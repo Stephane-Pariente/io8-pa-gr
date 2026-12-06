@@ -1,0 +1,4 @@
+@gr_probatas|36.5|24.3|gr|Προβατάς
+Golden Milos Beach|h||||84800||1ba|15d|o
+Milos Achivadolimni|h||||||1g7|15b|o
+Muses Apartments|mh||||84800||1bd|14x|o

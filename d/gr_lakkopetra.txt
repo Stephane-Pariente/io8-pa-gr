@@ -1,0 +1,5 @@
+@gr_lakkopetra|0|0|gr|Λακκόπετρα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καζα Μαρον 1 (casa Marron 1)|h|4|190|Λακκοπετρα Αχαιας|252 00|||||1
+Ιονικη Ακτη (ionian Beach)|h|3|90|Λακκοπετρα|252 00|||||1
+Γκρεκοτελ Ακτη Λακοπετρα 2 (grecotel Lakopetra Beach 2)|h|4|77|Λακοπετρα Λαρισσου|252 00|||||1

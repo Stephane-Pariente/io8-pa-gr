@@ -1,0 +1,5 @@
+@gr_triantaros|0|0|gr|Τριαντάρος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αεολις Τηνος Σουιτες (aeolis Tinos Suites)|h|4|42||84200|||||1
+Ακτη Αιγαιου (egeon Beach)|h|3|37|Αγ.παντελεημωνας-λαουτη|842 00|||||1
+Ακτη Βυζαντιο (vyzantio Beach)|h|2|18|Λιβαδι Σκυλανταρι Τριανταρου Τηνου|842 00|||||1

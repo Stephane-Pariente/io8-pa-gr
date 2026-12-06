@@ -1,0 +1,7 @@
+@gr_kassandreia|0|0|gr|Κασσάνδρεια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ιστιον Κλαμπ (istion Club)|h|5|160|Αγιος Μαμας|632 00|||||1
+Θεοφανω Ιμπεριαλ Παλλας (theophano Imperial Palace)|h|5|155|Κασσανδρεια Χαλκιδικης|630 77|||||1
+Σανη Ντιουνς (sani Dunes)|h|5|136||63077|||||1
+Λαγαρια Χοτελ 1 (lagaria Hotel 1)|h|4|34||63077|||||1
+Δουκας (motel Doukas)|h|3|14|Κασανδρεια Χαλκιδικης|630 77|||||1

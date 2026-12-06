@@ -1,0 +1,8 @@
+@gr_mesesunoikiatrikalon|0|0|gr|Μέση Συνοικία Τρικάλων
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ουρανοδρομιες (ouranodromies)|h|3|22|Τρικαλα Κορινθιας|204 00|||||1
+Πηγη Ταρλαμπα (pighi Tarlaba)|h|3|21|Τρικαλα Κορινθιας|204 00|||||1
+Ηλιοβασιλεμα (iliovasilema)|h|3|18||204 00|||||1
+Αρχοντικο Φιαμεγκου (archontiko Fiamegou)|h|4|16|Μεσαια Τρικαλα Κορινθιας|204 00|||||1
+Μιλτιλον (mltilon)|h|3|13||20400|||||1
+Μυσαιον (mysseon)|h|3|12|Μεσαια Τρικαλα Κορινθιας|204 00|||||1

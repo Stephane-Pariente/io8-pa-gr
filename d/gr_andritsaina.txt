@@ -1,0 +1,5 @@
+@gr_andritsaina|0|0|gr|Ανδρίτσαινα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Θεοξενια (theoxenia)|h|3|26||270 61|||||1
+Απολλωνιον (apollonion)|h|3|10|Ανδριτσαινα Ηλειας|270 61|||||1
+Αρχοντικο (archontiko)|h|4|8|Ανδριτσαινα Ηλειας|270 61|||||1

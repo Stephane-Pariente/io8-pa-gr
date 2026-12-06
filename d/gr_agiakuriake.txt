@@ -1,0 +1,3 @@
+@gr_agiakuriake|0|0|gr|Αγία Κυριακή
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αγια Κυριακη (agia Kyriaki)|h|4|5|Αγια Κυριακη-τρικερι Μαγνησιας|370 09|||||1

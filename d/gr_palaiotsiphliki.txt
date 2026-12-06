@@ -1,0 +1,13 @@
+@gr_palaiotsiphliki|40.7|24.2|gr|Παλαιό Τσιφλίκι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη (akti)|h|3|16|Μ.μερκουρη 119|655 00|||||1
+Hotel Kavala|h||||||1dp|vy|o
+Karavi|h||||||1eo|wu|o
+Kavala|h||||||1c4|uz|o
+Premier Sea|mh|||Μελίνας Μερκούρη 118|||1jq|13k|o
+Villa Nickolas|h||||||1kr|16d|o
+Palace Luxury Palio|ap||3|Μελίνας Μερκούρη 206|||1g7|10b|mo
+Alpha Delta Pool Suite|ap||||||1lh|15d|mo
+Amalia Apartments|ap|||Γεωργίου Σεφέρη|||1kv|159|mo
+Luxury Apartment|ap||||65500||1g5|zn|mo
+Το Λιμανάκι|ch||||||19z|wg|mo

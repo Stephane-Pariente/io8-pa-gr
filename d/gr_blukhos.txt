@@ -1,0 +1,3 @@
+@gr_blukhos|0|0|gr|Βλυχός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Τεσσερις Εποχες (four Seasons)|h|4|10|Βλυχος Υδρας|180 40|||||1

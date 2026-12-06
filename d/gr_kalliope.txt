@@ -1,0 +1,3 @@
+@gr_kalliope|0|0|gr|Καλλιόπη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σερφ Κλαμπ Κερος (surf Club Keros)|cp|3|||81401||||m|1

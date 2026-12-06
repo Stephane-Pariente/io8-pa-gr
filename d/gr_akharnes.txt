@@ -1,0 +1,15 @@
+@gr_akharnes|37.9|23.6|gr|Αχαρνές
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αχαρνης (acharnis)|h|2|73|20 Χλμ Λεωφ.παρνηθος|136 71|||||1
+Δεκελεια (dekelia)|h|3|51|Λεωφ.δεκελειας|136 71|||||1
+Ολυμπιον (olympion)|h|2|41|Λ.μαβιλη 10|136 75|||||1
+Καβαλλαρη (kavalari)|h|2|35|19 Κμ Παρνηθος 19|136 71|||||1
+Παρνις Παλλας (parnis Palace)|h|4|35|20 Χλμ.λεωφ.παρνηθος|136 71|||||1
+Ωραια Θεα (belle Vue)|h|2|28|19 Λεωφορος Παρνηθος|136 71|||||1
+Γιωργος (giorgio)|h|2|26|Σαμου  &  Κηπουπολεως 4-6|136 71|||||1
+Bora Bora|h|||Θεσσαλονίκης 53|||14l|12d|o
+Dekelia Hotel|h|||Κηφισίας|13677||1h7|1dd|o
+Giorgio|h|||Κηπουπόλεως 4|||17s|108|o
+Ολύμπιον|h|||Λορέντζου Μαβίλη 10|13671||17o|10p|o
+Koziaka 17|ap|||Menealou Lountemi|13671||1cy|z4|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ραδιοφωνίας 13|||12r|vo|mo

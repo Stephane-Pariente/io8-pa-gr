@@ -1,0 +1,5 @@
+@gr_phalasarna|0|0|gr|Φαλασαρνά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πλακουρες (plakures)|h|2|37||734 00|||||1
+Διαμαντενιο Αστερι Των Φαλασαρνων (diamond Star Of Falassarna)|h|3|19|Ξηροκαμπι Φαλασσαρνων|73400|||||1
+Φαλασαρνα Μπεϊ (falasarna Bay)|h|3|10||73400|||||1

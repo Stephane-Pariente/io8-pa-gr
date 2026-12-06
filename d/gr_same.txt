@@ -1,0 +1,9 @@
+@gr_same|0|0|gr|Σάμη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Περικλης (perikles)|h|3|87|Σαμη Κεφαλληνιας|280 80|||||1
+Σαμη Μπητς (sami Beach)|h|3|49|Σαμη Κεφαλλονιας|280 80|||||1
+Αθηνα (athina)|h|3|24|Σαμη Κεφαλληνιας|280 80|||||1
+Κυμα (kyma)|h|1|17|Σαμη Κεφαλληνιας|280 80|||||1
+Μελισσανη (melissani)|h|1|13||280 80|||||1
+Νηριτον (niriton)|h|3|7||28080|||||1
+Καραβομυλος Ακτη (karavomylos Beach)|cp|2||Σαμη Κεφαλληνιας|280 80||||m|1

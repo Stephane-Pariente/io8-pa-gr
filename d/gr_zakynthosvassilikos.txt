@@ -1,0 +1,19 @@
+@gr_zakynthosvassilikos|37.6|20.8|gr|Zakynthos - Vassilikos
+Koukis Beach|h||48||||z8|1ge|o
+Ammos Beach Club|h||||||zg|1gc|o
+Artemis Pension|mh||||||z4|1g1|o
+Belvedere|h||||||vv|1eb|o
+Imperial beach hotel|h||||||x5|1fq|o
+Joanna's Villa|mh||||||xt|1bn|o
+Palazzo di zante|h||||||x5|1fr|o
+Plaka Beach Resort|h||||||zn|1fq|o
+The Bay Hotel & Suites|h||||||zx|1fg|o
+The bay|h||||||zg|1ew|o
+Vasilikos Beach|h||||||zp|1g3|o
+Villa Kapnisi|h||||||w5|1f1|o
+Zante Royal|h||||||ww|1fo|o
+Zante royal palace|h||||||x5|1fq|o
+Zantehill Apartments|mh||||||zf|1cm|o
+Armonia Houses & Villas|ch||||29100||yw|1b5|mo
+Liuba Holiday Houses|ch||||||vi|1eb|mo
+Pyrgaraki|ch||||||z3|1g8|mo

@@ -1,0 +1,4 @@
+@gr_kalentzi|0|0|gr|Καλέντζι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ξενια (xenia Kalentziou)|h|2|22|Ερυμανθεια|250 15|||||1
+Ροδαμι (rodami)|h|4|7|Καλεντζι Ιωαννινων|450 13|||||1

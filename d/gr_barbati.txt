@@ -1,0 +1,7 @@
+@gr_barbati|39.6|19.7|gr|Barbati
+Pantokrator Hotel|h||100||||xu|1cc|o
+Corfu Residence|h|4|||||yx|1hd|o
+Crystal Blue Apartments|h||||||ym|1fm|o
+Golden Mare Resort|h||||||xh|1cg|o
+Kiki's Apartment|h||||||x9|1b3|o
+Butterfly Apartments|ap||||||x3|1ap|mo

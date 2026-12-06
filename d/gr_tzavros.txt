@@ -1,0 +1,11 @@
+@gr_tzavros|39.6|19.7|gr|Tzavros
+Hotel Nautilus|h||||49083||v0|18v|o
+Marilena|h||||||u8|13t|o
+Villa Petalutha|ch||4||||yn|120|mo
+Akti Barbati|ap||||||w9|1a1|mo
+Chalet (nom non renseigné)|ch||||||uj|17p|mo
+Renata Studios|ap||||||w7|1ab|mo
+Stefanos Place|ap||||||ul|17e|mo
+Verde Blu|ap||||||w6|19o|mo
+Villa Intaba|ap||||||wu|14q|mo
+Villa Rossa|ch||||||uf|17r|mo

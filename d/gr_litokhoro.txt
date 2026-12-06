@@ -1,0 +1,32 @@
+@gr_litokhoro|39.9|22.3|gr|Λιτόχωρο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μυρτω (myrto)|h|1|31|Αγ.νικολαου 5|602 00|||||1
+Αρχοντικο Αφροδιτη (archontiko Aphroditi)|h|1|24|Ορφεως 1|602 00|||||1
+Ολυμπους Μεντιτερρανεαν (olympus Mediterranean)|h|4|23|Διονυσου 5|602 00|||||1
+Βικτωρια (victoria)|h|1|14|Αγιου Νικολαου 120|602 00|||||1
+Βιλλα Δροσος (villa Drossos)|h|2|13|Αρχελαου 20|602 00|||||1
+Βιλλα Πανθεον (villa Pantheon)|h|3|12|Λιτοχωρο Πιεριας|602 00|||||1
+Πυργος Ο Εν Ολυμπω (chateau De L' Olympe)|h|4|12|Λιτοχωρο Πιεριας|602 00|||||1
+Ξενιος Διας (xenios Dias)|h|3|10|Ενιπεως 2|602 00|||||1
+Μπαϊρι (bayiri)|h|3|6|Πολυτεχνειου 3|60200|||||1
+Ρομπολο (robolo)|h|3|4|Ν.λαππα 5|60200|||||1
+Dion Palace|h|4|||||1xn|1wf|o
+Hotel Mirto|h|||Αγίου Νικολάου 5|60200||1ky|1k7|o
+Lito Hotel|h||||60200||1p3|1xd|o
+Litohoro Apartments|h||||||1kj|1ij|o
+Olympus Mediterranean|h|||Διονύσου 5|60200||1ke|1k4|o
+Olympus Thea|h|||Κουτρουμπά & Αθηνάς|60200||1ky|1l9|o
+Olympus View|h||||||1ks|1js|o
+Robolo boutique hotel|h||||||1kb|1jo|o
+Summit Zero Hostel|ah||||||1y3|1wm|o
+Αρχοντικό Αφροδίτη|h||||||1kr|1jt|o
+Βίλλα Πάνθεον|h||||||1kl|1im|o
+Καλλιστώ - Kallisto Traditional house|h||||||1k9|1j9|o
+Κτήμα Φακής|mh||||||1iq|1go|o
+Ξενιος Διας|h||||||1kt|1jt|o
+Ξενώνας Παπανικολάου|h||||||1ki|1k5|o
+Hôtel (nom non renseigné)|h||||||1la|1mh|mo
+Hôtel (nom non renseigné)|h||||||1tf|1xb|mo
+Hôtel (nom non renseigné)|h||||||1xj|1wd|mo
+Maison d'hôtes (nom non renseigné)|mh|||5|||1ks|1k6|mo
+Olympus Hill Appartments|ap||||||1jk|1ij|mo

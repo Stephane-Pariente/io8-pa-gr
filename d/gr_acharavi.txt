@@ -1,0 +1,25 @@
+@gr_acharavi|39.6|19.6|gr|Acharavi
+Amalia Apartments|h|2|6||||1h9|1l0|o
+Akti Anastassia Apart Hotel|h||||||1kw|1ra|o
+Almyros Beachresort & Spa|h||||||1lm|1si|o
+Beach Front Salvanos|h||||||1hv|1lv|o
+Bostonia Village|h||||||1kz|1sq|o
+Corfu Garden Village|h||||||1hl|1l0|o
+Kamari Apartments|h|2|||||1gv|1kx|o
+Kormoranos Beach Hotel|h||||||1hs|1lq|o
+Restia Suites|h|5|||||1kz|1rw|o
+Roda Garden Village|h||||||1h3|1jo|o
+Villa Alexandra|h||||||1hj|1ll|o
+Villa Anna|mh||||||1lo|1u1|o
+Villa Eleftheria|h||||||1hi|1li|o
+Villa Meeresblick|mh||||||1ho|1lg|o
+Apartments Villa Elli|ap|||Almyros|49100||1n0|1tz|mo
+Avra|ch||||||1m3|1sw|mo
+Chalet (nom non renseigné)|ch||||||1lc|1sy|mo
+Chalet (nom non renseigné)|ch||||||1lp|1sq|mo
+Driftwood Beach House|ap||||||1l7|1rt|mo
+Hôtel (nom non renseigné)|h||||||1mx|1tp|mo
+Olga's Garden Apartments|ap||||||1kb|1t3|mo
+Studios Villa Elli|ap||||||1mw|1u1|mo
+Villa Agathi|ch||||||1g5|1it|mo
+Villa Pami|ch||||||1ln|1tq|mo

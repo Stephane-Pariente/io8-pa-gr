@@ -1,0 +1,22 @@
+@gr_dassia|39.5|19.7|gr|Dassia
+Dassia Margarita|h||||||1fq|12b|o
+Happy Easy 1|mh||||||1fk|12o|o
+Happy Easy 10|mh||||||1fh|12w|o
+Happy Easy 11|mh||||||1fg|12y|o
+Happy Easy 12|mh||||||1fg|12z|o
+Happy Easy 13|mh||||||1ff|130|o
+Happy Easy 14|mh||||||1ff|131|o
+Happy Easy 2|mh||||||1fk|12p|o
+Happy Easy 3|mh||||||1fj|12q|o
+Happy Easy 4|mh||||||1fj|12r|o
+Happy Easy 5|mh||||||1fj|12s|o
+Happy Easy 6|mh||||||1fi|12s|o
+Happy Easy 7|mh||||||1fi|12t|o
+Happy Easy 8|mh||||||1fh|12u|o
+Happy Easy 9|mh||||||1fh|12v|o
+Paloma Blanca Hotel|h|||Kato Korakiana|49083||1gj|11x|o
+Scheria|h||||||1fj|13g|o
+Villa Anna Castello|h||||||1gz|112|o
+Villa Karmar|h|2|||||1g1|10m|o
+Wilde Rose Hotel & Restaurant|h|2|||||1fw|12h|o
+TheOldHouse Apartments|ap||||||1i6|125|mo

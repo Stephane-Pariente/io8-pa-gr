@@ -1,0 +1,6 @@
+@gr_kounoupidiana|0|0|gr|Κουνουπιδιανά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ολους Χανια (aulus Chania)|h|5|200|Κακα Μουρια Ακρωτηριου Χανιων|731 00|||||1
+Σισσυ Βιλλατζ (sissy Village)|h|2|59||731 00|||||1
+Ταρσανας (tarsanas)|h|2|37|Χωραφακια|731 00|||||1
+Ελεανα (eleana)|h|3|25|Σταυρος Κουνουπιδιανων|731 00|||||1

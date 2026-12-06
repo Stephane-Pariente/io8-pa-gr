@@ -1,0 +1,35 @@
+@gr_analepse|34.9|25.8|gr|Ανάληψη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ατλαντικα Καλντερα Παλλας (atlantica Caldera Palace)|h|5|347|Μηλιω Κεφαλα|700 14|||||1
+Ακτη Ευρωπη (europa Beach)|h|4|227|Αναληψη Χερσονησου Κρητης|700 14|||||1
+Σενσεανα Σισαϊντ Ριζορτ (senseana Sea Side Resort)|h|5|168|Αναληψη Χερσονησου Ηρακλειου Κρητης|700 14|||||1
+Λευκο Νησι (insula Alba)|h|5|163||70014|||||1
+Μπουκα Μπητς Ρηζορτ (buca Beach Resort)|h|5|132|Θεση Γλωσσες|242 00|||||1
+Ασανα (asana)|h|4|115|Αναληψη Χερσον.ηρακλειου|700 14|||||1
+Νημα Ντιζαϊν Ξενοδοχειο (nema Design Hotel)|h|5|83|Αναληψη Χερσονησου Ηρακλ.|700 14|||||1
+Βιλλια Χωριο (villea Village)|h|3|68|Αναληψη Πευκων Σητειας Κρ|720 55|||||1
+Μεσσηνη Μπητς Κλαμπ (messini Beach Club)|h|5|62||242 00|||||1
+Βενους (venus)|h|4|54|Αναληψη Χερσονησου Κρητης|700 14|||||1
+Κασαπακης (kasapakis)|h|1|50||70014|||||1
+Χωριο Ανθουλα (anthoula Village)|h|4|41|Αναληψη Λιμ.χερσονησου|700 14|||||1
+Ελια (elia)|h|4|38|Αναληψη Χερσονησου Κρητης|700 14|||||1
+Παυλος Μαρια Κασαπακης (paul Marie Kasapakis)|h|1|34||700 14|||||1
+Μπουκα Σαντυ Μπιτς (buka Sandy Beach)|h|4|25|Θεση Λυγιες Μπουκα|242 00|||||1
+Ακτη Τσαλος (tsalos Beach)|h|2|22|Αναληψη Χερσονησου Ηρακλ.|700 14|||||1
+Τσαλος (tsalos)|h|1|22|Αναληψη Χερσονησου Ηρακλειου|700 14|||||1
+Αρτεμις (artemis)|h|4|20|Αναληψη Πευκων Σητειας|720 55|||||1
+Γαλαζιο Μπιτς Ριζορτ (galazio Beach Resort)|h|4|20||70014|||||1
+Ελενη (eleni)|h|2|13|Αναληψη Χερσηνησου Ηρακλ.|700 14|||||1
+Βενους Σουιτες (venus Suites)|h|5|12||71408|||||1
+Ασπρη Πετρα (aspri Petra)|h|3|11||700 14|||||1
+Lagada Resort|h||||||108|1kb|o
+Mikri Poli|h||||||12f|1gt|o
+Miramare-Studios|h||||||12l|1ep|o
+Niki Appartments|h||||||12y|1ed|o
+Ocean Beach Club|h||||||12i|1fg|o
+Sunwing Makrigialos Beach|h||||||12e|1g5|o
+Ville du Soleil|mh||||||zd|1lr|o
+Villea Village|h||||720 55||12w|1eu|o
+Kalo Nero Apartments|ch||||||x5|1s2|mo
+Pearls of creta Holiday Resistance|ap||||||12n|1go|mo
+Studia Korali|ap||||||12t|1dz|mo

@@ -1,0 +1,3 @@
+@gr_rizareio|0|0|gr|Ριζαρειό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γκαλερι (gallery)|h|3|25|Περιφ/κη Οδος Λαρισης-καρδιτσας|421 00|||||1

@@ -1,0 +1,38 @@
+@gr_sartichalkidiki|39.9|23.8|gr|Sarti Chalkidiki
+Apollon|h||18||||1gs|1dh|o
+Erifili At Sarti Agora|h||16|Περιμετρική Οδός Σιθωνίας|63072||1gq|1dh|o
+Azalea|h||||||1gp|1df|o
+Corali on the beach|h||||||1gy|1do|o
+George|h||||||1gv|1dl|o
+House Kostas on the beach|ah||||||1ha|1dq|o
+Ostraco|h||||||1h4|1dp|o
+Panorama|h||||||1gf|1dl|o
+Privilege Luxury Studios|h||||||1h5|1dp|o
+Rodon Garden|mh||||||1gb|1cn|o
+Stefani|h|2|||||1fk|1d6|o
+Thalassa Boutique Hotel|h|||Περιμετρική Σιθωνίας, Sarti|63072||1fo|1d3|o
+Vamvini|mo||||||1h7|1ct|o
+Viky|h||||||1hi|1dl|o
+Vrahakia|h||||||1g4|1df|o
+Γαλήνη|h||||||1gg|1di|o
+Billy's House|ap||||||1hh|1do|mo
+Elena|ap||||||1gs|1dn|mo
+Elisavet|ap||||||1gp|1dn|mo
+Fotini House|ap||||||1h1|1do|mo
+Galini|ap||||||1gg|1dl|mo
+Glaros|ap||||||1gi|1dm|mo
+Hanna Haus|ap||||||1h5|1dk|mo
+Haus Maria|ap||||||1h2|1dp|mo
+Haus Marita|ap||||||1h7|1dk|mo
+Haus Sofia|ap||||||1gj|1dm|mo
+Haus Wienna|ap||||||1h2|1dj|mo
+Hellena|ap||||||1gm|1dk|mo
+House Katerina|ap||||||1h8|1dp|mo
+House Kosmas|ap||||||1go|1dm|mo
+House Mellos|ap||||||1hb|1do|mo
+Kalimera|ap||||||1go|1dk|mo
+Marie|ap||||||1gl|1dj|mo
+Renas House|ap|||Περιμετρική Οδός Σιθωνίας|||1hf|1dg|mo
+Spanos|ap||||||1gz|1dm|mo
+Stavros|ap||||||1gv|1do|mo
+Zogia on thr beach|ap||||||1h6|1dm|mo

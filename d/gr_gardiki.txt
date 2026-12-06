@@ -1,0 +1,9 @@
+@gr_gardiki|38.4|21.7|gr|Γαρδίκι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ομιλεα (omilea)|h|3|18||350 03|||||1
+Omalia Village|h||||||1wz|1ow|o
+Εν Πενταγιοίς 1862|ah||||||1hg|2qg|o
+Ομιλαία|h||||35003||3dm|23d|o
+Φάρμα Μίχου|mh||||||1wd|1uk|o
+Hôtel (nom non renseigné)|h||||||1wy|1ow|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2ut|1d7|mo

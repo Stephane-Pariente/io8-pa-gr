@@ -1,0 +1,16 @@
+@gr_edessa|40.6|21.9|gr|Έδεσσα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλφα (alfa)|h|3|45|Εγνατιας 28|582 00|||||1
+Καϊμακ Ιν Ρηζορτ (kaimak Inn Resort)|h|4|40|2 Χλμ.νεου-παλαιου Αγ.αθανασιου|580 02|||||1
+Ελενα (helena)|h|1|36|Δ.ριζου 4|582 00|||||1
+Ολυμπια (olympia)|h|2|16|18ης Οκτωβριου 51|582 00|||||1
+Βαροσι 4 Εποχες (barosi Four Seasons)|h|3|10|Εδεσσα Ν. Πελλας|581 00|||||1
+Βαρωσι (varossi)|h|3|8|Αρχ.μελετιου 45 - 47|582 00|||||1
+Χαγιατι (hagiati)|h|3|7|Μακεδονομαχων 40|582 00|||||1
+Hotel Alfa|h|||Εγνατίας 28|58200||1jg|159|o
+Hotel Elena|h|||D. Rizou 4|58200||1ju|15z|o
+Hotel Varosi 4 seasons|h||||||1k0|16p|o
+Βαρόσι|mh|||Αρχιερέως Μελετίου 45 - 47|58200||1jy|16l|o
+Ξενοδοχείο Αιγαί|h||||||1e9|18w|o
+Χαγιάτι|h|||Makedonomahon 40|58200||1k3|16q|o
+Cottage Lina|ch||||||1ck|197|mo

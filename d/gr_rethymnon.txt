@@ -1,0 +1,14 @@
+@gr_rethymnon|35.2|24.4|gr|Rethymnon
+Iberostar Waves Creta Panorama|h|4|454|Πάνορμο Γεροπόταμος, ΤΘ 32 P.O. Box 32|74100||1oc|1x1|o
+Aristea Hotel Rethymnon|h||51|110 Martyron (1940) 42|74100||1an|u4|o
+Antonia's home|mh||||||184|236|o
+Casa Milodi|mh||||||12s|27z|o
+Dimitrios Village Beach Resourt & Spa|h||||||1at|uo|o
+Eleftherna Apartments|mh||||||100|22p|o
+Frosso's apartment near the sea|h||||||1af|u5|o
+Ilian Studios|h||||||1ap|ui|o
+Odyssia Beach|h|3|||||1ar|uk|o
+Villa Arismari|mh||||||1je|20s|o
+Villa Giasemi|mh||||||1jf|20t|o
+Κτήμα Δαλαμπέλος|h||||||1gk|252|o
+Οiκοs - your Cretan house|mh||||74052||1jd|20t|o

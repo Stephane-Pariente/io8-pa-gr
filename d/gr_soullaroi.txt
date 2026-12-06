@@ -1,0 +1,3 @@
+@gr_soullaroi|0|0|gr|Σουλλάροι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αστεριας Ρηζορτ (asterias Resort)|h|5|137|Xi|28200|||||1

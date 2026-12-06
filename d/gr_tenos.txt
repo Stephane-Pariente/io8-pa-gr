@@ -1,0 +1,67 @@
+@gr_tenos|37.4|25.0|gr|Τήνος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Οντερα Τηνος (odera Tinos)|h|5|77||84200|||||1
+Αιολος Μπει (aeolos Bay)|h|3|69|{αγκαλη}|842 00|||||1
+Μιστερ Εντ Μισσες Γουαιτ Τηνος (mr And Mrs White Tinos)|h|4|51|Αγ.ιωαννης Τηνου|842 00|||||1
+Βενους (venus)|h|2|43|Φιλιπποτη 7|842 00|||||1
+Οασις (oassis)|h|2|40|Χωρα|842 00|||||1
+Ποσειδωνιον (poseidonion)|h|2|39||842 00|||||1
+Ωκεανις (oceanis)|h|2|38|Ακτή Δρόσου 3 Τήνος|84200|||||1
+Δελφίνια|h|2|35|Βασιλέως Παύλου 10|84200||125|197|o
+Φαβιε – Σουζαν (favie Souzane)|h|2|34|Αντ.σωχου 22|842 00|||||1
+Ναμα (nama)|h|3|33|Βασιλεως Παυλου 10|842 00|||||1
+Χρυση Ακτη (golden Beach)|h|3|33|{αγιος Φωκας}|842 00|||||1
+Θεοξενια (theoxenia)|h|3|31||842 00|||||1
+Βυζαντιον (vyzantion)|h|2|28|Αλαβανου 28|842 00|||||1
+Θαλεια (thalia)|h|2|26|Πανετιου Ναυαρχου 7|842 00|||||1
+Λητω (leto)|h|2|25|Ακτη Ελευθεριου Βενιζελου|842 00|||||1
+Τηνιον (tinion)|h|3|19|Αλαβανου 1|842 00|||||1
+Αγερι (ageri)|h|3|17|Νικ.λουβαρη 6|842 00|||||1
+Αφροδιτη (afroditi)|h|2|17|Τηνος|842 00|||||1
+Αγαπη (agapi)|h|2|16|Τθ 298|842 00|||||1
+Ακτη Αγκαλη (agali Beach)|h|2|16|Αγκαλης 16|842 00|||||1
+Ελεανα (eleana)|h|1|16|Τηνος|842 00|||||1
+Ινφινιτι Βιου (infinity View)|h|4|16||84200|||||1
+Αιγλη (aegli)|h|1|15|Τηνος|842 00|||||1
+Οναρ (onar)|h|2|15||842 00|||||1
+Τηνος Θερετρον (tinos Resort)|h|4|15|Χωρα Τηνου|842 00|||||1
+Αλτανα Μπουτικ Χοτελ (altana Boutique Hotel)|h|3|14|Χωρα Τηνου|842 00|||||1
+Αυρα (avra)|h|1|14|Βας. Κων/νου 4-6|842 00|||||1
+Φαβιε Σουζαν 2 (favie Suzanne Ii)|h|3|13|Αντ.σωχου 22|842 00|||||1
+Lithos Luxury Suites|h|4|12||||13g|17g|o
+Αλτάνα|h|3|12||||13i|167|o
+Λεανδρος (leandros)|h|2|11|Τηνος|842 00|||||1
+Tinos Resort|h|4|6||||137|17e|o
+Aeolis Tinos suites|h||||||18u|1h5|o
+Agali Bay|h||||||10h|19q|o
+Anastasia Studios|h|||Ηλία Γάφου 20|||121|1ak|o
+Anthea|h||||||11g|1cz|o
+Asteria Hotel|h||||||12q|17s|o
+Ela Tinos|h||||||12h|1e3|o
+Enea|h||||||140|1af|o
+Favie Suzanne|h||||||127|19s|o
+Flora|mh||||||12v|19o|o
+Infinity View|h||||||13d|167|o
+Marble Villas|h||||||10k|1gh|o
+Nikoleta Rooms|h||||||11d|1a5|o
+Oasis|h||||||13c|19c|o
+Onar|h|||Ν. Φώσκολου 7|84200||12y|184|o
+Vincenzo Family Rooms|h||||||120|19y|o
+Vincenzo Suite & Spa|h||||||11w|1a0|o
+Virginia Hotel & Studios|h||||||12m|19i|o
+Άθως studio|h||||||13b|178|o
+Αγέρι|h|3||Λούβαρη 6|84200||12n|198|o
+Βορεάδες|h|||Νικ. Φώσκολου 7|84200||12r|181|o
+Κοράλλι|h||||||10w|1bx|o
+Νώε Rooms|h||||||12b|19e|o
+Παράθυρο στο Αιγαίο 2|h||||||138|15j|o
+Ποσειδώνιο|h||||||127|193|o
+Τήνιον|h||||||11u|19l|o
+Τηνιακό Πανόραμα|h||||||101|1hb|o
+Ωκεανίς|h||||||11k|19f|o
+Best View House|ap||2|25ης Μαρτίου 1821 -|84200||127|1a3|mo
+Spitali sea view apartment|ap||2||||13g|162|mo
+Acanthus Houses|ap|||Nikolaou Foskolou, Tinos Town, 84200, Greece|||12p|17y|mo
+Appartement touristique (nom non renseigné)|ap|||Ilia Gafou 24|||123|1ah|mo
+Emerald Tinos|ch||||84200||102|1f8|mo
+Tutti Blu Tinos Living Space|ap||||||1d6|1gl|mo

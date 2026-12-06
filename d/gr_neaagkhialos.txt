@@ -1,0 +1,6 @@
+@gr_neaagkhialos|0|0|gr|Νέα Αγχίαλος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πρωτεσιλαος (protessilaos)|h|2|40|Νεα Αγχιαλος Μαγνησιας|374 00|||||1
+Τοκαλης (tokalis)|h|2|34|Διαμαντοπουλου 1|374 00|||||1
+Λαοδαμεια (laodamia)|h|4|28|Διαμαντοπουλου 2α|374 00|||||1
+Μεγας Αλεξανδρος (megas Alexandros)|h|2|19|Παρασκευοπουλου 2|374 00|||||1

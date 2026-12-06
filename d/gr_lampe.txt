@@ -1,0 +1,6 @@
+@gr_lampe|36.8|27.1|gr|Λάμπη
+Agean Houses|h|||Εθελοντών Παλαιών Πολεμιστών Κω|63072||tu|1dx|o
+Apollon Windmill Hotel|h||||||uj|1db|o
+Hotel Laura|h||||||ub|1ds|o
+Manime|mh||||||tx|1di|o
+Theros All Suite Hotel|h||||||tt|1em|o

@@ -1,0 +1,43 @@
+@gr_agiosgordios|39.4|19.7|gr|Agios Gordios
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλκινα Λαϊφσταϊλ Μπιτς Ρεζορτ (alkyna Lifestyle Beach Resort)|h|5|349||49084|||||1
+Ροζ Οδυσσεια (pink Odyssia)|h|2|85||490 84|||||1
+Αλοχα (aloha)|h|3|28||490 84|||||1
+Αντζελικα (angelika)|h|2|22||491 00|||||1
+Αλωνακια (alonakia)|h|2|20|Αγ.γορδιος Κερκυρας|490 84|||||1
+Μπλου Σκαϊ (blue Sky)|h|2|20|Agios Gordios|49084|||||1
+Ροζ Παραδεισος (pink Paradise)|h|1|20|Αγ.γορδιος Κερκυρας|490 84|||||1
+Agios Gordios Beach Resort|h||||||14r|15p|o
+Aloha|h|3|||||15a|16b|o
+Angelica|h||||||14z|175|o
+Dina's Paradise|h||||||144|16q|o
+Ella Alkyna|h|||Πεντάτι - Άγιος Γόρδιος 490 84|||13p|168|o
+Golden Nests|h||||||157|16c|o
+Hotel Ammos Bay|h||||||14m|16n|o
+Jennys Studios|h||||||14w|16i|o
+Lido Paradise Apartments|h||||||15m|15w|o
+Lido Sofia Apartments|h||||||15r|160|o
+Mazis Hotel & Apartments|h||||||15q|16a|o
+Panorama Apartments & Studios|h||||49084||15i|16n|o
+Pink Palace|h||||||15f|16h|o
+See Breeze|h||||||14a|15v|o
+Steven's On The Hill|h||||||14c|16r|o
+Summer Dream|mh||||||144|167|o
+The Pink Palace|h||||||15k|15d|o
+Agathi Houses|ap||||||160|14z|mo
+Aggelos Apartments|ap||||||15r|15d|mo
+Appartement touristique (nom non renseigné)|ap||||||168|15p|mo
+Appartement touristique (nom non renseigné)|ap||||||14r|17p|mo
+Dalina|ap||||||14c|18f|mo
+Elena's Apartments|ap||||||145|15x|mo
+Georgia’s Small House|ap|||Κέρκυρα - Αχίλλειον - Κάμαρα|490 84||17m|19t|mo
+Irene Apartments|ap||||49100||153|16v|mo
+Kostas Apartments|ap||||||162|14v|mo
+Louiza Apartments|ap||||||15a|15e|mo
+Margaritas Apartments|ap||||||14s|15s|mo
+Marina Appartments|ap||||||14s|177|mo
+Mires House|ap||||||14v|15t|mo
+Steven's Apartments|ap||||49084||14f|16e|mo
+Sunflower|ap||||||14p|17m|mo
+Vila Louiza|ap||||||15b|15e|mo
+Villa Lentos|ap||||||146|183|mo

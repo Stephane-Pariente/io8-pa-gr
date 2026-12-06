@@ -1,0 +1,4 @@
+@gr_mikrokhorio|0|0|gr|Μικρό Χωριό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χελιδονα (helidona)|h|1|5|Μ.χωριο Ευρυτανιας|360 75|||||1
+Μερσες (merses)|h|2|4|Μικρο Χωριο Ευρυτανιας|360 75|||||1

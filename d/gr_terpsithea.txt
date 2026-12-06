@@ -1,0 +1,3 @@
+@gr_terpsithea|0|0|gr|Τερψιθέα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Τερψιθεα (terpsithea)|h|1|10|Τερψιθεα Ναυπακτιας|300 24|||||1

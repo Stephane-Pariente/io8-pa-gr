@@ -1,0 +1,27 @@
+@gr_ormosprinou|40.6|24.4|gr|Ormos Prinou
+America Hotel|ap||||||17z|195|o
+Hotel Studios Vegina|ap||||||18c|18z|o
+Ilio Mare Hotel|h||||||175|194|o
+Sentimento Hotel|ap||||||182|18y|o
+Άρτεμις|h||||||189|1az|o
+Akti Anastasia|ap||||||14k|18s|mo
+Alion Apartments|ap||||||188|193|mo
+Ammos Villas - Thassos Waterfront|ap||||||18l|19i|mo
+Appartement touristique (nom non renseigné)|ap||||||184|197|mo
+Inspira Boutique|ap||||||18c|1b9|mo
+Kazaviti|ap||||||186|199|mo
+Nisea Thasos|ap||||||17x|191|mo
+Olivia Beach House|ap||||||18h|199|mo
+Panaretos rooms|ap||||||15h|18u|mo
+Paradisio|ap||||||14f|18r|mo
+Studios Bleu-Vert|ap||||||18k|19e|mo
+Studios Orfanou|ap||||||182|19r|mo
+Studios Periklis|ap||||||18l|1au|mo
+Tasos Room|ap||||||18d|19b|mo
+Thasos Blue Apartments|ap||||||18a|18z|mo
+Villa Anais|ap||||||18m|19k|mo
+Villa Fotini|ap||||||17y|193|mo
+Villa Iris|ap||||||18b|1ar|mo
+Villa Natassa|ap||||||157|199|mo
+Ξενοδοχείο Βλαχογιάννης|ap||||||18c|19j|mo
+Ξενοδοχείο Κρυστάλ|ap||||||18o|19o|mo

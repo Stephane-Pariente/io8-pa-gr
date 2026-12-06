@@ -1,0 +1,3 @@
+@gr_athanasiosdiakos|0|0|gr|Αθανάσιος Διάκος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βαρδουσια (vardousia)|h|3|24|Αθανασιος Διακος Φωκιδος|330 53|||||1

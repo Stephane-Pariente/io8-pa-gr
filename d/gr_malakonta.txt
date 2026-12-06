@@ -1,0 +1,7 @@
+@gr_malakonta|0|0|gr|Μαλακώντα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Παλμαριβα (palmariva)|h|4|274|Μαλακοντα Ευβοιας|340 08|||||1
+Αμαροντα Ριζορτ (amaronda Resort)|h|4|170|Μαλακοντα Ερετριας|340 08|||||1
+Νεγροποντε Ρηζορτ Ερετρια (negroponte Resort Eretria)|h|5|108|Μαλακοντα Ερετριας|340 08|||||1
+Πετιτ Βιλλατζ (petit Village)|h|4|55|Μαλακοντα Ερετριας|341 00|||||1
+Ευα Καμπινγκ (eva Camping)|cp|2||Μαλακοντα Ευβοιας|340 08||||m|1

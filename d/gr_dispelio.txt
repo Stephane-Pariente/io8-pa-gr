@@ -1,0 +1,16 @@
+@gr_dispelio|40.3|21.1|gr|Δισπηλιο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λιμναιον Γκολντεν (limneon Golden)|h|4|54|4χλμ Ε.ο Καστοριας-αθηνων|520 57|||||1
+Λιμνεον Ρηζορτ Οτελ (limneon Resort Hotel)|h|5|43|4 Χλμ Ε.ο.καστορ.-αθηνων|521 00|||||1
+Village Ναϊαδες|mh||5|Ναιαδων 1|52057||1c9|1ha|o
+Δημητρα|h||5|Αγίου Νικολάου 28|52057||1e9|1fw|o
+Agnes House|mh||||||119|1so|o
+Dedis Hotel|h||||||1f7|1pa|o
+Hotel Tsamis|h||||||1h6|1da|o
+Limneon Resort & Spa|h||||||1gu|1d6|o
+Villa del Lago|h|4|||||1ef|1gt|o
+Το Πετρινο Σπιτακι|mh||||||1i7|1bv|o
+Hôtel (nom non renseigné)|h||||||1hn|1qg|mo
+Hôtel (nom non renseigné)|h||||||1fg|1o7|mo
+Hôtel (nom non renseigné)|h||||||17r|18k|mo
+Maison d'hôtes (nom non renseigné)|mh||||||tb|252|mo

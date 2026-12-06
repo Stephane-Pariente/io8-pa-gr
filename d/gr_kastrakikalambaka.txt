@@ -1,0 +1,12 @@
+@gr_kastrakikalambaka|39.6|21.5|gr|Kastraki, Kalambaka
+Kostis Hause|mh||6|Πατριάρχου Δημητρίου|42200||wx|wa|o
+France|h||||||vh|w9|o
+Gogos|h||||||w1|ws|o
+Guesthouse Patavalis|h||||||wt|wi|o
+Hotel Meteoritis|h||||42200||wn|wi|o
+Hotel Tsikeli|h||||42200||wp|wd|o
+Olive Grove Rooms|ah||||||wz|wb|o
+Sidney|h||||||vo|w7|o
+Spanias|h||||||w3|wc|o
+Zozas Rooms|h||||||vk|w3|o
+Olive Grove rooms - George|ap||||||x0|w9|mo

@@ -1,0 +1,32 @@
+@gr_karterados|36.3|25.3|gr|Καρτεράδος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μαϊστρος Βιλλατζ (maistros Village)|h|5|42||847 00|||||1
+Βιλλα Μανος Σαντορινη (villa Manos Santorini)|h|4|40||84700|||||1
+Αλμπατρος (albatros)|h|4|38|Καρτεραδος Θηρας|847 00|||||1
+Νικος (nikos)|h|4|31|Καρτεραδος Θηρας|847 00|||||1
+Ολυμπια (olympia)|h|3|31|Καρτεραδο Θηρας|847 00|||||1
+Κυκλαδες (cyclades)|h|3|23||847 00|||||1
+Μπαμπης (babis)|h|1|22|Καρτεραδο Θηρας|847 00|||||1
+Λοντος (londos)|h|2|21|Καρτεραδος Θηρας|847 00|||||1
+Λιλιουμ Χοουμς (lilium Homes)|h|5|20||84700|||||1
+Ονυξ Σαντορινη Ξενοδοχειο Και Σουιτες (onyx Santorini Hotel & Suites)|h|3|10||84700|||||1
+Σαντορινη Λεσχη Αντισφαιρισεως (santorini Tennis Club)|h|3|10||847 00|||||1
+Ο Γιαννης (o Ghiannis)|h|1|7||847 00|||||1
+Angel hostel|ah||||||ub|13u|o
+Caveland Hostel|ah||||||v1|15h|o
+Cyclades Hotel|h||||||uq|13x|o
+Eleuftheria and John|mh||||||vb|150|o
+Hotel Karterados|h||||||ur|14v|o
+Lefteris houses|h||||||ux|140|o
+Maistrali Prive|h||||||u1|14n|o
+Marvarit Suites|h|||Μεσαριάς - Μονολίθου 1|84700||ui|1bd|o
+Nikos Hotel|h||||||u4|13x|o
+Onyx Hotel & Suites|h||||84700||us|15n|o
+Pension Atlas|h||||||u8|144|o
+Pension George|h||||||ut|14v|o
+Pension Stella|h||||||up|13z|o
+Seven Grapes - Karterados|h||||84700||up|14c|o
+Villa Livadaros|mh||||||ur|15i|o
+Villa Pavlína|h||||||uh|147|o
+Villa Paradeisos Karterados|ap||2|Santorini 0|84700||vb|14y|mo
+Floralia|ap||||||ut|151|mo

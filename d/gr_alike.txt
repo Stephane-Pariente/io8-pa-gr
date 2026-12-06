@@ -1,0 +1,27 @@
+@gr_alike|36.8|24.9|gr|Αλική
+Anemos Villa|mh||||||1sf|1j2|o
+Artemis|h||||||1vd|1f6|o
+Butterfly Villas|h||||||1vj|1rr|o
+Claire Studios|mh||||||1vm|1f2|o
+Fivos Apartments|h||||||1jr|1st|o
+Galatis|h||||||1j7|1sn|o
+Guesthouse Perdikouli|mh||||||1il|1tz|o
+Holiday Sun Hotel|h||||||1ua|1k9|o
+Maistrali Studios|h||||||1iz|1tl|o
+Malatesta Villas|ah||||||1sl|1j7|o
+Mantalena|h||||||1uz|1ey|o
+Maria's Village|h||||||1hz|1tz|o
+Narges|h||||||1is|1u0|o
+Ostria Studios|h||||||1is|1tj|o
+Paros Land|h||||||1ke|1sy|o
+Sea Breeze Studios|h||||||1hw|1tn|o
+SeeSoo|h||||||1v8|1lu|o
+Villa Gelly|h||||||1io|1tz|o
+Villa Lefkes|h||||||1hf|1ut|o
+Villa Marina|mh||||||1h9|1uo|o
+Villa Pela|h||||84400||1k4|1tc|o
+Villa Zakintos|h||||||1kt|27t|o
+Αγγελική|h||||||1i3|1to|o
+Galazio Villa|ap|||Apianes village|||1jl|1zs|mo
+Helen's|ap||||||1i3|1tr|mo
+Hôtel (nom non renseigné)|h||||||1kd|1sy|mo

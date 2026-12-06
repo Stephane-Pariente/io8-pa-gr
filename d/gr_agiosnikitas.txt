@@ -1,0 +1,10 @@
+@gr_agiosnikitas|38.6|20.5|gr|Agios nikitas
+Hotel Sirios|h||||||1ds|sf|o
+Marathes studio|h||||||1cz|te|o
+Nontas Home|mh||||||172|sg|o
+Politia|h||||||1c2|tg|o
+Sunset Studios|h||||||1dj|se|o
+Villa Armonia|h||||||1cp|t2|o
+Althea Studio Lefkada|ch||||||1dr|tn|mo
+Althea Studios|ch|||Λευκάδα - Καλαμίτσι|31080||1dq|tn|mo
+La Casa D' Irene|ap||||||1bn|so|mo

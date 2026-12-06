@@ -1,0 +1,4 @@
+@gr_platustomo|0|0|gr|Πλατύστομο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ασκληπιος (asklipios)|h|4|63|Πλατυστομο Μακρακωμης|350 11|||||1
+Ξενια (xenia)|h|2|20||350 11|||||1

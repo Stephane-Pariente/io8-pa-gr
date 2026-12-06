@@ -1,0 +1,6 @@
+@gr_mparmpati|0|0|gr|Μπαρμπάτι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Παντοκρατωρ (pantokrator)|h|3|104|Μπαρμπατι Κερκυρας|491 00|||||1
+Ναυτιλος (nautilus)|h|3|64|Μπαρμπατι Κερκυρας|491 00|||||1
+Μπαρμπατι (barbati)|h|2|40|Μπαρμπατι Κερκυρας|490 83|||||1
+Ακτη Μπαρμπατι (barbati Beach)|h|2|23|Μπαρμπατι Κερκυρας|491 00|||||1

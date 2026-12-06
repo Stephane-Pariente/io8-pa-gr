@@ -1,0 +1,9 @@
+@gr_skoutari|36.5|22.3|gr|Σκουτάρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Σκουταρι (skoutari Beach)|h|2|27|Καλαμακια|232 00|||||1
+Κτήμα Παπακωνσταντή Ενοικιαζομενα Διαμερίσματα|h||6|Προς Παραλία Αγ. Βαρβαρας 2|23200||19i|1jk|o
+Authentic Greek Fisherman's House|h||||||19e|1jz|o
+Kotronas Bay Bungalows|h||||||x8|1ja|o
+Kavoulakos Studios|ap||||||1af|1ky|mo
+Philothea|ap||||||1d0|18l|mo
+Skoutari Bay View|ap||||||1ba|1kz|mo

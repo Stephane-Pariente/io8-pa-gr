@@ -1,0 +1,43 @@
+@gr_neokhori|38.6|20.5|gr|Νεοχώρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αθως (athos)|h|2|43|Μ.αυλακι Νεοχωριου Λευκας|311 00|||||1
+Ναιαδες (naiades)|h|4|42|Νεοχωρι Καρδιτσας|430 67|||||1
+Ανατολη (anatoli)|h|3|32|Νεοχωρι Καρδιτσας|430 67|||||1
+Εσπεριδες (esperides)|h|2|21|Αγ.φωτεινη-νεοχωριο Χιου|821 00|||||1
+Νεβρος (nevros)|h|4|21|Νεοχωρι Καρδιτσας|430 67|||||1
+Καμαρες Βιλλας (kamares Villas)|h|3|19||23200|||||1
+Πανδιων (pandion)|h|3|15|Νεοχωρι Καρδιτσας|430 67|||||1
+Αγναντι (agnandi)|h|3|14|Νεοχωρι Καρδιτσας|430 67|||||1
+Λαδιαβιτη (ladiaviti)|h|3|12||630 74|||||1
+Κονακι (konaki)|h|3|9||455 00|||||1
+Λεϊκ Κρεμαστα (lake Kremasta)|h|3|9||36071|||||1
+Χρυσοπέλεια|mh||9||||56z|9ih|o
+Αντιγονη (antigoni)|h|2|7|Νεοχωρι Καρδιτσας|430 66|||||1
+Aiolides|h||||||5gr|9e1|o
+Andromeda|h||||||5lm|99p|o
+Food Path Yoga Villa|mh||||31100||t2|1f8|o
+Guesthouse Irida|h||||||52f|9iu|o
+Kazarma|h||||||5hy|9az|o
+Mellimnia|h||||||5ky|9af|o
+Nevros Hotel Resort and Spa|h||||||59d|9i4|o
+Orama|h||||||5kx|9ag|o
+Titagion Boutique Hotel|h||||||5a1|9uy|o
+Wild Life|mh||||||56o|98p|o
+Xenonas Tsiachris|h||||||5ta|9ln|o
+Αγνάντι|h||||43067||57r|9j7|o
+Αγραφα Ζαρκάδας|mh||||||5rc|98b|o
+Δρυάδες|ah||||||4kn|9lz|o
+Λιθόραμα|h||||||3ux|7t8|o
+Μιαριτης|mh||||||5r8|98h|o
+Ναϊάδες|h||||||597|9jr|o
+Ξενοδοχείο Ανατολή|h||||||570|9io|o
+Ξενοδοχείο Αντιγόνη|h||||||58k|9ia|o
+Ξενοδοχείο Πανδίων|h||||||588|9il|o
+Οδυσσέας|mh||||||5qs|985|o
+Πανοραμα|h||||||3v7|7sx|o
+Τα Λιβάδια|mh||||||5eg|8iy|o
+το μπαλκόνι της λίμνης|mh||||||59b|9hz|o
+Auberge de jeunesse (nom non renseigné)|ah||||||4py|ai5|mo
+Hôtel (nom non renseigné)|h||||||4wx|9yq|mo
+Hôtel (nom non renseigné)|h||||||5hx|9b0|mo
+Maison d'hôtes (nom non renseigné)|mh||||||5hs|9aw|mo

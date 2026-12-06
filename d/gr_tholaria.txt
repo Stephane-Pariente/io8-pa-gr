@@ -1,0 +1,15 @@
+@gr_tholaria|36.7|25.8|gr|Θολάρια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βιγλα (vigla)|h|4|25|Θολαρια Αμοργου|840 08|||||1
+Aegialis Hotel & Spa|h||||||1lx|1cd|o
+Amorgis Studios|mh||||||1lu|1cz|o
+Fanis|mh||||||1kb|1dk|o
+Filoxenia|h||||||1jn|1cv|o
+Lakki|h||||||1lb|1dh|o
+Levrossos Beach Apartments|mh||||||1lz|1bm|o
+Miké|h||||||1jw|1cx|o
+Pension Askas|h||||||1lj|1dn|o
+The Big Blue|h||||||1jm|1dg|o
+Vigla|h||||84008||1o6|1ey|o
+Yperia|h||||||1jl|1cv|o
+Πελαγος|h||||||1jh|1cx|o

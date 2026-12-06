@@ -1,0 +1,5 @@
+@gr_klema|36.6|24.3|gr|Κλήμα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ελιος Χολιντεϊς Χοτελ (elios Holidays Hotel)|h|3|70|Κλημα Σκοπελου|370 03|||||1
+Πανόραμα|h||||84800||11l|xo|o
+The Last Syrma|ap||||||11w|ws|mo

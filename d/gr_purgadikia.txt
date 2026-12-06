@@ -1,0 +1,5 @@
+@gr_purgadikia|0|0|gr|Πυργαδίκια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ελενα (elena)|h|1|16|Αγ.δημητριος|630 78|||||1
+Πανοραμα (panorama)|h|2|16|Πυργαδικια Χαλκιδικης|630 78|||||1
+Κατερινα (katerina)|h|1|12|Πυργαδικια Αρναιας Χαλκ.|630 78|||||1

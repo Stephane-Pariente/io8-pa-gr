@@ -1,0 +1,6 @@
+@gr_khoraanaphes|36.2|25.6|gr|Χώρα Ανάφης
+Iliovasilema|h||||||15f|1a7|o
+Oasis Village Anafi|h||||||193|1bc|o
+Ta Plagia|h||||84009||16j|1ba|o
+Villa Galini|h||||84009||166|1b1|o
+Apollon Vilage|ch||||||14r|1cd|mo

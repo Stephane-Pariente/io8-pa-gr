@@ -1,0 +1,3 @@
+@gr_lagkada|0|0|gr|Λαγκάδα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ινφινιτι Γυθειο (infinity Gytheio)|h|3|27||23200|||||1

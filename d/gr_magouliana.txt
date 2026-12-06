@@ -1,0 +1,5 @@
+@gr_magouliana|0|0|gr|Μαγούλιανα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μαννα (manna)|h|5|32||22010|||||1
+Κοσμοπουλος (kosmopoulos)|h|4|14|Κορφοξυλια|220 26|||||1
+Καταλυμα Κορυφης Μωρεα (moreas Peak Lodge)|h|4|3||22010|||||1

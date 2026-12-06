@@ -1,0 +1,5 @@
+@gr_kallitheamegaloaulaki|0|0|gr|Καλλιθέα-Μεγάλο Αυλάκι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ευλογημενη Γη (happy Land Hotel Apts)|h|2|34|Μ.αυλακι Λευκαδας|311 00|||||1
+Οσκαρ (oscar)|h|2|23|Μεγαλο Αυλακι Λευκαδας|311 00|||||1
+Αρμονια (armonia)|h|3|20|Μ.αυλακι Λευκαδας|311 00|||||1

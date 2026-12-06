@@ -1,0 +1,7 @@
+@gr_gaurio|0|0|gr|Γαύριο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Διακοπες Ανδρου (andros Holiday)|h|3|78|Γαυριο Ανδρου|845 01|||||1
+Οστρια (ostria)|h|2|50|Γαυριο Ανδρου|845 01|||||1
+Περρακης (perrakis)|h|3|44|Κυπρι|845 00|||||1
+Γαλαξιας (galaxias)|h|1|22|Γαυριο Ανδρου|845 01|||||1
+Ανδρος (andros)|cp|2||Γαυριο Ανδρου|845 01||||m|1

@@ -1,0 +1,3 @@
+@gr_anoloutro|0|0|gr|Άνω Λουτρό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλθεα Ριζορτ (althea Resort)|h|5|41||20400|||||1

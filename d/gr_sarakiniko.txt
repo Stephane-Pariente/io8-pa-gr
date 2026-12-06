@@ -1,0 +1,3 @@
+@gr_sarakiniko|0|0|gr|Σαρακίνικο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ανεμωλια Χοτελ Εντ Σταιλις Σουιτς (anemolia Hotel & Stylish Suites)|h|4|23||48060|||||1

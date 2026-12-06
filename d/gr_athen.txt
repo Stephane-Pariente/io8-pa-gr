@@ -1,0 +1,7 @@
+@gr_athen|38.0|23.6|gr|Athen
+Cavallari Palace|h|2|35|Πάρνηθος 332|||vy|122|o
+Acharnis Kavallaris|h|||Πάρνηθος 384|13617||xi|11h|o
+Parnis Palace|h||||||xy|11e|o
+Hôtel (nom non renseigné)|h||||||xy|11d|mo
+Βασίλης Νίκας|ch||||||18v|14s|mo
+Πρώην Σαλέ "Κυκλάμινα"  (καμένο)|ch||||||17c|xa|mo

@@ -1,0 +1,6 @@
+@gr_plutra|36.5|22.7|gr|Πλύτρα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πλυτρα Μαρε (plytra Mare)|h|3|19||23052|||||1
+Κυνισκα (kyniska)|h|4|15|Πλυτρα Λακωνιας|230 56|||||1
+Gregory Hotel|h||||||2cc|15y|o
+Amarylia rooms|ap|||Ασωπός - Πλύστρα|||1hd|137|mo

@@ -1,0 +1,22 @@
+@gr_neospurgos|38.7|22.8|gr|Νέος Πύργος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Εστια (estia)|h|2|28|Πυργος Ορεστιαδος|682 00|||||1
+Το Ροδον (to Rodon)|h|2|27|Νεος Πυργος Ιστιαιας Ευβοιας|340 12|||||1
+Βυζαντιον (vyzantion)|h|2|21|Νεος Πυργος Ευβοιας|340 12|||||1
+7syn7|h||||||24v|2b1|o
+Del Mare Suites|h||||||1xm|18n|o
+Dirfy Studios|mh|||7η οδός & Λιανοπούλου|34012||1tr|23m|o
+Posidonio studios|h||||||2c5|35b|o
+Sinos|mh||||||1sr|1ti|o
+Tasos horses|mh||||||1il|2x3|o
+Ακρογιάλι|h||||||1u1|23j|o
+Ανέστης|h||||||2dc|35w|o
+Θάλεια|mh||||||1ty|23e|o
+Κυανη Ακτη|h||||||1sx|1tg|o
+Ξενοδοχείο Αμαρυλλίς|h||||||2dl|361|o
+Στούντιο Κλιάρης|h||||||319|22u|o
+Το Κύμα|mh||||||1u4|22l|o
+Το Ρὀδον|h||||||1u3|22y|o
+Appartement touristique (nom non renseigné)|ap||||||2c4|19w|mo
+Hôtel (nom non renseigné)|h||||||1ii|2x3|mo
+Sunrise|ap||||||1sp|1th|mo

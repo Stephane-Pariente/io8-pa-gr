@@ -1,0 +1,5 @@
+@gr_amphilokhia|0|0|gr|Αμφιλοχία
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αμβρακια (amvrakia)|h|2|39|Ανδρεα Στρατου 60|305 00|||||1
+Οσκαρ (oscar)|h|2|32|Ν.στρατου 6|305 00|||||1
+Ελενα (helena)|h|1|16|Χαβινη 35|305 00|||||1

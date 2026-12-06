@@ -1,0 +1,3 @@
+@gr_katosagkri|0|0|gr|Κάτω Σαγκρί
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βραχια (vrahia)|h|2|20||843 00|||||1

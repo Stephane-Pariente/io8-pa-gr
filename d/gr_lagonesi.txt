@@ -1,0 +1,10 @@
+@gr_lagonesi|37.6|23.6|gr|Λαγονήσι
+Afroditis house|mh||||63078||k8t|140|o
+Lagonissi Grand Resort|h||||||1dg|28f|o
+Nikos Apartments|h|||Περιμετρική Οδός Σιθωνίας|63078||k8i|14d|o
+Ξενοδοχείο της Χούντας (ερείπιο)|h||||||1lf|1y6|o
+Appartement touristique (nom non renseigné)|ap||||||kbd|146|mo
+Heos appartments|ap||||63078||kcj|14q|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||kbt|13l|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||kc6|13u|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||kag|12u|mo

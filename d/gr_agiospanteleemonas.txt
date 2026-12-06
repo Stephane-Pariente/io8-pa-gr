@@ -1,0 +1,7 @@
+@gr_agiospanteleemonas|0|0|gr|Άγιος Παντελεήμονας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Αχαραβη (aharavi Beach)|h|4|81|Αγ.παντελεημωνας|491 00|||||1
+Πανοραμα (panorama)|h|3|31|Αγ.παντελεημονας Φλωρινας|532 00|||||1
+Μπελλα Τουμπα Αρχοντικο (bella Toumpa Arhontiko)|h|3|14||532 00|||||1
+Βραχος (vrachos)|h|2|4||532 00|||||1
+Η Λιμνη (i Limni)|h|2|4|Αγ.παντελεημονας Φλωρινας|532 00|||||1

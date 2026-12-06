@@ -1,0 +1,48 @@
+@gr_aphantou|36.1|27.9|gr|Αφάντου
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γαλαζια Ακτη Χολιντεϊβιλατζ Ανταλτς Ονλυ (blue Sea  Holiday Village Adults-only)|h|4|286||85100|||||1
+Λιππια Γκολφ Ρεζορτ (lippia Golf Resort)|h|4|275|Αφαντου Γκολφ-ροδος|851 03|||||1
+Μαρις Σολ Μυθος (maris Sol Mythos)|h|5|259||851 03|||||1
+Λεβαντε-παουερντ Μπαϊ Πλειιτας (levante-powered By Playitas)|h|5|250||85103|||||1
+Μαρισολ Αστεριας (marisol Asterias)|h|5|178||85103|||||1
+Αφαντου Μπεϊ Χωριο (afandou Bay Village)|h|4|127|Παραλια Αφαντου Ροδου|851 03|||||1
+Αστερι Της Ροδου (rodos Star)|h|3|91|Λοφος Λιπινοι|851 03|||||1
+Μαξιον (maxion)|h|5|74||85100|||||1
+Γαλαζια Ροδος (rodos Blue)|h|3|58|Λινδου 7|851 03|||||1
+Αφαντου Μαρε (afandou Mare)|h|3|54|Παραλια Αφαντου Τ.θ. 346|851 03|||||1
+Αφαντου Μπλου (afandou Blu)|h|3|53|Αφαντου Ροδου|851 03|||||1
+Ιρις (iris)|h|3|50|Αφαντου Ροδου|851 03|||||1
+Χρυσες Ημερες (golden Days)|h|2|42|Τερμα Περνου|851 03|||||1
+Οασις Διακοπες (oasis Holidays)|h|3|37|Αφαντου Ροδος|851 03|||||1
+Σκαλα (scala)|h|2|22|Προφ.ηλιας-αφαντου-ροδος|851 03|||||1
+Κρυσταλ (krystal)|h|2|17|25ης Μαρτιου 45|851 03|||||1
+Γκολφερς Ρησορτ (golfers Resort)|h|2|11|Πανορμιτου Ραμου 11|851 03|||||1
+Acapulco Apartments|h||||||1gv|1zm|o
+Afandou Bay|h||||||1f1|241|o
+Afandou Beach Resort|h||||||1f3|234|o
+Afandou Scala Apartments|h|2|||||1ha|21l|o
+Afandou Sjy Hotel|h||||||1h2|21g|o
+Gardenia Hotel|h||||||1gn|21k|o
+Golden days|ah||||||1go|210|o
+Helga's Paradise|h||||||1hl|224|o
+Iris|h|3|||||1hj|22i|o
+Kastelli Hotel|h||||||1gw|1zs|o
+Alav Pool Villa|ap||||||1ic|227|mo
+Casa di Flora|ap||||||1hn|226|mo
+Eleni's Apartments|ap||||||1gk|22h|mo
+Hôtel (nom non renseigné)|h||||||1gp|212|mo
+Hôtel (nom non renseigné)|h||||||1f1|236|mo
+Ifigeneia Villa|ap||||||1fw|23s|mo
+Johannes Apartments|ap||||||1hl|22q|mo
+Muses of Art Villas|ap||||||1i6|1yc|mo
+Rodia Apartments|ap||||||1ff|22d|mo
+Savvas Apartment|ap||||||1gs|1za|mo
+Savviou Rooms|ap||||||1it|22s|mo
+Seva's House|ap||||||1nd|1ig|mo
+Tranquil Garden Cottage|ap||||||1g5|23m|mo
+Villa Elle|ap||||||1go|23x|mo
+Villa Miramonti|ap||||||1hh|1z9|mo
+Villa Myllos|ap||||||1fx|21s|mo
+Villa Nielsen|ap||||||1i6|1yp|mo
+Villa Palm Garden|ap||||||1it|1x7|mo
+Villas Sofia Afandou Beach|ap||||||1g2|247|mo

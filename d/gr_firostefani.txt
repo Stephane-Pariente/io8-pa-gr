@@ -1,0 +1,30 @@
+@gr_firostefani|36.3|25.3|gr|Firostefani
+Dana Villas & Infinity Suites|h||32|Θήρα - Οία|84700||z1|zn|o
+Sensyo|h||4||||yp|zo|o
+Aerino Villa|h||||||z0|zr|o
+Anemomilos Villa|h||||||za|108|o
+Belvedere Hotel Santorini|h|||Belvedere 1|847 00||yg|zm|o
+Chic Hotel|h||||||z3|zq|o
+Ersi Villas|h||||||yo|10a|o
+Executive plan suites reception|h||||||z8|zp|o
+Galini Hotel|h||||||yr|zr|o
+Hotel Mylos|h|||Firostefani|||yx|zq|o
+Hotel Sofia|h||||||yy|zt|o
+Manos Small World Hotel|h||||||yt|zo|o
+Mod|h||||84700||z0|109|o
+Nomikos Villas|h|||Epar.Od. Firon-Ias, Vourvoulos|847 00||z9|zn|o
+Rafael's Mediteranian Cave Suites|h|||Αγίου Αθανασίου|84700||yp|10g|o
+Remvi Suites|h||||||yv|zr|o
+Reverie|h||||84700||z1|zt|o
+Santorini Palace|h||||||yd|zz|o
+Sun Rocks Hotel|h||||||z5|zs|o
+Tania Villa|h||||||yz|106|o
+Villa Firostefani|h||||||yk|zy|o
+Villa Fotini|ah||||||ym|zt|o
+Gaby Apartments|ap||||||y7|zo|mo
+Hôtel (nom non renseigné)|h||||||yu|102|mo
+Kafieris Blue Studios|ap||||||yt|zp|mo
+Katerina Kafieri Apartments|ap||||||yi|100|mo
+Sea House Residence - Sea Horse|ap||||847 00||yb|zl|mo
+Spiti Barbara Cave House|ch||||84700||z3|zp|mo
+Stella Nomikou Apartments|ap||||||yl|106|mo

@@ -1,0 +1,3 @@
+@gr_tulisos|0|0|gr|Τύλισος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αρολιθος (arolithos)|h|4|34|Σερβυλι Τυλισσου Ηρακλειο|715 00|||||1

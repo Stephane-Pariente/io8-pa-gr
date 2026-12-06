@@ -1,0 +1,3 @@
+@gr_tripotamos|0|0|gr|Τριπόταμος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σταυροδρομια (crossroads)|h|3|11|Τριποταμος Τηνου|842 00|||||1

@@ -1,0 +1,103 @@
+@gr_karpathos|35.4|27.0|gr|Κάρπαθος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλιμουντα Μαρε (alimounda Mare)|h|5|249|Αφωτη|857 00|||||1
+Κωνσταντινος Παλλας (konstantinos Palace)|h|5|225|Πηγαδια Καρπαθου|857 00|||||1
+Κολπος Αμμοοπης (amoopi Bay)|h|3|82|Μενετες|857 00|||||1
+Ακτη Ηλεκτρα (electra Beach)|h|4|75|Καρπαθος|857 00|||||1
+Αστρον (astron)|h|3|66|Πηγαδια Καρπαθου|857 00|||||1
+Σεβεν Σταρς (seven Stars)|h|3|60|Καρπαθος|857 00|||||1
+Oceanis|h||55||||tv|1mh|o
+Παρασολ (parassol)|h|4|55|Αφφωτη Καρπαθου|857 00|||||1
+Ωκεανις (oceanis)|h|3|55|Καρπαθος|857 00|||||1
+Παβιλιον (pavilion)|h|2|53|Πηγαδια|857 00|||||1
+Ρομαντικα (romantica)|h|2|48|Καρπαθος (πηγαδια)|857 00|||||1
+Διακονης (diakonis)|h|3|45|Ζετες|857 00|||||1
+Ακτη Λυμιατης (lymiatis Beach)|h|3|43|Ποσειδωνος & Ανωνυμου|857 00|||||1
+Μιρα Μαρε Μπαιη (miramare Bay)|h|3|43|Πηγαδια|857 00|||||1
+Τιτανια (titania)|h|2|43|Πηγαδια Καρπαθου|857 00|||||1
+Βενετια (venetia)|h|3|42|Πηγαδακια|857 00|||||1
+Γαλαζιος Κολπος (blue Bay)|h|2|42||857 00|||||1
+Ολυμπικ (olympic)|h|2|42|Πηγαδια Καρπαθου|857 00|||||1
+Σωκρατης (sokratis)|h|4|42|Λοθικο Καρπαθου|857 00|||||1
+Χωριο Της Καρπαθου (karpathos Village)|h|3|41||857 00|||||1
+Ρεγγινα (regina)|h|2|40|Καρπαθος|857 00|||||1
+Ιολκος (iolkos)|h|2|38|Φανερωμενη Καρπαθου|857 00|||||1
+Ατλαντις (atlantis)|h|3|37|Πηγαδια Καρπαθου|857 00|||||1
+Μεσογειος (mediterranean)|h|3|35||857 00|||||1
+Ηχος Της Θαλασσας (sound Of The Sea)|h|4|32|Ταχ.θυρ.86|857 00|||||1
+Νησιωτικος Ηλιος (island Sun)|h|2|31|Πηγαδια Καρπαθου|857 00|||||1
+Ανατολη (sun Rise)|h|2|30|Ταχ.θυριδα 93|857 00|||||1
+Βεργινα (vergina)|h|3|30|Δαματρια Καρπαθου|857 00|||||1
+Νησια (nissia)|h|2|30||857 00|||||1
+Πανοραμα (panorama)|h|2|30|Καρπαθος|857 00|||||1
+Ποτιδαιον Μαρε (potidaion Mare)|h|4|30||85700|||||1
+Νηρηιδες (nereides)|h|4|29|Πηγαδια|857 00|||||1
+Αστρον Πριγκηπισσα (astron Princess)|h|4|28|Πηγαδια Καρπαθου|857 00|||||1
+Αλθεα Μπουτικ Ξενοδοχειο (althea Boutique Hotel)|h|4|26|Αμμοοπη|857 00|||||1
+Αλεξ (alex)|h|2|25|Πηγαδια|857 00|||||1
+Φωτεινη Ακτη (affoti Beach)|h|2|25|Πηγαδια|857 00|||||1
+Αμαρυλλις (amaryllis)|h|2|22|Καρπαθος|857 00|||||1
+Καλημερα Καρπαθος (kalimera Karpathos)|h|3|20||85700|||||1
+Πανθεον (pantheon)|h|2|20|Καρπαθος|857 00|||||1
+Ραμνους Σουιτες (ramnus Suites)|h|4|20||85700|||||1
+Αλμυρα Χωριο (almyra Village)|h|4|18|Στειρακες-πηγαδια Καρπαθου|857 00|||||1
+Μερτωνας (mertonas)|h|2|18|Καρπαθος|857 00|||||1
+Οαση (oassis)|h|2|18|Αφφωτη|857 00|||||1
+Αλσαλος Βιλλες (alsalos Villas)|h|3|17||85700|||||1
+Λευκα Σπιτια (white House)|h|2|17|Καρπαθος|857 00|||||1
+Αιολος (aeolos)|h|2|16||857 00|||||1
+Καρπαθος (karpathos)|h|1|16|Δημοκρατιας 25|857 00|||||1
+Οδυσσεια (odyssia)|h|2|16|Σισαμος Καρπαθου|857 00|||||1
+Μπελβεντερε (belvedere)|h|2|15||857 00|||||1
+Δελφινι (delfini)|h|2|14||857 00|||||1
+Ζωη (zoi)|h|2|14|Πηγαδια Καρπαθου|857 00|||||1
+Μελτεμι (meltemi)|h|2|14|Αφωτη-πηγαδια Καρπαθου|857 00|||||1
+Αρκους Λουξουρυ Σουιτες (arcus Luxury Suites)|h|4|13|Πηγαδια|857 00|||||1
+Αφιαρτης 2 (afiartis 2)|h|3|13||857 00|||||1
+Αλος Σουιτες (alos Suites)|h|3|11|Καρπαθος|857 00|||||1
+Επιφανυ (epiphany)|h|2|10|Πηγαδια Καρπαθου|857 00|||||1
+Ξενιος Ζευς (xenios Zeus)|h|2|9|Λοθικο|857 00|||||1
+Πετρα (petra)|h|2|9|Λοθικο-πηγαδια Καρπαθου|857 00|||||1
+Ακτη Ηλιου (sun Beach)|h|2|8|Καρπαθος|857 00|||||1
+Ο Φοινικας (le Palmier)|h|1|8|Λοθικο|857 00|||||1
+Εμβαση (embasy)|h|2|7||857 00|||||1
+Θεα Αιγαιου (aegeon View)|h|2|7|Πηγαδια|857 00|||||1
+Ιλιας (ilias)|h|2|6|Πηγαδια Καρπαθου|857 00|||||1
+Akti Studios|h||||||vw|1jq|o
+Alex|h||||||u9|1i9|o
+Alimounda Mare|h||||||uc|1l8|o
+Almyra Village|h||||||w8|1jg|o
+Apollo|h||||||u3|1jz|o
+Astron|h||||||uv|1is|o
+Astron|h||||||tt|1ll|o
+Blue Sky Apartments|mh||||||tq|1np|o
+Elektra Beach|h||||||u4|1lj|o
+Hotel Glaros|h|||Diafani|85700||2qb|1md|o
+Hotel Karpathos|h||||||to|1nx|o
+Hotel Regina|h|2||Ανδρέα Νιότη 1|85700||ti|1n8|o
+Iolkos Hotel|h||||||t8|1m9|o
+Iris Studios|h||||||xo|1iy|o
+Konstantinos Palace|h||||||v7|1k6|o
+Miramare|h||||||tz|1lg|o
+Nereïdes|h||||||u8|1ka|o
+Romantica|h||||||uk|1kf|o
+Roses Studios|mh||||||tj|1o3|o
+Seven Stars hotel|h||||||tf|1lj|o
+Socrates|h||||||uf|1k4|o
+Sound of the Sea|h||||||ur|1p9|o
+Sunrise|h||||||u0|1ml|o
+Tamaris Suites|h||||||v1|1kg|o
+Three Stars Appartments|h||||||un|1ip|o
+Venezia Appartments|h||||||xr|1iy|o
+Vergina|h||||||sk|1ms|o
+Ξενοδοχείο Ολύμπικ|h||||||t5|1ma|o
+Ξενοδοχείο Τιτάνια|h||||||tm|1nt|o
+Παραλία Άφφωτη|h||||||ut|1kt|o
+Alos Suites ex Possirama Bay Apartments|ap|||Ilia Makri Street, Pigadia 10|857 00||u1|1lk|mo
+Amalthia Villa|ap||||||ua|1og|mo
+Appartement touristique (nom non renseigné)|ap|||Afoti|85700||v0|1k5|mo
+Casa Vista 360|ap||||||rt|1k0|mo
+Crystal Chateau|ap||||85700||uc|1o0|mo
+Journey’s end|ap||||||us|1is|mo
+Mimis & Connie|ap||||||u0|1nk|mo
+The Palm Apartment|ap||||||ub|1od|mo

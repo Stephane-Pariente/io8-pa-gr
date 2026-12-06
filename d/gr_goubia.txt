@@ -1,0 +1,53 @@
+@gr_goubia|39.5|19.7|gr|Γουβιά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ντριμς Κορφου (dreams Corfu)|h|5|327|Γουβια Κερκυρας|491 00|||||1
+Κουκς Κλαμπ Κορφου (cook's Club Corfu)|h|5|193|Γουβια Κερκυρας|491 00|||||1
+Ροδοσταμο (rodostamo)|h|5|96||491 00|||||1
+Αρτ Χοτελ Ντεμπονο (art Hotel Debono)|h|4|68|Γουβια Κερκυρας|491 00|||||1
+Οπερα Μπλου Χοτελ (opera Blue Hotel)|h|4|62|Γουβια Κερκυρας|491 00|||||1
+Παραδεισος (paradissos)|h|3|60|Γουβια Κερκυρας|491 00|||||1
+Ακτη Ιλιαδα (iliada Beach)|h|3|54|Γουβια Κερκυρας|491 00|||||1
+Σαιντ Νικολας Γουβια (saint Nicolas Gouvia)|h|3|54|Γουβια Κερκυρας|491 00|||||1
+Ποπη (popi)|h|2|48|Γουβια Κερκυρας|491 00|||||1
+Τεσσερα (tessera)|h|3|47|Σκληρη|491 00|||||1
+Gouvia Hotel|h||45|Gouvia 1|49100||169|146|o
+Φαιακειον (pheacion)|h|2|36|Γουβια Κερκυρας|491 00|||||1
+Γαλαξιας (galaxias)|h|2|34|Γουβια Κερκυρας|491 00|||||1
+Μολφετα (molfetta Beach)|h|3|29|Γουβια Κερκυρας|491 00|||||1
+Φιορη (fiori)|h|2|29|Τζαβρος|490 83|||||1
+Λουβρε (louvre)|h|3|25|Γουβια Κερκυρας|491 00|||||1
+Σειρηνα (sirena)|h|3|24|Γουβια Κερκυρας|491 00|||||1
+Αντζελα (angela)|h|2|22|Γουβια Κερκυρας|491 00|||||1
+Μαλτεζος (maltezos)|h|3|22|Γουβια Κερκυρας|491 00|||||1
+Σπιτι Πριφτη (priftis House)|h|4|20|Γουβια Κερκυρας|491 00|||||1
+Αδριας (adrias)|h|1|19|Γουβια Κερκυρας|491 00|||||1
+Ορφεας (orfeas)|h|1|16|Γουβια Κερκυρας|491 00|||||1
+Πορτο Μαρινα (porto Marina)|h|3|16||49100|||||1
+Βικτωρια (victoria)|h|2|14|Γουβια Κερκυρας|491 00|||||1
+Ιονικες Καμαρες (ionian Arches)|h|3|12|Τζαβρος Κερκυρας|491 00|||||1
+Ομηρικον (omirikon)|h|1|11|Γουβια Κερκυρας|491 00|||||1
+Σοφια Γουβια (sofia Gouvia)|h|3|9|Γουβια Κερκυρας|491 00|||||1
+Angela|h||||||183|12e|o
+Artistico|h||||||15z|13w|o
+Debono|h||||||155|13s|o
+Dreams Corfu Resort & Spa|h||||||17i|13o|o
+Hotel Govino Bay|h||||||17t|132|o
+Hotel Telesilla|h||||||14b|17j|o
+Hyatt Ziva Corfu|h|4||Κέρκυρας - Παλαιοκαστρίτσας|491 00||17j|13o|o
+Iliada Beach Hotel|h||||||16l|13v|o
+Kontokali Bay|h||||||15e|18f|o
+Louvre|h||||||16e|13s|o
+Marco Polo|h||||||15v|141|o
+Maria|mh||||||14x|14s|o
+Molfetta Beach Hotel|h||||||15n|13r|o
+Paradise Hotel|h||||||17g|124|o
+Popi Star|h||||||15y|149|o
+Saint Nicholas Hotel|h||||||17l|11o|o
+Appartement touristique (nom non renseigné)|ap||||49100||16r|185|mo
+Appartement touristique (nom non renseigné)|ap||||||198|12t|mo
+Appartement touristique (nom non renseigné)|ap||||||185|12u|mo
+Appartement touristique (nom non renseigné)|ap||||||17u|13d|mo
+Appartement touristique (nom non renseigné)|ap||||||17h|133|mo
+Casa MaLu Boutique Apartments|ap||||||16d|146|mo
+Hôtel (nom non renseigné)|h||||||17p|12b|mo
+spiridoula|ap||||||197|12t|mo

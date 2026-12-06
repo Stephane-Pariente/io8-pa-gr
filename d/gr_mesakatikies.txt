@@ -1,0 +1,5 @@
+@gr_mesakatikies|36.3|25.3|gr|Mesa Katikies
+Cally Cave House|mh||4||847 00||wn|13p|o
+Evely Villa|h||||||y2|16s|o
+Koronios Villa|h||||||w1|128|o
+Porto Castello|h||||||zo|17z|o

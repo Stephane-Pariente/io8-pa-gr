@@ -1,0 +1,4 @@
+@gr_bamos|0|0|gr|Βάμος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ελλωτις Φλεμετακης Βιλλες (ellotis Flemetakis Villas)|h|3|22||73008|||||1
+Νιοβη (niovi)|h|3|3||730 08|||||1

@@ -1,0 +1,6 @@
+@gr_parthenonas|40.0|23.7|gr|Παρθενώνας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αρχοντικο Χαρπαντιδη (archontiko Charpantidi)|h|2|17|Παρθενωνας Ν.μαρμαρ.χαλκιδικης|630 81|||||1
+Chorostasi|mh||||63081||xg|v3|o
+Ξενώνας Ορειάδες|mh||||63081||xe|v0|o
+Hôtel (nom non renseigné)|h||||63081||x8|vg|mo

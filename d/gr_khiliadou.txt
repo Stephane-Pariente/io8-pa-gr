@@ -1,0 +1,6 @@
+@gr_khiliadou|0|0|gr|Χιλιαδού
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Η Οασις Στην Θαλασσα (i Oassis Sti Thalassa)|h|3|24|Χιλιαδου Φωκιδας|330 56|||||1
+Καβος Φωκιδος (kavos Fokidos)|h|3|20|Θεση Σουδα-ρογκαδες|330 56|||||1
+Χιλιαδου (hiliadou)|h|2|11|Χιλιαδου Δωριδος Φωκιδας|330 56|||||1
+ΑΜΜΟΣ (Ammos)|h|3|8||330 56|||||1

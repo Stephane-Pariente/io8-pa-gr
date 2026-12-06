@@ -1,0 +1,4 @@
+@gr_lakkoma|0|0|gr|Λάκκωμα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βικτορι (victory)|h|3|19||68002|||||1
+Απολλο Σπορτς Χοτελ (apollo Sports Hotel)|h|3|17||630 80|||||1

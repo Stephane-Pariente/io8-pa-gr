@@ -1,0 +1,31 @@
+@gr_anomera|37.3|25.2|gr|Άνω Μερά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αβατον Ριζορτ 1 (avaton Resort 1)|h|5|154||846 00|||||1
+Ρουαγιαλ Μυκονιαν (royal Myconian)|h|5|151|Ελια Μυκονου|846 00|||||1
+Ιμπεριαλ Μυκονιαν (myconian Imperial)|h|5|118|Ελια-ανω Μερα Μυκονου|846 00|||||1
+Μυκονιαν Ουτοπια (myconian Utopia)|h|5|83||846 00|||||1
+Αεγκον (aegon)|h|5|76||84600|||||1
+Πηνελοπη (penelope)|h|4|75|Καλο Λιβαδι Μυκονου|846 00|||||1
+Αρχιπελαγος (archipelagos)|h|5|55|Καλο Λιβαδι Μυκονου|846 00|||||1
+Ανατολη Ηλιου (sunrise)|h|5|52||846 00|||||1
+Μυκονακι (mykonaki)|h|3|51||84600|||||1
+Αεονικ Σουιτες (aeonic Suites)|h|5|44|Corfos|84600|||||1
+Aegon Retreat|h||41||||11t|1kf|o
+Φτελια Μπεϊ (ftelia Bay)|h|4|34||846 00|||||1
+Η Θεα Μου (mythea)|h|3|29||84600|||||1
+Μπραντ Σουιτες (brand Suites)|h|3|29||84600|||||1
+Σκορπιος Χαουζ Προτζεκτ, Νταουν Ταουν 1 (scorpios House Project, Down Town 1)|h|3|28||84600|||||1
+Σκορπιος Χαουζ Προτζεκτ, Νταουν Ταουν 3 (scorpios House Project, Down Town 3)|h|3|28||84600|||||1
+Γκρεκοφιλια (grecophilia)|h|5|27||84600|||||1
+Νιουμο Μυκονος (numo Mykonos)|h|4|27||846 00|||||1
+Σκορπιος Χαουζ Προτζεκτ, Νταουν Ταουν 2 (scorpios House Project, Down Town 2)|h|3|25||84600|||||1
+Θεα Αιγαιου (thea Aigaioy)|h|3|22||84600|||||1
+Μυκονιαν Πανοπτης Εσκεϊπ (myconian Panoptis Escape)|h|5|16||84600|||||1
+Aegon Revive|h||||||112|1kn|o
+Anatolia|h||||||14l|1i6|o
+Hotel Ano Mera|h||||||13w|1gk|o
+Koukoumi|h||||84600||13s|1ju|o
+The Wild Hotel|h||||||118|1oj|o
+Hôtel (nom non renseigné)|h||||||11l|1kb|mo
+Hôtel (nom non renseigné)|h||||||10s|1n3|mo
+Hôtel (nom non renseigné)|h||||||11e|1or|mo

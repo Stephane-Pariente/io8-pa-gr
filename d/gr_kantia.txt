@@ -1,0 +1,29 @@
+@gr_kantia|37.3|22.8|gr|Κάντια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λουλουδι Της Καντιας (louloudi Tis Kandias)|h|3|19|Παραλια Καντιας|210 60|||||1
+Anastasia's|mh||||||1hg|1h3|o
+Casa Al Mare|h||||||1ow|1a2|o
+Demos Studios|h||||||1p1|19p|o
+Drouzas|mh||||||1fv|1hh|o
+Finikas|mh||||||1hb|1h8|o
+George & Chrysa|h||||||1ot|1a8|o
+Hotel Paliria|h||||||1h6|1h9|o
+Hountala|mh||||||1g3|1hf|o
+Iria Bay|mh||||||1fn|1hj|o
+Iria Beach|h||||||1f5|1hx|o
+John's|mh||||||1hd|1h7|o
+Kandia's Castle|h|5|||||1o3|1dv|o
+La Fontaine|h||||||1oy|19o|o
+Sofia's|mh||||||1fl|1hl|o
+Δήμητρα|h||||||1oz|1ab|o
+Eleni|ch||||||17o|2cd|mo
+Hôtel (nom non renseigné)|h||||||1hv|1h0|mo
+Hôtel (nom non renseigné)|h||||||1ic|1h8|mo
+Iridia|ch||||||17w|2db|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1eg|1ic|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ez|1n7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1jm|1gi|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1kw|1oh|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1gb|1hd|mo
+Villa Livadia|ch|||Δρέπανο - Τραχειά|21100||1pr|1ei|mo
+Σκαλα (scala)|cp|2|||210 60||||m|1

@@ -1,0 +1,10 @@
+@gr_stauromenos|0|0|gr|Σταυρωμένος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αρμονι Ρεθυμνο Μπητς (harmony Rethymno Beach)|h|4|169||74100|||||1
+Θαλασσι (thalassi)|h|3|41|Σταυρωμενος Αρκαδιου Ρεθυμνης|741 00|||||1
+Γιαννης (yannis)|h|2|32||741 00|||||1
+Θεα Αιγαιου (aegean View)|h|4|24||740 52|||||1
+Ναυτικα (nautica)|h|3|16||741 00|||||1
+Παυλος (pavlos)|h|2|16|Σταυρωμενος Ρεθυμνου|741 00|||||1
+Σουιτες Ελεβεν (eleven Suites)|h|3|13||74100|||||1
+Αλλαρια (allaria)|h|3|6||740 52|||||1

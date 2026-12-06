@@ -1,0 +1,15 @@
+@gr_gythio|36.6|22.4|gr|Gythio
+Las Hotel & Spa|h|4|57|Ioannou Grigoraki 7|23200||18k|1a1|o
+Aeolos Hotel Apartments|h||||||11o|1a8|o
+Aktaion|h||||||17z|1ab|o
+Poseidon Apartments|h|||Mavrovouni beach|||111|1as|o
+Stavros Tou Notou|h|||Mavrovouni beach|||11c|1br|o
+Thirides Beach Resort|h|||Mavrovouni beach|||114|1az|o
+aktaion|h||||||1e0|1aq|o
+Alkion Apartments|ap|||Mavrovouni Beach|23200||10p|19f|mo
+Anastasia|ap||||||11z|1bb|mo
+Diamond Palace Apartments|ap|||Mavrovouni Beach|23200||10s|199|mo
+Hôtel (nom non renseigné)|h||||||17y|1ac|mo
+Mareggio Exclusive Residences & Suites|ap||||||1e9|1c7|mo
+Villa Big Blue|ch||||||11e|1cu|mo
+Villa Tzortzakos|ch||||||zn|133|mo

@@ -1,0 +1,13 @@
+@gr_korinthos|37.8|22.8|gr|Κόρινθος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Εφυρα (ephira)|h|3|47|Εθνικης Αντιστασεως 52|201 00|||||1
+Κορινθος (korinthos)|h|2|36|Δαμασκηνου 26|201 00|||||1
+Ακροπολις (acropolis)|h|2|27|Εθνικης Ανεξαρτησιας 25|201 00|||||1
+Απολλων (apollon)|h|1|18|Πιρινης 18|201 00|||||1
+Αβαντ Μπλου (avant Blue)|h|4|14||20100|||||1
+Acropolis|h|||Εθνικής Ανεξαρτησίας 25|||12h|120|o
+Apollon|h||||||12d|12a|o
+Avant Blue|h||||20100||12b|ws|o
+Korinthos|h||||||12t|11o|o
+Sisifou|ah|||Σίσυφου 33|20100||12q|yb|o
+Christou Tsamanta 5|ap|||Christou Tsamanta 5|||10h|15z|mo

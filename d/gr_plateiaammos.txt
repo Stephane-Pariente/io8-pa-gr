@@ -1,0 +1,3 @@
+@gr_plateiaammos|0|0|gr|Πλατεία Άμμος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακρωτηρι (akrotiri)|h|3|17|Πλατεια Αμμος Καραβας Κυθηρα|802 00|||||1

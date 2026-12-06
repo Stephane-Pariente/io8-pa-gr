@@ -1,0 +1,4 @@
+@gr_moudros|0|0|gr|Μούδρος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Το Κυμα (to Kyma)|h|2|22|Μουδρος Λημνου|814 01|||||1
+Αιθαλεια (ethalia)|h|3|12||814 01|||||1

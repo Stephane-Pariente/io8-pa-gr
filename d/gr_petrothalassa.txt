@@ -1,0 +1,4 @@
+@gr_petrothalassa|0|0|gr|Πετροθάλασσα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ερμιονη Κλαμπ (hermioni Club)|h|3|329|Πετροθαλασσα Ερμιονιδας|210 51|||||1
+Παλαντιεν Λενα Μαρι (paladien Lena-mary)|h|4|161|Πετροθαλασσα Αργολιδος|210 51|||||1

@@ -1,0 +1,13 @@
+@gr_khaidari|37.9|23.3|gr|Χαϊδάρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Οτελ Μαρτζι (hotel Margi)|h|2|31|Ιερας Μονης 4|124 62|||||1
+Αιγλη (aegli)|h|2|21|Στρατ.καραισκακη 1|124 61|||||1
+Μαρκος (marcos)|h|1|21|Σατωβριανδου 3  &  Λεωφορος Αθηνων|124 61|||||1
+Crystal Blue|h|||Σχιστού|12462||ux|2cl|o
+Glaros|h||||||v3|2cg|o
+Mansion|h||||||vn|2og|o
+Prive|h||||||uy|2cq|o
+Royal|h||||||v2|2d6|o
+Ελευσίς|h||||||157|1ur|o
+Hôtel (nom non renseigné)|h||||||v5|2cm|mo
+Hôtel (nom non renseigné)|h||||||1br|1jf|mo

@@ -1,0 +1,134 @@
+@gr_skiathos|39.0|23.2|gr|Σκιάθος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σκιαθος Παλλας (skiathos Palace)|h|5|258|Κουκουναριες|370 02|||||1
+Εσπεριδες (esperides)|h|4|181|Αχλαδιες Σκιαθου|370 02|||||1
+Σκιαθος Μπλου (skiathos Blu)|h|4|180|Σκιαθος|370 02|||||1
+Κασσανδρα Μπευ Ρηζορτ (kassandra Bay Resort)|h|5|133|Βασιλιας Σκιαθου|370 02|||||1
+Σκιαθος Πρινσες Ελισσαβετ (skiathos Princess Elisabeth)|h|5|129|Σκιαθος|370 02|||||1
+Αλκυων (alkyon)|h|4|94|Σκιαθος (αμμουδια)|370 02|||||1
+Πλαζα (plaza)|h|4|84|Καναπιτσα Σκιαθου|370 02|||||1
+ΑΙΘΡΙΟ (ATRIUM (Ethrio)|h|4|77|Πλατανιας Σκιαθου|370 02|||||1
+Στελλινα (stellina)|h|2|73|Αμμουδιες Σκιαθου|370 02|||||1
+Το Φεγγαρι (la Luna)|h|2|66||370 02|||||1
+ΚΑΛΗ ΘΕΑ (BELVEDERE (Kali Thea)|h|4|61||370 02|||||1
+Καναπιτσα Μαρε (kanapitsa Mare)|h|4|61|Σκιαθος|370 02|||||1
+Πουντα (pounda)|h|4|60|Πουντα Σκιαθου|370 02|||||1
+Ακρωτηρι Καναπιτσα (cape Kanapitsa)|h|5|59|Καναπιτσα Σκιαθου|370 02|||||1
+Μουσες (mousses)|h|3|59|Κουκουναριες Σκιαθου|370 02|||||1
+Ασημενια Ακτη Κουκουναριες Χοτελ (silver Beach Koykounaries Hotel)|h|2|58|Κουκουναριες Σκιαθου|370 02|||||1
+Παραδεισος (paradissos)|h|3|52|Σκιαθος|370 02|||||1
+Μανδρακι Βιλλατζ (mandraki Village)|h|4|48|Κουκουναριες Σκιαθου|370 02|||||1
+Αρκο (arco)|h|3|47|Αγ.παρασκευη Σκιαθου|370 02|||||1
+Καλοκαιρινο Χωριο (summer Village)|h|3|47|Κουκουναριες Σκιαθου|370 02|||||1
+Καραβος (karavos)|h|3|46|Σκιαθος|370 02|||||1
+Σκιαθος Πετρα Νερα (skiathos Petra Nera)|h|4|45||370 02|||||1
+Αστορια (astoria)|h|2|44|Σκιαθος|370 02|||||1
+Ερμης (hermes)|h|4|43|Τζανερια|370 02|||||1
+Τρουλλος Μπει (troulos Bay)|h|2|43|Τρουλος Σκιαθου|370 02|||||1
+Λα Πισιν (la Piscine)|h|5|42|Ευαγγελιστριας|370 02|||||1
+Ονειρο Χοτελ Σκιαθος (oniro Hotel Skiathos)|h|4|42|Βασιλιας-κατσαρου|370 02|||||1
+Αλμυρα (almira)|h|1|41||370 02|||||1
+Βασιληας Μπητς (vassilias Beach)|h|2|40|Σκιαθος|370 02|||||1
+Σκαϊ Ση Ρεζορτ (sky Sea Resort)|h|5|40||37002|||||1
+Σκιαθος Πρεμιερ (skiathos Premier)|h|4|40|Τρουλος Σκιαθος|370 02|||||1
+Σουιτες Του Αιγαιου (aegean Suites)|h|4|40|Φτελια Σκιαθου|370 02|||||1
+Μπουρτζι (bourtzi)|h|4|38|Σκιαθος|370 02|||||1
+Σκιαθος Χολιντεϊς Σουιτς & Βιλλας (skiathos Holidays Suites & Villas)|h|2|38||370 02|||||1
+Μυθος (mythos)|h|2|36||370 02|||||1
+Πανοραμα (panorama)|h|4|36|Κουκουναριες Σκιαθου|370 02|||||1
+Ματζικ (magic)|h|4|35|Αγ.παρασκευη Σκιαθου|370 02|||||1
+Αρια (aria)|h|3|34||37002|||||1
+Μορφια (morfia)|h|2|34||370 02|||||1
+Ρενε (rene)|h|2|34|Φτελια Σκιαθου|370 02|||||1
+Αναμαρ Σκιαθος (anamar Skiathos)|h|4|31|Αγ.γεωργιος|370 02|||||1
+Σκιαθος Κλαμπ (skiathos Club)|h|4|31|Σκιαθος -περιοχη Κατσαρου|370 02|||||1
+Ζαχος (zahos)|h|1|29|Τρουλος|370 02|||||1
+Νυμφη (nimfi)|h|3|29|Μεγαλη Αμμος-σκιαθος|370 02|||||1
+Σκιαθος Αβατον (skiathos Avaton)|h|4|29|Φτελια Σκιαθου|370 02|||||1
+Ιφιγενεια (ifigenia)|h|2|28|Σκιαθος|370 02|||||1
+Μυστερυ (mystery)|h|4|28||37002|||||1
+Αρετουσα (aretoussa)|h|3|27|Σκιαθος|370 02|||||1
+Θαλασσα Κεϊπ (thalassa Cape)|h|4|27|Μεγ.αμμος Σκιαθου|370 02|||||1
+Βιλλα Αλεξης (villa Alexis)|h|2|26|Φτελια|370 02|||||1
+Λιμνη (limni)|h|2|26||370 02|||||1
+Οστρια (ostria)|h|3|26||370 02|||||1
+Χριστινα (christina)|h|2|26|Φιλοκλεους Γεωργιαδου 53|370 02|||||1
+Αυστραλια (australia)|h|1|23|Σκιαθος|370 02|||||1
+Ελσα (elsa)|h|2|23||370 02|||||1
+Κωστας & Μαιρη (costas & Mary)|h|2|22|Αμμουδια|370 02|||||1
+Βοντζος (vontzos)|h|2|21|Αχλαδιες|370 02|||||1
+Δαφνη (dafni)|h|3|21|Μεγαλη Αμμος Σκιαθου|370 02|||||1
+Βιλλα Ζαχαρω (villa Zacharo)|h|1|19|Τρουλος Σκιαθου|370 02|||||1
+Μαρινα Κολιος (marina Kolios)|h|2|19||370 02|||||1
+Αγγελικη (angeliki)|h|1|18|Μεγαλη Αμμος-φτελια|370 02|||||1
+Μαρλτον (marlton)|h|2|18|Σκιαθος|370 02|||||1
+Ρεα (rea)|h|2|18|Μεγαλη Αμμος Σκιαθου|370 02|||||1
+Σπιτι Του Θυμη (thymis Home)|h|3|18|Μιαουλη|370 02|||||1
+Φιλοξενια (filoxenia)|h|1|18|Καραισκακη 7|370 02|||||1
+Κουκουναριες (koukounaries)|h|2|17|Κουκουναριες|370 02|||||1
+Νοερα (noera)|h|3|17|Σκιαθος|370 02|||||1
+Πετιτ Μορφω (petite Morfo)|h|1|17|Σκιαθος|370 02|||||1
+Σουζανα (souzana)|h|2|17|Αχλαδιες|370 02|||||1
+Ανεμωνη (anemoni)|h|2|16|Φτελια Σκιαθου|370 02|||||1
+Ζευς (zeus)|h|2|16|Κουκουναριες Σκιαθου|370 02|||||1
+Κωστης (costis)|h|1|16|Σκιαθος|370 02|||||1
+Ορσα (orsa)|h|3|16|Σκιαθος|370 02|||||1
+Στροφυλια (strofilia)|h|1|16|Κουκουναριες Σκιαθου|370 02|||||1
+Ακτη (akti)|h|2|15|Φ Γεωργιαδη 26|370 02|||||1
+Μελτεμι (meltemi)|h|3|15|Σκιαθος|370 02|||||1
+Σπιτι Πριγκιπισσας (princess House)|h|2|13|Σκιαθος|370 02|||||1
+Μουρια (mouria)|h|1|12|Παπαδιαμαντη  &  Συγγρου|370 02|||||1
+Καστρο (kastro)|h|1|11|Σκιαθος|370 02|||||1
+Καραφελας (karafelas)|h|1|9|Παπαδιαμαντη 59|370 02|||||1
+Ματω (mato)|h|2|8|25ης Μαρτιου|370 02|||||1
+Avaton Suites & VIllas|h||4||||19z|242|o
+The Stone Villa 1869|h||4||||190|27r|o
+Matoula's House|mh||2||||199|27j|o
+8kto (okto) guest house|h||||||19t|28o|o
+Agnadi|h||||||15y|21t|o
+Aphrodite Skiathos|h|||Κουκουναριές - Σκιάθος|37002||18w|24w|o
+Atlas Skiathos|h|||Papadiamantis Street, Skiathos-Stadt, 37002, Griechenland 39|||19g|27v|o
+Avaton Hotel|h||||||19g|24f|o
+Boutique Hotel Tsopela|h|||Filokleous Georgiadou|370 02||19p|28y|o
+Elivi Skiathos|h||||||14u|1j3|o
+Entelia|h||||||19m|28i|o
+Esperides Beach Hotel|h|4|||||14z|217|o
+Fresh Studios apartments|h||||||19t|28y|o
+Frina's House|h|||Perioxi Kotroni|37002||19w|28y|o
+Hotel Akti|h|||Paraliakos 36|370 02||19t|293|o
+Hotel Kostis|h|||Evagelistrias 5|37002||19g|281|o
+Hotel San Antonio|h||||||18g|22s|o
+Iliada|mh|||Korai sideroad|||1a0|27k|o
+Irida Aegean View Hotel|h||||37002||18k|23s|o
+Kanapitsa Mare|h||||37002||12l|1yq|o
+Natura Luxury Boutique Hotel|h||||||1ah|378|o
+Panorama Hotel|h||||||168|1j3|o
+Pension Eliza|h||||||19s|28m|o
+Pension pineapple|h||||||19d|28f|o
+Plaza|h||||37002||11n|200|o
+Skiathos Premier Hotel|h||||37002||13h|1ra|o
+Strofilia|h||||||16n|1jw|o
+Studios Avra|mh||||||1bn|13n|o
+Troulos Bay Hotel|h||||||133|1p9|o
+Villa Christina|h||||||10z|1xt|o
+Villa Miltos|h||||||12u|1xs|o
+Σκιάθος Palace|h|4||Κουκουναριές - Σκιάθος|||150|1lw|o
+Elios Studios|ap||||||17d|1l5|mo
+Hôtel (nom non renseigné)|h||||||14u|1hx|mo
+Hôtel (nom non renseigné)|h||||||1ad|282|mo
+Hôtel (nom non renseigné)|h||||||1b4|28d|mo
+Hôtel (nom non renseigné)|h||||||18o|2c7|mo
+Hôtel (nom non renseigné)|h||||||18n|2bn|mo
+Hôtel (nom non renseigné)|h||||||189|2by|mo
+Hôtel (nom non renseigné)|h||||||1hz|207|mo
+Hôtel (nom non renseigné)|h||||||1hj|20c|mo
+Hôtel (nom non renseigné)|h||||||1gg|20r|mo
+Hôtel (nom non renseigné)|h||||||1ge|204|mo
+Ioannis Appartements Glossa|ap|||Glossa - Skopelos|370 03||1c1|36x|mo
+Kimia Guest House|ap||||||1a5|28s|mo
+SKIATHOS HOLIDAY HOUSE - Petite Economy Lodge|ap|||Periferiakos Skiathou|370 02||1b3|29a|mo
+Sciathos|ap||||||18k|24a|mo
+Skiathos Driades|ap||||||16f|1ma|mo
+SophEllie's place|ap||||||195|28p|mo
+Syraina|ap||||||1ae|28b|mo
+The Mits luxury apartments|ap|||Korai 10|37002||19y|27e|mo

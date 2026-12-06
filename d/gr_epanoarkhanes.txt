@@ -1,0 +1,4 @@
+@gr_epanoarkhanes|0|0|gr|Επάνω Αρχάνες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Τρουλλος (trullos)|h|4|8|Τρουλος-ανω Αρχανες Ηρακλειου|701 00|||||1
+Χωριο Καλημερα (kalimera Village)|h|4|7|Αγιοy Γεωργιοy|701 00|||||1

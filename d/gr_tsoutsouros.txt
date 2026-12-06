@@ -1,0 +1,5 @@
+@gr_tsoutsouros|0|0|gr|Τσούτσουρος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Τριτων (triton)|h|4|47|Τσουτσουρας Κρητης|700 10|||||1
+Μουρατης (mouratis)|h|3|22||70010|||||1
+Αγιος Γεωργιος (san Giorgio)|h|1|21|Τσουτσουρος Ηρακλειου|700 10|||||1

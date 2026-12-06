@@ -1,0 +1,17 @@
+@gr_ialisos|36.3|28.0|gr|Ialisos
+Anixis|h|3|24||851 01||wc|1af|o
+K Boutique Hotel|ap|||Ηρακλειδών|||we|19p|o
+Katia Hotel|h|||Leof. Iraklidon 40|851 01||wh|1ai|o
+Sunday Hotel|h||||||w9|19v|o
+Κασσάνδρα|h||||||wj|197|o
+Anna's Brilliant Villa|ap||||||w6|19r|mo
+Annie's Apartment|ap||||||wa|190|mo
+Cosmos Apartments|ap||||||wd|18x|mo
+Economisa Apartments|ap||||||wi|19k|mo
+Emilias House at Ialysos Place|ap||||||wo|1am|mo
+Luxury Rhodes Imperial Suite|ap||||||wd|19r|mo
+Perla Marina|ap||||||wf|19h|mo
+Platoni Elite|ap||||||wj|19k|mo
+Villa Agioklima|ap||||||wk|19h|mo
+Villa Katrin|ap||||||wk|1ba|mo
+Villa Pyrgo|ap||||||wm|1bg|mo

@@ -1,0 +1,7 @@
+@gr_agni|39.6|19.8|gr|Agni
+Villa Amalthea|mh||4|Agni Bay|||121|z1|o
+Atlantica Nissaki Beach|h||||||10n|xk|o
+The White House|h||||||13k|10z|o
+Paleopetres|ap||||||14f|11t|mo
+Villa Alkinoos|ap||||||141|12d|mo
+Villa Myrto|ch||||||145|125|mo

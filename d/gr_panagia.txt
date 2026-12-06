@@ -1,0 +1,10 @@
+@gr_panagia|0|0|gr|Παναγία
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μερα Μπιτς Και Σουιτες (mera Beach And Suites)|h|4|23||64004|||||1
+Ερμης (hermes)|h|2|19|Παναγια Θασου|640 04|||||1
+Ευφορια (euphoria)|h|3|19||64004|||||1
+Θεο (theo)|h|1|16|Παναγια Θασου|640 04|||||1
+Θασος Ινν (thassos Inn)|h|2|15|Παναγια Θασου|640 04|||||1
+Χρυσαφης (chryssafis)|h|2|12|Παναγια Θασου|640 04|||||1
+Ελβετια (helvetia)|h|1|6|Παναγια Θασου|640 04|||||1
+Χρυση Αμμουδια (chryssi Ammoudia (golden Beach)|cp|3||Παναγια Θασου-σκαλα|640 04||||m|1

@@ -1,0 +1,5 @@
+@gr_bilia|0|0|gr|Βίλια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βερορη (verori)|h|2|49|Σακελλαριου 69|190 12|||||1
+Ειδυλλιον (idyllion)|h|2|22|Βιλλια Αττικης|190 12|||||1
+Αριων (arion)|h|2|16|Σακελλαριου 39|190 12|||||1

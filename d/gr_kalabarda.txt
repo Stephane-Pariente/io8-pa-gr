@@ -1,0 +1,15 @@
+@gr_kalabarda|36.2|27.8|gr|Καλαβάρδα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μαϊστραλι (maistrali)|h|1|12|Καλαβαρδα Ροδου|851 06|||||1
+Nikos Surf House|h||||||15g|15i|o
+Vouras|h||||||13s|15c|o
+Alexandra Homestay|ap||||||12t|163|mo
+Bonseye|ap||||||12v|15l|mo
+Kalavarda Cosy House|ap||||||132|14r|mo
+Kalavarda Village Apartments|ap||||||12w|14v|mo
+Kons House|ap||||||12w|15l|mo
+Lemon Tree's House|ap||||||13n|14h|mo
+Pelagia's Ocean Paradise|ap||||||12j|15g|mo
+Stan & Family|ap||||||12t|15x|mo
+The Citrus House|ap||||||13l|15l|mo
+Villa Magical Sunset|ch||||||14n|11q|mo

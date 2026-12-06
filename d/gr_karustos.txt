@@ -1,0 +1,20 @@
+@gr_karustos|37.9|24.3|gr|Κάρυστος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γαλαξιας (galaxy)|h|2|72|Καρυστος Ευβοιας|340 01|||||1
+Galaxy Hotel|h||70|Κριεζώτου|34001||vl|wd|o
+Μαμας (mamas)|h|2|41|Καρυστος|340 01|||||1
+Καρυστειον (karystion)|h|2|39|Καρυστος|340 01|||||1
+Ακτη Αετος (aetos Beach)|h|2|36|Καρυστος|340 01|||||1
+Απολλων Σουιτς (apollon Suites)|h|3|36|Ψιλη Αμμος|340 01|||||1
+Αλς (als)|h|2|32|Κοτσικα 96|340 01|||||1
+Αναστασια Ξενοδοχειο & Σουιτες Μεσογειακη Ανεση (anastasia Hotel & Suites Mediterranean Comfort)|h|4|29|Καρυστος|340 01|||||1
+Θαλασσα Καρυστου (karistos Mare)|h|2|24|Ανατολ.περιμετρικη 7|340 01|||||1
+Ανεμομυλος (anemomylos)|h|3|22|Συφτη|340 01|||||1
+Ζευς (zeus)|h|3|22|Αλαμανεϊκα|340 01|||||1
+Αιγαια (aegea)|h|3|16|Καρυστος Πηγαδακια Ευβοιας|340 01|||||1
+Aetos Beach Bungalows|h|2|||||s8|17q|o
+Anastasia Hotel & Suites|h||||||vd|vc|o
+Apollon Suites|h|4||Καρύστου - Πλατανιστού|34001||ve|ze|o
+Poseidon Hotel|h||||||vf|102|o
+Ξενοδοχείο Καρύστιον|h|3||Κριεζώτου 40|34001||v9|ye|o
+Καμπινγκ Καρυστος Μελωδια (camping Karystos Melodia)|cp|3||Πλακαρι|34001||||m|1

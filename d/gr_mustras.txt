@@ -1,0 +1,14 @@
+@gr_mustras|36.9|22.2|gr|Μυστράς
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ευφορια Ριτριτ (euphoria Retreat)|h|5|46||23100|||||1
+Βυζαντιον (vyzantion)|h|3|26||231 00|||||1
+Mystras Inn|h||14|Κεντρική Πλατεία Μυστρά|23100||1aw|1ct|o
+Δεσποτατο Του Μυστρα (despotato De Mistras)|h|3|11|Μυστρας Λακωνιας|231 00|||||1
+Πυργος Του Μυστρα (pyrgos Tou Mystra)|h|4|11|Δημητριου Μανουσακη 3|231 00|||||1
+Arhontiko|h||||||10g|1c1|o
+Byzantion Hotel|h||||||1ay|1cz|o
+Kyniska Palace Conference & Spa|h||||23100||18f|1gu|o
+Ξενώνας Μαζαράκη|mh||||23100||1e8|17k|o
+Castle View|ap||||||1b7|1eh|mo
+Καστλ Βιου (castle View)|cp|4||Μυστρας Λακωνιας|231 00||||m|1
+Παλαιολογιο Μυστρας (paleologio Mystras)|cp|2||Μυστρας Λακωνιας|231 00||||m|1

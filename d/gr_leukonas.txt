@@ -1,0 +1,5 @@
+@gr_leukonas|0|0|gr|Λευκώνας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σιρις (siris)|h|4|82|Λευκωνας Σερρων|621 00|||||1
+Αλεξανδρος (alexander)|h|3|45|5χλμ Εο Σερρων Θες/νικης|621 00|||||1
+Ακροπολ (akropol)|h|4|29|Λευκωνας Σερρων|621 00|||||1

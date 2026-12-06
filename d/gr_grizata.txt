@@ -1,0 +1,12 @@
+@gr_grizata|38.1|20.5|gr|Γριζάτα
+Wallnut Tree Villa|mh||5||||12r|zg|o
+Alancia Suites|h||||||161|13w|o
+Hotel Pericles|h||||||13z|13q|o
+Ionian Emerald Resort|h||||||16d|10d|o
+Ionian Queen Villa|h||||||1bd|19y|o
+Marina's Apartment|mh||||||15p|13y|o
+Sami Beach Hotel|h||||||169|10r|o
+Villa Annika|h||||||15g|12h|o
+Jounia|ap||3|Σάμη - Τζανάτα|28080||yo|13v|mo
+Hôtel (nom non renseigné)|h||||||16c|10g|mo
+Pavlatos Studios & Apartments|ap||||||15d|150|mo

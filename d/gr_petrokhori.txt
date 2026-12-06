@@ -1,0 +1,4 @@
+@gr_petrokhori|0|0|gr|Πετροχώρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ναυαρονε (navarone)|h|3|58|Πετροχωρι Ρωμανου|240 01|||||1
+Αλθαια (althea)|h|4|23||300 08|||||1

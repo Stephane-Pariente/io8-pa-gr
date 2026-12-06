@@ -1,0 +1,4 @@
+@gr_karitsa|0|0|gr|Καρίτσα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χριστινα (christina)|h|1|17|Καριτσα Λαρισας|400 07|||||1
+Δοχος (dohos)|h|1|15|52χλμ Λαρισας-καριτσας|400 07|||||1

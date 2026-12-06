@@ -1,0 +1,11 @@
+@gr_neaeraklitsa|0|0|gr|Νέα Ηρακλίτσα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γαλαζιος Κολπος (blue Bay)|h|4|31|Μακεδονιας 69|640 07|||||1
+Πανοραμα Λοφου (panorama Hill)|h|3|31||64007|||||1
+Λα Μπονιτα (la Bonita)|h|2|26||64007|||||1
+Βουρνελης (vournelis)|h|3|24|Ν.ηρακλειτσα Καβαλας|640 07|||||1
+Ηρακλειτσα Ακτη (iraklitsa Beach)|h|2|21|Ν.ηρακλειτσα Καβαλας|640 07|||||1
+Ακτη Καβαλα (kavala Beach)|h|1|16|Ν.ηρακλειτσα Καβαλας|640 07|||||1
+Ελιες (elies)|h|3|10||64007|||||1
+Ξενιος Ζευς (xenios Zeus)|h|1|10||640 07|||||1
+Παραδεισος (paradiso)|cp|2|||64007||||m|1

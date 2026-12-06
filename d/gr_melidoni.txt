@@ -1,0 +1,5 @@
+@gr_melidoni|0|0|gr|Μελιδόνι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αταλι Μεγαλο Θερετρο (atali Grand Resort)|h|4|203|Μπαλι|740 57|||||1
+Μελιδονι Χ Χωριο (melidoni X Village)|h|3|10|Μελιδονι Ρεθυμνης|740 52|||||1
+Αγριοβιολετα (wild Violet)|h|3|4||74052|||||1

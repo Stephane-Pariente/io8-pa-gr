@@ -1,0 +1,6 @@
+@gr_kardamula|0|0|gr|Καρδάμυλα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καρδαμυλα (kardamyla)|h|2|32|Καρδαμυλα Χιου|823 00|||||1
+Αϊ Γιαννης (ai Yannis)|h|3|26|Καρδαμυλα Χιου|823 00|||||1
+Ιασων (iasson)|h|3|24|Καρδαμυλα Χιου|821 00|||||1
+Τσιγκωνας (tsigonas)|h|3|15||82300|||||1

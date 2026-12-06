@@ -1,0 +1,3 @@
+@gr_skalaloutron|0|0|gr|Σκάλα Λουτρών
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ζαιρα (zaira)|h|4|19|Σκαλα Λουτρων-μυτιληνη|811 00|||||1

@@ -1,0 +1,24 @@
+@gr_agiosioannesmouresiou|39.3|23.0|gr|Άγιος Ιωάννης Μουρεσίου
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καραουλανης Μπητς (karaoulanis Beach)|h|2|50|Αγιος Ιωαννης Πηλιου|370 12|||||1
+Μαρω (maro)|h|3|47|Αγ.ιωαννης Πηλιου|370 12|||||1
+Ζεφυρος (zephyros)|h|2|43|Αγιος Ιωαννης Πηλιου|370 12|||||1
+Ελεανα (eleana)|h|2|42|Αγ.ιωαννης Πηλιου|370 12|||||1
+Μαρινα (marina)|h|1|26|Αγιος Ιωαννης Πηλιου|370 12||vp|19j||1
+Κεντα Μπιτς (kenta Beach)|h|3|20||370 12|||||1
+Σεβιλλη (sevilli)|h|2|20|Αγιος Ιωαννης Πηλιου|370 12|||||1
+Ανεσις (anessis)|h|2|18|Αγιος Ιωαννης Πηλιου|370 12|||||1
+Κεντρικον (kentrikon)|h|4|18|Αγ.ιωαννης Πηλιου|370 12|||||1
+Μανθος Μπλου (manthos Blue)|h|3|17|Αγ.ιωαννης Πηλιου|370 12|||||1
+Κοχυλι (kohili)|h|1|15||370 12|||||1
+Γαληνη (galini)|h|2|13||370 12|||||1
+Κελλυ (kelly)|h|2|13|Αγιος Ιωαννης Πηλιου|370 12|||||1
+Ευριπιδης (evripides)|h|1|10|Αγιος Ιωαννης Πηλιου|370 12|||||1
+Το Πελαγος (to Pelagos)|h|2|8|Παπα Νερο|370 12|||||1
+Chara Studios&Apartments|mh|||Papa Nero Agios Ioannis Pelion 37012|||v8|19q|o
+Karaoulanis Beach Hotel|h||||||uv|1af|o
+Mountains Secret Hotel|h||||||s0|173|o
+The Small and the Big apartment|mh||||37012||v9|19r|o
+To Pelagos|h||||||uj|1ak|o
+Triantafyllia's House|ch|5|2||||uv|19k|mo
+Πανιού Χαρίκλεια|ap||||||u9|1as|mo

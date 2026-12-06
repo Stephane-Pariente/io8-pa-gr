@@ -1,0 +1,8 @@
+@gr_poseidonia|0|0|gr|Ποσειδωνία
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Επανω Στη Θαλασσα (di Mare)|h|3|54||84100|||||1
+Ελεανα (eleana)|h|4|44|Ποσειδωνια Συρου|841 00|||||1
+Ποσειδωνιον (poseidonion)|h|3|25|Ποσειδωνια-συρου|841 00|||||1
+Καλμα Μπουτικ Χοτελ (calma Boutique Hotel)|h|3|13|Αγκαθωπες|84600|||||1
+Αρχαιον Μπητς (archaeon Beach)|h|2|10|Αγκαθωπες|841 00|||||1
+Ευαγγελινη (evangelini)|h|4|7||841 00|||||1

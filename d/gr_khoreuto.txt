@@ -1,0 +1,30 @@
+@gr_khoreuto|39.3|23.0|gr|Χορευτό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κατερινα (katerina)|h|2|38|Χορευτο Βολου|370 01|||||1
+Αιολος (aeolos)|h|3|31|Χορευτο Πηλιου|370 01|||||1
+Χαγιατι (hagiati)|h|2|25|Χορευτο Πηλιου|370 01|||||1
+Αγναντι-χορευτο (agnandi-horefto)|h|3|24|Χορευτο|370 01|||||1
+Βοτσαλα (votsala)|h|2|22|Χορευτο Πηλιου|370 01|||||1
+Ερατω (erato)|h|2|19|Χορευτο Πηλιου Μαγνησιας|370 01|||||1
+Κλεοπατρα (cleopatra)|h|2|18|Χορευτο Πηλιου|37001|||||1
+Μαραμπου (marabou)|h|2|18|Χορευτο Ζαγορας Πηλιου|370 01|||||1
+Γιαλλα Χορευτο Ξενοδοχειο & Διασκεδαση (yalla Chorefto Hotel & Fun)|h|1|14|Χορευτο Πηλιου|370 01|||||1
+Ερμης (ermes)|h|2|14|Χορευτο Ζαγορας Πηλιου|370 01|||||1
+Φλαμιγκο (flamingo)|h|3|13|Χορευτο Μαγνησιας|370 01|||||1
+Φοινικες (foinikes)|h|3|9||37001|||||1
+Aeolos|h||||37001||165|y5|o
+Cleopatra|h||||||15x|yj|o
+Flamingo|h||||||17l|wv|o
+Hotel Hermes|h|2|||||16p|xm|o
+Hotel Orly|h||||||18j|va|o
+Isabel Artemis|mh||||||15q|y7|o
+Kallia Suites|mh||||||15o|yc|o
+Sea and Sun Pelion|mh||||||161|y6|o
+Αγνάντι|h||||||16c|x9|o
+Αιγεύς|h||||||16t|x9|o
+Κατερίνα|h||||||170|xg|o
+Το Καλύβι του Μαστροτάσου|mh||||||165|xf|o
+Το μπαλκόνι|mh||||||18c|wg|o
+Villa Ellisa|ap||||||1dr|ty|mo
+Καμπινγκ Χορευτο Πηλιου (chorefto Camp Pelion)|cp|5|||37001||||m|1
+Μελτέμι|ap||||||17k|x1|mo

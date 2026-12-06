@@ -1,0 +1,28 @@
+@gr_eretria|38.1|23.6|gr|Ερέτρια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ο Παρανταϊς Μπιτς Ρεσορτ (o Paradise Beach Resort)|h|5|334|Ερετρια Ευβοιας|340 08|||||1
+Μπραουν Μπιτς Ευβοια Αϊλαντ (brown Beach Evia Island)|h|4|179|Ερετρια Ευβοιας|340 08|||||1
+Ανατολη (sun Rise)|h|2|49|Ερετρια Ευβοιας|340 08|||||1
+Ακτη Εβιανα (perighiali Eretrias)|h|3|42|Ερετρια|340 08|||||1
+Villa Belmar|mh||7||||28i|1hb|o
+Amaronda Resort & Spa|h||||||2bc|17e|o
+Avantis Suites Hotel|h||||||2ag|1mg|o
+Brown Beach Hotel|ah||||34008||2az|1mg|o
+Calamos Beach|h||||||1i5|2gb|o
+Diamanto Rooms|mh|||Βαρβάκη 2|||28u|1ix|o
+Dolphin|h||||||1hg|2gp|o
+Elia Apartments|h|||Ευνόμου Κηφισού 22|34008||29w|1ik|o
+Eretria Sunrise Hotel|h|2|||||29a|1jp|o
+Eretria Village|h||||||2cn|1wc|o
+Evia Riviera Resort|h|4|||||27x|2kb|o
+Eviana|h||||||28e|1ju|o
+Hotel Artemis|h||||||281|28a|o
+Hotel Flisvos|h||||||298|25a|o
+Hotel Stefania|h|4|||||28t|23s|o
+Miramare Hotel|h||||||2cy|1tc|o
+Negroponte Resort|h||||||2af|18b|o
+Palmariva|h|4|||34008||2a7|198|o
+Paradise|mo||||||1lt|1gp|o
+Petit Village|h|2|||34008||2a2|19k|o
+Hôtel (nom non renseigné)|h||||||1sd|11g|mo
+Hôtel (nom non renseigné)|h||||||28g|1gp|mo

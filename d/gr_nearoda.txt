@@ -1,0 +1,8 @@
+@gr_nearoda|0|0|gr|Νέα Ρόδα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλεξανδρος Παλλας (alexandros Palace)|h|5|219|Τ.θ.5843|630 75|||||1
+Αθωραμα (athorama)|h|3|43|Νεα Ροδα Χαλκιδικης|630 75|||||1
+Εσαει (esai)|h|5|41|Ν.ροδα Χαλκιδικης|630 75|||||1
+Λαζαριδης (lazaridis)|h|1|34||630 75|||||1
+Λεανδρος (leandros)|h|3|28|Νεα Ροδα Χαλκιδικης|630 75|||||1
+Παρα Θιν Αλος (para Thin Alos)|h|1|10|Νεα Ροδα Χαλκιδικης|630 75|||||1

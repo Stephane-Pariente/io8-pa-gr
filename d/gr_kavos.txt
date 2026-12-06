@@ -1,0 +1,35 @@
+@gr_kavos|39.1|20.0|gr|Kavos
+Bastas|h||50||||11b|124|o
+Alexandra Resort|h||||||2a8|sw|o
+Corfu Sea Gardens|h|3||Asprokavos|49080||24r|x1|o
+Ekati Mare Lifestyle Resort|h||||||28p|tl|o
+Erofili Hotel Kavos Corfu|h||||||256|xa|o
+Hotel Ilios|h||||||11k|11l|o
+Ionian sea view hotel|h||||||24m|wt|o
+Koulouris Beach Village|h||||||25s|x8|o
+Morfeas Hotel|h||||||265|w7|o
+Royal Garden|h||||49080||24z|w8|o
+Seafront Apartments|h|||Kavos Strip|49080||28v|tw|o
+Secreta Vista|h||||||26n|vz|o
+Alexander|ap||||||129|109|mo
+Angelina|ap||||||11e|11k|mo
+Erida|ap||||||11e|11z|mo
+Flora Maisonnettes 2|ap||||||11h|11j|mo
+Katerina|ap||||||128|109|mo
+Lakka Bay House|ap||||||11b|10l|mo
+Limani Studios|ap||||||11i|117|mo
+Loveley|ap||||||11f|11f|mo
+Lower and Upper Lina Studios|ap||||||11d|117|mo
+Mistral House|ap||||||10n|155|mo
+Olive Cottage|ap||||||108|10r|mo
+Olive Garden|ch||||||wh|127|mo
+Perla House|ap||||||10q|155|mo
+Thanasis|ap||||||127|109|mo
+Upper Emilia|ap||||||11h|11h|mo
+Villa Divista|ch||||||yy|172|mo
+Villa Francesca|ch||||||yz|176|mo
+Villa Martha|ch||||||yz|177|mo
+Villa Meropi|ap||||||11j|10a|mo
+Villa Praxithea|ap||||||10u|114|mo
+Villa Roxy|ap||||||108|15y|mo
+Villa Yiotta|ap||||||10w|10r|mo

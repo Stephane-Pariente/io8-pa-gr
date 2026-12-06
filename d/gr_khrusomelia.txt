@@ -1,0 +1,6 @@
+@gr_khrusomelia|0|0|gr|Χρυσομηλιά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ξυλινο Χωριο (xilino Horio)|h|3|20|Βρυσουλα Χρυσομηλιας Τρικαλων|422 00|||||1
+Αστροβολια (astrovolia)|h|3|18|Χρυσομηλια Τρικαλων|421 00|||||1
+Αη Γιωργης (st George)|h|3|13|Χρυσομηλια Καλαμπακας|422 00|||||1
+Μαγεμα (magema)|h|3|13||422 00|||||1

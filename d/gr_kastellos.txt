@@ -1,0 +1,3 @@
+@gr_kastellos|0|0|gr|Κάστελλος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κισσαμος (kissamos)|cp|2||Καστελλι Κισσαμου Χανιων|734 00||||m|1

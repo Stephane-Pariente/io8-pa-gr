@@ -1,0 +1,9 @@
+@gr_surrako|39.4|20.9|gr|Συρράκο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Archontiko Vogiarou|h|3|10||||1ez|1pw|o
+Ο Σταυραετος (stavraetos)|h|4|4|Σιρακο Ιωαννινων|455 00|||||1
+Casa Calda|h||||||1i7|1l8|o
+Λάμκος|h||||||1bz|1f2|o
+Ναπολέων Ζαγκλής|mh||||||1f6|1q0|o
+Πετράδι 1873|h||||||1en|1qc|o
+Το Συρράκο|h||||||1hx|1lq|o

@@ -1,0 +1,4 @@
+@gr_korthio|0|0|gr|Κόρθιο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κορθιον (korthion)|h|2|15|Κορθιο Ανδρου|845 02|||||1
+Αυγουστης (avgoustis)|h|3|11|Κορθιον Ανδρου|845 00|||||1

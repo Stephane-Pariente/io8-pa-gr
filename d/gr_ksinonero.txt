@@ -1,0 +1,3 @@
+@gr_ksinonero|0|0|gr|Ξινό Νερό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κοντοσωρος (kontossoros)|h|3|12||530 72|||||1

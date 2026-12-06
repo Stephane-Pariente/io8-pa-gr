@@ -1,0 +1,4 @@
+@gr_panaitolio|0|0|gr|Παναιτώλιο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κοραλι Θερετρο (corali Resort)|h|3|11|6ο χιλ. ε.ο. Αγρινίου - Μεσολογγίου|301 31|||||1
+Διατηρητεο (diatiriteo)|h|3|7||30003|||||1

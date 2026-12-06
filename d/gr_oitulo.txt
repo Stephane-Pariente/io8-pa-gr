@@ -1,0 +1,17 @@
+@gr_oitulo|36.5|22.2|gr|Οίτυλο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πετρα Και Φως (petra & Fos)|h|5|23|Οιτυλο Λακωνιας|230 62|||||1
+Οριζα Σουιτες (oriza Suites)|h|4|20||23062|||||1
+Πυργος Τσιτσιρη (pirgos Tsitsiri)|h|3|20|Οιτυλο Λακωνιας(σταυρι)|230 71|||||1
+Οιτυλο (itilo)|h|4|19|Καμπιναρα|230 62|||||1
+Manifest Boutique Hotel|h|4|18|Επαρχιακή Οδός Αρεόπολης - Καλαμάτας 8|23062||1jn|1ef|o
+Κορωνα (korona)|h|4|13||23062|||||1
+Ξεμονι (xemoni)|h|4|12||23062|||||1
+Ακρολιθι (akrolithi)|h|3|9||23062|||||1
+Πετριτης (petritis)|h|4|7|Αγιος Πετρος|230 62|||||1
+Brazzo di Maina|h||||23062||1k2|1fm|o
+Petra & Fos Boutique Hotel & Spa|h||||23062||1if|1be|o
+Selana Studios|h||||||1hs|1bb|o
+Selana View|h||||||1j9|1ct|o
+Ακρολίθι|mh||||||1ja|1dh|o
+En Plo Luxury Suites|ap||||||1i6|1c0|mo

@@ -1,0 +1,3 @@
+@gr_koukkos|0|0|gr|Κούκκος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κουκος Ινν (kukos Inn)|h|3|10|Κουκος Πιεριας|601 00|||||1

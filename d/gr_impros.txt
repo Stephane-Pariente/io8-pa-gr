@@ -1,0 +1,3 @@
+@gr_impros|0|0|gr|Ίμπρος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βιλα Αρχοντικο (villa Arhontiko)|h|2|4||730 11|||||1

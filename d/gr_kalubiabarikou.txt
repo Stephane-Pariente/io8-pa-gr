@@ -1,0 +1,6 @@
+@gr_kalubiabarikou|0|0|gr|Καλύβια Βαρικού
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βαρικο Μπητς (variko Beach)|cp|2||Βαρικο|602 00||||m|1
+Γκολντ Μπητς (golden Beach)|cp|2||Βαρικο Πιεριας|602 00||||m|1
+Ελισσαβετ (elizabeth)|cp|2||Βαρικο Λιτοχωρου Πιεριας|602 00||||m|1
+Στολος (stolos)|cp|2||Βαρικο Λιτοχωρου Πιεριας|602 00||||m|1

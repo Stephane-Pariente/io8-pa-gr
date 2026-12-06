@@ -1,0 +1,16 @@
+@gr_murthios|35.0|24.3|gr|Μυρθιός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δαμνονι Ριζορτ (damnoni Resort)|h|4|418|Μυρθιος Αγ.βασιλ. Ρεθυμν.|740 60|||||1
+Σοκολ Ρεσορτ Δαμνομι Μπεη (sokol Resort Damnoni Bay)|h|4|61|Μυρθιος Ρεθυμνης|740 60|||||1
+Στεφανος Βιλλατζ-χωριο Στεφανος (stefanos Village)|h|2|11|Μυρθιος Αγ.βασιλ.ρεθυμνου|740 60|||||1
+''Stavio'' Stone houses for holidays|h||||||1k3|xh|o
+Aoritis Villas|h||||||1rg|1mh|o
+Rastoni|mh||||||1pt|1rw|o
+Stefanos Village Hotel|h||||||1jt|sb|o
+Anna Appartments|ap||||||1j0|sn|mo
+Felicity Apartments|ap||||||1jn|sb|mo
+Galini Apartments|ap||||||1iw|ux|mo
+Stella in the village|ap||||||1iy|sk|mo
+The Village Apartments|ap||||||1iw|sl|mo
+Villa Aretousa|ch||||||1j2|sp|mo
+Villa Stella|ap||||||1it|td|mo

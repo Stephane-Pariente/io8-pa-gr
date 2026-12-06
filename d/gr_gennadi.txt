@@ -1,0 +1,47 @@
+@gr_gennadi|35.8|27.7|gr|Γεννάδι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κοσμος Μαρις (kosmos Maris)|h|2|56|Γενναδι Λοθιαρικα Λαρδου|851 09|||||1
+Ζενιθ Παραθαλασσιο (zenith Seaside)|h|4|49||851 09|||||1
+Κοστα Κοντε (costa Konte)|h|4|38||85109|||||1
+Αγιος Ιωαννης (aghios Ioannis)|h|3|33|Λαρδος|851 09|||||1
+Χριστιανα (christiana)|h|2|31|Γενναδι Ροδου|851 09|||||1
+Καλοκαιρινη Αυρα (kalokerini Avra)|h|2|25|Γενναδι Ροδου|851 09|||||1
+Ολυμπος (olympos)|h|2|17|Γεναδι Ροδου|851 09|||||1
+Δελφινι (delfini)|h|2|10|Γενναδι Ροδου|851 09|||||1
+SouthBeach Villas|h||7||||1cg|1im|o
+Gennadi Villa Mary|mh||3||85109||1qp|1sl|o
+Villa Solmar Rhodes|h||2|Rhodes 1|85100||1be|1i9|o
+Ampelia Seaside Resort|h||||||1pr|1rq|o
+Antonoglou Beach Villas|h|||Eparhiaki Odis Pilonas Kattavias|85109||1bd|1i9|o
+Antonoglou Beach Villas, Lahania|h|||Eparchiaki Odos Pilonas Kattavias|85109||1be|1id|o
+Gennadi Beach Apartments|h||||||1p0|1rd|o
+Gennadi Gardens Apartments|h|3|||||1pc|1py|o
+Gennadi Grand Resort|h||||||1mq|1p1|o
+Golden Sunrise|h||||||1pb|1pu|o
+Ledras Beach Hotel|h||||||1op|1qf|o
+Notos Hotel|h||||||1pb|1pt|o
+Panorama Gennadi|h|2|||||1q9|1qi|o
+Rhodes Summer House|mh||||||1qe|1pt|o
+Summer Breeze|h||||||1q7|1qm|o
+TUI Sensatori - Atlantica Dreams Resort & Spa|h||||||1sz|1tv|o
+Villa Aglaia|mh||||||1pi|1oy|o
+Aethrion Luxury villas & Suites|ap||||||1hc|1lm|mo
+Casa Blue Gennadi|ap||||||1q7|1p1|mo
+Casa Marinella|ap||||||1sp|1st|mo
+Christian Appartments|ap||||||1qc|1qj|mo
+D&R Boutique Villas Gennadi|ap||||||1pt|1r6|mo
+Gem Beachfront Villa|ap||||||1ip|1mp|mo
+Gennadi Aegean Horizon Villas|ap||||||1p7|1pg|mo
+Gennadi Sun|ap||||||1q6|1qv|mo
+Gennadi summer villas|ap||||||1pt|1pk|mo
+Grand blue villas|ap||||||1ad|1ha|mo
+Hôtel (nom non renseigné)|h||||85109||1bf|1ie|mo
+Kalimera Villa By The Sea|ap||||||1si|1to|mo
+Lazaros Apartment|ap||||||1vn|1vz|mo
+Lungo Mare Apartments|ap||||||1pf|1qn|mo
+Mountain View Apartments|ap||||||1q2|1p8|mo
+Olympus Apartments|ap|1|||||1pl|1px|mo
+Pearl Beachfront Villa|ap||||||1in|1mo|mo
+Villa Alexander|ap||||||1pd|1pf|mo
+Villa Dolphin|ap|||Κατταβιάς - Λάρδου|||1pd|1pi|mo
+White Houses Villas Gennadi|ap||||||1oa|1q9|mo

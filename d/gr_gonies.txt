@@ -1,0 +1,3 @@
+@gr_gonies|0|0|gr|Γωνιές
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ηλιοφωτο Χωριο Της Ερης (eri Sunlight Village)|h|4|420|Γωνιες Χερσονησου Κρητης|700 14|||||1

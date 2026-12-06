@@ -1,0 +1,4 @@
+@gr_astakos|0|0|gr|Αστακός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Στρατος (stratos)|h|3|62|Αστακος Αιτωλοακαρνανιας|300 06|||||1
+Γιαννης Βιλατζ Ρεζορτ (giannis Village Resort)|h|4|29||30066|||||1

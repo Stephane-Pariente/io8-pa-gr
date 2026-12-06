@@ -1,0 +1,11 @@
+@gr_glupha|37.7|21.0|gr|Γλύφα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ιονιο Μπητς (ionio Beach)|h|3|33|Γλυφα Ηλειας|270 50|||||1
+Ντελ Μαρε Σουιτς Γλυφα (del Mare Suites Glyfa)|h|3|24||35013|||||1
+Ηλεας Φιλοξενια (ileas Philoxenia)|h|3|21||27050|||||1
+Ανταμα Θαλασσιο Θερετρο (adama Sea Resort)|h|2|20|Πατι-φανος 0|35013|||||1
+Γλυφα Παραλια (glifa Beach)|h|2|19|Γλυφα Ηλειας|270 50|||||1
+Αντωνιος Χωριο (antonios Village)|h|4|16|Γλυφα Λυγιας Ηλειας|270 50|||||1
+Σαντα Μαρινα Ρεζορτ (santa Marina Resort)|h|4|12||27050|||||1
+Santa Marina Resort|ap||||27050||11c|13h|mo
+Ιονιον Ακτη (ionion Beach)|cp|3||Γλυφα Ηλειας|270 50||||m|1

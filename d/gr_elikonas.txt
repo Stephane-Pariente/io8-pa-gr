@@ -1,0 +1,3 @@
+@gr_elikonas|0|0|gr|Ελικώνας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλωνι (aloni)|h|3|5|Ντρουαεζα|321 00|||||1

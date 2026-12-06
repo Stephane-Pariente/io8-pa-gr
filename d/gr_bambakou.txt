@@ -1,0 +1,13 @@
+@gr_bambakou|37.0|22.3|gr|Βαμβακού
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αραχωβίτικα Καλύβια|mh||10||||278|18s|o
+Βαμβακου (vamvakou)|h|2|8||230 67|||||1
+Hotel Parnon|h||||||2iv|1wl|o
+Xenonas Anna|h||||||2hr|2r2|o
+Ξενώνας Αντωνίου|mh||||||218|2oy|o
+Ξενώνας Πρυτανείο|h||||||1dn|29a|o
+Παραδοσιακός ξενώνας Βαμβακού|mh||||23067||1vl|1xr|o
+Ρούγα της Βαμβακούς|mh||||||1vx|1y4|o
+Appartement touristique (nom non renseigné)|ap||||||219|2p9|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1vx|1y4|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1vm|1xs|mo

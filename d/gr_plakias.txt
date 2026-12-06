@@ -1,0 +1,73 @@
+@gr_plakias|35.0|24.2|gr|Plakias
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κρητικο Χωριο Καλυψω (calypso Cretian Village)|h|4|127|Καραβος|740 60|||||1
+Αλιανθος Εστεϊτ Ρεζορτ (alianthos Estate Resort)|h|4|96|Πλακιας Ρεθυμνης|740 60|||||1
+Αλεγκρια Μπιτς Ρεσορτ (alegria Beach Resort)|h|4|50||74053|||||1
+Αλεγκρια Μπεϊ (alegria Bay)|h|4|48||74053|||||1
+Λιμανι Του Πλακια (porto Plakias)|h|3|37|Πλακιας Ρεθυμνου|740 60|||||1
+Κολπος Πλακια (plakias Bay)|h|2|30||740 60|||||1
+Ακτη Οριζοντας (orizon Beach)|h|3|28|Πλακια Ρεθυμνης|740 60|||||1
+Κυανο (cyano)|h|4|28||74060|||||1
+Sofia Hotel|h|2|25|Odos Oneiron 25|74060||1h3|1hn|o
+Σοφια (sophia)|h|3|25|Πλακιας Ρεθυμνου|740 60|||||1
+Λαμων (lamon)|h|3|23|Πλακια Ρεθυμνου Κρητης|740 60|||||1
+Κρητικη Θαλασσα (creta Mare)|h|3|22|Πλακιας Ρεθυμνου|740 60|||||1
+Μυρτις (myrtis)|h|2|21|Πλακιας Ρεθυμνης|740 60|||||1
+Λοφος (lofos)|h|2|19|Πλακιας Ρεθυμνης|740 60|||||1
+Αλιανθος (alianthos A')|h|2|18|Πλακιας Ρεθυμνης|740 60|||||1
+Φοινιξ (phoenix)|h|2|18|Πλακιας Ρεθυμνης|740 60|||||1
+Σουδα Μαρε (suda Mare)|h|2|17|Πλακιας Μυρθιου|740 60|||||1
+Λιβυκον (livykon)|h|1|13||740 60|||||1
+Αμεντε Μαϊντφουλ Σουιτες (amente Mindful Suites)|h|3|12||74060|||||1
+Κυμανι (kimani)|h|3|11||74060|||||1
+Emilia Apartments|mh||10||740 60||1h2|1j2|o
+Ατλαντις (atlantis)|h|1|7|Πλακιας Ρεθυμνου|740 60|||||1
+Youth Hostel Plakias|ah||6||74060||1hq|1i9|o
+Ξενωνας Φιλοξενιας Νεων Πλακιας (youth Hostel Plakias)|h||6||74060|||||1
+Akropolis Studios|h||||||1g8|zw|o
+Alianthos Beach|h|4|||74060||1gk|1is|o
+Alianthos Garden|h|4|||||1gn|1iv|o
+Apartement Souda Bay|h||||||1hp|1cl|o
+Apollo Studios|h||||||1hb|1hv|o
+Castello Plakias|h|2||Nikou Kazantzaki 1|74060||1h6|1il|o
+Center Philoxenia Crete / Souda Mare|h||||||1h6|1bb|o
+Costas & Chrissoula|h||||||1h7|1hs|o
+Creta Mare|h||||||1ha|1h2|o
+Cyano Boutique Hotel|h||||||1ha|1if|o
+Endless Blue Seaside View|h|||Πλακιάς|740 60||1h9|1h4|o
+Flisvos Studio|h||||||1go|1io|o
+Horizon Beach|h||||||1hn|1gm|o
+Hotel Villa Lappa|h||||||1hd|1hb|o
+Livadi Apartments|mh||||||1h8|1ij|o
+Manelis Mills Estate|mh||||||1ll|1it|o
+Morpheas|mh||||||1gt|1if|o
+Myrtis Hotel|h||||||1h8|1io|o
+Nostalgia Apartments|mh||||||1hs|1bf|o
+Pension Aphrodite|h||||||1hf|1im|o
+Phoenix|h|||Mesarmi-Souda 1|74060||1h8|1bj|o
+Phoenix apartments|mh||||||1i6|1ck|o
+Plakias Riviera|h||||||1ha|1ib|o
+Porto Plakias Hotel|h||||||1he|1il|o
+Skinos|h||||||1ho|1ge|o
+Studios Antonis|mh||||||1ir|1ik|o
+en plo|h||||||1h5|1hb|o
+Βουκελαρι|mh||||||1he|1ay|o
+Θέτις|mh||||||1gy|1in|o
+Ξενοδοχείο Ιππόκαμπος|h||||||1h3|1ii|o
+Plakias Studios|ap||10||||1hd|1h6|mo
+Akrotiri Panorama Apartmrnts|ap||||||1he|102|mo
+Anna Apartments|ap||||||1hg|1ia|mo
+Clio Studios Apartment|ap||||||1he|1hx|mo
+Dora Villa|ap||||||1he|1he|mo
+Galini Beach|ch||||||1gi|1ix|mo
+Gio-ma|ap||||74060||1gz|1hg|mo
+Helios Apartments|ap||||||1h3|1hk|mo
+Kyriakos|ap||||||1gx|1is|mo
+Limani|ap||||||1gz|1hm|mo
+Manolis Apartments|ap||||||1hf|1if|mo
+Medousa|ap||||||1gx|1it|mo
+Metatulia Exclusive Villas|ch||||74060||1jg|19y|mo
+Secret Nest|ap||||||1he|1hg|mo
+Stella|ap||||||1h4|1ip|mo
+Villa Lena|ap||||||1gq|1j7|mo
+Απολλωνια (apollonia)|cp|2||Πλακιας Ρεθυμνης|740 60||||m|1

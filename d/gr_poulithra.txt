@@ -1,0 +1,15 @@
+@gr_poulithra|36.9|22.6|gr|Πούλιθρα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Σμυρος Θερετρο (smyros Resort)|h|4|37|Πουλιθρα Λεωνιδιου Αρκαδιας|223 00|||||1
+Βυζαντινον (vyzantinon)|h|3|19|Πουλιθρα Αρκαδιας|223 00|||||1
+Πατελης (patelis)|h|3|14|Θεση Σχοινιας|223 00|||||1
+Ακρογιαλι (akroyali)|h|2|11||223 00|||||1
+Πολυχνη (polyhni)|h|3|10|Πουλιθρα Αρκαδιας|223 00|||||1
+Hotel Patelis|h||||||1p1|2a1|o
+Ouranogiton Guest Houses|mh|||Λεωνίδιο - Σκάλα|230 58||1gl|132|o
+ammos & votsalo|mh||||||1wj|29j|o
+Αγρόκτημα|mh||||22300||1yy|27d|o
+Ξενοδοχείο Βυζαντινόν|h||||22300||1ox|29x|o
+Hôtel (nom non renseigné)|h||||||1g3|12e|mo
+Karantonis House|ch||||||1x5|28t|mo
+Troumpas Family Rooms|ap||||||1x2|28u|mo

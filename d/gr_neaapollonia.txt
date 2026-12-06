@@ -1,0 +1,4 @@
+@gr_neaapollonia|0|0|gr|Νέα Απολλωνία
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Φιλιππος-καρατασος (filippos-karatassos)|h|1|48||570 15|||||1
+Φαμιλια (familia)|h|1|15|Λουτρα Νεας Απολλωνιας Ν.θεσσαλονικης|570 15|||||1

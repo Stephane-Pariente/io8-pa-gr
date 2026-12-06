@@ -1,0 +1,181 @@
+@gr_agiosnikolaos|35.0|22.1|gr|Άγιος Νικόλαος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γουινταμ Γκραντ Κριτ Μιραμπελο Μπεϊ (wyndham Grand Crete Mirabello Bay)|h|5|311|Χαβανια|721 00|||||1
+Μιραμαρε (miramare)|h|4|269|Αγιος Νικολαος Κρητης|721 00|||||1
+Ιντερκοντινενταλ Κρητη (intercontinental Crete)|h|5|199|Ακτή Κούνδουρου 18|721 00|||||1
+Ακτη Αριαδνη (ariadne Beach)|h|4|149|Αγιος Νικολαος Κρητης|721 00|||||1
+Νικο Σισαϊντ Ριζορτ (niko Seaside Resort)|h|5|141|Αγ.νικολαος Κρητης|721 00|||||1
+Μινως Παλλας (minos Palace)|h|5|137|Αγιος Νικολαος Κρητης|721 00|||||1
+Σαντα Μαρινα (santa Marina)|h|4|130|Καπετανακη 4 Καικοντογιαννη|721 00|||||1
+Ηρα Βιλαζ (hera Village)|h|4|126|Πλευρα Αγ.νικολαου Λασηθ.κρητης|721 00|||||1
+Μινως Μπητς (minos Beach)|h|5|125|Αμμουδι|721 00|||||1
+Σαντ Νικολας Μπεϊ (st Nicolas Bay)|h|5|119|Τ.θ. 47|721 00|||||1
+Κολπος Μιστραλ (mistral Bay)|h|4|96|Μαραθωνος 10|721 00|||||1
+Απολλων (apollon)|h|3|70|Μινωος 9|721 00|||||1
+Μικρο Χωριο (microvillage)|h|3|68|Ξηροκαμπος|721 00|||||1
+Μακεδονικο Χωριο Θαλασσα Ασσης (makedonian Village Assa Maris)|h|3|66|Αγ.νικολαος Χαλκιδικης|630 78|||||1
+Θολοι Κατοικιες Πολυτελειας (domes Luxury Residences)|h|5|64||72053|||||1
+Ρογιαλ Μπητς Ρεσορτ (royal Beach Resort)|h|4|56||85700|||||1
+Ελουντα Οραμα (elounda Orama)|h|4|54||72053|||||1
+Αντιγονη Σισαϊντ Ριζορτ (antigoni Seaside Resort)|h|4|50|Λιβροχιο Αγ.νικολ.χαλκ/κη|630 78|||||1
+Μαρε – Θαλασσα (mare)|h|2|48|Εβανς & Τσελεπη|721 00|||||1
+Βασια Ορμος (vasia Ormos)|h|4|47|Ορμος(νησι Αμμουδι)|721 00|||||1
+Ελ Γκρεκο (el Greco)|h|2|47|Κιτροπλατεια|721 00|||||1
+Γαλαζιο Νερο (blu Acqua)|h|3|45|Αλμυρος|721 00|||||1
+Φανη (fani)|h|2|44|Αγ.νικολαος Αιδηψου|343 00|||||1
+Δε Νοβεριαν (the Noverian)|h|2|42|Ελληνικα Αγ.νικολαου|721 00|||||1
+Μελιτι (meliti)|h|4|40|Χαβανια Αγ.νικολαου Κρητης|721 00|||||1
+Βασια Ορμος Ανεξ (vasia Ormos Annex)|h|2|38|Νησι|721 00|||||1
+Κρηνη (krini)|h|3|38|Λεωφ. Α. Παπανδρέου|720 53|||||1
+Μπλου Μπητς-γαλαζια Ακτη (blue Beach)|h|3|38|Αγ.νικολ.βολιμων Ζακυνθου|290 91|||||1
+Ναϊαδες Μαρινα Ξενοδοχειο (naiades Marina Hotel)|h|3|38|Αναπαυσεως 7|721 00|||||1
+Λατω (lato)|h|2|37|Αμμουδι Αγ.νικολ.κρητης|721 00|||||1
+Ηλεκτρα (electra)|h|2|36|Λατους-αργυροπουλων|721 00|||||1
+Κροτηρι Θερετρο Αγιου Νικολαου (krotiri Resort Agiou Nikolaou)|h|5|36|Ακτη Σαλονικιου|630 78|||||1
+Της Θαλασσας (της Θαλασσας)|h|3|34||72100|||||1
+Φιλοξενια (filoxenia)|h|2|32||343 00|||||1
+Χαβανια (havania)|h|2|32|Αγιος Νικολαος Κρητης|721 00|||||1
+Αφρογιαλις (afrogialis)|h|1|30|Αγ.νικολαος Λασηθιου|721 00|||||1
+Αμπελωνας Βαλταδωρου (ambelonas Valtadorou)|h|3|29||591 00|||||1
+Κιτρο (kitro)|h|2|29|Κιτροπλατεια|721 00|||||1
+Κρητη (kriti)|h|2|28|Σορολιδου 22|721 00|||||1
+Κρετα Σταρ-κρητικος Αστερας (creta Star)|h|2|27|Χαβανια|721 00|||||1
+Ηλιαχτιδα (sunlight)|h|3|26||721 00|||||1
+Πορτο Μαλτεζ (porto Maltese)|h|1|26|Κουνδουρου 9|721 00|||||1
+Mirsini|h||25|Ακτή Στυλλιανού Κούνδουρου 35|72100||1il|rvu|o
+Καζα Πορτο (casa Porto)|h|3|25|Σαρολιδη 2|721 00|||||1
+Δοξα (doxa)|h|2|24|Ιδομενεως 7|721 00|||||1
+Du Lac|h||23|28ης Οκτωβρίου 17|72100||1gs|rx0|o
+Ντι Λακ (du Lac)|h|1|23|28ης Οκτωβριου 17|721 00|||||1
+Φουτζι (foutzi)|h|2|23|Αγ.νικολαος Αιδηψου|343 00|||||1
+Αγιος Νικολαος (aghios Nikolaos)|h|2|21|Αγ.νικολαος Αιδηψου|343 00|||||1
+Γεφυρα (gefyra)|h|2|21|Κριτσας 1|721 00|||||1
+Λιτσα (litsa)|h|1|21||240 24|||||1
+Τριανα (triana)|h|2|21|Χορτατσων 3|721 00|||||1
+Ικαρος (ikaros)|h|2|20|Κ.αλεξομανωλη 5|721 00|||||1
+Ναϊαδες Αλμυρος Ποταμι (naiades Almyros River)|h|1|20|Αλμυρος Αγ.νικολαου Λασηθ|721 00|||||1
+Ακι (aki)|h|3|19||343 00|||||1
+Βικτωρια (victoria)|h|1|18|Ακτη Στυλιανου Κουνδουρου 34|721 00|||||1
+Σαν Ραιζ (sunrise)|h|1|18|Ιδομενεως 1|721 00|||||1
+Μελας Απαρτμεντς (melas Apartments)|h|2|16|Ακτη Κουνδουρου 26|721 00|||||1
+Διας (dias)|h|2|15|Λατους 2|721 00|||||1
+Μαντρακι (mandraki)|h|3|15|Καπεταν Ταβλα 1|721 00|||||1
+Οδυσσεας (odysseas)|h|2|15|Ακτη Θεμιστοκλεους 6|721 00|||||1
+Πορτ 7 (port 7)|h|2|15|Λασθενους 23|721 00|||||1
+Λεβεντης (leventis)|h|2|14|Σφακιανακη 15|721 00|||||1
+Μαυροφορος (mavroforos)|h|2|14|Χορτατσων 29|721 00|||||1
+Χρυση Αμμουδια (chryssi Ammoudia)|h|2|14|Αγ.νικολαος Αιδηψου|343 00|||||1
+Μελεγος (melegos)|h|3|13|4  Καρπενησι Λαμιας|361 00|||||1
+Αγγελος (angelos)|h|1|12|Στυλ.κουνδουρου 16|721 00|||||1
+Μπελλα Βιστα-ωραια Θεα (bella Vista)|h|2|12|25ης Μαρτιου 9|721 00|||||1
+Villa Galini|h||11||72100||1ni|rsg|o
+Το Νησι Της Μαργαριτας (margaret's Island)|h|3|11||592 00|||||1
+Ελιζα (eliza)|h|1|10|Ορμος|721 00|||||1
+Υδρια (idria)|h|2|10|Ακτη Κουνδουρου 30|721 00|||||1
+Ατλαντις (atlantis)|h|1|8|Παροδος Καπεταν Ταβλα 4|721 00|||||1
+Καστανεα (kastanea)|h|3|7||361 00|||||1
+Περλα (perla)|h|1|7|Σαλαμινος 4|721 00|||||1
+Αγιος Νικολαος (agios Nikolaos)|h|2|5|Αγ. Νικολαος Σποων Καρπαθου|857 00|||||1
+AS Almiros Sand Apartments|h|||Αλμυρός|72100||1ck|rui|o
+Aiolos Glaros|h||||||1lu|rwi|o
+Almiros Apartments|h||||||1ch|rue|o
+Almiros Beach Hotel|h|3|||||1cn|ruc|o
+Aphrodite|h||||||e9q|18y|o
+Apollon Hotel|h|||Ρούσσου Καπετανάκη 9|72100||1g9|rw7|o
+Ariadne beach hotel|h||||||1eo|rv4|o
+Atlantis Hotel|h|||Akti Atlantidos 15|72100||1g3|rwq|o
+Blue Lagoon|h||||||e9g|17d|o
+Blue Marine Resort & Spa|h|5|||||182|rwl|o
+Casa Elounda|h|||Ellinika|72100||1qm|rxi|o
+Casa Porto|h|||Sarolidi 2|||1h5|rxt|o
+Dessole Mirabello Beach & Village|h|5|||||1m4|rvs|o
+Dimitra's Studios|h||||||e9i|17c|o
+Dulac|h||||||1gs|rwz|o
+ELIZA Hotel|h||||72100||1ko|rw0|o
+FLH - Palm Tree Maisonettes|mh||||63078||14e5|cil|o
+Faedra|mo||||||1a9|rut|o
+Faros|mh||||||e2i|1dz|o
+Fryle House|mh||||||e4d|1ei|o
+Hera Village|h||||||1qh|rxa|o
+Hotel Manis Rose|h||||||e8z|199|o
+Hotel Neapolis|h||||||1zb|r1j|o
+Hotel Sunlight|h||||||1qi|rxe|o
+InterContinental Crete|h||||||1hx|rwp|o
+Kitro Hotel|ah||||||1ge|rxs|o
+Lighthouse Apartments|h||||||e9n|17e|o
+Mantraki Hotel Apartments|h|||Καπετάν Ταβλά 1|||1g9|rww|o
+Marika's Traditional House|mh|||Κυρίλου Λουκάρεως 3|72100||1ga|rw2|o
+Meliti|h||||72100||1nk|ruv|o
+Micor Village|h||||||1kg|ru9|o
+Micro Village|h||||||1kj|rud|o
+Minos Beach Art Hotel|h||||||1jv|rw4|o
+Miramare Hotel|h||||||1e6|rut|o
+Mylos|mh|||Σαρολίδη 24|||1gr|ry4|o
+Naiades Marina Hotel|h|||Αναπαύσεως 7|72100||1g0|rvz|o
+Ostria Apartaments|h||||||197|rvh|o
+Palazzo|h||||||1gm|rxq|o
+Panorama Villas|h||||||17y|rwc|o
+Polydoros|h||||||1j9|rvr|o
+Residence Gerani|mh||||||19z|ruy|o
+Santa Marina|h||||||1g9|rwh|o
+Seafront Apartment MAGIC AURORA|mh|||Almirou 95|72100||1cp|rua|o
+Sofia's and Lakis House|h||||63078||14dt|cgl|o
+St. Nicolas Bay|h|5|||||1l5|rww|o
+Sunset Apartments|h||||||e4g|1ej|o
+Tereza studios|mh||||||e9q|17u|o
+Trifilli Villas|mh|||Pontou 3|63078||14ed|cib|o
+Tsapadas Pension|h||||63078||14mc|cdy|o
+Vasia Ormos|h||||72100||1l6|rw9|o
+Victoria|h|||Ακτή Στυλλιανού Κούνδουρου|||1ik|rvw|o
+Villa Rapunzel Tower Mani|mh||||||e9u|1g4|o
+Vistamare Lodge B&B|h|||Amoudara|||18p|rvd|o
+bluegr Minos Palace|h||||||1kd|rx5|o
+calme Suites Mani|mo||||||e2f|1fd|o
+Βούλα|h||||||e9f|181|o
+Ξενοδοχείο Λατο|h|||Ηλία Σωτήρχου 32|72100||1k6|rw1|o
+Anassa Suites|ap||2|Ηλία Σωτήρχου|||1j9|rvi|mo
+Casa Mia|ap||2|Κ. Σφακιανάκη 5|72100||1gq|rx5|mo
+Ammos Luxury|ap||||||1iw|rvf|mo
+Argyro room|ap||||||17k|rdc|mo
+Asano's House|ap|||Οδός Σταύρου|63078||14he|cax|mo
+Blue Fairytale|ap|||Οδός Παπαλεξίου Αγγέλου|63078||14hn|cak|mo
+Celine  Luxury Apartments & Suites|ap|||Τζορντάνο Μπρούνο|||1fg|ru2|mo
+Chalet (nom non renseigné)|ch||||||e2v|1et|mo
+Chalet (nom non renseigné)|ch||||||e51|1es|mo
+Dedalos Resort|ap||||||1k0|rve|mo
+Floral City Apartments|ap|||Νικολάου Πλαστήρα 43|||1hb|rvz|mo
+Havania Apartments|ap||||||1ns|rvj|mo
+Hôtel (nom non renseigné)|h||||||1qm|rxy|mo
+Hôtel (nom non renseigné)|h||||||1ld|rwc|mo
+Hôtel (nom non renseigné)|h||||||17l|rx5|mo
+Hôtel (nom non renseigné)|h||||||179|rxm|mo
+Hôtel (nom non renseigné)|h||||||1hh|rwd|mo
+Hôtel (nom non renseigné)|h||||||1g1|rvi|mo
+Hôtel (nom non renseigné)|h||||||197|rvg|mo
+Hôtel (nom non renseigné)|h||||||1eh|rv0|mo
+Hôtel (nom non renseigné)|h||||||1i0|rwo|mo
+Hôtel (nom non renseigné)|h||||||1e5|rum|mo
+Hôtel (nom non renseigné)|h||||||ea4|189|mo
+Hôtel (nom non renseigné)|h||||||e9q|17v|mo
+Hôtel (nom non renseigné)|h|||Ακτή Θεμιστοκλέους 1|||1gp|ry8|mo
+Hôtel (nom non renseigné)|h||||63078||14i3|cew|mo
+Hôtel (nom non renseigné)|h||||||1kp|rw0|mo
+Ifigenia's Appartments|ap||||||e8d|1ca|mo
+Lazar Lux Apartments|ap|||Αγίου Νικολάου - Σητείας|72100||1ai|rup|mo
+Maison d'hôtes (nom non renseigné)|mh||||63078||14fi|cfz|mo
+Nr.6|ch||||||e84|1dm|mo
+Paradiso Apartments|ap||||63078||14g1|cfx|mo
+Perla Apartments|ap|||Σαλαμίνας 4|||1i0|rwo|mo
+Polixeni's HJouse|ap||||63078||14id|cal|mo
+Primavera Paradise Apartments|ap||||72100||1mx|rup|mo
+Ta Petrina|ch||||63078||14ik|ca3|mo
+Thalassa Villas|ch||||||1le|rwp|mo
+Villa Veranda|ap||||||1qw|rxr|mo
+Villa kalliopi|ap||||||1o2|rvp|mo
+White Stone Villas Dimitra and Eleni|ch|||Επαρχιακή οδός Αρναίας - Νικήτης|63078||14g5|cf2|mo
+Αγορά|ap|||Οδός 25ης Μαρτίου|63078||14i6|caw|mo
+Η Ροδιά|ap|||Οδός Αγίας Παρασκευής|63078||14hy|ca5|mo
+Πορτο Ελαια (porto Elea)|cp|4|||630 78||||m|1
+Ρεα (rea)|cp|2||Αγ.νικολαος Χαλκιδικης|630 78||||m|1
+Το πέτρινο|ap|||Οδός Δασκάλου Αρσένη Δημοκράτη|63078||14hq|can|mo
+Το πατρικό|ap||||63078||14ie|cam|mo

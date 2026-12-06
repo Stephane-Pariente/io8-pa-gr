@@ -1,0 +1,3 @@
+@gr_petras|0|0|gr|Πετράς
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κορινα (corina)|h|1|10|Πετρα Σητειας Κρητης|723 00|||||1

@@ -1,0 +1,3 @@
+@gr_buron|0|0|gr|Βύρων
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καρεα (karea)|h|1|21|Λεωφ.καρεα 92|162 33|||||1

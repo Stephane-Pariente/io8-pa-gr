@@ -1,0 +1,31 @@
+@gr_karpenesi|38.7|21.5|gr|Καρπενήσι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μοντανα (montana)|h|5|140|Καρπενησι|361 00|||||1
+Αλεκα-ντινος (lecadin)|h|3|104|1χλμ Καρπενησιου -αγρινιου|361 00|||||1
+Ελβετια (helvetia)|h|3|71|Καρπενησι|361 00|||||1
+Αλεξανδρα (alexandra)|h|2|49|Δημοκρατιας 6|361 00|||||1
+Ανεσις (anessis)|h|3|37|Καρπενησι|361 00|||||1
+Απολλωνιον (apollonion)|h|3|23|Αθανασιου Καρπενησιωτη 4|361 00|||||1
+Ονειροπετρα (oniropetra)|h|3|20|Θεση Αμπλας|361 00|||||1
+Λυκουρεσι Χωριο (likouresi Village)|h|2|16|Κατω Μεσοχωρα - Καρπενησι|361 00|||||1
+Εσκαπαντ-αποδραση (escapade)|h|3|12||36100|||||1
+Εβηλιον Χωριο (evilion Village)|h|3|10|Καρπενησι|361 00|||||1
+Σελεστινα (selestina)|h|3|10|Σακκαλη 8|361 00|||||1
+Μαργκιτ (margit)|h|3|9|Παροδος Χρυσης Κατσαμπα|361 00|||||1
+Νηνεμια (ninemia)|h|3|7|7χλμ Καρπενησιου-προυσου|361 00|||||1
+Alexandra|h||||||1og|28a|o
+Epoches-Luxury Suites|h||||||1ko|206|o
+Escapade Luxury Residences|mh||||||1oh|257|o
+Kyklamino Hotel|h|||Κορυσχάδες|36100||1je|22r|o
+Lecadin|h||||||1nb|26t|o
+Montana|h||||36100||1rg|27l|o
+Old Inn|h||||||1k1|20j|o
+avaris|h||||||1of|25r|o
+Άρτεμις|mh||||||1o6|29c|o
+Κονίσκος|mh||||||1jm|24q|o
+Κυκλάμινο|h||||||1je|22s|o
+Νεράιδα|mh||||||1o5|277|o
+Ξενωνας Καρβελη|mh||||||283|2gy|o
+Πλατανος|mh||||||1zy|ss|o
+Σέμελη|mh||||||1ou|292|o
+Maison d'hôtes (nom non renseigné)|mh||||||27w|2gr|mo

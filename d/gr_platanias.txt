@@ -1,0 +1,153 @@
+@gr_platanias|35.4|23.1|gr|Πλατανιάς
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μινωα Παλλας Ακτη (minoa Palace Beach)|h|5|254|Πλατανιας Χανιων|731 00|||||1
+Κολπος Καλντερα (caldera Bay)|h|3|202|Πλατανιας Χανιων|731 00|||||1
+Σαντα Ελενα (santa Elena)|h|3|190|Πλατανιας Κυδωνιας Χανιων|730 14|||||1
+Παλατσο Πορτο Πλατανιας (palazzo Porto Platanias)|h|5|146|Πλατανιας Χανιων|731 00|||||1
+Ιντιγκο Μαρε (indigo Mare)|h|3|145|Πλατανιας Κυδ. Χανιων|730 14|||||1
+Τρουλακης Βιλλατζ (troulakis Village)|h|3|140||731 00|||||1
+Ακτη Απλαδας (apladas Beach)|h|4|124|Πλατανιας Χανιων|731 00|||||1
+Χωριο Ηλιαχτιδα (sun Rise Village)|h|3|114|Πλατανιας Χανιων Κρητης|730 14|||||1
+Ηλιοβασιλεμα (sunset)|h|2|101||730 14|||||1
+Μαρικα (marika)|h|4|101|Πλατανιας Κυδ.χανιων|730 14|||||1
+Ακτη Ιντεαλ (ideal Beach)|h|3|98|Πλατανιας Χανιων|730 14|||||1
+Πορτο Πλατανιας Μπιτς Λαξουρι Σελεξιον (porto Platanias Beach Luxury Selection)|h|2|97||73014|||||1
+Βιλλα Πλατανιας (villa Platanias)|h|2|89|Πλατανια Κυδωνιας Χανιων|730 14|||||1
+Ακτη Γερανιωτης (geraniotis Beach)|h|4|88|Πλατανιας Κυδωνιας Χανιων|730 14|||||1
+Γιασεμοχωρι Λυδια (giassemochori Lydia)|h|2|84|Πλατανιας Χανιων|730 14|||||1
+Ερατω (erato)|h|3|76|Πλατανιας Κυδωνιας Χανιων Κρητης|730 14|||||1
+Καστλ Σουιτες 1-σουιτες Καστρο 1 (castle Suites I)|h|2|76|Πλατανιας Κυδων.χανιων|730 14|||||1
+Λα Μπελλα Βικτωρια (la Bella Victoria)|h|4|76||73014|||||1
+Γιασεμοχωρι Μυρια (giassemochori Myria)|h|2|73||730 14|||||1
+Γιασεμοχωρι Ιβισκος (giassemochori Iviskos)|h|2|70|Πλατανιας Κυδ.χανιων|730 14|||||1
+Διαμερισματα Ακτη Γερανιωτης (geraniotis Beach Apartments)|h|4|70||731 00|||||1
+Ματζεστικ Ιι-μαγικος Ιι (majestic Ii)|h|2|67|Πλατανιας Χανιων|731 00|||||1
+Πλαζα Ντι Πορτο (plaza Di Porto)|h|5|66|Πλατανιας|730 14|||||1
+Ακτη Μελινα (melina Beach)|h|3|65||730 14|||||1
+Μπλου Ντομ (blue Dome)|h|2|65|Πλατανιας Χανιων|730 14|||||1
+Διαμερισματα Γαλαζια Θαλασσα (blue Sea Apartments)|h|2|62||731 00|||||1
+Διαμερισματα Καζα Ντι Πορτο (apartments Casa Di Porto)|h|2|58|Πλατανιας Κυδωνιας Χανιων|730 14|||||1
+Κρητικος Ηλιος (creta Sun)|h|2|51||731 00|||||1
+Γιασεμοχωρι Ολεα (giassemochori Olea)|h|2|49|Πλατανιας Χανιων|730 14|||||1
+Ματζεστικ Ι-μαγικος Ι (majestic I)|h|2|48|Πλατανιας Χανιων|731 00|||||1
+Καστρου Σουϊτες Ιι (castle Suites Ii)|h|2|47||731 00|||||1
+Σολιμαρ Τοπαζ (solimar Topaz)|h|4|47||73006|||||1
+Φως Χοτελ Πλατανιας (phos Hotel Platanias)|h|4|47||73014|||||1
+Ωμεγα- Πλατανιας (omega- Platanias)|h|2|47|Πλατανιας Κυδωνιας Χανιων Κρητης|730 14|||||1
+Ακτη Σοφια (sofia Beach)|h|2|45|Πλατανιας Κυδωνιας Χανιων|731 00|||||1
+Θαλασσα Πλατανιας (platanias Mare)|h|3|45|Πλατανιας Κυδωνιας Χανιων|730 14|||||1
+Ριτα (rita)|h|2|44|Πλατανιας Χανιων|730 14|||||1
+Παλλαδιον (palladium)|h|5|43|Πλατανιας Χανιων|731 00|||||1
+Μεδουσα (medousa)|h|1|40||731 00|||||1
+Διαμερισματα Γαλαζια Θαλασσα Πρωιμος (blue Sea Apts-proimos)|h|2|38||731 00|||||1
+Καστρου Σουϊτες Ιιι (castle Suites Iii)|h|2|38|Πλατανιας Χανιων Κρητης|731 00|||||1
+Δεσποινα (despina)|h|2|37|Πλατανιας Χανιων|731 00|||||1
+Γκτ Μπητς (gt Beach)|h|2|36|Πυργος Ψηλονερου Χαν.κρητης|731 00|||||1
+Βαρουξακης (varouxakis)|h|2|35|Πλατανιας Κυδωνιας Χανιων Κρητης|730 14|||||1
+Βιλλα Ντι Πορτο (villa Di Porto)|h|5|35|Πλατανιας Χανιων|731 00|||||1
+Τοξο (toxo)|h|3|35||731 00|||||1
+Ελια Πλατανιας (elia Platanias)|h|3|34|ΠΕΟ Κισσάμου Χανίων 238|73014|||||1
+Μαρακης (marakis)|h|2|34|Πλατανιας Κυδ.χανιων|730 14|||||1
+Τοξο Πλας (toxo Plus)|h|3|33|Πλατανιας Χανιων|731 00|||||1
+Καλοκαιρινη Ωρα (summer Time)|h|3|32||731 00|||||1
+Αρχιπελαγος (archipelagos)|h|2|31|Πλατανιας Κυδωνιας Χανιων|730 14|||||1
+Καζα Μαρια (casa Maria)|h|2|30|Πλατανιας Κυδωνιας Χανιων|730 14|||||1
+Λισσος (lissos)|h|2|30||730 14|||||1
+Ρεβεκκα (revekka)|h|2|29||73014|||||1
+Σεληνη Σουιτες Ντελουξ (selini Suites Delux)|h|4|29||73006|||||1
+Καλληθεα (kallithea)|h|3|28||38221|||||1
+Κωστας – Χριστινα (kostas-christina)|h|2|28||730 14|||||1
+Ολγα (olga)|h|2|28|Πυργος Ψηλονερου Χανιων|730 06|||||1
+Καζα Καμαρα (casa Camara)|h|2|27||730 14|||||1
+Ευρωπη (evropi)|h|2|26|Πλατανιας Κυδων.χανιων|730 14|||||1
+Ακτη Αριαδνη (ariadne Beach)|h|2|25|Πλατανιας Κυδωνιας Χανιων|730 14|||||1
+Ανθιμος (anthimos)|h|2|25|Πλατανιας Ν.κυδωνιας Χανιων|731 00|||||1
+Ωμεγα Πλατανιας 2 (omega Platanias 2)|h|2|24||73014|||||1
+Μαιρη (mary)|h|2|23|Πλατανιας Κυδωνιας Χανιων|730 14|||||1
+Χαρουλα (haroula)|h|2|23|Πλατανια Πηλιου|370 06|||||1
+Αγαπη (agapi)|h|1|22|Πλατανιας Χανιων|730 14|||||1
+Ρανια (rania)|h|2|22|Πλατανιας Κυδωνιας Χαν.|730 14|||||1
+Καλαφατακης (kalafatakis)|h|2|21|Πλατανιας Κυδωνιας Χανιων|730 14|||||1
+Μυθος (mythos)|h|2|21|Ανω Πλατανιας Χανιων|730 14|||||1
+Λαμπρινος (lambrinos)|h|2|20||730 14|||||1
+Αννα-μαρια (anna-maria)|h|1|19|Πλατανια Χανιων|730 14|||||1
+Μελινα (melina)|h|4|19||73014|||||1
+Αλκιονιδες (alkionides)|h|2|18|Πλατανιας Χανιων|731 00|||||1
+Ερμης (ermis)|h|2|18|Πλατανιας Κυδωνιας Χανιων Κρητης|730 14|||||1
+Μαριλιανα (mariliana)|h|2|18||731 00|||||1
+Πανος Μπητς (panos Beach)|h|2|18|Γυρογιαλι Πλατανια Χανιων|731 00|||||1
+Αρχοντικο (archontiko)|h|2|16|Πλατανια Μαγνησιας|370 06|||||1
+Δημητρης (dimitris)|h|1|16||730 14|||||1
+Ευρωπη Ιι (europi Ii)|h|2|16|Πλατανιας Χανιων|731 00|||||1
+Ινκογκνιτο Κρετα (incognito Creta)|h|3|16||73006|||||1
+Πλατανια (platania)|h|1|16||370 06|||||1
+Των Ροδων (hotel Des Roses)|h|2|14||370 06|||||1
+Καλλια (kallia)|h|2|13|Πλατανιας Χανιων|730 14|||||1
+Πλατανιας Αριστον (platanias Ariston)|h|5|13||73100|||||1
+Μυλος (mylos)|h|1|12|Πλατανιας Χανιων|731 00|||||1
+Αμαρυλλις (amaryllis)|h|1|11||730 14|||||1
+Μαρακης Ιι (marakis Ii)|h|2|11|Πλατανιας Χανιων|730 14|||||1
+Σονιο Μπητς (sonio Beach)|h|2|11||73014|||||1
+Κυμα (kyma)|h|1|7||370 06|||||1
+Λουλουδι (villa Fleria)|h|2|7|Πυργος Ψηλονερου|731 00|||||1
+Altamar|h||||||rva|yk|o
+Apartment John|h||||||ws|67k|o
+Ariadne Hotel|h||||||wr|673|o
+Arxontiko|h||||||sv7|1c4|o
+Atrium Hotel|h|||Agia Paraskevi|37002||svs|2l9|o
+Blue Sea Apartments|mh||||||wq|672|o
+Blue sky Hotel|h||||||wl|6b6|o
+Caldera Bay|h||||||wv|688|o
+Calma Bungalows|h||||||swb|2mt|o
+Calma Skiathos|h||||||sx3|2mz|o
+Casa Maria Hotel|h||||||w6|67c|o
+Castle Suites|h||||||wj|66w|o
+Costas & Christina|h||||||wu|67r|o
+Delfinia Sudios|h||||||sv7|1c6|o
+Despina Apartments|h||||||x1|67d|o
+Dimitra apartements|h||||||szq|v2|o
+Epis Hotel|h||||||wn|6b9|o
+Erato|h||||||wr|66e|o
+Horto Bay Studio|h||||||t8m|x7|o
+Hotel Medousa|ap|||Κισσάμου - Χανίων 73|73014||ws|69w|o
+Ideal Beach|h||||||wy|66x|o
+Indigo Mare|h||||||wy|67j|o
+Kyma Hotel|h||||||sv1|1cn|o
+Lissos|h||||||wy|67p|o
+Lolas|h||||||wp|67n|o
+Magic|h||||||sw0|2ll|o
+Marianthi Apartments|h||||||sz8|v3|o
+Marias Hotel|h||||||wq|671|o
+Marika hotel|h||||||wo|6a2|o
+Melinas beach|mh||||||ws|68i|o
+Mikro Beach Hotel|h||||||su2|19a|o
+Milina apartements|h||||||t09|vj|o
+Motel Angela|mo||||||wz|694|o
+Nikolas|h||||||t83|wx|o
+Omega Hotel|h||||||w8|675|o
+Oscar Suites & Village|h||||73014||wj|6az|o
+Panorama studio|h||||||t2c|x5|o
+Platanias Hillside|h||||||sv9|1ct|o
+Porto Platanias Beach Resort & Spa|h|5|||||wx|69p|o
+Porto Platanias Village Resort|h|4|||||wg|69d|o
+Princess Resort|h||||||svs|2lt|o
+Revekka|h||||||wq|68d|o
+Rita Suites|h|3|||||ws|694|o
+Sea Front|h||||||t5p|xj|o
+Sonio Beach Studio|h||||73014||wt|66p|o
+Sophia Beach|h||||||wp|66z|o
+Summertime Boutique Hotel & Spa|h|||PEO Kissamou Chanion|730 14||wh|671|o
+Sunrise Village Hotel|h||||73014||w0|6ap|o
+Telis|h||||||sw4|2lq|o
+Theodora studios|h||||||svn|2nw|o
+Zobras Family House|h||||||sws|2m3|o
+Καρυδιές (apartments to rent)|h||||||t9b|wi|o
+Πλατανιάς|h||||||sv0|1cp|o
+Ammos studios|ap||||||su4|19d|mo
+Appartement touristique (nom non renseigné)|ap||||||sty|193|mo
+Hôtel (nom non renseigné)|h||||||t94|vj|mo
+Ilias appartement|ap||||||wz|68d|mo
+Pelagos Holidays Apartments|ap||||73100||w9|69k|mo
+Villa Ariella|ap||||||tn|6ct|mo
+Villa Blue|ch||||||svv|2ni|mo
+Λουιζα (louiza)|cp|2||Πλατανιας Μαγνησιας|370 06||||m|1

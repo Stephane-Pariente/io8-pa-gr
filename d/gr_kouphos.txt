@@ -1,0 +1,4 @@
+@gr_kouphos|0|0|gr|Κουφός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πορτο Κουφο (porto Koufo)|h|2|63|Πορτο Κουφο Συκ.χαλκ/κης|630 72|||||1
+Αστεριας (asterias)|h|2|24|Πορτο Κουφο Χαλκιδικης|630 72|||||1

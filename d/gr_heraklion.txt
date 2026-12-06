@@ -1,0 +1,13 @@
+@gr_heraklion|35.2|24.9|gr|Heraklion
+Artion|h|||Moni Kardiotisis 40|||11s|1ro|o
+Candia Studios|mh||||||zt|1pl|o
+Hotel Olympic|h|||Pl. Kornarou 43|71201||11z|1t0|o
+Intra Muros Boutique Hostel|ah|||Μονής Καρδιωτίσσης 30|71201||11x|1ro|o
+Kipos|h||||||11f|1s6|o
+Lemon Garden|h||||||11r|1rq|o
+Mediterranean Hotel|h||||||12b|1t2|o
+Petousis Hotel & Suites|h|||Ανδρέα Παπανδρέου 140|71414||11q|1aq|o
+Raise Kornarou City Stay|h||||||11x|1t0|o
+Appartement touristique (nom non renseigné)|ap|||Ριζηνίας 65|||10s|1qh|mo
+Hôtel (nom non renseigné)|h||||||120|1to|mo
+Quattro Domus Townhouse|ap||||||11r|1tc|mo

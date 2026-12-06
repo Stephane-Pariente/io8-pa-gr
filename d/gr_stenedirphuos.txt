@@ -1,0 +1,4 @@
+@gr_stenedirphuos|0|0|gr|Στενή Δίρφυος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Στενη (steni)|h|2|36|Στενη Ευβοιας|340 14|||||1
+Διρφυς (dirphys)|h|2|19|Στενη Ευβοιας|340 14|||||1

@@ -1,0 +1,4 @@
+@gr_bouturo|0|0|gr|Βούτυρο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βιργινια Ιι (virginia Ii)|h|3|15||361 00|||||1
+Βιλλα Βιργινια (villa Virginia)|h|3|14||361 00|||||1

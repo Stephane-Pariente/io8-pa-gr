@@ -1,0 +1,3 @@
+@gr_mesokhori|0|0|gr|Μεσοχώρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ελβετια Ορεινο Θερετρο (elvetia Mountain Resort)|h|3|27||36100|||||1

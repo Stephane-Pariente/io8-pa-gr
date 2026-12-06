@@ -1,0 +1,3 @@
+@gr_katokalabrouza|0|0|gr|Κάτω Καλαβρούζα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ο Ελαιωνας Του Ζελιου (o Elaionas Tou Zeliou)|h|2|10|Κατω Καλαβρουζα Ναυπακτου|300 14|||||1

@@ -1,0 +1,5 @@
+@gr_baros|0|0|gr|Βάρος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χωριο Βαρος Λημνου I (varos Village Lemnos I)|h|3|40|Βαρος Λημνου|814 01|||||1
+Χωριο Βαρος Λημνου Ii Μπουτικ Ξενοδοχειο (varos Village Lemnos Ii Boutique Hotel)|h|4|22|Βαρος Λημνου|814 01|||||1
+Αρχοντικο Τσικαρη (archontiko Tsikari)|h|2|5||814 00|||||1

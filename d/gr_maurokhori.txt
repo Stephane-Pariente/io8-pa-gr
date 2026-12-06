@@ -1,0 +1,5 @@
+@gr_maurokhori|0|0|gr|Μαυροχώρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δεδης (dedis)|h|2|40|Τ.θ.183|521 00|||||1
+Ηλεκτρα Αιθριον (elektra Ethrion)|h|3|25|Κρεπενη 1|521 00|||||1
+Γαλαξιας (galaxias)|h|2|19|Διασταυρωση Μαυροχωριου|521 00|||||1

@@ -1,0 +1,4 @@
+@gr_emporeios|0|0|gr|Εμπορειός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ορμος Εμποριος (emporios Bay Hotel)|h|3|25||821 02|||||1
+Τα Διαμερισματα Του Χαρυ (hary's Apartments)|h|2|6||852 00|||||1

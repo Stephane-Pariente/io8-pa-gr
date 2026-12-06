@@ -1,0 +1,7 @@
+@gr_gerakini|40.1|23.3|gr|Gerakini
+Afroditi Beach Hotel|h||14|Afroditi Road 1|63100||1a6|16a|o
+Glavas Inn Hotel & Resort|h|3||Νέων Μουδανιών - Σιθωνίας 17|63100||198|1bz|o
+Ikos Olivia|h||||||1ak|15v|o
+Sithonia Village Hotel|h||||||1ac|16f|o
+Appartement touristique (nom non renseigné)|ap||||||1ac|17e|mo
+Appartement touristique (nom non renseigné)|ap||||||1ae|16b|mo

@@ -1,0 +1,16 @@
+@gr_festouplakiascrete|35.0|24.3|gr|Festou Plakias Crete
+Aménte Mindful Stay|h|||Posidonos|||1fz|so|o
+Kymāni Boutique Hotel & Suites|h||||74060||1gg|rz|o
+Nerea boutique hotel|h||||||1ev|sc|o
+Plakias Resorts Reception|h||||||1f2|s7|o
+Plakiás Bay Hotel|h||||||1e8|sk|o
+Albatros Studios|ap||||||1fj|sv|mo
+Anemoni Studios|ap||||||1gi|ry|mo
+Artemis|ap||||||1eq|te|mo
+Eirini & Manolis|ap||||74060||1gb|rt|mo
+Fedra Apartments|ap||||||1f8|tc|mo
+Finikas Apartments|ap||||||1f7|t7|mo
+Irida Studios|ap||||||1fv|sm|mo
+Orama|ap||||||1g1|st|mo
+Plakias Suites|ap||||||1er|sd|mo
+Thea Luxury Apartments|ap||||||1gq|sj|mo

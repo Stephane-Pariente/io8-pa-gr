@@ -1,0 +1,37 @@
+@gr_matala|34.8|23.0|gr|Μάταλα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Φραγκισκος (frangiskos)|h|3|87|Ματαλα Ηρακλειου Κρητης|702 00|||||1
+Βαλεη Χωριο (valley Village)|h|3|67|Ματαλα Ηρακλειου|702 00|||||1
+Ελεα Τερρα (elea Terra)|h|2|60|Ματαλα Ηρακλειου|702 00|||||1
+Ζαφειρια Ιι (zafiria Ii)|h|2|59|Ματαλα Ηρακλειου|702 00|||||1
+Ματαλα Μπαιυ (matala Bay)|h|3|55|Ματαλα Ηρακλειου|702 00|||||1
+Καλυψω (calypso)|h|3|50|Ματαλα Ηρακλειου Κρητης|702 00|||||1
+Ωριων (orion)|h|2|46|Ματαλα|702 00|||||1
+Μελισσα (melissa)|h|3|28||702 00|||||1
+Αρμονια (armonia)|h|3|27|Ματαλα Ηρακλειου|702 00|||||1
+Ματαλα Χοστελ (matala Hostel)|h||25|Ματαλα Ηρακλειου Κρητης|702 00|||||1
+Παραδεισος (paradise)|h|3|23|Ματαλα Ηρακλειου|702 00|||||1
+Ευα-μαρινα (eva-marina)|h|2|21|Ματαλα-τυμπακι|702 00|||||1
+Νεος Ματαλλα (neos Matalla)|h|1|21|Ματαλα Ηρακλειου|702 00|||||1
+Ξενοφων (xenophon)|h|1|20|Ματαλα Ηρακλειου Κρητης|702 00|||||1
+Νικος (nikos)|h|1|19|Ματαλα Ηρακλειου|702 00|||||1
+Μαρινα (marina)|h|2|18|Ματαλα Ηρακλειου Κρητης|702 00||zlp|19j||1
+Σοφια (sofia)|h|3|16|Ματαλα Ηρακλειου|702 00|||||1
+Σκορπιος (scorpios)|h|1|13|Ματαλα Ηρακλειου|702 00|||||1
+Sunshine Hotel and Apartments|h||||||1hj|di5|o
+Zafiria|h||||||1hn|dia|o
+Fantastic Matala|ap||15|red beach way2|||1hj|di2|mo
+Angela|ap||||||1hl|di7|mo
+Antonios|ap||||||1hi|di4|mo
+Die Zwei Brüder|ch||||70200||1hl|di7|mo
+Eva Marina|ap||||70200||1hg|di1|mo
+Matala View|ap||||||1hj|di5|mo
+Nautilus Studio|ap||||||1hk|dhs|mo
+Nicola’Studio|ap||||||1hi|dhp|mo
+Sofia|ap||||||1hk|di5|mo
+Studio Mare|ap||||||1hm|dhu|mo
+Teacher’s Apartment|ap||||||1ho|dhw|mo
+Thalasso Resort|ap||||||1hl|dhs|mo
+Xenios Dias|ap||||||1he|di0|mo
+villa Sylvia|ap||||70200||1hh|di4|mo
+Ματαλα (matala)|cp|1||Ματαλα Ηρακλειου|702 00||||m|1

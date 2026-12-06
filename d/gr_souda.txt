@@ -1,0 +1,6 @@
+@gr_souda|0|0|gr|Σούδα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ονιρος Βιλλας (oniros Villas)|h|1|38||73100|||||1
+Αρετη (areti)|h|2|26|Μεγαλα Χωραφια|730 03|||||1
+Αγγελος Ονειρος Κατοικιες (angel Oniros Residence)|h|4|24|Λεωφορος Ποσειδωνος & Πλατεια Σουδας|73200|||||1
+Παρθενων (parthenon)|h|1|11|Εθναρχου Βενιζελου 29|732 00|||||1

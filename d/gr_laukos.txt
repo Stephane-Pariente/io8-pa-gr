@@ -1,0 +1,5 @@
+@gr_laukos|0|0|gr|Λαύκος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λαγου Ραχη Ξενοδοχειο Εξοχης (lagou Raxi Country Hotel)|h|3|20|Λαυκος Μαγνησιας|370 06|||||1
+Αρχοντικο Παριση (archontiko Parissi)|h|4|9|Λαυκος Πηλιου|370 06|||||1
+Ξενωνας Των Χρωματων-συλλογη Χρ. Φωτου (xenonas Ton Hromaton-syll.chr.fotou)|h|4|8|Λαυκος Μαγνησιας|370 06|||||1

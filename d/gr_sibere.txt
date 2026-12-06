@@ -1,0 +1,29 @@
+@gr_sibere|39.9|23.2|gr|Σίβηρη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ιρις (iris)|h|3|93|Τ.θ. 39|630 77|||||1
+Σιβηρη (siviri)|h|3|41|Σιβηρης Χαλκιδικης|630 77|||||1
+Αργω (argo)|h|2|37|Σιβηρη Κασσανδρας Χαλκιδ.|630 77|||||1
+Ακτη Ελανη-ελανη Μπευ Ριζορτ (elani Bay Resort)|h|4|36||630 77|||||1
+Δρυαδες (dryades)|h|2|31|Σιβηρη Κασσανδρ.χαλκ/κης|630 77|||||1
+Κασσανδρος (kassandros)|h|1|30||630 77|||||1
+Σιβηρις Χρυση Ακτη (siviris Golden Beach)|h|1|27|Σιβηρη Κασσανδρεια Χαλκιδικης|630 77|||||1
+Σταθης (stathis)|h|2|26|Σιβηρη Καασσανδρ.χαλκιδικης|630 77|||||1
+Σαμελ (samel)|h|3|25|Σιβηρη Κασσανδρας Χαλκ/κης|630 77|||||1
+Καλυψω (calypso)|h|2|22||630 77|||||1
+Ζεφυρος (zefyros)|h|2|19|Σιβηρη Χαλκιδικης|630 77|||||1
+Alkioni By The Sea|h||||63077||12c|189|o
+Castello Studios|h||||63077||12h|185|o
+Dryades Hotel ***|h||||||12b|18t|o
+Jenny Hotel|h||||||11z|196|o
+Kasimidis Apartments|h||||||12n|1ae|o
+Sirtaki Rooms and Apartments|h||||||11n|18n|o
+Stathis Hotel|h||||63077||12l|186|o
+Zefyros Sea Side Hotel|h||||63077||127|18d|o
+by the sea|h|||Siviri|||12l|18b|o
+Δρυάδες|h||||||z5|19e|o
+Cochili Sea Shell Apartments|ap||||||12b|19l|mo
+Ergo House|ap||||||12n|18g|mo
+Galanis Apartments|ap||||||12k|192|mo
+Pavlidis|ap||||||12n|1aj|mo
+Villa Vioreli|ap||||||vh|1cx|mo
+Zoe Seafront Aprt|ap||||||11u|18e|mo

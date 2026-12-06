@@ -1,0 +1,4 @@
+@gr_linoperamata|0|0|gr|Λινοπεράματα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ατλαντικα Ακτη Ζευς (atlantica Akti  Zeus)|h|4|368|Λινοπεραματα Ηρακλειου|715 00|||||1
+Ακτη Απολλωνια (apollonia Beach)|h|5|336|Λινοπεραματα Ηρακλειου|715 00|||||1

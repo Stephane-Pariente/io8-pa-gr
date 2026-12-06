@@ -1,0 +1,11 @@
+@gr_drepano|37.4|22.7|gr|Δρέπανο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ξενοδοχειο Το Παραθαλασσιο Αλσος (the Grove Seaside Hotel)|h|4|140|Δρεπανο Ναυπλιου|210 60|||||1
+Ακτη Νταντης (danti's Beach)|h|3|64|Δρεπανο Ναυπλιου|210 60|||||1
+Dimitris beach house|h|||Ζαρόκωστα|||10i|1gl|o
+Hôtel (nom non renseigné)|h|||Ναύπλιο - Δρέπανο|210 60||10o|1gn|mo
+Nature's Lodge|ch||||210 60||13v|1iv|mo
+Αργολικη Ακτη (argolic Beach)|cp|3||Δρεπανο Αργολιδας|211 00||||m|1
+Λευκα Ακτη (lefka Beach)|cp|2||Δρεπανο Ναυπλιου|210 60||||m|1
+Πλακα Μπητς (plaka Beach)|cp|2|||211 00||||m|1
+Τριτων (triton)|cp|2||Πλακα Δρεπανου Αργολιδος|211 00||||m|1

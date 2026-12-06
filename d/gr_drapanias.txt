@@ -1,0 +1,4 @@
+@gr_drapanias|0|0|gr|Δραπανιάς
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ρεγγινα (regina)|h|3|58||73400|||||1
+Μηθυμνα (mithymna)|cp|2||Δραπανια Κισσαμου Χανιων|734 00||||m|1

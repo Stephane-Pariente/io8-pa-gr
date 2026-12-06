@@ -1,0 +1,3 @@
+@gr_molista|0|0|gr|Μόλιστα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Το Αρχοντικο Του Σεριφη (to Archontiko Tou Serifi)|h|4|6|Μολιστα Κονιτσας Ιωαννινων|440 20|||||1

@@ -1,0 +1,4 @@
+@gr_metaxades|41.3|26.1|gr|Μεταξάδες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Remvi Complex|h|2|6||68010||w2|xq|o
+Ρεμβη (remvi)|h|2|6||680 10|||||1

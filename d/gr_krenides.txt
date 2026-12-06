@@ -1,0 +1,6 @@
+@gr_krenides|0|0|gr|Κρηνίδες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ο Γιαννης (yannis)|h|1|34|Λυδια|640 03|||||1
+Λυδια (lydia)|h|2|26||640 03|||||1
+Φιλιππειο (philippeio)|h|3|17|Κρηνιδες Καβαλας|640 03|||||1
+Λασπολουτρα Κρηνιδων (laspoloutra Krinidon)|cp|3||Κρηνιδες Καβαλας|640 03||||m|1

@@ -1,0 +1,5 @@
+@gr_paraliadionusiou|0|0|gr|Παραλία Διονυσίου
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μελισσανθη (melissanthi)|h|1|18|Παραλια Διονυσιου Χαλκ/κης|632 00|||||1
+Ελενη (eleni)|h|2|16|Παραλια Διονυσιου Χαλκ/κη|632 00|||||1
+Δημητρα (dimitra)|h|1|8|Εθνικης Αντιστασης 16|632 00|||||1

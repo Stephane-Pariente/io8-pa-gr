@@ -1,0 +1,10 @@
+@gr_kalubespolugurou|0|0|gr|Καλύβες Πολυγύρου
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μπλου Λαγκουν Κουϊν (blue Lagoon Queen)|h|5|255|Kalives Beach, Polygyros|63100|||||1
+Μπλου Λαγκουν Πρινσες (blue Lagoon Princess)|h|5|238||631 00|||||1
+Μπλου Λαγκουν Παλας (blue Lagoon Palace)|h|5|92||63100|||||1
+Καλυβες Ρηζορτ (kalives Resort)|h|3|48|Καλυβες Πολυγ.χαλκιδικης|631 00|||||1
+Αλκινοος (alkinoos)|h|3|28|Γερακινη Πολυγ.χαλκιδικης|631 00|||||1
+Ακτη Ποσειδωνα (possidona Beach)|h|3|23|Παρ.γερακινης Χαλκ/κης|631 00|||||1
+Ακτη Λιακαδας (liakada  Beach)|h|2|17|Παραλια Γερακινης|631 00|||||1
+Κουγιωνης (kougionis)|cp|2||Παραλ.γερακινης|631 00||||m|1

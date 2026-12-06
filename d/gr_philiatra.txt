@@ -1,0 +1,7 @@
+@gr_philiatra|37.0|21.4|gr|Φιλιατρά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Στομιο (stomio)|h|3|19|Στομιο|243 00|||||1
+Hotel Limenari|h||||||17j|1al|o
+Villa Costa|mh||||||xm|1ee|o
+Filiatra Downtown Cozy Retreat - Homely Vibes|ap||||||18l|1gu|mo
+Pezodromos Apartments|ap|||Ιωάννου Σπέντζα|24300||17b|1fi|mo

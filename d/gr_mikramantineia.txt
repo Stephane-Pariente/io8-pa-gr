@@ -1,0 +1,4 @@
+@gr_mikramantineia|0|0|gr|Μικρά Μαντίνεια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Ταυγετος (akti Taygetos)|h|4|75|Μικρα Μαντινεια|241 00|||||1
+Μαντινεια Μπεϊ (mantinia Bay)|h|3|10||241 00|||||1

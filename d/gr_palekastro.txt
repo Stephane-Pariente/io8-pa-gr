@@ -1,0 +1,13 @@
+@gr_palekastro|35.0|26.1|gr|Palekastro
+Elia Studios|mh||6||72300||1hy|1a0|o
+Kouremenos Beach Apartments|h||||||1mw|1aa|o
+Kyma Luxury Studios|mh|||Κουρεμένος 723 00, Grèce|||1ms|1a1|o
+Marina Village|h|||Παλαικαστρο Σητεια|72300||1j8|1ao|o
+Fotini Apartments|ap||5|kouremenos|72300||1mh|1a1|mo
+Chalet (nom non renseigné)|ch||||||14s|14s|mo
+Flamingo Apartments|ap||||||1ii|19i|mo
+Flamingo Colour Valley House|ch||||||1p7|1av|mo
+Hiona Cottage|ap||||||1jf|1dc|mo
+Olive Coast Suites|ch||||||1iu|19l|mo
+Roussolakos Apartments|ap||||||1j7|1bd|mo
+Sirines|ch||||||1it|19q|mo

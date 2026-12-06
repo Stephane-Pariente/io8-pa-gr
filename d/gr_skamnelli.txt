@@ -1,0 +1,4 @@
+@gr_skamnelli|0|0|gr|Σκαμνέλλι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Το Ζαγορι (to Zagori)|h|3|10||440 10|||||1
+Το Ραδιο (to Radio)|h|2|6|Σκαμνελι Ιωαννινων|440 10|||||1

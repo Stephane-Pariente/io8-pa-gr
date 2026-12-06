@@ -1,0 +1,128 @@
+@gr_nauplio|37.4|22.6|gr|Ναύπλιο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ελενα (helena)|h|2|73|Σιδηρας Μεραρχιας 17|211 00|||||1
+Παρκ (park)|h|3|71|Δερβενακιων 1|211 00|||||1
+Ξενια (xenia)|h|4|58|Ναυπλιον|211 00|||||1
+Ναυπλία|h||56|Ναυαρίνου 11|21100||1ad|1kn|o
+Ναυπλια (nafplia)|h|2|56|Ναυαρινου 11|211 00|||||1
+Ναυπλια Παλας Λουξ (nafplia  Palace Lux)|h|5|51|Ακροναυπλια Ναυπλιο Αργολιδας|211 00|||||1
+Αμφιτρυων (amphitryon)|h|5|46|Σπυλιαδου|211 00|||||1
+Ρεξ (rex)|h|3|42|Μπουμπουλινας 21|211 00|||||1
+Αγαμέμνων|h||40|Ακτή Μιαούλη 3|21100||1aa|1i9|o
+Αγαμεμνων (agamemnon)|h|3|40|Ακτη Μιαουλη 3|211 00|||||1
+Ναυς (naus)|h|4|38|Βυρωνος 6|21100|||||1
+Βικτωρια (victoria)|h|3|36|Σπηλιαντου 3 & Φαρμακοπουλου|211 00|||||1
+Ναυπλια Παλας Οικισκοι Λουξ (nafplia Palace Bungalows Lux)|h|5|35|Ακροναυπλια- Ναυπλιο|211 00|||||1
+Λιμπερτυ Ναυπλιου (liberty Of Nauplio)|h|4|31|Βασιλεως Γεωργιου Β΄ 2|21100|||||1
+Ξενοδοχειο Ντεβες (hotel Deves)|h|2|23|Αργους 50|211 00|||||1
+Αυρα Ναυπλιου (avra Nafpliou)|h|3|20|Άργους 91|211 00|||||1
+Μεγαλη Βρετανια (grande Bretagne)|h|4|20|Πλατεια Φιλελληνων|211 00|||||1
+Ιππολυτη (ippolyti)|h|4|19|Ηλ.μηνιατη 9|211 00|||||1
+Αρτεμις (artemis)|h|1|18|Αργους 25|211 00|||||1
+Βυρων (byron)|h|2|17|Πλατωνος 2|211 00|||||1
+Επιδαυρος (epidavros)|h|2|15|Κοκκινου 2|211 00|||||1
+Αθηνα (athina)|h|2|14|Πλατεια Συνταγματος|211 00|||||1
+Ναυσιμεδων (nafsimedon)|h|4|13|Σιδηρας Μεραρχιας 9|211 00|||||1
+Οπαλ Εξεκιουτιβ Σουιτες (opal Executive Suites)|h|3|13|Ευαγγελιστριας 1|21100|||||1
+Αργολις (argolis)|h|1|12|Αργους 32|211 00|||||1
+Γκραντ Σαραϊ Ναυπλιο (grand Sarai Nafplio)|h|4|12|Ποταμιανου 3  &  Φωτομαρα|221 00|||||1
+Ηρα (hera)|h|1|12|Βασ.γεωργιου 35|211 00|||||1
+Λητω (leto)|h|1|12|Ζυγομαλα 28|211 00|||||1
+Διας (dias)|h|3|11|Παπανικολαου 49  & Μουτζουριδου 24|211 00|||||1
+Αιων (aion)|h|4|10|Οθωνος 21-23 Και Βασ.ολγας 18|211 00|||||1
+Βασιλευς Οθων (king Othon)|h|3|10|Φαρμακοπουλου 4|211 00|||||1
+Βασιλης (vasilis)|h|3|10|Σουλιου 14|211 00|||||1
+Νταουνταουν (downtown)|h|2|10|Βασ.ολγας 7|211 00|||||1
+Οικονομου (economou)|h|1|10|Αργοναυτων 22|211 00|||||1
+Σαγρεδο (sagredo)|h|2|10|Κοκκινου 20|211 00|||||1
+Τρια (3) Εξηντα (three (3) Sixty)|h|4|10|Παπανικολαου 26|211 00|||||1
+Καρπε Ντιεμ (carpe Diem)|h|3|9|Οθωνος 41|211 00|||||1
+Καππα Νεστ (the K Nest)|h|3|8|30ης Νοεμβριου 7|21100|||||1
+Ρεγκνο Ντι Μορεα (regno Di Morea)|h|4|8|Βελλινη 1|21100|||||1
+Αδιαντη (adiandi)|h|3|7|Οθωνος 31καιβασ.σοφιας|211 00|||||1
+Αμυμωνη (amymone)|h|3|7|Οθωνος 18|21100|||||1
+Καστελλανο (castellano)|h|4|7|Κωλλετη 9|21100|||||1
+Ιλιον (ilion)|h|4|6|Ευθυμιοπουλου 4|211 00|||||1
+Ναυρια (navria)|h|4|6|Καποδιστριου 26-28|21100|||||1
+Αετωμα (aetoma)|h|4|5|Ναυπλιο|211 00|||||1
+Δαναη (danae)|h|3|5|Πλαπουτα 9-11|21100|||||1
+Καστελλο (kastello)|h|3|5|Βασιλεως Κωνσταντινου38 & Συγγρου|211 00|||||1
+Πολυξενια (polyxenia)|h|4|5|Αντωνοπουλων 4|211 00|||||1
+3Sixty°|h||||||1aa|1iu|o
+Acronafplio|h||||||19q|1iu|o
+Aethra Boutique Rooms|mh|||Κοκκίνου 17|21100||19u|1iw|o
+Airbnb|h||||||1ah|1ln|o
+Amalia|h||||||1ge|1j6|o
+Amfitriti Palazzo Hotel|h|||Φωτομάρα|||19n|1ja|o
+Amphitryon|h||||||1a2|1hx|o
+Anassia Villas|h||||||1n3|1x8|o
+Anemos|h|||Αχιλλέως Παράσχου 6|21100||19o|1mc|o
+Anthemion|h||||21100||197|1of|o
+Atheaton Family Hotel|h||||||19w|1j7|o
+Athena|h||||||1a1|1it|o
+Byron|h||||||19t|1iz|o
+Downtown Boutique|h||||||1ac|1j4|o
+Elia Apartments|h||||||1j4|1s7|o
+Espero Royal Stay|ah||||||1ab|1in|o
+Filoxenion|h|||Γεωργίου Μηναίου 17|21100||1a9|1ks|o
+Grande Bretagne|h||||||1ac|1if|o
+Grimani Pension|h||||||1ab|1k0|o
+Hotel Ilion|h||||||19x|1iq|o
+Hotel Kastello|h||||||1a0|1jm|o
+Hotel Vasilis|h|3|||||18w|1mo|o
+Il Palazzo|h||||||19y|1ia|o
+Impero Luxury Suites|h|||Νικόλαου Σπηλιάδου 1|21100||1a3|1i3|o
+Kapodistrias|h||||||19w|1iw|o
+Karayannis Villas|h||||||1nx|1xv|o
+Katia's house|mh|||Αιγίου 75|||1dp|1l3|o
+King Othon|h||||||1a9|1ic|o
+Ktima Dafnes|h||||||18t|1ns|o
+Kyveli Suites|h|||Βασιλέως Αλεξάνδρου 18-20|21100||1ac|1j1|o
+Leone Guest House|h||||||19t|1j9|o
+Leto Nuevo|h||||||19x|1ia|o
+Liberty Nafplio|h||||||1a6|1lb|o
+Nafplio Palace|h||||||19q|1i2|o
+Nafplio Palace Hotel and Villas|h||||||19m|1hx|o
+Nafplion 1841|mh|||Καποδιστρίου 9|21100||19y|1is|o
+Odyssey|mh||||||19y|1i4|o
+Onar Pension|mh||||||19w|1jl|o
+Palacio Del Sol|mh|||Αναβαθμών & Αιγίου|211 00||1eg|1kt|o
+Park|h|||Δερβενακίων 1|21100||1a8|1k7|o
+Pension Acronafplia|h||||||19x|1j2|o
+Pension Aggesina|mh||||||19t|1jn|o
+Pension Anapli|h||||||19p|1jd|o
+Pension Asimoni|h||||||19p|1jj|o
+Pension Bonne Nuit|h||||||19z|1hx|o
+Pension Dafni|h|||Φωτομάρα 10|21100||19p|1jf|o
+Pension Eleni|h||||||19x|1i3|o
+Pension Filyra|h|||Angelou Terzaki 29|21100||19x|1j7|o
+Pension Five Seasons|h||||||19x|1i5|o
+Pension Marianna|h||||||19q|1j3|o
+Pension Nikolaos|h||||||19z|1hw|o
+Pension Omorfi Poli|h|||Εμμανουήλ Σοφρώνη 5|21100||1aa|1jb|o
+Perivoli|h||||||1ge|24i|o
+Porto Bello|mh||||||19u|1iv|o
+Regno Di Morea|h||||||19z|1jj|o
+Rex|h|||Μπουμπουλίνας 21|21100||1ab|1kp|o
+Rigas Pension|h||||||19y|1is|o
+Victoria|h||||||1a5|1ia|o
+Έλενα|h|||Σιδηράς Μεραρχίας 17|21100||1a6|1kl|o
+Αδιάντη|h|||Βασιλέως Όθωνα 31|21100||1af|1iy|o
+ΑιώΝ|h||||||1ae|1j1|o
+Ανδρομέδα|h|||Ipsilantou 13|21100||1a9|1ix|o
+Διόσκουροι|h||||||1a5|1i5|o
+Ευδοκία|h|||Ανδρέα Συγγρού 7|21100||1af|1jq|o
+Ιππολύτη|h|||Αριστείδου 9|21100||1a7|1i8|o
+Λατίνι|h|||Βασιλέως Όθωνα 47|21100||1af|1ir|o
+Ναυσιμέδων|h|||Σιδηράς Μεραρχίας 9|21100||1a8|1k5|o
+Πολυξένια|h||||||1a0|1jl|o
+Central Location|ap||||||1a1|1lp|mo
+D Zen Apartments|ap||||||1b1|1lv|mo
+Fotini|ap||||||19q|1jk|mo
+Frunze Luxury Apartments|ap||||||1ge|1ur|mo
+GMA- Luxury Loft|ap||||||1b1|1lv|mo
+Hôtel (nom non renseigné)|h||||||1gc|1j6|mo
+Ktima Anastasia Apartments|ap||||||1iq|1qx|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1cf|1l6|mo
+Opora Country Living|ap||||21100||1ej|288|mo
+Sunday Apartments|ap||||||18z|1mp|mo

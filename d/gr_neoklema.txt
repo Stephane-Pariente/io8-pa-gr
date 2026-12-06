@@ -1,0 +1,4 @@
+@gr_neoklema|0|0|gr|Νέο Κλήμα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δελφοι (delphi)|h|2|71|Νεο Κλημα Σκοπελου|370 03|||||1
+Χοβολο (hovolo)|h|3|31|Ν.κλημα Σκοπελου|370 04|||||1

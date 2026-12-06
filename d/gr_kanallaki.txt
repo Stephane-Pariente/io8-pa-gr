@@ -1,0 +1,4 @@
+@gr_kanallaki|0|0|gr|Καναλλάκι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αχερων (aheron)|h|1|11|Παντελεημωνος 8|480 62|||||1
+Εφυρα (ephyra)|h|1|7|Πεντελεημωνος 6|480 62|||||1

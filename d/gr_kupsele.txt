@@ -1,0 +1,8 @@
+@gr_kupsele|0|0|gr|Κυψέλη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γκολντεν Κοστ Ριζορτ (golden Coast Resort)|h|5|75||29100|||||1
+Τσαμης Ζαντε (tsamis Zante)|h|4|73|Ρογγια|291 00|||||1
+Μπελουσι Μπητς (belussi Beach)|h|4|71|Δροσια Κυψελης|291 00|||||1
+Αρκαδια Χοτελ (arkadia Hotel)|h|2|25||291 00|||||1
+Καβο Οριεντ Σουιτς (cavo Orient Suites)|h|2|21||29100|||||1
+Καβο Οριεντ Μπιτς (cavo Orient Beach)|h|4|10||29100|||||1

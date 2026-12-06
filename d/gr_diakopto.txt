@@ -1,0 +1,15 @@
+@gr_diakopto|38.0|22.0|gr|Διακοπτό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλκηστις (alkistis)|h|3|24|Βαλτο Διακοφτου Αχαιας|262 22|||||1
+Χρηστος-παυλος (chris-paul)|h|2|24|Διακοπτο Αχαϊας|250 03|||||1
+Πανοραμα (panorama)|h|2|21|Διακοπτο Αιγιου|250 03|||||1
+Λεμονιες (lemonies)|h|1|10|Διακοπτο Αιγιαλειας|250 03|||||1
+Hotel Alkistis|h||||||1ij|1ju|o
+Hotel Lemonies|h||||||1i2|1jk|o
+Hotel Panorama|h||||||1gm|1m8|o
+Ampelos Estate|ch||||||12i|2k6|mo
+Artemis Apartments|ap||||||1iu|1jz|mo
+Diacopto Country Houses|ap|||Filipopoulou 323|||1i3|1jl|mo
+Konnie Seaside House|ap|||Οδός Φιλιππόπουλου 243|||1ir|1jy|mo
+Molos Apartments|ap||||||1ij|1k8|mo
+Rizomilys holiday house|ap||||||1op|13d|mo

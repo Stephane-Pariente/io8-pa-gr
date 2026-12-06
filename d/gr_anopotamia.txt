@@ -1,0 +1,3 @@
+@gr_anopotamia|0|0|gr|Άνω Ποταμιά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Διατηρητεος Μυλος (windmill Villa)|h|4|2|Ποταμια - Ανω Κουφονησι|843 00|||||1

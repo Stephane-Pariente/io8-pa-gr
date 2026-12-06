@@ -1,0 +1,111 @@
+@gr_panormos|35.2|24.5|gr|Panormos
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κρητικο Πανοραμα & Θαλασσα (creta Panorama & Mare)|h|4|454|Πανορμος Ρεθυμνης|740 57|||||1
+Κρετα Μαριν (creta Marine)|h|5|361|Λιανος Καμπος Πανορμου Ρεθυμνου|740 57|||||1
+Κλαμπ Μαριν Παλας (club Marine Palace)|h|4|278|Πανορμος Ρεθυμνου|740 57|||||1
+Θερετρο Βασιλικο Μπλε (royal Blue Resort)|h|5|190|58 Χιλ. Ηρακλειου-ρεθυμνου|740 57|||||1
+Θερετρο Βασιλικες Αισθησεις (the Royal Senses Resort)|h|5|180|58o ΧΛΜ ΕΟ ΗΡΑΚΛΕΙΟΥ-ΡΕΘΥΜΝΟΥ|74057|||||1
+Αντρινα Ρηζορτ (adrina Resort)|h|5|158|Πανορμος Σκοπελου|370 03|||||1
+Bali Beach & Village|h|3|125||||1n8|26f|o
+Filion Suites Resort & Spa|h|5|104||||1hp|280|o
+Μαριν Παλλας Σουϊτες (marin Palace Suites)|h|4|103|Πανορμος Ρεθυμνου|740 57|||||1
+Troulis|h|3|70||||1mw|26k|o
+Bali Star|h|3|62||||1mf|268|o
+Ευρωπη (europa)|h|4|56|Πανορμος Ρεθυμνου|740 57|||||1
+Χωριο Κιρκη (kirki Village)|h|3|52|Πανορμος Ρεθυμνης|740 57|||||1
+Ormos Atalia|h|3|45||||1ny|26y|o
+Ιλιανα (iliana)|h|2|44|Πανορμος Ρεθυμνου|740 57|||||1
+Πανορμο Μπητς (panormo Beach)|h|3|43|Πανορμος Ρεθυμνης|740 57|||||1
+Στελλα Μπητς (stella Beach)|h|3|41||740 57|||||1
+Θαλασσιος Κολπος (marine Bay)|h|4|38|Πανορμο Ρεθυμνου|740 57|||||1
+Stone Village|h|4|37|Milopotamos 740 52,Grecja|||1jd|26b|o
+Athina|h|3|35||||1nm|26c|o
+Πανορμος Μπητς Σκοπελος (panormos Beach Skopelos)|h|2|34|Πανορμος Σκοπελου|370 03|||||1
+Αφροδιτη (afroditi)|h|3|30|Πανορμος Σκοπελου|370 03|||||1
+Κονακι (konaki)|h|2|28|Πανορμος Ρεθυμνης|740 57|||||1
+Μαρελινα (marelina)|h|3|22|Πανορμος Ρεθυμνου|740 57|||||1
+Ναρκισος (narkissos)|h|2|19|Πανορμος Σκοπελου|370 03|||||1
+Niriides Beach|h|4|17||||1lf|279|o
+Μπλω (blo)|h|2|17||370 03|||||1
+Αστεριων (asterion)|h|2|15|Πανορμος Ρεθυμνης|740 57|||||1
+Φιλοξενια (filoxenia)|h|2|15|Πανορμος Ρεθυμνης|740 57|||||1
+Carpe Diem|h|1|13||||1mm|262|o
+Καστελι (kasteli)|h|1|10|Πανορμος Ρεθυμνου|740 57|||||1
+Ηδυλη (idili)|h|3|5|Πανορμο Ρεθυμνου|740 57|||||1
+"Kastro Apartments"|h||||||1o4|1fx|o
+Amalia Apartments|h|3|||||1mp|261|o
+Atali Grand Resort|h|4|||||1l7|26a|o
+Bali Blue Bay|h|3|||||1n1|26t|o
+Bali Diamond (Adults only)|h|||Varkotopos|||1mo|26f|o
+Bali Dorian|h||||||1lf|26q|o
+Bali Mare|h|3|||||1kg|26h|o
+Bali Paradise|h|4|||||1lq|26a|o
+Bella Casa|h||||||1nv|26p|o
+Bella Vista|h||||||1nq|26u|o
+Blue Horizon|h||||||1mf|25v|o
+Boutique Hotel|h||||||1oe|1gz|o
+Captains House Hotel|h||||||1ou|1gx|o
+Castello Apartments|h||||||1oo|1hb|o
+Christina Apartments|mh||||||1om|1gm|o
+Dimitris|h||||||1nt|26z|o
+Eleftheria|h||||||1mh|260|o
+Ellinospito|h||||||ux|2kx|o
+Elpis|h|3|||||1mc|25v|o
+Enagron|h|||Axos Mylopotamou|74051||vu|2lu|o
+Europa Resort|h||||74057||1on|1d9|o
+Eva|h||||||1nt|26o|o
+Glaros|h||||74057||1oo|1hn|o
+Grecotel Club Marine Palace|h||||||1oq|1fq|o
+Grecotel Club Marine Suites|h||||||1o9|1fb|o
+Hotel Kirki Village|h||||74052||1o1|1gu|o
+Idili Traditional Guest House|mh||||||1o9|1hk|o
+Ikonomakis|h||||||1no|26w|o
+Iliana|h||||||1og|1gw|o
+Joanna Studio|h||||||1n0|26r|o
+Kastelli|mh||||||1o0|1gy|o
+Lameriana village|h||||||1it|1rs|o
+Lisa Mari Beach|h|3|||||1m1|269|o
+Lucy’s Pension|mh||||||1oa|1hg|o
+Manos Palace|h|4|||||1lb|26u|o
+Marelina Villas|h||||||1oo|1hj|o
+Marinaki|h||||||1mz|26p|o
+Mythos Beach|h||||||1na|26k|o
+Nostos|h|3|||||1lh|26x|o
+Panormo Beach|h||||||1oj|1go|o
+Resol|h||||||1m4|26b|o
+Royal Garden|mh||||||1nd|25p|o
+Sarlot|h||||||1ng|26i|o
+Sea La Vie|mh||||||1ob|1gn|o
+Sea View|h||||||1nt|275|o
+Sea vessel|h|2|||||1mt|26p|o
+Sofia|h||||||1ni|26g|o
+Stella Beach Hotel|h||||||1oi|1dm|o
+SunOrama|h||||||1nn|26z|o
+Sunrise|h||||||1o6|273|o
+Sunset|h||||||1mq|25y|o
+T Hotel Premium Suites|ch||||||1hu|271|o
+Talea Beach|h||||||1ll|26t|o
+Valentino|h||||||1nr|270|o
+Villa Irinikos|mh||||||1kv|1kw|o
+Villa Vasilis|h||||||1np|26z|o
+Xidas Garden|h|3|||||1lv|25x|o
+Zoe|h|2|||||1n6|26f|o
+Alonia|ch||5||||1da|1t1|mo
+Castle of Bali|ch||1||||1ol|266|mo
+Apartments Rose|ap||||||1m0|26g|mo
+BLE Residence|ap||||||1od|1gx|mo
+Bali Royal Villas|ch||||||1kp|26m|mo
+Constantinos Villa|ap||||||1oe|1f3|mo
+Ethereal Villa|ap||||||1p6|1f1|mo
+Gregory|ch||||||1nt|26m|mo
+Katerina|ap||||||1lx|26j|mo
+Lagoon Seabreeze Villa|ap||||||1o9|1g7|mo
+Lagoon Seaside Villa|ap||||||1oc|1g7|mo
+Melitta|ch||||||1eg|1u0|mo
+Mira Mare|ap||||||1mv|26h|mo
+Mixalis Place|ap||||||1ok|1h0|mo
+Ortansia Villa|ap||||||1o8|1g4|mo
+Peonia Villa|ap||||||1o7|1g4|mo
+Villa Dionisia|ap||||||1kx|1kt|mo
+Villa Kamares|ap||||||1oh|1h1|mo
+Villa Sheila|ap||||||1ky|1ku|mo

@@ -1,0 +1,4 @@
+@gr_peritheia|0|0|gr|Περίθεια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μαρεμπλου Μπητς (mareblue Beach)|h|4|375|Ταχ.θυριδα 122|491 00|||||1
+Σεντ Σπυριδων Μπευ (saint Spyridon Bay)|h|3|40|Περιθεια Κερκυρας|491 00|||||1

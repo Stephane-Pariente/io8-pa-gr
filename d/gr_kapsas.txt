@@ -1,0 +1,5 @@
+@gr_kapsas|0|0|gr|Κάψας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αρχοντικο Καλτεζιωτη Ιι (archontiko Kaltezioti Ii)|h|3|17||221 00|||||1
+Αρχοντικο Καλτεζιωτη Ιιι (archontiko Kaltezioti Iii)|h|4|14|Καψια Αρκαδιας|221 00|||||1
+Αρχοντικο Καλτεζιωτη (archontiko Kaltezioti)|h|4|12|Καψια Μαντινειας Αρκαδιας|221 00|||||1

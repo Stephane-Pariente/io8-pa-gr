@@ -1,0 +1,6 @@
+@gr_alexandroupolis|40.7|25.7|gr|Alexandroupolis
+Athina|h||||||14e|1bn|o
+Marianna Hotel|h||||||14l|1dn|o
+Έρικα|h||||||146|1d9|o
+Ισιδώρα|h||||||19l|2kd|o
+Urban Serenity|ap||2|Sokr. Oikonomou 1|68131||13r|1bp|mo

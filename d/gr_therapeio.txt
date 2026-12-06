@@ -1,0 +1,3 @@
+@gr_therapeio|0|0|gr|Θεραπειό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Θεραπειο (therapion)|h|3|10||680 06|||||1

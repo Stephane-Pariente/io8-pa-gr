@@ -1,0 +1,3 @@
+@gr_sebaste|0|0|gr|Σεβαστή
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βιλλα Σεβαστη (villa Sevasti)|h|4|15|Σεβαστη Ν.πιεριας|601 00|||||1

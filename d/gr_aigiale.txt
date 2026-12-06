@@ -1,0 +1,9 @@
+@gr_aigiale|0|0|gr|Αιγιάλη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αιγιαλις (egialis)|h|5|54|Αιγιαλη-αμοργου|840 08|||||1
+Ακουα Πετρα (aqua Petra)|h|3|35|Αγιος Παυλος|84008|||||1
+Πελαγος (pelagos)|h|2|26||804 08|||||1
+Γρυσπος (gryspos)|h|3|22|Αιγιαλη Αμοργου|840 08|||||1
+Φιλοξενια (filoxenia)|h|2|10||840 08|||||1
+Παγκαλι (pagali)|h|2|6|Λaγkaδa, Αιγιαλης Αμοργου|840 08|||||1
+Αιγιαλη (aegiali)|cp|2||Αιγιαλη Αμοργου|840 08||||m|1

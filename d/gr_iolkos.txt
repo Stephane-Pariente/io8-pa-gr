@@ -1,0 +1,3 @@
+@gr_iolkos|0|0|gr|Ιωλκός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αρχοντικο Ταφυλλη 1891 (archontiko Tafilli 1891)|h|4|6|Αγια Τριαδα Ιωλκου Βολου|385 00|||||1

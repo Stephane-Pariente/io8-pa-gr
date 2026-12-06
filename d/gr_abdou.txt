@@ -1,0 +1,4 @@
+@gr_abdou|0|0|gr|Αβδού
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αβδου Κολλεξιον Σουιτς (avdou Collection Suites)|h|4|33||70005|||||1
+Βελανι (velani)|h|2|12||700 05|||||1

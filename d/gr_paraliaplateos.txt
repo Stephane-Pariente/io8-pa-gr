@@ -1,0 +1,3 @@
+@gr_paraliaplateos|0|0|gr|Παραλία Πλατέος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αμμος Σουιτες (ammos Suites)|h|3|16||81400|||||1

@@ -1,0 +1,35 @@
+@gr_agiaeuphemia|38.2|20.4|gr|Αγία Ευφημία
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Παλατι Του Κεφαλλονιτικου Κολπου (cefalonia Bay Palace)|h|4|49|Αγ.ευφημια Κεφ/νιας|280 81|||||1
+Οδυσσεια (odyssey)|h|4|22|Αγια Ευφημια Κεφ/νιας|280 81|||||1
+Γονατας (gonatas)|h|3|21|Αγ.ευφημια Κεφαλληνιας|280 81|||||1
+Μουστακης (moustakis)|h|2|20|Αγ.ευφημια Κεφαλληνιας|280 81|||||1
+Αφροδιτη (afroditi)|h|2|17|Μιαουλη 1|280 81|||||1
+Ο Κολπος Των Ελιων (olive Bay)|h|2|12||280 81|||||1
+Γερασιμος – Κωστας (gerasimos-kostas)|h|3|10|Αγια Ευφημια|280 81|||||1
+Ευαγγελια (evangelia)|h|3|10|Αγια Ευφημια|280 81|||||1
+The Seasons of Nickolas|h||8|Μαρίνου Αντύπα 9|28081||sz|1il|o
+Aithon Palace Hotel|h||||||1a1|2du|o
+Captain Yiannis|h||||||1be|2gf|o
+Dendra|mh||||||1a7|2cq|o
+Hotel Familia|h||||||19m|2fu|o
+Hotel Olive Bay|h||||||sx|1k5|o
+Ithaca's Poem|h||||||19j|2im|o
+Korina Gallery|h||||||196|2gd|o
+Panorama Apartmens|h||||||181|2g7|o
+Roz Villa|h||||||s8|1gq|o
+Villa Dora|mh||||||1ay|2gj|o
+Villa Marika|mh||||||1ay|2gh|o
+hotel moustakis|mh||||||sv|1ix|o
+Ξενοδοχείο OMIRIKON|h||||||1b0|2gc|o
+Faos Luxary apartment|ap||||||t5|1if|mo
+Forkis Apartments|ap||||||1b7|2c8|mo
+Hôtel (nom non renseigné)|h||||||ts|1kz|mo
+Hôtel (nom non renseigné)|h||||||u3|1le|mo
+Hôtel (nom non renseigné)|h||||||t8|1kf|mo
+Hôtel (nom non renseigné)|h||||||sp|1ia|mo
+Hôtel (nom non renseigné)|h||||||sy|1is|mo
+Hôtel (nom non renseigné)|h||||||1ac|2h6|mo
+Hôtel (nom non renseigné)|h||||||1bc|2gn|mo
+Hôtel (nom non renseigné)|h||||||1cd|2fx|mo
+Kefalonia Horizon Villas|ch||||||ud|1g7|mo

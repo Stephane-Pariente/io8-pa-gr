@@ -1,0 +1,3 @@
+@gr_nestane|0|0|gr|Νεστάνη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χοντος Κλασικ (hondos Classic)|h|4|10|Νεστανη Μαντινειας|221 00|||||1

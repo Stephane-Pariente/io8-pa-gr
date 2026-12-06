@@ -1,0 +1,3 @@
+@gr_neaionia|0|0|gr|Νέα Ιωνία
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αναστασια (anastassia)|h|1|13|Μακεδονιας 40|384 46|||||1

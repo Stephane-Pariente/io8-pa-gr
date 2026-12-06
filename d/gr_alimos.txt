@@ -1,0 +1,12 @@
+@gr_alimos|37.8|23.6|gr|Άλιμος
+Galaxy|h|3||Λεωφόρος Ποσειδώνος 39|17455||uv|uz|o
+Hotel Helleniko|h||||||sz|x6|o
+Hotel Nefeli|h||||||ui|vw|o
+Hotel Tropical|h||||||t4|x3|o
+Hotel Zen|h||||||t9|x5|o
+Scale Suites|h||||||u8|xh|o
+Urban Villas And Suites|h||||||t7|x1|o
+Anastasia siutis|ap||||||sq|16n|mo
+Marina Alimos|ap|||Δαβάκη 1|17455||w5|to|mo
+Marina Suites Athenian Riviera|ap|||Ρίτσου Ιωάννη 2|17455||tp|x4|mo
+Themistokleous 50, Alimos, 174 55, Греция|ap|||Θεμιστοκλέους 50|||v4|vz|mo

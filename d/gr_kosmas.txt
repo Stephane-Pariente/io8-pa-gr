@@ -1,0 +1,5 @@
+@gr_kosmas|0|0|gr|Κοσμάς
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ουρανογειτων (ouranogeiton)|h|3|12|Κοσμας Αρκαδιας|230 58|||||1
+Ξενωνας Ντορα (xenonas Ntora)|h|4|4||220 20|||||1
+Μαλεβος-νωντενα (malevos-nontena)|h|3|3|Κοσμάς Αρκαδίας|230 58|||||1

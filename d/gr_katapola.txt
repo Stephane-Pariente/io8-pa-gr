@@ -1,0 +1,6 @@
+@gr_katapola|0|0|gr|Κατάπολα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αγιος Γεωργιος Βαλσαμιτης (agios Georgios Valsamitis)|h|2|25|Καταπολα Αμοργου|840 08|||||1
+Μινωα (minoa)|h|2|10|Καταπολα Αμοργου|840 08|||||1
+Λαντερης (landeris)|h|2|8|Καταπολα Αμοργου|840 08|||||1
+Αμοργος (amorgos)|cp|1||Καταπολα Αμοργου|840 08||||m|1

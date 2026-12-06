@@ -1,0 +1,7 @@
+@gr_agiosarsenios|0|0|gr|Άγιος Αρσένιος
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ναξιωτικο Σμαραγδι (naxian Emerald)|h|4|40||84300|||||1
+Ναξος Αναμνηση (naxos Anamnisi)|h|2|33||84300|||||1
+Καλλιθεα (kallithea)|h|2|24||84300|||||1
+Ευδοκια (evdokia)|h|2|21|Αγ.αρσενιος Ναξου|843 00|||||1
+Πλακα Μπητς (plaka Beach)|cp|2|||843 00||||m|1

@@ -1,0 +1,6 @@
+@gr_ligkiades|0|0|gr|Λιγκιάδες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δε Βιου (the View)|h|5|19||45500|||||1
+Αρκτος (arktos)|h|3|12||45500|||||1
+Αγναντιο (agnantio)|h|3|10|Λιγκιαδες Ιωαννινων|455 00|||||1
+Οριζων (orizon)|h|3|5|Λυγκιαδες Ιωαννινων|455 00|||||1

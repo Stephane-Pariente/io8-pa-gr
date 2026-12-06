@@ -1,0 +1,10 @@
+@gr_kaluthies|36.2|28.0|gr|Καλυθιές
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καθριν (cathrin)|h|4|221|Λαδικο Ροδου|851 05|||||1
+Απολλων Μπλε Παλατι (apollo Blue Palace)|h|5|158|Τ.θ. 246|851 05|||||1
+Βενετια (venetia)|h|4|108|Ταχ.θυρις 272|851 05|||||1
+Μαραν (maran)|h|2|81|Καλυθιες Ροδου|851 05|||||1
+Λαδικο (ladiko)|h|3|9|Λαδικο|851 05|||||1
+Oleander Studios|h||||||11e|1ey|o
+Venezia|h||||||122|1fl|o
+Enjoy Rhodes Villa|ap||||||10l|1dm|mo

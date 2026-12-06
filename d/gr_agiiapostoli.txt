@@ -1,0 +1,13 @@
+@gr_agiiapostoli|35.4|23.8|gr|Agii Apostoli
+Okeanis Golden Resort|h|4|32||||ux|1e1|o
+Sunrise Suite Studios|h|3|8||||v3|1dw|o
+Creta Sun studios|h||||||uo|1eo|o
+Hotel Cretan Dream|h||||||v1|1dn|o
+Hotel Elotia|h||||||v1|1ez|o
+Hotel Flamingos|h||||||v1|1dj|o
+Inea Sole Boutique Hotel|h|||Αγίων Αποστόλων|73100||v4|1e0|o
+Kiwi Apartments|h||||||v5|1ec|o
+Melia Studios|h||||||ux|1eu|o
+Niriis Hotel|h|||Herakleous Street|||v2|1ds|o
+Sorta apartements|h||||||uo|1ex|o
+Talos apartments|h||||||v2|1dp|o

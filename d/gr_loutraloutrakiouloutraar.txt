@@ -1,0 +1,4 @@
+@gr_loutraloutrakiouloutraar|0|0|gr|Λουτρά Λουτρακίου-Λουτρά Αριδαίας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αυρα (avra)|h|2|51|Αριδαια Πελλης|584 00|||||1
+Ειρηνη (irene's)|h|4|29||58400|||||1

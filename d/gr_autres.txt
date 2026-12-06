@@ -1,0 +1,29 @@
+@gr_autres|36.0|20.9|gr|Grèce
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Eurobank|h||||||168|1v22|o
+Habitat Hotel|h||||||12jb|f8d|o
+Hotel Doirani|h||||||13yd|ecx|o
+Hotel Evridiki|h|||Σόλωνος 15|61100||12j6|f82|o
+Kristonia Hotel|h||||||12k3|f5g|o
+Mediterraneo Pension|mh||||||167|1v25|o
+Megisti Hotel|h||||||16b|1v27|o
+Poseidon|h||||||15x|1v1m|o
+Studios Center Kavvida|h||||||15a|1v1y|o
+Victoria|h||||||12k6|f35|o
+Όαση των Πρεσπών|h||||||1194|z0|o
+ΑΛΕΡΟ Παραθαλάσσιο Θέρετρο Σκύρου|h|4||||||||1
+Αβαντης|h|4||||||||1
+Ανδρομεδα|h|3||||||||1
+Αρμονια|h|3||||||||1
+Εμπορικον|h|4||||||||1
+Η Συντροφιά|mh||||||119q|107|o
+Λουξ|h|||||||||1
+Νοϊμα|h|5||||||||1
+Ουτοπια Μπλου (γ)|h|4||||||||1
+Σαντα Μαρια|h|2||||||||1
+Φίλιππος|h||||||119l|10g|o
+Χαρμα|h|4||||||||1
+Hôtel (nom non renseigné)|h||||||13yt|edk|mo
+Αγνάντι|ap||||||15u|1v3m|mo
+Ακτη Ονειρου|cp|4|||||||m|1
+Δημοτικο Καμπινγκ Παπα Νερο Μουρεσιου|cp|2|||||||m|1

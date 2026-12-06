@@ -1,0 +1,6 @@
+@gr_phragkades|39.7|20.7|gr|Φραγκάδες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πετρωτο (petroto)|h|2|5||440 18|||||1
+Kerasies Guest House|mh||||||1u6|2o2|o
+Παραδοσιακός Ξενώνας Βοβούσα|h||||||1t4|2or|o
+Πετρωτό|h|||Δολιανή - Νεγάδες|44018||107|1ee|o

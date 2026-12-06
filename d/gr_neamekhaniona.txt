@@ -1,0 +1,3 @@
+@gr_neamekhaniona|0|0|gr|Νέα Μηχανιώνα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Στρατης (stratis)|h|1|9|Πολυτεχνειου & Αγιας Παρασκευης|570 04|||||1

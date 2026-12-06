@@ -1,0 +1,15 @@
+@gr_ariste|39.8|20.4|gr|Αρίστη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Το Αρχοντικο Της Αριστης (to Archontiko Tis Aristis)|h|3|22|Αριστη Ζαγοριου Ιωαννινων|440 04|||||1
+Μαουντεν Ριζορτ (mountain Resort)|h|4|20|Αριστη Ιωαννινων|440 10|||||1
+Ταξιαρχες (taxiarches)|h|3|20|Αριστη Ζαγοριου|440 04|||||1
+Αμπερατιο (aberratio)|h|3|12|Αριστη|440 04|||||1
+Ζησης (zissis)|h|2|11|Αριστη Ζαγοριου|440 04|||||1
+Το Χανι (to Hani)|h|3|5||440 16|||||1
+Ηλιας (ilias)|h|2|3|Αριστη Ζαγοριου Ιωαννινων|440 07|||||1
+Aberratio|h||||||11u|23x|o
+Arhontiko Aristis|h||||||11p|23k|o
+Aristi Mountain Resort|h||||||116|232|o
+Zissis Hotel|h||||44004||11g|23l|o
+Ταξιάρχες|h|3|||||11r|236|o
+Το Περάντι - Επιπλωμένη Οικία Guesthouse|mh||||||sd|1dz|o

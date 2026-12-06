@@ -1,0 +1,13 @@
+@gr_neaplagia|40.1|23.0|gr|Νέα Πλάγια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λακι (laki)|h|1|31|Μεγαλου Αλεξανδρου 4|632 00|||||1
+Πλαγια Ρελαξ (plagia Relax)|h|1|29|Ν.πλαγια Χαλκιδικης|632 00|||||1
+Ναυτιλος (naftilos)|h|1|16||632 00|||||1
+Οριζοντας (orizontas)|h|1|16|Νεα Πλαγια Χαλκ/κης|632 00|||||1
+GAIA HOTEL (STUDIOS and APARTMENTS).|h||||63200||18l|1ky|o
+Gaia Hotel|h||||||18m|1ku|o
+Villa Giailaoglou|mh||||63200||192|1is|o
+Gioulis Studios|ap||||63200||187|1m4|mo
+Hôtel (nom non renseigné)|h||||||1c6|18r|mo
+Theodora Villas|ap||||||17w|1o1|mo
+Vila Dimitris|ap|||5|||17z|1j1|mo

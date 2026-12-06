@@ -1,0 +1,4 @@
+@gr_astrakere|0|0|gr|Αστρακερή
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Αντζελα (antzela Beach)|h|3|62|Αστρακερη Καρουσ.κερκυρας|490 81|||||1
+Ακτη Αστρακερης (astrakeri Beach)|h|2|41||490 81|||||1

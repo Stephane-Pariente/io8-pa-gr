@@ -1,0 +1,74 @@
+@gr_potos|40.4|24.4|gr|Ποτός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Αλεξανδρα (alexandra Beach)|h|4|235|Ποτος Θασου|640 02|||||1
+Βασιλικο Θερετρο Ακτης Παραδεισου (royal Paradise Beach Resort)|h|5|78|Ποτος Θασου|640 02|||||1
+Ολυμπιον (olympion)|h|2|54|Ποτος Θασου|640 02|||||1
+Αιθριο (atrium)|h|4|44|Ποτος Θασου|640 02|||||1
+Καλλιστη (kallisti)|h|3|37|Ποτος Θασου Καβαλας|640 02|||||1
+Ακτη Καμαρι (kamari Beach)|h|3|35|Ποτος Θασου|640 02|||||1
+Αλεξανδρα Ελεγκανς (alexandra Elegance)|h|5|35||64002|||||1
+Ποτος (potos)|h|3|32|Ποτος Θασου|640 02|||||1
+Αστερι Της Αννας (anna's Star)|h|3|29||640 02|||||1
+Νοτος (notos)|h|4|29|Ποτος Θασου|640 02|||||1
+Μακεδονια (makedonia)|h|3|28|Ποτος|640 02|||||1
+Μαριαλενα (marialena)|h|2|28|Ποτος|640 02|||||1
+Στην Γειτονια Του Φεγγαριου (stin Geitonia Tou Fegariou)|h|3|23|Ποτος Θασου|640 02|||||1
+Σειρηνες (sirines)|h|2|21|Ποτος Θασου|640 04|||||1
+Ηω (io)|h|2|13|Ποτος Θασου|640 02|||||1
+Λυσιστρατη (lyssistrati)|h|2|12|Ποτος Θασου|640 02|||||1
+Aeria Hotel|h||||||1eg|214|o
+Akti|h||||||1oi|1ix|o
+Alexandra Beach|h||||||1nn|1ki|o
+Alexandra Elegance Bridging Generations|h||||||1nt|1k2|o
+Anna Studios|h||||||1mj|1lw|o
+Anna Studios|h||||||1ly|1lv|o
+Asterias Studios|h||||||1eh|1x9|o
+Astir Notos Hotel|h||||||1m8|1md|o
+Astris Sun Hotel|h||||||1ey|1v8|o
+Atrium Hotel|h||||64002||1kn|1mh|o
+Blue Dream Palace|h||||||1q6|132|o
+Castello|h||||||1sb|1cp|o
+Crystal Blue|h||||||1lx|1lq|o
+Diamond|h||||||1qm|16e|o
+Esperia|h||||||1ol|1is|o
+Euro Park Hotel|h||||||1f0|1v2|o
+Grand Beach|h||||||1qt|18x|o
+Grecian Sea|h||||||1r5|1bg|o
+Green Bay|h|3|||||1q6|12l|o
+Green Velvet|h||||||1of|1j6|o
+Hotel Antonios|h||||||1qx|19s|o
+Hotel Blue View|h||||||1qt|19z|o
+Hotel George|h||||||1qx|1cj|o
+Hotel Sirines|h||||||1n7|1kw|o
+Hotel Sunset|h||||||1m6|1lv|o
+Hotel Thassos|h||||||1ob|1j8|o
+Iatrou Apartments|h||||||1l3|1nt|o
+Kallisti Hotel|h||||||1ki|1oe|o
+Kamari Beach Hotel|h||||||1kd|1mk|o
+Kapahi Beach Hotel Potos|h||||||1lt|1mc|o
+Kapahi Beach Hotel Thassos|h||||||1oe|1j2|o
+Makedonia Hotel|h||||||1m5|1m5|o
+Moonbeam Hotel|h||||||1pb|1jz|o
+Panagiotas House|h||||||1f2|1un|o
+Plaisir|h||||||1qk|181|o
+Royal Paradise|h||||||1i7|1pd|o
+Studios Apollina Tasos|h||||||1v6|vt|o
+Studios Astris|h||||||1f2|1uo|o
+Triada|h||||||1r5|1be|o
+Velo Studios|h||||||1m5|1lw|o
+Villa Ekali|mh||||||1qy|19w|o
+Villa Fun & Sun|mh||||||1qz|19v|o
+Villa Giannis|h||||||1qz|1bh|o
+Villa Markos|h|||Επαρχιακή Οδός 17|64002||1n6|1l5|o
+Villa Roula|mh||||||1qz|1bk|o
+Villa Sofia|mh||||||1rf|1d0|o
+Aigli Skala Maries Deluxe|ap||||||1ug|x4|mo
+Appartement touristique (nom non renseigné)|ap|||64002|||1qy|1b9|mo
+Fari Stone Villas|ap||||||1uo|zb|mo
+Hôtel (nom non renseigné)|h||||||1kt|1mi|mo
+Hôtel (nom non renseigné)|h||||||1nt|1jx|mo
+Notos Deluxe Suites|ap||||||1m2|1mf|mo
+Opsis Suites|ap||||||1rm|19s|mo
+Studio Kostas|ap||||||1vb|wd|mo
+Studio Lampiris|ap|||Agamemnonos|64002||1mn|1lc|mo
+Villa Ermioni|ap||||||1qf|140|mo

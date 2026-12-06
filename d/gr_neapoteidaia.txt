@@ -1,0 +1,5 @@
+@gr_neapoteidaia|0|0|gr|Νέα Ποτείδαια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ζελια Χαλκιδικη (zelia Halkidiki)|h|5|65||63200|||||1
+Γοργονες (gorgones)|h|1|40||632 00|||||1
+Θεα Στη Θαλασσα (sea View)|h|1|16||632 00|||||1

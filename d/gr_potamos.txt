@@ -1,0 +1,6 @@
+@gr_potamos|0|0|gr|Ποταμός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κερκυρα Μπλου (kerkyra Blue)|h|5|240|Αλυκαι Κερκυρας|491 00|||||1
+Ηλιοβασιλεμα (sunset)|h|3|60|Αλυκες Ποταμου Κερκυρας|491 00|||||1
+Πορφυρα (porfyra)|h|3|9|Ποταμος Κυθηρων|802 00|||||1
+Λανος (lanos)|h|3|3||801 00|||||1

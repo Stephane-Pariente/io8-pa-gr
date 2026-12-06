@@ -1,0 +1,4 @@
+@gr_euzonoi|0|0|gr|Εύζωνοι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βεργινα (vergina)|h|1|12|Ευζωνοι Κιλκις|612 00|||||1
+Χαρα (hara)|h|3|10|Ευζωνοι Πολυκαστρου Κιλκις|612 00|||||1

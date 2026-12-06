@@ -1,0 +1,10 @@
+@gr_kineta|37.8|23.0|gr|Κινέτα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κινεττα Μπητς (kinetta Beach)|h|4|253|57 Χλμ Λεωφ.αθηνων -κοριν|191 00|||||1
+Ηλιος (sun)|h|2|51|54 Χλμ Αθηνων Κορινθου|191 00|||||1
+Κοκκινης (kokkinis)|h|3|24|50 Χλμ Αθηνων-κορινθου|191 00|||||1
+Marry's Guesthouse|mh||2|Ηπείρου|19100||1dw|1bd|o
+Kinetta Beach Resort & Spa|h|||57ο χλμ Π.Ε.Ο. Αθηνών - Κορίνθου|191 00||19g|1lz|o
+Megara Hotel|h||||||1fd|2ms|o
+Κοκκίνης|h||||||1ct|26x|o
+Appartement touristique (nom non renseigné)|ap||||||1cg|1t3|mo

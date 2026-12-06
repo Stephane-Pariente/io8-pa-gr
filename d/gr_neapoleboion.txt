@@ -1,0 +1,12 @@
+@gr_neapoleboion|36.4|22.9|gr|Νεάπολη Βοιών
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λιμηρα Μαρε (limira Mare)|h|3|108|Ανεμομυλος Νεαπολης|230 53|||||1
+Βεργινα (vergina)|h|3|31|Πλακα Νεαπολης Λακωνιας|230 53|||||1
+Αιβαλι (aivali)|h|2|26|Λεωφ.σπαρτης 17|230 53|||||1
+Ακουαμαριν (aquamarine)|h|3|21|ΠΑΡΑΛΙΑ ΝΕΡΑΤΖΙΩΝΑ, ΚΑΜΠΟΣ, ΝΕΑΠΟΛΗ, Neapolis 230 53|230 53|||||1
+Αρσενακος (arsenakos)|h|2|19|Ακτη Βοιων 198|230 53|||||1
+Τακης (takis)|h|2|11|Αγ.γεωργιος|230 53|||||1
+Gea Elaia|h|||Βοιών|23053||uo|182|o
+Olive house for 2 nights|ap||||||10t|180|mo
+Seaview Studio|ap|||Ταϋγέτου|||u0|196|mo
+Theodorou Kolokotroni Sokratous, Neapoli - Panagiotis|ap||||||vk|187|mo

@@ -1,0 +1,4 @@
+@gr_pikermi|37.9|23.8|gr|Πικέρμι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πικερμι (pikermi)|h|2|14|Μαραθωνος 54|190 09|||||1
+Πικέρμι|h|||Λεωφόρος Μαραθώνος 107|||tb|15m|o

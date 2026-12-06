@@ -1,0 +1,4 @@
+@gr_palaiokhori|0|0|gr|Παλαιοχώρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Παρκ Οτελ Τασος (park Hotel Tassos)|h|2|11|Παλαιοχωρι Χαλκιδικης|630 74|||||1
+Λειριον (lirion)|h|2|10||422 00|||||1

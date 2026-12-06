@@ -1,0 +1,9 @@
+@gr_ikaria|37.5|25.9|gr|Ικαρία
+Cavos Bay|h|2|||||11l|1g2|o
+Daidalos|h||||||11j|1fv|o
+Hotel Galini|h||||||116|1fq|o
+Kirki Rooms|h||||||10x|1gf|o
+Panorama Studios|h||||||yn|19y|o
+Studio Kimite|h||||||11g|1fg|o
+Toxotis Villas|h||||83302||11g|1f5|o
+Thea's Inn|ap||||||y3|18t|mo

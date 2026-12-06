@@ -1,0 +1,16 @@
+@gr_plakalitokhorou|39.9|22.4|gr|Πλάκα Λιτοχώρου
+Cavo Olympo|h|5|49||60200||1ld|18g|o
+Balkan Hellas|h||||||180|19r|o
+Diogaeon|mh||||||1b4|145|o
+Evagelia|h||||||181|19u|o
+Filoxenia Hotel Leptocaria|h||||||18c|1a3|o
+Hotel 12|h||||||18d|1av|o
+Litohoro Olympus Resort|h||||||1iq|1a2|o
+Olympian Bay Grand Resort|h|4|||||1c8|19t|o
+Olympios Zeus Hotel Bungalows|h|3|||||1h3|1ae|o
+Δάφνη|h|||Εμ. Αντωνιάδη 31|60063||19a|1ap|o
+Δάφνη Πλας|h||||||18d|1af|o
+Alexion Apartments|ap||||||193|1a7|mo
+Helena|ap||||||18e|1at|mo
+Maison d'hôtes (nom non renseigné)|mh|||Παράδρομος Α.Θ.Ε.|||1es|19l|mo
+Velonis Apartments|ap||||||196|1ab|mo

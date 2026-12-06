@@ -1,0 +1,15 @@
+@gr_ouranoupole|40.1|23.8|gr|Ουρανούπολη
+Antonakis|h||7||||1r4|1dz|o
+Prosforio Rooms|mh||6|Ιερισσού - Ουρανούπολης|63075||1r8|1e8|o
+Adonis Apartment|mh||3||||1si|1df|o
+AVRA Hotel|h||||||1q6|1fn|o
+Agionissi Resort|h||||||1o3|zw|o
+Casa Cook Athos|h||||||1ro|1dn|o
+Hotel Makedonia|h||||||1ql|1el|o
+Mount Athos Pilgrimage|mh||||||17y|3gv|o
+Samaradiko|h||||||17p|3fv|o
+Skites Hotel Bungalows|h|4|||||1pc|1hs|o
+Sunset|h||||||1sd|1di|o
+Villa Almira Luxury Apartments|h||||||1qi|1fo|o
+Hôtel (nom non renseigné)|h||||||1qr|1e3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17t|3fu|mo

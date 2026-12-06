@@ -1,0 +1,11 @@
+@gr_menidi|38.9|20.8|gr|Μενίδι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Δελφινι (delfini)|h|2|19|Μενιδι Αιτωλ/νιας|300 16|||||1
+Ο Γερασιμος (gerassimos)|h|2|10||300 16|||||1
+Arta Palace|h||||||1te|1t1|o
+Cronos|h|||Πλατεία Κιλκίς|47100||20b|1en|o
+Marathia|h|3|||||2ab|13p|o
+Βυζαντινό|h||||||21o|xc|o
+Δελφίνι|h||||30016||12y|2h6|o
+Ο Πύργος|mh||||||2ci|461|o
+Hôtel (nom non renseigné)|h||||||2ci|461|mo

@@ -1,0 +1,3 @@
+@gr_peuke|0|0|gr|Πεύκη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κυβελη (kyveli)|h|3|34|Κολοκοτρωνη 7|151 21|||||1

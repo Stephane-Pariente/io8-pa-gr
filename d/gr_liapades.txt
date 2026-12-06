@@ -1,0 +1,6 @@
+@gr_liapades|0|0|gr|Λιαπάδες
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μπλε Πριγκιπισσα Λιαπαδων Ξενοδοχειο Και Σουιτες Στη Θαλασσα (blue Princess Liapades Beach Hotel & Suites)|h|4|58|Λιαπαδες Κερκυρας|490 83|||||1
+Λιαπαδες Μπητς 2 (liapades Beach Ii)|h|1|30|Λιαπαδες Κερκυρας|490 83|||||1
+Παραδεισος Ι.ν.ν. (paradise Inn)|h|3|24||490 83|||||1
+Λιαπαδες Μπητς Ι (liapades Beach I)|h|2|17|Λιαπαδες Κερκυρας|490 83|||||1

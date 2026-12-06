@@ -1,0 +1,4 @@
+@gr_anogeia|39.3|23.0|gr|Ανώγεια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ντελινα Ορεινο Θερετρο (delina Mountain Resort)|h|4|13|Ανωγεια Μυλοποταμου Ρεθθμνης|740 51|||||1
+Μαρινα (marina)|h|3|10|Ανωγεια Ρεθυμνης|740 51||vp|19j||1

@@ -1,0 +1,24 @@
+@gr_thira|36.2|25.3|gr|Thira
+Hotel Perissa|h||80|Φηρών - Περίσσας|84703||16b|16y|o
+Fenix Collection|h|3|33||||16k|197|o
+The Three Anchors Rooms|h||17|Φηρών - Περίσσας|84703||166|171|o
+Studios Apartments Kapetanios|h||11||84703||16o|18d|o
+Air Bnb|h||||||17y|14v|o
+Anemos Beach Lounge Hotel|h||||||12u|16o|o
+Glaros Beach|mh||||||13h|17s|o
+Helen|h||||||168|180|o
+Holiday Beach Resort|h||||||15y|180|o
+Honeymoon Beach|h||||||141|17o|o
+Santo Miramare Resort|h||||||13b|176|o
+Ambeli|ap||||||135|15j|mo
+Appartement touristique (nom non renseigné)|ap||||||189|14e|mo
+Bougonvilea villa|ap||||||184|147|mo
+Lavender villa|ap||||||183|145|mo
+Lemon villa|ap||||||187|148|mo
+Mallisa villa|ap||||||183|145|mo
+Nostos Studios|ap||||||136|165|mo
+Pleasure  Sea View Studios|ap|||Ag Georgios|84703||12d|15d|mo
+Rockside Villa|ap||||||187|148|mo
+Rosemary villa|ap||||||184|145|mo
+Stavros Beach Villas|ap||||||12g|160|mo
+Strawberry villa|ap||||||184|148|mo

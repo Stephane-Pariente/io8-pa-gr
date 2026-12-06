@@ -1,0 +1,28 @@
+@gr_perdika|37.5|20.1|gr|Πέρδικα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λαλιμπεϊ Ρισορτ (lalibay Resort)|h|5|74|Περδικα Αιγινης|180 10|||||1
+Αγια Παρασκευη (aghia Paraskevi)|h|3|36||460 30|||||1
+Βενετια Ιι (venetia Ii)|h|3|36||180 10|||||1
+Περδικα Θερετρο (perdika Resort)|h|3|35|Καραβοστασι|461 00|||||1
+Ακουα Ολιβα Ρεζορτ (aqua Oliva Resort)|h|4|29||461 00|||||1
+Η Θεαση Ξενοδοχειο Σοφας Παραθαλασσια Αποδραση (the View Hotel Sofas Coastal Retreat)|h|3|24||46100|||||1
+Περδικα (perdika)|h|4|22|Περδικα Αιγινας|180 10|||||1
+Πριμα Βιστα (prima Vista)|h|5|22||46100|||||1
+Ριβιερα Περδικας (riviera Perdika)|h|3|21|Καραβοστασι|461 00|||||1
+Τρεις Ακτες (tris Aktes)|h|3|17|Περδικα Θεσπρωτιας|461 00|||||1
+Η Θεαση (the View)|h|3|15||46100|||||1
+Ηλιοπερατο (ilioperato)|h|2|12|Περδικα Αιγιμας|180 10|||||1
+Σιβανα Βιλες Διακεκριμενης Φιλοξενιας (syvana Exquisite Villas)|h|3|12||46100|||||1
+Συβοτα Σισκεϊπ (sivota Seascape)|h|3|12||46100|||||1
+Αρετη Λαϊφ Σταϊλ Χοτελ (arete Lifestyle Hotel)|h|4|9||46100|||||1
+Ολιβιστα (olivista)|h|3|9||46100|||||1
+Καερατι Βιλλα (kaerati Villa)|h|3|7||18010|||||1
+Θαλασσα Ιονιου (ionian Sea)|h|2|6||460 30|||||1
+Antzi Studios|mh||||||1hi|px5|o
+Hotel Agia Paraskevi|h||||||ek7|1d9|o
+Hotel Venetia|h||||||1he|pwo|o
+Villa Rodanthos|mh||||||1hg|pwl|o
+Perdika Center Rooms|ap||3||46100||eew|1kh|mo
+Appartement touristique (nom non renseigné)|ap||||||ejs|1cu|mo
+Perdika Ionion Villas|ap|||Ειρήνης 6|46100||eei|1k5|mo
+Σοφας (sofas)|cp|2||Περδικα Θεσπρωτιας|461 00||||m|1

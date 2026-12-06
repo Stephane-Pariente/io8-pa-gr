@@ -1,0 +1,6 @@
+@gr_mikrosgialos|0|0|gr|Μικρός Γιαλός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αγιος Νικολαος (san Nicolas)|h|4|24|Μικρος Γιαλος Πορου Λευκαδας|310 84|||||1
+Επτανησα (eptanissa)|h|3|24||311 00|||||1
+Καπταιν Νικ (captain Nick)|h|2|13||311 00|||||1
+Πορος Ακτη (poros Beach)|cp|2||Μικρος Γιαλος Λευκαδας|311 00||||m|1

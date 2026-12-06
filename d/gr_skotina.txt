@@ -1,0 +1,6 @@
+@gr_skotina|0|0|gr|Σκοτίνα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ορφεας (orfeas)|h|2|47|Σκοτινα Πιεριας|600 63|||||1
+Λιβηθρα (livithra)|h|2|21|Σκοτινα Πιεριας|600 63|||||1
+Αφροδιτη (afroditi)|cp|2|||600 63||||m|1
+Ελλας (hellas)|cp|1|||600 63||||m|1

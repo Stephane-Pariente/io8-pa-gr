@@ -1,0 +1,4 @@
+@gr_kalokhorio|0|0|gr|Καλό Χωριό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ελπιδα Βιλατζ (elpida Village)|h|4|93|Καλο Χωριο|721 00|||||1
+Αννα Ηλιος Και Θαλασσα (anny Sea And Sun)|h|2|15|Καλο Χωριο Λασηθιου|721 00|||||1

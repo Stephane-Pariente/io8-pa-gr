@@ -1,0 +1,21 @@
+@gr_stauros|40.5|23.5|gr|Σταυρός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ζορμπας (zorbas)|h|1|69|Σταυρος Ακρωτηριου Χανιων|731 00|||||1
+Ρηχιος (rihios)|h|3|47|Παραλιακη Σταυρου-βρασνων|570 14|||||1
+Ρεα (rea)|h|3|37|Σταυρος Ακρωτηριου Χανιων|731 00|||||1
+Ακτη Σταυρος (stavros Beach)|h|1|34||570 14|||||1
+Ακτη Σταυρος Ιι (stavros Beach Ii)|h|3|29|Αλeξανδρου Παναγουλη 18|570 14|||||1
+Αθως (athos)|h|2|25|Παλαιολογου 10|570 14|||||1
+Καλμα Μπιτς (calma Beach)|h|3|22||570 14|||||1
+Αριστοτελης (aristotelis)|h|2|15|Μανδηλαρα  3|570 14|||||1
+Αυρα Στρυμονικου (avra Strymonikou)|h|1|7|Νικης 19|570 14|||||1
+Anthodi|ah||||||1bd|1g8|o
+Eugenia|mh||||||194|1it|o
+Fani|h||||||1am|1ht|o
+Maria Lux|h||||||1bs|1h6|o
+Villa Natasha|h||||||19o|1i0|o
+Αρχοντικό Λιάμας|h|3|||||18y|1g9|o
+Μαριάνθη|mh||||||1a7|1i7|o
+Appartement touristique (nom non renseigné)|ap||||||1b6|1hg|mo
+Casa Domenica summer studios & luxury villas|ap||||||1b8|1gf|mo
+Ζωή ενοικιαζομενα δωματια|ap||||||1ag|1i3|mo

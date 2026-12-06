@@ -1,0 +1,11 @@
+@gr_aigio|38.0|21.9|gr|Αίγιο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Τελης (telis)|h|2|34|Κορινθου 98|251 00|||||1
+Γαληνη (galini)|h|3|31|1η Μαη 1886 35|251 00|||||1
+Αμαριο Σουιτς (amario Suites)|h|5|12|Ζωοδοχου Πηγης 144|25100|||||1
+Αρχοντικο 1900 (arhontiko 1900)|h|1|9|Μητροπολεως 62|25100|||||1
+11 Suites|h||||||1wy|1e0|o
+Amario Suites Hotel|h|||Ζωοδόχου Πηγής 144|25100||1yf|1dx|o
+Telis Hotel|h||||||1uh|1i0|o
+Αχαϊκό χωριό|mh||||||13i|17s|o
+Φούρκη|h||||||1zf|1oc|o

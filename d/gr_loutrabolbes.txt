@@ -1,0 +1,3 @@
+@gr_loutrabolbes|0|0|gr|Λουτρά Βόλβης
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αριστοτελης (aristoteles)|h|3|45|51o ΧΛΜ. ΠΑΛΑΙΑ ΕΟ ΘΕΣΣΑΛΟΝΙΚΗΣ ΚΑΒΑΛΑΣ|570 15|||||1

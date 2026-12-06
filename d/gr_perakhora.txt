@@ -1,0 +1,4 @@
+@gr_perakhora|0|0|gr|Περαχώρα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αλκυονη (alkyoni)|cp|2||Περαχωρα Κορινθιας(θεση Βληχα)|201 00||||m|1
+Λιμνη Ηραιου (limni Ireou)|cp|1|||203 00||||m|1

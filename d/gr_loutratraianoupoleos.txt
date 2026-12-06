@@ -1,0 +1,4 @@
+@gr_loutratraianoupoleos|0|0|gr|Λουτρά Τραϊανουπόλεως
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Τραιανουπολις (traianoupolis)|h|2|42||681 00|||||1
+Ισιδωρα (isidora)|h|2|30|Λ.τραιανουπολεως Εβρου|681 00|||||1

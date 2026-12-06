@@ -1,0 +1,4 @@
+@gr_plagiari|0|0|gr|Πλαγιάρι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ρουαγιαλ (royal Hotel)|h|4|60|Πλαγιαρι Θεσσαλονικης|575 00|||||1
+Αμπασσαντορ (ambassador)|h|3|40|Πλαγιαρι Θεσσαλονικης|575 00|||||1

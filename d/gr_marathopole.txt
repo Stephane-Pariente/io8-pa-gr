@@ -1,0 +1,12 @@
+@gr_marathopole|36.9|21.4|gr|Μαραθόπολη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Πορτο Μαραθος (porto Marathos)|h|2|33|Νικολαου Σπεντζα|24400|||||1
+Αρτινα Νεον (artina Nuove)|h|3|31||244 00|||||1
+Αρτινα (artina)|h|2|24|Μαραθουπολη Μεσσηνιας|244 00|||||1
+Μεσογειος (messogios)|h|2|16||244 00|||||1
+Agrikies Country Retreat|h||||||1bl|1fp|o
+Artina|h||||24400||18u|1d9|o
+Artina Nuovo|h||||24400||18s|1d9|o
+Mesogeios Hotel|h||||||1en|1dx|o
+Εσπερίδες|ap||||24400||1au|1ds|mo
+Πρωτη (proti)|cp|2|||244 00||||m|1

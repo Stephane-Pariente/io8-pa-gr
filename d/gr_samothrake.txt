@@ -1,0 +1,21 @@
+@gr_samothrake|40.3|25.3|gr|Σαμοθράκη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αιολος (aeolos)|h|3|56|Καμαριωτισσα Σαμοθρακης|680 02|||||1
+Μαριβα (mariva)|h|1|50|Θερμα Σαμοθρακης|680 02|||||1
+Αρχοντισσα (archontissa)|h|3|22|Μερσινες Σαμοθρακης|680 02|||||1
+Ορφεας (orfeas)|h|2|20||680 02|||||1
+Electra Suites|h||11|Καμαριώτισσα - Θέρμα 0|68002||1d9|1cc|o
+Σαονησος (saonissos)|h|2|8||680 02|||||1
+Κυμα (kyma)|h|1|7|Καμαριωτισσα Σαμοθρακης|680 02|||||1
+Τεαριδα Σαμοθρακη (tearida Samothraki)|h|2|7||680 02|||||1
+Ana Maria House|mh|||Samothraki, 68002 Samothraki Evros|||1je|1mz|o
+Archontissa Hotel|h||||||1hl|2m8|o
+Atzanou rooms|h||||||1cb|1d9|o
+Cozy Studio Samothraki|mh||||||1ch|1qe|o
+Kύματα|h||||||1jl|1n7|o
+Mariva Bungalows|h|3|||||1hp|2dr|o
+Samothraki Beach Apartment & Suites|h||||68002||yl|1o7|o
+Victory Hotel Apartments|h||||||142|1j7|o
+Yliessa|h||||||zc|1m7|o
+Petroudas|ap||||||1lp|232|mo
+Xenia's Apartments|ap||||||1c1|1bi|mo

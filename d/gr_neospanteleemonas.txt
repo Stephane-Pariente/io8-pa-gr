@@ -1,0 +1,6 @@
+@gr_neospanteleemonas|0|0|gr|Νέος Παντελεήμονας
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αφροδιτη (afrodite)|h|3|31|Νεος Παντελεημων Πιεριας|600 65|||||1
+Ακτη Ποσειδωνος (poseidon Beach)|cp|2|||600 65||||m|1
+Εσπεριδες (esperides)|cp|2||Ν.παντελεημωνας Πιεριας|600 65||||m|1
+Ηρακλεια (iraklia)|cp|2|||600 65||||m|1

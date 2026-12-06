@@ -1,0 +1,3 @@
+@gr_kalampaki|0|0|gr|Καλαμπάκι
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αχιλλειον (achillion)|h|4|31|Καλαμπακι Δραμας|660 31|||||1

@@ -1,0 +1,4 @@
+@gr_kharakopio|0|0|gr|Χαρακοπιό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αροκαριαπαρτμεντς (arokariapartments)|h|3|15||24004|||||1
+Βιλα Βικη (villa Vicky)|h|2|9|Χαροκοπιο Μεσσηνιας|240 04|||||1

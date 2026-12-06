@@ -1,0 +1,26 @@
+@gr_grebena|39.8|21.0|gr|Γρεβενά
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Μηλιωνης (milionis)|h|2|51|1 Χλμ.γρεβενων-καλαμπακας|511 00|||||1
+Αχιλλειον (achillion)|h|4|34|Επτα Λακκοι Γρεβενων|511 00|||||1
+Αιγλη (aegli)|h|1|20|Πλ.αιμιλιανου 29|511 00|||||1
+Μητροπολις (metropolis)|h|3|17|13ης Οκτωβριου & Γ.μπουσιου 18|511 00|||||1
+Archontiko Dintsiou|h||||||3k0|48v|o
+Casa La Mundi|h|3|||||1vq|199|o
+Hotel Aegli|h|2|||||273|3ax|o
+Hotel Metropolis|h|3|||||276|3ae|o
+Hotel Milionis|h||||||24u|3cf|o
+Pindos Palace|h||||||1qh|1ej|o
+Siatistino Archontariki|h||||||3i8|49p|o
+Valia Nostra|mh|3|||||1zh|zo|o
+Vasilitsa Resort|h||||||1vb|19h|o
+Villa Alexandra|mh||||||1qt|226|o
+Zapante|h||||||16i|2s7|o
+Ziakas Rooms|mh||||||1rf|210|o
+Αλώνι του Ήλιου|h||||||1qc|25e|o
+Αρχοντικό|h||||||3ir|49x|o
+Αχίλλειον|h|||Εθνική Οδός Γρεβενών- Κοζάνης|51100||2bj|3ha|o
+Λευτέρης|mh|||Αλατόπετρα|51032||22f|1pj|o
+Λεωνίδας|h||||||24a|19z|o
+Μέγαρο Γκιουλέ|h||||||3kd|47q|o
+Ξενωνας Παπαζηση|h||||||1mb|2kr|o
+Ξενώνας Δρυάδες|h||||||1m9|2lj|o

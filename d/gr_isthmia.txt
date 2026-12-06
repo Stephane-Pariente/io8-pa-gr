@@ -1,0 +1,8 @@
+@gr_isthmia|37.8|22.8|gr|Ίσθμια
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Βασιλευς Σαρων (king Saron)|h|4|163|Παλαιο Καλαμακι|200 10|||||1
+Ακτη Ρομαντζα (romantza Beach)|h|2|12|Κυρα Βρυση|201 00|||||1
+Isthmus Filoxenia|mh||3|ΕΟ Ισθμού Αρχαίας Επιδαύρου 86|20150||vg|1ks|o
+Isthmia Prime Hotel|h||||||z3|1h9|o
+Isthmus Cuddly Nest|mh|||Ε.Ο. Ισθμού - Επιδαύρου 86|20150||vh|1ks|o
+Ισθμια Μπητς (isthmia Beach)|cp|3||Τ.θ. 327|201 00||||m|1

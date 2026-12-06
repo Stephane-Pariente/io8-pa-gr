@@ -1,0 +1,3 @@
+@gr_neokhoropoulo|0|0|gr|Νεοχωρόπουλο
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γκολντεν Σουιτες (golden Suites)|h|4|11|Πανεπιστημιου 10|455 00|||||1

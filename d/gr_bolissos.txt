@@ -1,0 +1,4 @@
+@gr_bolissos|0|0|gr|Βολισσός
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Λιθος (lithos)|h|4|8|Βολισσος Χιου|821 00|||||1
+Φαμπρικα (fabrika)|h|3|6|Βολισσος Χιου|821 03|||||1

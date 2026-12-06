@@ -1,0 +1,16 @@
+@gr_neakarbale|40.8|24.4|gr|Νέα Καρβάλη
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Καβαλα Ρεσορτ (kavala Resort)|h|4|23||64006|||||1
+Παραλια (paralia)|h|1|22|Νεα Καρβαλη Καβαλας|655 00|||||1
+Ακοντισμα (akontisma)|h|4|15|Νεα Καρβαλη Καβαλας|640 06|||||1
+Nestos, Meer und Berge - Griechenland mal anders!|mh||1||||1ph|1v0|o
+Paralia|h||||||18b|ue|o
+luxury apartments|h|||Χαρ. Τρικούπη|64006||18k|v0|o
+Appartement touristique (nom non renseigné)|ap||||||182|vv|mo
+Dimitra Apartments 1|ap||||64006||182|vu|mo
+Dimitra Apartments 2|ap||||64006||184|vm|mo
+El Greco|ap||||||17q|tj|mo
+Iordanis|ap||||64006||188|vx|mo
+Maria Studios|ap||||||17z|vu|mo
+Maria's Apartments|ap||||||18d|v3|mo
+Αλεξανδρος (alexandros)|cp|2||Νεα Καρβαλη Καβαλας|655 00||||m|1

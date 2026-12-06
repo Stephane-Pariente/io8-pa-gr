@@ -1,0 +1,4 @@
+@gr_mpoukares|0|0|gr|Μπούκαρης
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Χρυσο Ηλιοβασιλεμα (golden Sunset)|h|3|19||490 80|||||1
+Πηνελοπη (penelope)|h|3|16|Μπουκαρι Κερκυρας|490 80|||||1

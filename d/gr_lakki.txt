@@ -1,0 +1,7 @@
+@gr_lakki|0|0|gr|Λακκί
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Αιγαιον (aegeon)|h|4|47|Λακκι Μενετων Καρπαθου|857 00|||||1
+Ανεμοεσσα (anemoessa)|h|2|26|Λακκι Μενετων Καρπαθου|857 00|||||1
+Λακκι Παραλια (lakki Beach)|h|2|24||857 00|||||1
+Περαμα (perama)|h|2|6||857 00|||||1
+Σκαρπαντο (scarpanto)|h|2|6||857 00|||||1

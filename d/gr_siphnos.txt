@@ -1,0 +1,24 @@
+@gr_siphnos|36.8|24.5|gr|Σιφνος
+Ab|h||||||1gs|1hm|o
+Afroditi Hotel|h|2|||||1gx|1e0|o
+Aglaia Studios|h||||||1hx|1cm|o
+Alk Hotel™|h|3||Αγια Μαρινα|84003||1hd|1el|o
+Alkyonis Villas|h||||||1hd|1e7|o
+Delfini Hotel|h||||||1i3|1ck|o
+Dina's Palaiou Rooms|h||||||1hp|1de|o
+Grand View|h||||||1hr|1dg|o
+House Podotas|h||||||1hp|1d1|o
+Iliofegaro Rooms Hotel|h||||||1hb|1el|o
+Katerina Rooms|h||||||1h3|1fv|o
+Klados Studios|h||||||1sz|164|o
+Ktima Edem|h||||||1gw|1f6|o
+Litsa Rooms|h||||||1hg|1ee|o
+Mare Nostrum|h||||||1hf|1e2|o
+Margarita Rooms|h||||||1ho|1d7|o
+Mosha Pension|h|3|||||1hh|1eh|o
+Ntina Paleou Rooms|h||||||1hp|1dh|o
+Oasis Rooms|h||||||1ha|1eg|o
+Plori|h||||||1hu|1cu|o
+Villa Areto|h||||||1h8|1en|o
+Villa Frazeska|h||||||1hk|1ef|o
+Villa River|h||||||1gw|1fj|o

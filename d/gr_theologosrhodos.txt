@@ -1,0 +1,4 @@
+@gr_theologosrhodos|36.2|27.9|gr|Theologos/Rhodos
+Happy Days Hotel|h||||||1fe|120|o
+Megusta Suites|ap|||Αεροδρόμιο - Καλαβάρδα|||1fc|11r|mo
+Nikos Ikies|ap|||Αεροδρόμιο - Καλαβάρδα|||1fo|123|mo

@@ -1,0 +1,5 @@
+@gr_eleusina|0|0|gr|Ελευσίνα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ελευσινα (elefsina)|h|4|83|Δημητρος & Ρηγα Φεραιου|192 00|||||1
+Μελισσα Ιι (melissa Ii)|h|2|28|Χατζηδακη 27|192 00|||||1
+Μελισσα (melissa)|h|2|18|Περσεφονης 21|192 00|||||1

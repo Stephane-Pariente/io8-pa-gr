@@ -1,0 +1,29 @@
+@gr_phlorina|40.6|21.0|gr|Φλώρινα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Κινγκ Αλεξαντερ (king Alexander)|h|3|59|Κ. Καραμανλη 68|531 00|||||1
+Ελληνις (hellinis)|h|2|41|Παυλου Μελα 31|531 00|||||1
+Λυγκος (lyngos)|h|3|39|Ταγματαρχου Ναουμ 1|531 00|||||1
+Δε Λινξ Μαουντεν Ριζορτ Εντ Καζινο (the Lynx Mountain Resort And Casino)|h|5|38||53100|||||1
+Φαιδων (phaedon)|h|3|38|Βιγλας 1 & Βαρνουντος|531 00|||||1
+Φιλιππειον (filippion)|h|3|36|Αγ.παρασκευης 38|531 00|||||1
+Εμεραλντ Σουιτες (emerald Suites)|h|4|32|Κωνσταντινου Καραμανλη 47|53100|||||1
+Φιλαρετη (filareti)|h|2|17|Ικαροων 4|531 00|||||1
+Πλειαδες (pleiades)|h|3|10|Δημ.παπαθανασιου-νεες Εργα.κατοι|531 00|||||1
+Hotel Agios Germanos|h||||||1ui|17y|o
+King Alexander|h||||||1eh|32i|o
+Prespa Resort & Spa|h||||||1nn|10k|o
+Veltsis|h||||||1fy|2q0|o
+Viro House / Guesthouse-bar|h||||||1uj|184|o
+Ελληνίς|h||||||1e5|363|o
+Λύγκος|h|4|||||1dt|34y|o
+Ξενοδοχείο Μιμαλώνες|h||||||1t1|12m|o
+Ξενοδοχείο Πανόραμα Πρέσπες|h||||||1uc|18t|o
+Ξενώνας «Βρυγηίς»|mh||||||1u8|186|o
+Ξενώνας Αριάδνη|mh||||||1sy|13b|o
+Ξενώνας Μύλος|mh||||||1t1|11u|o
+Ξενώνας Το Πέτρινο|mh||||||1u6|18j|o
+Πλειάδες|h||||||1ht|36b|o
+Φαίδων|h|||Βίγλας 1|53100||1gi|366|o
+Φιλίππειον|h||||||1gc|35z|o
+Φύση και Πολιτισμός / Wildlife and Culture|h||||||1ui|17i|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1bj|22k|mo

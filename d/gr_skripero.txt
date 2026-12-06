@@ -1,0 +1,4 @@
+@gr_skripero|0|0|gr|Σκριπερό
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Γκολντεν Μαρε (golden Mare)|h|4|95||49083|||||1
+Φουντανα Βιλλες (fundana Villas)|h|3|16|Γιαλλινα Σκριπερου Κερκυρας|490 83|||||1

@@ -1,0 +1,40 @@
+@gr_perama|39.4|19.7|gr|Πέραμα
+#1|Ξενοδοχειακό Επιμελητήριο Ελλάδος (Hellenic Chamber of Hotels), registre public des hôtels et campings, API WordPress publique + fiches (30/11/2026)
+Ακτη Αιολος (aeolos Beach)|h|4|403|Περαμα Κερκυρας|491 00|||||1
+Οασις (oasis)|h|3|72|Τ.θ.244|491 00|||||1
+Ρεϊ (ray)|h|4|60|Περαμα Γαστουριου Κερκυρας|490 84|||||1
+Ποντικονησι (pontikonissi)|h|4|49|Περαμα Αχιλλειων Κερκυρας|490 84|||||1
+Γεφυρα Καιζερ (gefyra Kaiser)|h|3|48|Γεφυρα Καιζερ|490 84|||||1
+Αιγλη (aegli)|h|2|44|Περαμα-κερκυρας|490 84|||||1
+Λακκας (lakkas)|h|2|29|Τερμα 25ης Μαρτιου 46|455 00|||||1
+Ντοβιτελ (dovitel)|h|3|29||455 00|||||1
+Αννιτα (annita)|h|1|22|Περαμα Κερκυρας|490 84|||||1
+Αργω (argo)|h|1|16|Χρυσιδα-κερκυρας|490 84|||||1
+Περαμα (perama)|h|2|16|Εθνικη Κερκυρας Λευκιμης|490 84|||||1
+Χαονες Σουiτες (haones Suites)|h|3|13|Κατσμητρου 19|455 00|||||1
+Το Τελευταιο Πλοιο (son Vapur)|h|3|11||811 11|||||1
+Αλμπερο (albero)|h|3|9|Σπηλαιου 72|45500|||||1
+Γούσιας|h||7||||2bx|8v7|o
+Ακρολιμνιον (akrolimnion)|h|2|5||455 00|||||1
+Anesis Rooms|h|||Πάροδος 25ης Μαρτίου|45500||29q|8uw|o
+Argo Hotel|h|||Perama|40984||1fj|1mf|o
+Bintzan Inn|h||||||1bb|1hy|o
+Domus Inn|h|||25ης Μαρτίου 38|45500||2a2|8uw|o
+Dovitel|h||||||2ap|8uy|o
+Elaia Resort|mh||||49084||1c0|1l0|o
+Eleals Hotel|h|4|||||1c2|1mo|o
+Garden Villa|h|||25ης Μαρτίου 40|45500||2a5|8uw|o
+Oasis|h||||||1e3|1ne|o
+Orama Rooms|h||||||29p|8su|o
+Pontikonisi|h||||||1fb|1nm|o
+Ray Hotel|h||||||1dy|1nh|o
+Sakis Rooms|h||||||2a5|8un|o
+Verris Suites|mh||||||1d0|1m0|o
+Villa Theodora|h||||||1ah|1j2|o
+Álbero|h|||Σπηλαίου 72|45500||29j|8uj|o
+Εξοχή|h||||||2bq|8vl|o
+Στης Κυρα Βασιλικης|h|||25ης Μαρτίου 77|45500||2a3|8us|o
+Casa Loukia|ap||||||1cr|1hb|mo
+Hôtel (nom non renseigné)|h||||||1dl|1nc|mo
+Maison d'hôtes (nom non renseigné)|mh|||1η Πάροδος 25 Μαρτίου 25|45500||2a4|8uz|mo
+Nasz domek w Grecji|ch||||||1bv|1l2|mo
